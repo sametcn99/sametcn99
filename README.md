@@ -160,15 +160,18 @@ Recent public activity across pull requests, discussions, releases, and other op
 
 ### Pushes
 
+- **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/sametcn99](https://github.com/sametcn99/sametcn99): [Show recent stars and forks on the profile](https://github.com/sametcn99/sametcn99/commit/573c21619485bef9b976babacfa8a12756e7a3ce)** _(Nov 26, 2026)_
+- **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/sametcn99](https://github.com/sametcn99/sametcn99): [Use the dedicated stargazer secret for profile updates](https://github.com/sametcn99/sametcn99/commit/32ab406a6caa1616d8b7fb42d34a492f77181336)** _(Nov 26, 2026)_
+- **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/tcptui](https://github.com/sametcn99/tcptui): [docs: align the website and README with platform support](https://github.com/sametcn99/tcptui/commit/dcd37f7ab7983d6ac3019ab6ae9ab5b7967f5a3a)** _(Nov 26, 2026)_
 - **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/th0ughts](https://github.com/sametcn99/th0ughts): [Add verified guest comments with threaded replies and owner moderation](https://github.com/sametcn99/th0ughts/commit/e72f84f82befcaea09f40f94e3cd2887ac782591)** _(Nov 26, 2026)_
 - **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/ArcDrop](https://github.com/sametcn99/ArcDrop): [Verify iOS Simulator architecture with Xcode lipo](https://github.com/sametcn99/ArcDrop/commit/32a3d33a633d60156584615b2c767a414e14cc72)** _(Nov 26, 2026)_
-- **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/ArcDrop](https://github.com/sametcn99/ArcDrop): [Verify packaged servers and simulators on hosted runners](https://github.com/sametcn99/ArcDrop/commit/94847e3af5bf502c20cfd9d2bbadc01305ebeaa5)** _(Nov 26, 2026)_
-- **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/th0ughts](https://github.com/sametcn99/th0ughts): [Build the native archive in Alpine and track its digest in Go](https://github.com/sametcn99/th0ughts/commit/071d5ea0dee34555e7bacd078cfae731e85352c5)** _(Nov 26, 2026)_
-- **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/th0ughts](https://github.com/sametcn99/th0ughts): [Exercise all storage engines through publishing and recovery](https://github.com/sametcn99/th0ughts/commit/096566258d274db26afc019da2b3e5dd97f9b9e6)** _(Nov 26, 2026)_
 
 <details>
-  <summary>Show 179 more pushes...</summary>
+  <summary>Show 180 more pushes...</summary>
 
+- **Pushed to &#x60;main&#x60; in [sametcn99/ArcDrop](https://github.com/sametcn99/ArcDrop): [b472c3a...94847e3](https://github.com/sametcn99/ArcDrop/compare/b472c3a826e8c91fbe7c004d8a64d04ea54bf2d4...94847e3af5bf502c20cfd9d2bbadc01305ebeaa5)** _(Nov 26, 2026)_
+- **Pushed to &#x60;main&#x60; in [sametcn99/th0ughts](https://github.com/sametcn99/th0ughts): [9956e8b...071d5ea](https://github.com/sametcn99/th0ughts/compare/9956e8b0ec1369220dd769f3e12f7e1bcfa6ebe4...071d5ea0dee34555e7bacd078cfae731e85352c5)** _(Nov 26, 2026)_
+- **Pushed to &#x60;main&#x60; in [sametcn99/th0ughts](https://github.com/sametcn99/th0ughts): [95e6f9d...0965662](https://github.com/sametcn99/th0ughts/compare/95e6f9d87ee760491af8e286b768b00a56834795...096566258d274db26afc019da2b3e5dd97f9b9e6)** _(Nov 26, 2026)_
 - **Pushed to &#x60;feat/cross-platform&#x60; in [sametcn99/tcptui](https://github.com/sametcn99/tcptui): [0b87ac9...dcd37f7](https://github.com/sametcn99/tcptui/compare/0b87ac95e258335632ae0a8cfe2c3e15aab9df58...dcd37f7ab7983d6ac3019ab6ae9ab5b7967f5a3a)** _(Nov 26, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/th0ughts](https://github.com/sametcn99/th0ughts): [e72f84f...8ce9d62](https://github.com/sametcn99/th0ughts/compare/e72f84f82befcaea09f40f94e3cd2887ac782591...8ce9d628e1bc64ecb86dd195880a223cea523311)** _(Nov 26, 2026)_
 - **Pushed to &#x60;feat/cross-platform&#x60; in [sametcn99/tcptui](https://github.com/sametcn99/tcptui): [ff00fb5...0b87ac9](https://github.com/sametcn99/tcptui/compare/ff00fb53a5d29233a4e01a87432ecfd74908fd0f...0b87ac95e258335632ae0a8cfe2c3e15aab9df58)** _(Nov 26, 2026)_
@@ -346,8 +349,6 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Pushed to &#x60;main&#x60; in [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile): [4ae7d8c...52abae1](https://github.com/sametcn99/libredirect-mobile/compare/4ae7d8c4c431a3d44fabc7a3714eb3d0f00a8f67...52abae13b63c77a4464ea3126503054a03b7834f)** _(Nov 5, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile): [dd72616...4575920](https://github.com/sametcn99/libredirect-mobile/compare/dd7261690bb6516ec908ff1b05be56740cd19890...45759203a8c974ad5308d99f7f2568be07df948a)** _(Nov 3, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile): [f61c4e7...6dcf028](https://github.com/sametcn99/libredirect-mobile/compare/f61c4e7a80231de510159cb1038bba0958cc653b...6dcf0286fcfb94d6d0c986de8facf06563d18430)** _(Nov 2, 2026)_
-- **Pushed to &#x60;main&#x60; in [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile): [8a25925...df7e98d](https://github.com/sametcn99/libredirect-mobile/compare/8a25925f04082fd2fb339f03ae3a808b5781f81a...df7e98d56250478a8c74a6981f2e18730ab1bec8)** _(Nov 2, 2026)_
-- **Pushed to &#x60;main&#x60; in [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile): [558d4b0...8a25925](https://github.com/sametcn99/libredirect-mobile/compare/558d4b05d34a25571303c327f255a8b456e3dbd0...8a25925f04082fd2fb339f03ae3a808b5781f81a)** _(Nov 2, 2026)_
 
 </details>
 
@@ -460,7 +461,7 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Created branch &#x60;fix/acceptance-async-boundaries-20261124&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Nov 24, 2026)_
 
 <details>
-  <summary>Show 27 more other activity...</summary>
+  <summary>Show 26 more other activity...</summary>
 
 - **Created branch &#x60;fix/complete-artifact-acceptance-20261124&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Nov 24, 2026)_
 - **Created branch &#x60;fix/cache-persistence-await-20261124&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Nov 24, 2026)_
@@ -488,7 +489,6 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Deleted tag &#x60;v1.4.0&#x60; in [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile)** _(Nov 6, 2026)_
 - **Deleted branch &#x60;dependabot/gradle/android/kotlin-2.4.21&#x60; in [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile)** _(Nov 6, 2026)_
 - **Deleted tag &#x60;v1.3.4&#x60; in [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile)** _(Nov 5, 2026)_
-- **Deleted tag &#x60;v1.3.0&#x60; in [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile)** _(Nov 3, 2026)_
 
 </details>
 
