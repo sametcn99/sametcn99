@@ -21,12 +21,12 @@
 
 | Repository                                                                                | Description                                                                                            |  Language  | Stars |   Updated    | Links                                                                                                                                    |
 | :---------------------------------------------------------------------------------------- | :----------------------------------------------------------------------------------------------------- | :--------: | ----: | :----------: | :--------------------------------------------------------------------------------------------------------------------------------------- |
-| [**vitepress-mermaid-renderer**](https://github.com/sametcn99/vitepress-mermaid-renderer) | Transform your static Mermaid diagrams into interactive, dynamic visualizations in VitePress! This…    | TypeScript |  ★ 71 | Oct 24, 2026 | [Repo](https://github.com/sametcn99/vitepress-mermaid-renderer) · [Demo](https://vitepress-mermaid-renderer.vercel.app)                  |
+| [**vitepress-mermaid-renderer**](https://github.com/sametcn99/vitepress-mermaid-renderer) | Transform your static Mermaid diagrams into interactive, dynamic visualizations in VitePress! This…    | TypeScript |  ★ 70 | Oct 24, 2026 | [Repo](https://github.com/sametcn99/vitepress-mermaid-renderer) · [Demo](https://vitepress-mermaid-renderer.vercel.app)                  |
 | [**env-protector**](https://github.com/sametcn99/env-protector)                           | Protect your secrets from being exposed                                                                | TypeScript |  ★ 17 | Nov 14, 2026 | [Repo](https://github.com/sametcn99/env-protector) · [Demo](https://marketplace.visualstudio.com/items?itemName=sametcn99.env-protector) |
 | [**my-stars-atlas**](https://github.com/sametcn99/my-stars-atlas)                         | A generated catalog of starred GitHub repositories, grouped into stable categories.                    | TypeScript |   ★ 6 | Sep 19, 2026 | [Repo](https://github.com/sametcn99/my-stars-atlas) · [Demo](https://sametcn99.github.io/my-stars-atlas/)                                |
 | [**booking-calendar**](https://github.com/sametcn99/booking-calendar)                     | Booking Calendar is a self-hosted PWA designed for single-admin appointment management. It runs on…    | TypeScript |  ★ 12 | Nov 26, 2026 | [Repo](https://github.com/sametcn99/booking-calendar) · [Demo](https://booking-calendar-docs.vercel.app)                                 |
 | [**HTWind**](https://github.com/sametcn99/HTWind)                                         | the missing html based widget manager created with .net                                                |     C#     |  ★ 11 | Nov 23, 2026 | [Repo](https://github.com/sametcn99/HTWind) · [Demo](https://htwind.vercel.app)                                                          |
-| [**repotruck**](https://github.com/sametcn99/repotruck)                                   | Clone and mirror your GitHub repositories into organized local directory layouts, with an AGENTS.md…   | TypeScript |   ★ 5 | Nov 27, 2026 | [Repo](https://github.com/sametcn99/repotruck) · [Demo](https://sametcn99.github.io/repotruck/)                                          |
+| [**repotruck**](https://github.com/sametcn99/repotruck)                                   | Clone and mirror your GitHub repositories into organized local directory layouts, with an AGENTS.md…   | TypeScript |   ★ 5 | Nov 29, 2026 | [Repo](https://github.com/sametcn99/repotruck) · [Demo](https://sametcn99.github.io/repotruck/)                                          |
 | [**mermaid-viewer**](https://github.com/sametcn99/mermaid-viewer)                         | A powerful, modern web application that transforms your ideas into stunning diagrams with live prev…   | TypeScript |  ★ 10 | Mar 30, 2026 | [Repo](https://github.com/sametcn99/mermaid-viewer) · [Demo](https://mermaid.sametcc.me/home)                                            |
 | [**instaloader-api**](https://github.com/sametcn99/instaloader-api)                       | A FastAPI-based wrapper around Instaloader that downloads Instagram profile content                    |   Python   |     — | Jun 18, 2026 | [Repo](https://github.com/sametcn99/instaloader-api)                                                                                     |
 | [**golter**](https://github.com/sametcn99/golter)                                         | TUI file converter built with Go                                                                       |     Go     |     — | Nov 26, 2026 | [Repo](https://github.com/sametcn99/golter) · [Demo](https://golter.vercel.app)                                                          |
@@ -111,8 +111,8 @@ I publish notes, guides, and project write-ups about software engineering, tooli
 
 | Metric                    | Value                                   |
 | :------------------------ | :-------------------------------------- |
-| **Total Stars Earned**    | 240                                     |
-| **Commits (7d)**          | 90+                                     |
+| **Total Stars Earned**    | 239                                     |
+| **Commits (7d)**          | 100+                                    |
 | **Total Repositories**    | 85                                      |
 | **Active Repositories**   | 75                                      |
 | **Forked Repositories**   | 10                                      |
@@ -160,15 +160,18 @@ Recent public activity across pull requests, discussions, releases, and other op
 
 ### Pushes
 
+- **Pushed 1 commit to &#x60;feat/standalone-distribution&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [Verify persistent Windows PATH and separate the packaging entry](https://github.com/sametcn99/repotruck/commit/7d5e781a09dab3bde064dc54d11cfb27baec3406)** _(Nov 27, 2026)_
+- **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [Await worktree actions within the terminal acceptance render](https://github.com/sametcn99/repotruck/commit/6231f1d1172ce86bcb112be37a32de3553512ed8)** _(Nov 27, 2026)_
+- **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [Ship standalone installers and release archives (#24)](https://github.com/sametcn99/repotruck/commit/791923f858d57f4cabee2055287d9596860944a9)** _(Nov 27, 2026)_
 - **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/booking-calendar](https://github.com/sametcn99/booking-calendar): [Merge pull request #12 from sametcn99/feat/personal-tags](https://github.com/sametcn99/booking-calendar/commit/ca164b24f48c4ef31668506d2fc5b312c8beb6e0)** _(Nov 26, 2026)_
 - **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/ArcDrop](https://github.com/sametcn99/ArcDrop): [Package all ArcDrop v0.2.1 apps in one release](https://github.com/sametcn99/ArcDrop/commit/b472c3a826e8c91fbe7c004d8a64d04ea54bf2d4)** _(Nov 26, 2026)_
-- **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [test: wait for dashboard readiness inside React act](https://github.com/sametcn99/repotruck/commit/4fe02c02dba1de018471244c1cfb1448ab5cc99c)** _(Nov 26, 2026)_
-- **Pushed 1 commit to &#x60;master&#x60; in [sametcn99/golter](https://github.com/sametcn99/golter): [Protect conversion outputs and verify native release binaries](https://github.com/sametcn99/golter/commit/bbe39fba371e018ebcabbf8f98e590af1a07a39b)** _(Nov 26, 2026)_
-- **Pushed 1 commit to &#x60;feat/personal-tags&#x60; in [sametcn99/booking-calendar](https://github.com/sametcn99/booking-calendar): [fix: fit admin filters on narrow screens](https://github.com/sametcn99/booking-calendar/commit/db9fe18061a5969508029a88c5f1e5f5471cb211)** _(Nov 26, 2026)_
 
 <details>
-  <summary>Show 186 more pushes...</summary>
+  <summary>Show 189 more pushes...</summary>
 
+- **Pushed to &#x60;main&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [97d610a...4fe02c0](https://github.com/sametcn99/repotruck/compare/97d610a57f70893cf7c03813c90f91a05e480316...4fe02c02dba1de018471244c1cfb1448ab5cc99c)** _(Nov 26, 2026)_
+- **Pushed to &#x60;master&#x60; in [sametcn99/golter](https://github.com/sametcn99/golter): [3d67f56...bbe39fb](https://github.com/sametcn99/golter/compare/3d67f562b03e4fb8d542537ec69b8b20e909fb51...bbe39fba371e018ebcabbf8f98e590af1a07a39b)** _(Nov 26, 2026)_
+- **Pushed to &#x60;feat/personal-tags&#x60; in [sametcn99/booking-calendar](https://github.com/sametcn99/booking-calendar): [674605d...db9fe18](https://github.com/sametcn99/booking-calendar/compare/674605dcb82df84a955ab0735c18aba009916966...db9fe18061a5969508029a88c5f1e5f5471cb211)** _(Nov 26, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [6332ddb...97d610a](https://github.com/sametcn99/repotruck/compare/6332ddbd4f36cac76a97d80d8d166f776c8f696d...97d610a57f70893cf7c03813c90f91a05e480316)** _(Nov 26, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/ArcDrop](https://github.com/sametcn99/ArcDrop): [071998c...9f6f690](https://github.com/sametcn99/ArcDrop/compare/071998c9011717e1a69d8afc1039acbc262ebfdd...9f6f6908fa359a91e99f31cb945711a07cb8951d)** _(Nov 26, 2026)_
 - **Pushed to &#x60;fix/calendar-tag-hit-area&#x60; in [sametcn99/booking-calendar](https://github.com/sametcn99/booking-calendar): [621c28d...0e712d0](https://github.com/sametcn99/booking-calendar/compare/621c28dba7a1518d57877fac75fa4f3157af9993...0e712d0a464e1140cf0df87ef361e8b6495070e7)** _(Nov 26, 2026)_
@@ -367,7 +370,7 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Merged pull request [#13: Keep tags tappable on short calendar events](https://github.com/sametcn99/booking-calendar/pull/13) in [sametcn99/booking-calendar](https://github.com/sametcn99/booking-calendar)** _(Nov 26, 2026)_
 
 <details>
-  <summary>Show 28 more pull requests...</summary>
+  <summary>Show 27 more pull requests...</summary>
 
 - **Opened pull request [#13: Keep tags tappable on short calendar events](https://github.com/sametcn99/booking-calendar/pull/13) in [sametcn99/booking-calendar](https://github.com/sametcn99/booking-calendar)** _(Nov 26, 2026)_
 - **Merged pull request [#12: Add personal tags to Events, Planner, and Appointments](https://github.com/sametcn99/booking-calendar/pull/12) in [sametcn99/booking-calendar](https://github.com/sametcn99/booking-calendar)** _(Nov 26, 2026)_
@@ -396,7 +399,6 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Closed pull request [#10](https://github.com/sametcn99/libredirect-mobile/pull/10) in [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile)** _(Nov 3, 2026)_
 - **Closed pull request [#1](https://github.com/sametcn99/libredirect-mobile/pull/1) in [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile)** _(Nov 6, 2026)_
 - **Closed pull request [#3](https://github.com/sametcn99/libredirect-mobile/pull/3) in [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile)** _(Nov 6, 2026)_
-- **Closed pull request [#5](https://github.com/sametcn99/libredirect-mobile/pull/5) in [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile)** _(Nov 6, 2026)_
 
 </details>
 
@@ -455,15 +457,16 @@ Recent public activity across pull requests, discussions, releases, and other op
 
 ### Other Activity
 
+- **Discussion in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Nov 29, 2026)_
 - **Created branch &#x60;feat/personal-tags&#x60; in [sametcn99/booking-calendar](https://github.com/sametcn99/booking-calendar)** _(Nov 26, 2026)_
 - **Created branch &#x60;fix/calendar-tag-hit-area&#x60; in [sametcn99/booking-calendar](https://github.com/sametcn99/booking-calendar)** _(Nov 26, 2026)_
 - **Created branch &#x60;feat/cross-platform&#x60; in [sametcn99/tcptui](https://github.com/sametcn99/tcptui)** _(Nov 26, 2026)_
 - **Closed issue [#6](https://github.com/sametcn99/booking-calendar/issues/6) in [sametcn99/booking-calendar](https://github.com/sametcn99/booking-calendar)** _(Nov 26, 2026)_
-- **Public in [sametcn99/th0ughts](https://github.com/sametcn99/th0ughts)** _(Nov 26, 2026)_
 
 <details>
-  <summary>Show 27 more other activity...</summary>
+  <summary>Show 28 more other activity...</summary>
 
+- **Public in [sametcn99/th0ughts](https://github.com/sametcn99/th0ughts)** _(Nov 26, 2026)_
 - **Opened issue [#64](https://github.com/mobilenetworkltd/openapk/issues/64) in [mobilenetworkltd/openapk](https://github.com/mobilenetworkltd/openapk)** _(Nov 25, 2026)_
 - **Created branch &#x60;fix/acceptance-async-boundaries-20261124&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Nov 24, 2026)_
 - **Created branch &#x60;fix/complete-artifact-acceptance-20261124&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Nov 24, 2026)_
