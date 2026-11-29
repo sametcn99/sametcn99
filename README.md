@@ -160,15 +160,25 @@ Recent public activity across pull requests, discussions, releases, and other op
 
 ### Pushes
 
-- **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/sametcn99](https://github.com/sametcn99/sametcn99): [Show recent stars and forks on the profile](https://github.com/sametcn99/sametcn99/commit/573c21619485bef9b976babacfa8a12756e7a3ce)** _(Nov 26, 2026)_
-- **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/sametcn99](https://github.com/sametcn99/sametcn99): [Use the dedicated stargazer secret for profile updates](https://github.com/sametcn99/sametcn99/commit/32ab406a6caa1616d8b7fb42d34a492f77181336)** _(Nov 26, 2026)_
-- **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/tcptui](https://github.com/sametcn99/tcptui): [docs: align the website and README with platform support](https://github.com/sametcn99/tcptui/commit/dcd37f7ab7983d6ac3019ab6ae9ab5b7967f5a3a)** _(Nov 26, 2026)_
-- **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/th0ughts](https://github.com/sametcn99/th0ughts): [Add verified guest comments with threaded replies and owner moderation](https://github.com/sametcn99/th0ughts/commit/e72f84f82befcaea09f40f94e3cd2887ac782591)** _(Nov 26, 2026)_
-- **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/ArcDrop](https://github.com/sametcn99/ArcDrop): [Verify iOS Simulator architecture with Xcode lipo](https://github.com/sametcn99/ArcDrop/commit/32a3d33a633d60156584615b2c767a414e14cc72)** _(Nov 26, 2026)_
+- **Pushed 1 commit to &#x60;master&#x60; in [sametcn99/golter](https://github.com/sametcn99/golter): [Protect conversion outputs and verify native release binaries](https://github.com/sametcn99/golter/commit/bbe39fba371e018ebcabbf8f98e590af1a07a39b)** _(Nov 26, 2026)_
+- **Pushed 1 commit to &#x60;feat/personal-tags&#x60; in [sametcn99/booking-calendar](https://github.com/sametcn99/booking-calendar): [fix: fit admin filters on narrow screens](https://github.com/sametcn99/booking-calendar/commit/db9fe18061a5969508029a88c5f1e5f5471cb211)** _(Nov 26, 2026)_
+- **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [test: await WorkspacePicker actions before cleanup](https://github.com/sametcn99/repotruck/commit/97d610a57f70893cf7c03813c90f91a05e480316)** _(Nov 26, 2026)_
+- **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/ArcDrop](https://github.com/sametcn99/ArcDrop): [Build Android release binaries for 16 KiB memory pages](https://github.com/sametcn99/ArcDrop/commit/9f6f6908fa359a91e99f31cb945711a07cb8951d)** _(Nov 26, 2026)_
+- **Pushed 1 commit to &#x60;fix/calendar-tag-hit-area&#x60; in [sametcn99/booking-calendar](https://github.com/sametcn99/booking-calendar): [test: seed a 15-minute appointment for the calendar regression](https://github.com/sametcn99/booking-calendar/commit/0e712d0a464e1140cf0df87ef361e8b6495070e7)** _(Nov 26, 2026)_
 
 <details>
-  <summary>Show 180 more pushes...</summary>
+  <summary>Show 183 more pushes...</summary>
 
+- **Pushed to &#x60;master&#x60; in [sametcn99/golter](https://github.com/sametcn99/golter): [33d2e2c...be4a5fa](https://github.com/sametcn99/golter/compare/33d2e2ca31a0aa7c7d0ae7d2604783163913d07b...be4a5fa0ec4a04dcfddb8798f47363a5c57906cd)** _(Nov 26, 2026)_
+- **Pushed to &#x60;main&#x60; in [sametcn99/th0ughts](https://github.com/sametcn99/th0ughts): [071d5ea...95e6f9d](https://github.com/sametcn99/th0ughts/compare/071d5ea0dee34555e7bacd078cfae731e85352c5...95e6f9d87ee760491af8e286b768b00a56834795)** _(Nov 26, 2026)_
+- **Pushed to &#x60;main&#x60; in [sametcn99/th0ughts](https://github.com/sametcn99/th0ughts): [c0cd7ba...9956e8b](https://github.com/sametcn99/th0ughts/compare/c0cd7ba13031e05c193c24e96f0cf77de66e7d31...9956e8b0ec1369220dd769f3e12f7e1bcfa6ebe4)** _(Nov 26, 2026)_
+- **Pushed to &#x60;main&#x60; in [sametcn99/ArcDrop](https://github.com/sametcn99/ArcDrop): [32a3d33...071998c](https://github.com/sametcn99/ArcDrop/compare/32a3d33a633d60156584615b2c767a414e14cc72...071998c9011717e1a69d8afc1039acbc262ebfdd)** _(Nov 26, 2026)_
+- **Pushed to &#x60;main&#x60; in [sametcn99/tcptui](https://github.com/sametcn99/tcptui): [dcd37f7...1585871](https://github.com/sametcn99/tcptui/compare/dcd37f7ab7983d6ac3019ab6ae9ab5b7967f5a3a...15858713e5f5d262de30d0a230630ef66117b050)** _(Nov 26, 2026)_
+- **Pushed to &#x60;main&#x60; in [sametcn99/sametcn99](https://github.com/sametcn99/sametcn99): [d57623f...573c216](https://github.com/sametcn99/sametcn99/compare/d57623f556dcf66b0bfde1cfbff73315f440bffa...573c21619485bef9b976babacfa8a12756e7a3ce)** _(Nov 26, 2026)_
+- **Pushed to &#x60;main&#x60; in [sametcn99/sametcn99](https://github.com/sametcn99/sametcn99): [573c216...32ab406](https://github.com/sametcn99/sametcn99/compare/573c21619485bef9b976babacfa8a12756e7a3ce...32ab406a6caa1616d8b7fb42d34a492f77181336)** _(Nov 26, 2026)_
+- **Pushed to &#x60;main&#x60; in [sametcn99/tcptui](https://github.com/sametcn99/tcptui): [66d11ef...dcd37f7](https://github.com/sametcn99/tcptui/compare/66d11efd391c137c95a8889a84bc3eec1a7ea3d4...dcd37f7ab7983d6ac3019ab6ae9ab5b7967f5a3a)** _(Nov 26, 2026)_
+- **Pushed to &#x60;main&#x60; in [sametcn99/th0ughts](https://github.com/sametcn99/th0ughts): [9d87523...e72f84f](https://github.com/sametcn99/th0ughts/compare/9d87523d9d6eafa022a5f847d92b3ad0ee2a35fc...e72f84f82befcaea09f40f94e3cd2887ac782591)** _(Nov 26, 2026)_
+- **Pushed to &#x60;main&#x60; in [sametcn99/ArcDrop](https://github.com/sametcn99/ArcDrop): [94847e3...32a3d33](https://github.com/sametcn99/ArcDrop/compare/94847e3af5bf502c20cfd9d2bbadc01305ebeaa5...32a3d33a633d60156584615b2c767a414e14cc72)** _(Nov 26, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/ArcDrop](https://github.com/sametcn99/ArcDrop): [b472c3a...94847e3](https://github.com/sametcn99/ArcDrop/compare/b472c3a826e8c91fbe7c004d8a64d04ea54bf2d4...94847e3af5bf502c20cfd9d2bbadc01305ebeaa5)** _(Nov 26, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/th0ughts](https://github.com/sametcn99/th0ughts): [9956e8b...071d5ea](https://github.com/sametcn99/th0ughts/compare/9956e8b0ec1369220dd769f3e12f7e1bcfa6ebe4...071d5ea0dee34555e7bacd078cfae731e85352c5)** _(Nov 26, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/th0ughts](https://github.com/sametcn99/th0ughts): [95e6f9d...0965662](https://github.com/sametcn99/th0ughts/compare/95e6f9d87ee760491af8e286b768b00a56834795...096566258d274db26afc019da2b3e5dd97f9b9e6)** _(Nov 26, 2026)_
@@ -342,13 +352,6 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Pushed to &#x60;main&#x60; in [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile): [3b7b04c...feb393d](https://github.com/sametcn99/libredirect-mobile/compare/3b7b04c7099d2733de8bbe8a0019aab444ee18d6...feb393dc4d6de0ececa8af64f52d24c2df18adc4)** _(Nov 6, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile): [feb393d...20b5d8b](https://github.com/sametcn99/libredirect-mobile/compare/feb393dc4d6de0ececa8af64f52d24c2df18adc4...20b5d8b5cb3f3fd84e041526e1c0a7b968752ee1)** _(Nov 6, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile): [d3fd50f...f78bf37](https://github.com/sametcn99/libredirect-mobile/compare/d3fd50f75e891fe565ec2d24a0b0a8c9bf01d572...f78bf376de2e7776714342d7b0bcb56406256646)** _(Nov 6, 2026)_
-- **Pushed to &#x60;main&#x60; in [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile): [c98fd01...d5644d9](https://github.com/sametcn99/libredirect-mobile/compare/c98fd018eb2d27bc21c24bab81d33cf8e3817f28...d5644d98f493a2e8d31ea9a7fec62834bc898cb0)** _(Nov 5, 2026)_
-- **Pushed to &#x60;main&#x60; in [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile): [b28bd7e...bad0cea](https://github.com/sametcn99/libredirect-mobile/compare/b28bd7e6a848f62b5a7d2abe66f96ac11aa8e17d...bad0cead213ac3421199473e5929e8c2449de234)** _(Nov 5, 2026)_
-- **Pushed to &#x60;main&#x60; in [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile): [bad0cea...c98fd01](https://github.com/sametcn99/libredirect-mobile/compare/bad0cead213ac3421199473e5929e8c2449de234...c98fd018eb2d27bc21c24bab81d33cf8e3817f28)** _(Nov 5, 2026)_
-- **Pushed to &#x60;main&#x60; in [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile): [6a0ec3f...b5cf06b](https://github.com/sametcn99/libredirect-mobile/compare/6a0ec3f1e9845775d68ed37d0944ca6c4f3f0403...b5cf06bd8bb2e867de40c5ba229029d7afa18583)** _(Nov 5, 2026)_
-- **Pushed to &#x60;main&#x60; in [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile): [4ae7d8c...52abae1](https://github.com/sametcn99/libredirect-mobile/compare/4ae7d8c4c431a3d44fabc7a3714eb3d0f00a8f67...52abae13b63c77a4464ea3126503054a03b7834f)** _(Nov 5, 2026)_
-- **Pushed to &#x60;main&#x60; in [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile): [dd72616...4575920](https://github.com/sametcn99/libredirect-mobile/compare/dd7261690bb6516ec908ff1b05be56740cd19890...45759203a8c974ad5308d99f7f2568be07df948a)** _(Nov 3, 2026)_
-- **Pushed to &#x60;main&#x60; in [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile): [f61c4e7...6dcf028](https://github.com/sametcn99/libredirect-mobile/compare/f61c4e7a80231de510159cb1038bba0958cc653b...6dcf0286fcfb94d6d0c986de8facf06563d18430)** _(Nov 2, 2026)_
 
 </details>
 
@@ -420,7 +423,7 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Starred [lin-snow/Ech0](https://github.com/lin-snow/Ech0)** _(Nov 26, 2026)_
 
 <details>
-  <summary>Show 27 more starred repositories...</summary>
+  <summary>Show 23 more starred repositories...</summary>
 
 - **Starred [Extenshi-io/extenshi-io](https://github.com/Extenshi-io/extenshi-io)** _(Nov 25, 2026)_
 - **Starred [mobilenetworkltd/openapk](https://github.com/mobilenetworkltd/openapk)** _(Nov 25, 2026)_
@@ -445,24 +448,22 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Starred [anefzaoui/misterdownloadmanager](https://github.com/anefzaoui/misterdownloadmanager)** _(Nov 10, 2026)_
 - **Starred [TarteelAI/quranic-universal-library](https://github.com/TarteelAI/quranic-universal-library)** _(Nov 9, 2026)_
 - **Starred [RadRebelSam/awesome-jev](https://github.com/RadRebelSam/awesome-jev)** _(Nov 6, 2026)_
-- **Starred [g0runmezadam/what-is-jev](https://github.com/g0runmezadam/what-is-jev)** _(Nov 6, 2026)_
-- **Starred [StevenBlack/hosts](https://github.com/StevenBlack/hosts)** _(Nov 6, 2026)_
-- **Starred [LiberNT/LiberNT](https://github.com/LiberNT/LiberNT)** _(Nov 6, 2026)_
-- **Starred [libracoder/kiri](https://github.com/libracoder/kiri)** _(Nov 6, 2026)_
 
 </details>
 
 ### Other Activity
 
+- **Created branch &#x60;feat/personal-tags&#x60; in [sametcn99/booking-calendar](https://github.com/sametcn99/booking-calendar)** _(Nov 26, 2026)_
+- **Created branch &#x60;fix/calendar-tag-hit-area&#x60; in [sametcn99/booking-calendar](https://github.com/sametcn99/booking-calendar)** _(Nov 26, 2026)_
 - **Created branch &#x60;feat/cross-platform&#x60; in [sametcn99/tcptui](https://github.com/sametcn99/tcptui)** _(Nov 26, 2026)_
 - **Closed issue [#6](https://github.com/sametcn99/booking-calendar/issues/6) in [sametcn99/booking-calendar](https://github.com/sametcn99/booking-calendar)** _(Nov 26, 2026)_
 - **Public in [sametcn99/th0ughts](https://github.com/sametcn99/th0ughts)** _(Nov 26, 2026)_
-- **Opened issue [#64](https://github.com/mobilenetworkltd/openapk/issues/64) in [mobilenetworkltd/openapk](https://github.com/mobilenetworkltd/openapk)** _(Nov 25, 2026)_
-- **Created branch &#x60;fix/acceptance-async-boundaries-20261124&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Nov 24, 2026)_
 
 <details>
-  <summary>Show 26 more other activity...</summary>
+  <summary>Show 27 more other activity...</summary>
 
+- **Opened issue [#64](https://github.com/mobilenetworkltd/openapk/issues/64) in [mobilenetworkltd/openapk](https://github.com/mobilenetworkltd/openapk)** _(Nov 25, 2026)_
+- **Created branch &#x60;fix/acceptance-async-boundaries-20261124&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Nov 24, 2026)_
 - **Created branch &#x60;fix/complete-artifact-acceptance-20261124&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Nov 24, 2026)_
 - **Created branch &#x60;fix/cache-persistence-await-20261124&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Nov 24, 2026)_
 - **Created branch &#x60;fix/issue-9-launcher-widget-removal&#x60; in [sametcn99/HTWind](https://github.com/sametcn99/HTWind)** _(Nov 23, 2026)_
@@ -488,7 +489,6 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Deleted branch &#x60;dependabot/gradle/android/androidx.webkit-webkit-1.18.0&#x60; in [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile)** _(Nov 6, 2026)_
 - **Deleted tag &#x60;v1.4.0&#x60; in [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile)** _(Nov 6, 2026)_
 - **Deleted branch &#x60;dependabot/gradle/android/kotlin-2.4.21&#x60; in [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile)** _(Nov 6, 2026)_
-- **Deleted tag &#x60;v1.3.4&#x60; in [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile)** _(Nov 5, 2026)_
 
 </details>
 
