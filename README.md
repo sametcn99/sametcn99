@@ -160,15 +160,18 @@ Recent public activity across pull requests, discussions, releases, and other op
 
 ### Pushes
 
+- **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/booking-calendar](https://github.com/sametcn99/booking-calendar): [Merge pull request #12 from sametcn99/feat/personal-tags](https://github.com/sametcn99/booking-calendar/commit/ca164b24f48c4ef31668506d2fc5b312c8beb6e0)** _(Nov 26, 2026)_
+- **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/ArcDrop](https://github.com/sametcn99/ArcDrop): [Package all ArcDrop v0.2.1 apps in one release](https://github.com/sametcn99/ArcDrop/commit/b472c3a826e8c91fbe7c004d8a64d04ea54bf2d4)** _(Nov 26, 2026)_
+- **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [test: wait for dashboard readiness inside React act](https://github.com/sametcn99/repotruck/commit/4fe02c02dba1de018471244c1cfb1448ab5cc99c)** _(Nov 26, 2026)_
 - **Pushed 1 commit to &#x60;master&#x60; in [sametcn99/golter](https://github.com/sametcn99/golter): [Protect conversion outputs and verify native release binaries](https://github.com/sametcn99/golter/commit/bbe39fba371e018ebcabbf8f98e590af1a07a39b)** _(Nov 26, 2026)_
 - **Pushed 1 commit to &#x60;feat/personal-tags&#x60; in [sametcn99/booking-calendar](https://github.com/sametcn99/booking-calendar): [fix: fit admin filters on narrow screens](https://github.com/sametcn99/booking-calendar/commit/db9fe18061a5969508029a88c5f1e5f5471cb211)** _(Nov 26, 2026)_
-- **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [test: await WorkspacePicker actions before cleanup](https://github.com/sametcn99/repotruck/commit/97d610a57f70893cf7c03813c90f91a05e480316)** _(Nov 26, 2026)_
-- **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/ArcDrop](https://github.com/sametcn99/ArcDrop): [Build Android release binaries for 16 KiB memory pages](https://github.com/sametcn99/ArcDrop/commit/9f6f6908fa359a91e99f31cb945711a07cb8951d)** _(Nov 26, 2026)_
-- **Pushed 1 commit to &#x60;fix/calendar-tag-hit-area&#x60; in [sametcn99/booking-calendar](https://github.com/sametcn99/booking-calendar): [test: seed a 15-minute appointment for the calendar regression](https://github.com/sametcn99/booking-calendar/commit/0e712d0a464e1140cf0df87ef361e8b6495070e7)** _(Nov 26, 2026)_
 
 <details>
-  <summary>Show 183 more pushes...</summary>
+  <summary>Show 186 more pushes...</summary>
 
+- **Pushed to &#x60;main&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [6332ddb...97d610a](https://github.com/sametcn99/repotruck/compare/6332ddbd4f36cac76a97d80d8d166f776c8f696d...97d610a57f70893cf7c03813c90f91a05e480316)** _(Nov 26, 2026)_
+- **Pushed to &#x60;main&#x60; in [sametcn99/ArcDrop](https://github.com/sametcn99/ArcDrop): [071998c...9f6f690](https://github.com/sametcn99/ArcDrop/compare/071998c9011717e1a69d8afc1039acbc262ebfdd...9f6f6908fa359a91e99f31cb945711a07cb8951d)** _(Nov 26, 2026)_
+- **Pushed to &#x60;fix/calendar-tag-hit-area&#x60; in [sametcn99/booking-calendar](https://github.com/sametcn99/booking-calendar): [621c28d...0e712d0](https://github.com/sametcn99/booking-calendar/compare/621c28dba7a1518d57877fac75fa4f3157af9993...0e712d0a464e1140cf0df87ef361e8b6495070e7)** _(Nov 26, 2026)_
 - **Pushed to &#x60;master&#x60; in [sametcn99/golter](https://github.com/sametcn99/golter): [33d2e2c...be4a5fa](https://github.com/sametcn99/golter/compare/33d2e2ca31a0aa7c7d0ae7d2604783163913d07b...be4a5fa0ec4a04dcfddb8798f47363a5c57906cd)** _(Nov 26, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/th0ughts](https://github.com/sametcn99/th0ughts): [071d5ea...95e6f9d](https://github.com/sametcn99/th0ughts/compare/071d5ea0dee34555e7bacd078cfae731e85352c5...95e6f9d87ee760491af8e286b768b00a56834795)** _(Nov 26, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/th0ughts](https://github.com/sametcn99/th0ughts): [c0cd7ba...9956e8b](https://github.com/sametcn99/th0ughts/compare/c0cd7ba13031e05c193c24e96f0cf77de66e7d31...9956e8b0ec1369220dd769f3e12f7e1bcfa6ebe4)** _(Nov 26, 2026)_
@@ -423,7 +426,7 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Starred [lin-snow/Ech0](https://github.com/lin-snow/Ech0)** _(Nov 26, 2026)_
 
 <details>
-  <summary>Show 23 more starred repositories...</summary>
+  <summary>Show 22 more starred repositories...</summary>
 
 - **Starred [Extenshi-io/extenshi-io](https://github.com/Extenshi-io/extenshi-io)** _(Nov 25, 2026)_
 - **Starred [mobilenetworkltd/openapk](https://github.com/mobilenetworkltd/openapk)** _(Nov 25, 2026)_
@@ -447,7 +450,6 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Starred [sametcn99/tcptui](https://github.com/sametcn99/tcptui)** _(Nov 12, 2026)_
 - **Starred [anefzaoui/misterdownloadmanager](https://github.com/anefzaoui/misterdownloadmanager)** _(Nov 10, 2026)_
 - **Starred [TarteelAI/quranic-universal-library](https://github.com/TarteelAI/quranic-universal-library)** _(Nov 9, 2026)_
-- **Starred [RadRebelSam/awesome-jev](https://github.com/RadRebelSam/awesome-jev)** _(Nov 6, 2026)_
 
 </details>
 
