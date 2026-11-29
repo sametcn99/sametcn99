@@ -113,8 +113,8 @@ I publish notes, guides, and project write-ups about software engineering, tooli
 | :------------------------ | :-------------------------------------- |
 | **Total Stars Earned**    | 239                                     |
 | **Commits (7d)**          | 100+                                    |
-| **Total Repositories**    | 85                                      |
-| **Active Repositories**   | 75                                      |
+| **Total Repositories**    | 86                                      |
+| **Active Repositories**   | 76                                      |
 | **Forked Repositories**   | 10                                      |
 | **Archived Repositories** | 0                                       |
 | **Total Gists**           | [56](https://gist.github.com/sametcn99) |
@@ -125,17 +125,20 @@ I publish notes, guides, and project write-ups about software engineering, tooli
 
 Recent releases across my repositories:
 
-| Release                                                                                                                    | Repository                                                        |  Published   | Status |
-| :------------------------------------------------------------------------------------------------------------------------- | :---------------------------------------------------------------- | :----------: | :----: |
-| [**v1.0.7**](https://github.com/sametcn99/repotruck/releases/tag/v1.0.7) — v1.0.7                                          | [repotruck](https://github.com/sametcn99/repotruck)               | Nov 27, 2026 | Stable |
-| [**v1.0.6**](https://github.com/sametcn99/repotruck/releases/tag/v1.0.6) — v1.0.6                                          | [repotruck](https://github.com/sametcn99/repotruck)               | Nov 26, 2026 | Stable |
-| [**v1.4.0**](https://github.com/sametcn99/tcptui/releases/tag/v1.4.0) — tcptui v1.4.0                                      | [tcptui](https://github.com/sametcn99/tcptui)                     | Nov 26, 2026 | Stable |
-| [**v2026.11.26.195711**](https://github.com/sametcn99/golter/releases/tag/v2026.11.26.195711) — Release v2026.11.26.195711 | [golter](https://github.com/sametcn99/golter)                     | Nov 26, 2026 | Stable |
-| [**1.2.1**](https://github.com/sametcn99/booking-calendar/releases/tag/1.2.1) — Release 1.2.1                              | [booking-calendar](https://github.com/sametcn99/booking-calendar) | Nov 26, 2026 | Stable |
+| Release                                                                                                  | Repository                                                                                        |  Published   | Status |
+| :------------------------------------------------------------------------------------------------------- | :------------------------------------------------------------------------------------------------ | :----------: | :----: |
+| [**v1.2.4**](https://github.com/sametcn99/linkedin-hide-viewed-jobs/releases/tag/v1.2.4) — v1.2.4        | [linkedin-hide-viewed-jobs](https://github.com/sametcn99/linkedin-hide-viewed-jobs)               | Nov 29, 2026 | Stable |
+| [**v0.1.2**](https://github.com/sametcn99/linkedin-job-tracker-auto-scroll/releases/tag/v0.1.2) — v0.1.2 | [linkedin-job-tracker-auto-scroll](https://github.com/sametcn99/linkedin-job-tracker-auto-scroll) | Nov 29, 2026 | Stable |
+| [**v1.0.8**](https://github.com/sametcn99/repotruck/releases/tag/v1.0.8) — v1.0.8                        | [repotruck](https://github.com/sametcn99/repotruck)                                               | Nov 29, 2026 | Stable |
+| [**v1.0.7**](https://github.com/sametcn99/repotruck/releases/tag/v1.0.7) — v1.0.7                        | [repotruck](https://github.com/sametcn99/repotruck)                                               | Nov 27, 2026 | Stable |
+| [**v1.0.6**](https://github.com/sametcn99/repotruck/releases/tag/v1.0.6) — v1.0.6                        | [repotruck](https://github.com/sametcn99/repotruck)                                               | Nov 26, 2026 | Stable |
 
 <details>
   <summary>Show 15 more releases...</summary>
 
+- [**v1.4.0**](https://github.com/sametcn99/tcptui/releases/tag/v1.4.0) — tcptui v1.4.0 in [tcptui](https://github.com/sametcn99/tcptui) _(Nov 26, 2026)_
+- [**v2026.11.26.195711**](https://github.com/sametcn99/golter/releases/tag/v2026.11.26.195711) — Release v2026.11.26.195711 in [golter](https://github.com/sametcn99/golter) _(Nov 26, 2026)_
+- [**1.2.1**](https://github.com/sametcn99/booking-calendar/releases/tag/1.2.1) — Release 1.2.1 in [booking-calendar](https://github.com/sametcn99/booking-calendar) _(Nov 26, 2026)_
 - [**v0.2.1**](https://github.com/sametcn99/ArcDrop/releases/tag/v0.2.1) — ArcDrop v0.2.1 in [ArcDrop](https://github.com/sametcn99/ArcDrop) _(Nov 26, 2026)_
 - [**1.2.0**](https://github.com/sametcn99/booking-calendar/releases/tag/1.2.0) — Release 1.2.0 in [booking-calendar](https://github.com/sametcn99/booking-calendar) _(Nov 26, 2026)_
 - [**v0.1.1**](https://github.com/sametcn99/th0ughts/releases/tag/v0.1.1) — v0.1.1 in [th0ughts](https://github.com/sametcn99/th0ughts) _(Nov 26, 2026)_
@@ -148,9 +151,6 @@ Recent releases across my repositories:
 - [**v0.3.2**](https://github.com/sametcn99/HTWind/releases/tag/v0.3.2) — HTWind v0.3.2 in [HTWind](https://github.com/sametcn99/HTWind) _(Nov 23, 2026)_
 - [**v1.0.4**](https://github.com/sametcn99/repotruck/releases/tag/v1.0.4) — v1.0.4 in [repotruck](https://github.com/sametcn99/repotruck) _(Nov 21, 2026)_
 - [**v1.0.3**](https://github.com/sametcn99/repotruck/releases/tag/v1.0.3) — v1.0.3 in [repotruck](https://github.com/sametcn99/repotruck) _(Nov 21, 2026)_
-- [**v1.0.2**](https://github.com/sametcn99/repotruck/releases/tag/v1.0.2) — v1.0.2 in [repotruck](https://github.com/sametcn99/repotruck) _(Nov 21, 2026)_
-- [**v1.0.1**](https://github.com/sametcn99/repotruck/releases/tag/v1.0.1) — v1.0.1 in [repotruck](https://github.com/sametcn99/repotruck) _(Nov 21, 2026)_
-- [**v1.0.0**](https://github.com/sametcn99/repotruck/releases/tag/v1.0.0) — v1.0.0 in [repotruck](https://github.com/sametcn99/repotruck) _(Nov 20, 2026)_
 
 </details>
 
@@ -160,15 +160,17 @@ Recent public activity across pull requests, discussions, releases, and other op
 
 ### Pushes
 
+- **Pushed 1 commit to &#x60;feat/standalone-distribution&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [Wait for Settings persistence before asserting concurrency](https://github.com/sametcn99/repotruck/commit/b71c20fe2a6d98bad0eda63241952667bb8e9655)** _(Nov 27, 2026)_
+- **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [Refresh TUI screenshot galleries with Gist workflows](https://github.com/sametcn99/repotruck/commit/05ccf01895c8e132a64d3d88ca92beef2ace5da1)** _(Nov 27, 2026)_
 - **Pushed 1 commit to &#x60;feat/standalone-distribution&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [Verify persistent Windows PATH and separate the packaging entry](https://github.com/sametcn99/repotruck/commit/7d5e781a09dab3bde064dc54d11cfb27baec3406)** _(Nov 27, 2026)_
 - **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [Await worktree actions within the terminal acceptance render](https://github.com/sametcn99/repotruck/commit/6231f1d1172ce86bcb112be37a32de3553512ed8)** _(Nov 27, 2026)_
 - **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [Ship standalone installers and release archives (#24)](https://github.com/sametcn99/repotruck/commit/791923f858d57f4cabee2055287d9596860944a9)** _(Nov 27, 2026)_
-- **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/booking-calendar](https://github.com/sametcn99/booking-calendar): [Merge pull request #12 from sametcn99/feat/personal-tags](https://github.com/sametcn99/booking-calendar/commit/ca164b24f48c4ef31668506d2fc5b312c8beb6e0)** _(Nov 26, 2026)_
-- **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/ArcDrop](https://github.com/sametcn99/ArcDrop): [Package all ArcDrop v0.2.1 apps in one release](https://github.com/sametcn99/ArcDrop/commit/b472c3a826e8c91fbe7c004d8a64d04ea54bf2d4)** _(Nov 26, 2026)_
 
 <details>
-  <summary>Show 189 more pushes...</summary>
+  <summary>Show 191 more pushes...</summary>
 
+- **Pushed to &#x60;main&#x60; in [sametcn99/booking-calendar](https://github.com/sametcn99/booking-calendar): [c992a7e...ca164b2](https://github.com/sametcn99/booking-calendar/compare/c992a7e901defbcd79bd11cdc3f101e4d703901d...ca164b24f48c4ef31668506d2fc5b312c8beb6e0)** _(Nov 26, 2026)_
+- **Pushed to &#x60;main&#x60; in [sametcn99/ArcDrop](https://github.com/sametcn99/ArcDrop): [1127137...b472c3a](https://github.com/sametcn99/ArcDrop/compare/1127137f30bd425ef676338b2c5293bddc816b48...b472c3a826e8c91fbe7c004d8a64d04ea54bf2d4)** _(Nov 26, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [97d610a...4fe02c0](https://github.com/sametcn99/repotruck/compare/97d610a57f70893cf7c03813c90f91a05e480316...4fe02c02dba1de018471244c1cfb1448ab5cc99c)** _(Nov 26, 2026)_
 - **Pushed to &#x60;master&#x60; in [sametcn99/golter](https://github.com/sametcn99/golter): [3d67f56...bbe39fb](https://github.com/sametcn99/golter/compare/3d67f562b03e4fb8d542537ec69b8b20e909fb51...bbe39fba371e018ebcabbf8f98e590af1a07a39b)** _(Nov 26, 2026)_
 - **Pushed to &#x60;feat/personal-tags&#x60; in [sametcn99/booking-calendar](https://github.com/sametcn99/booking-calendar): [674605d...db9fe18](https://github.com/sametcn99/booking-calendar/compare/674605dcb82df84a955ab0735c18aba009916966...db9fe18061a5969508029a88c5f1e5f5471cb211)** _(Nov 26, 2026)_
@@ -370,7 +372,7 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Merged pull request [#13: Keep tags tappable on short calendar events](https://github.com/sametcn99/booking-calendar/pull/13) in [sametcn99/booking-calendar](https://github.com/sametcn99/booking-calendar)** _(Nov 26, 2026)_
 
 <details>
-  <summary>Show 27 more pull requests...</summary>
+  <summary>Show 24 more pull requests...</summary>
 
 - **Opened pull request [#13: Keep tags tappable on short calendar events](https://github.com/sametcn99/booking-calendar/pull/13) in [sametcn99/booking-calendar](https://github.com/sametcn99/booking-calendar)** _(Nov 26, 2026)_
 - **Merged pull request [#12: Add personal tags to Events, Planner, and Appointments](https://github.com/sametcn99/booking-calendar/pull/12) in [sametcn99/booking-calendar](https://github.com/sametcn99/booking-calendar)** _(Nov 26, 2026)_
@@ -396,9 +398,6 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Closed pull request [#6](https://github.com/sametcn99/libredirect-mobile/pull/6) in [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile)** _(Nov 3, 2026)_
 - **Closed pull request [#8](https://github.com/sametcn99/libredirect-mobile/pull/8) in [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile)** _(Nov 6, 2026)_
 - **Closed pull request [#9](https://github.com/sametcn99/libredirect-mobile/pull/9) in [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile)** _(Nov 6, 2026)_
-- **Closed pull request [#10](https://github.com/sametcn99/libredirect-mobile/pull/10) in [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile)** _(Nov 3, 2026)_
-- **Closed pull request [#1](https://github.com/sametcn99/libredirect-mobile/pull/1) in [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile)** _(Nov 6, 2026)_
-- **Closed pull request [#3](https://github.com/sametcn99/libredirect-mobile/pull/3) in [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile)** _(Nov 6, 2026)_
 
 </details>
 
@@ -421,15 +420,16 @@ Recent public activity across pull requests, discussions, releases, and other op
 
 ### Starred Repositories
 
+- **Starred [GoogleChrome/modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance)** _(Nov 29, 2026)_
 - **Starred [cberner/redb](https://github.com/cberner/redb)** _(Nov 26, 2026)_
 - **Starred [cmu-db/dbdb.io](https://github.com/cmu-db/dbdb.io)** _(Nov 26, 2026)_
 - **Starred [LMDB/lmdb](https://github.com/LMDB/lmdb)** _(Nov 26, 2026)_
 - **Starred [buckket/twtxt](https://github.com/buckket/twtxt)** _(Nov 26, 2026)_
-- **Starred [lin-snow/Ech0](https://github.com/lin-snow/Ech0)** _(Nov 26, 2026)_
 
 <details>
-  <summary>Show 22 more starred repositories...</summary>
+  <summary>Show 23 more starred repositories...</summary>
 
+- **Starred [lin-snow/Ech0](https://github.com/lin-snow/Ech0)** _(Nov 26, 2026)_
 - **Starred [Extenshi-io/extenshi-io](https://github.com/Extenshi-io/extenshi-io)** _(Nov 25, 2026)_
 - **Starred [mobilenetworkltd/openapk](https://github.com/mobilenetworkltd/openapk)** _(Nov 25, 2026)_
 - **Starred [snap24/notification-vault](https://github.com/snap24/notification-vault)** _(Nov 25, 2026)_
@@ -457,15 +457,17 @@ Recent public activity across pull requests, discussions, releases, and other op
 
 ### Other Activity
 
+- **Public in [sametcn99/linkedin-job-tracker-auto-scroll](https://github.com/sametcn99/linkedin-job-tracker-auto-scroll)** _(Nov 29, 2026)_
+- **Created branch &#x60;feat/standalone-distribution&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Nov 27, 2026)_
 - **Discussion in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Nov 29, 2026)_
 - **Created branch &#x60;feat/personal-tags&#x60; in [sametcn99/booking-calendar](https://github.com/sametcn99/booking-calendar)** _(Nov 26, 2026)_
 - **Created branch &#x60;fix/calendar-tag-hit-area&#x60; in [sametcn99/booking-calendar](https://github.com/sametcn99/booking-calendar)** _(Nov 26, 2026)_
-- **Created branch &#x60;feat/cross-platform&#x60; in [sametcn99/tcptui](https://github.com/sametcn99/tcptui)** _(Nov 26, 2026)_
-- **Closed issue [#6](https://github.com/sametcn99/booking-calendar/issues/6) in [sametcn99/booking-calendar](https://github.com/sametcn99/booking-calendar)** _(Nov 26, 2026)_
 
 <details>
-  <summary>Show 28 more other activity...</summary>
+  <summary>Show 30 more other activity...</summary>
 
+- **Created branch &#x60;feat/cross-platform&#x60; in [sametcn99/tcptui](https://github.com/sametcn99/tcptui)** _(Nov 26, 2026)_
+- **Closed issue [#6](https://github.com/sametcn99/booking-calendar/issues/6) in [sametcn99/booking-calendar](https://github.com/sametcn99/booking-calendar)** _(Nov 26, 2026)_
 - **Public in [sametcn99/th0ughts](https://github.com/sametcn99/th0ughts)** _(Nov 26, 2026)_
 - **Opened issue [#64](https://github.com/mobilenetworkltd/openapk/issues/64) in [mobilenetworkltd/openapk](https://github.com/mobilenetworkltd/openapk)** _(Nov 25, 2026)_
 - **Created branch &#x60;fix/acceptance-async-boundaries-20261124&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Nov 24, 2026)_
