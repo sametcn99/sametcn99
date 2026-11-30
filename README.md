@@ -167,7 +167,7 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Pushed 1 commit to &#x60;feat/standalone-distribution&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [Wait for Settings persistence before asserting concurrency](https://github.com/sametcn99/repotruck/commit/b71c20fe2a6d98bad0eda63241952667bb8e9655)** _(Nov 27, 2026)_
 
 <details>
-  <summary>Show 195 more pushes...</summary>
+  <summary>Show 193 more pushes...</summary>
 
 - **Pushed to &#x60;main&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [4633143...05ccf01](https://github.com/sametcn99/repotruck/compare/4633143df4e6823b9efef41f7d3482d8e6600a30...05ccf01895c8e132a64d3d88ca92beef2ace5da1)** _(Nov 27, 2026)_
 - **Pushed to &#x60;feat/standalone-distribution&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [92e9af7...7d5e781](https://github.com/sametcn99/repotruck/compare/92e9af7b22e29532f8e3423e50eec0f94d0a8caa...7d5e781a09dab3bde064dc54d11cfb27baec3406)** _(Nov 27, 2026)_
@@ -362,8 +362,6 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Pushed to &#x60;main&#x60; in [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile): [546e74e...0526ea3](https://github.com/sametcn99/libredirect-mobile/compare/546e74e0485bd3d384d490d0e92495cbf447b104...0526ea3452892c7cb181f8ffc60609e3ad89ae2f)** _(Nov 6, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/ArcDrop](https://github.com/sametcn99/ArcDrop): [9f24286...cf2c111](https://github.com/sametcn99/ArcDrop/compare/9f2428653dea16aeb7a05763437917a86eea0922...cf2c111a6b4bd322b216fd9fb8fd233b1928168d)** _(Nov 6, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile): [3b7b04c...feb393d](https://github.com/sametcn99/libredirect-mobile/compare/3b7b04c7099d2733de8bbe8a0019aab444ee18d6...feb393dc4d6de0ececa8af64f52d24c2df18adc4)** _(Nov 6, 2026)_
-- **Pushed to &#x60;main&#x60; in [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile): [feb393d...20b5d8b](https://github.com/sametcn99/libredirect-mobile/compare/feb393dc4d6de0ececa8af64f52d24c2df18adc4...20b5d8b5cb3f3fd84e041526e1c0a7b968752ee1)** _(Nov 6, 2026)_
-- **Pushed to &#x60;main&#x60; in [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile): [d3fd50f...f78bf37](https://github.com/sametcn99/libredirect-mobile/compare/d3fd50f75e891fe565ec2d24a0b0a8c9bf01d572...f78bf376de2e7776714342d7b0bcb56406256646)** _(Nov 6, 2026)_
 
 </details>
 
@@ -376,7 +374,7 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Merged pull request [#13: Keep tags tappable on short calendar events](https://github.com/sametcn99/booking-calendar/pull/13) in [sametcn99/booking-calendar](https://github.com/sametcn99/booking-calendar)** _(Nov 26, 2026)_
 
 <details>
-  <summary>Show 22 more pull requests...</summary>
+  <summary>Show 21 more pull requests...</summary>
 
 - **Opened pull request [#13: Keep tags tappable on short calendar events](https://github.com/sametcn99/booking-calendar/pull/13) in [sametcn99/booking-calendar](https://github.com/sametcn99/booking-calendar)** _(Nov 26, 2026)_
 - **Merged pull request [#12: Add personal tags to Events, Planner, and Appointments](https://github.com/sametcn99/booking-calendar/pull/12) in [sametcn99/booking-calendar](https://github.com/sametcn99/booking-calendar)** _(Nov 26, 2026)_
@@ -399,7 +397,6 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Closed pull request [#9](https://github.com/sametcn99/env-protector/pull/9) in [sametcn99/env-protector](https://github.com/sametcn99/env-protector)** _(Jul 19, 2026)_
 - **Closed pull request [#6](https://github.com/sametcn99/tg-bot-studio/pull/6) in [sametcn99/tg-bot-studio](https://github.com/sametcn99/tg-bot-studio)** _(Oct 19, 2026)_
 - **Closed pull request [#1](https://github.com/sametcn99/tg-bot-studio/pull/1) in [sametcn99/tg-bot-studio](https://github.com/sametcn99/tg-bot-studio)** _(Oct 16, 2026)_
-- **Closed pull request [#6](https://github.com/sametcn99/libredirect-mobile/pull/6) in [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile)** _(Nov 3, 2026)_
 
 </details>
 
@@ -422,15 +419,18 @@ Recent public activity across pull requests, discussions, releases, and other op
 
 ### Starred Repositories
 
+- **Starred [tailscale/tailcat](https://github.com/tailscale/tailcat)** _(Nov 30, 2026)_
+- **Starred [remix-run/remix](https://github.com/remix-run/remix)** _(Nov 30, 2026)_
+- **Starred [mscdex/busboy](https://github.com/mscdex/busboy)** _(Nov 30, 2026)_
 - **Starred [uBlockOrigin/uBOL-home](https://github.com/uBlockOrigin/uBOL-home)** _(Nov 29, 2026)_
 - **Starred [GoogleChrome/modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance)** _(Nov 29, 2026)_
+
+<details>
+  <summary>Show 27 more starred repositories...</summary>
+
 - **Starred [cberner/redb](https://github.com/cberner/redb)** _(Nov 26, 2026)_
 - **Starred [cmu-db/dbdb.io](https://github.com/cmu-db/dbdb.io)** _(Nov 26, 2026)_
 - **Starred [LMDB/lmdb](https://github.com/LMDB/lmdb)** _(Nov 26, 2026)_
-
-<details>
-  <summary>Show 24 more starred repositories...</summary>
-
 - **Starred [buckket/twtxt](https://github.com/buckket/twtxt)** _(Nov 26, 2026)_
 - **Starred [lin-snow/Ech0](https://github.com/lin-snow/Ech0)** _(Nov 26, 2026)_
 - **Starred [Extenshi-io/extenshi-io](https://github.com/Extenshi-io/extenshi-io)** _(Nov 25, 2026)_
