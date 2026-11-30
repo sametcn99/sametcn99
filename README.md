@@ -160,15 +160,17 @@ Recent public activity across pull requests, discussions, releases, and other op
 
 ### Pushes
 
+- **Pushed 1 commit to &#x60;master&#x60; in [sametcn99/orhan-elektronik](https://github.com/sametcn99/orhan-elektronik): [.](https://github.com/sametcn99/orhan-elektronik/commit/cf6c231dc4c232bfcedc630f2b171456ff8b6d41)** _(Nov 29, 2026)_
+- **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/catchapage](https://github.com/sametcn99/catchapage): [Release Catchapage v1.0.1](https://github.com/sametcn99/catchapage/commit/2cde458709e965df7f4716f0a212155b66e008a0)** _(Nov 29, 2026)_
 - **Pushed 1 commit to &#x60;feat/standalone-distribution&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [Use the native Bun PTY for installed terminal smoke tests](https://github.com/sametcn99/repotruck/commit/092d159e0fbdaf050bea37d27d8f3bb8261724aa)** _(Nov 27, 2026)_
 - **Pushed 1 commit to &#x60;feat/standalone-distribution&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [Give the Windows TUI smoke the attached console handles](https://github.com/sametcn99/repotruck/commit/ea425c0953efb7822686242ae7217c23dd793045)** _(Nov 27, 2026)_
 - **Pushed 1 commit to &#x60;feat/standalone-distribution&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [Wait for Settings persistence before asserting concurrency](https://github.com/sametcn99/repotruck/commit/b71c20fe2a6d98bad0eda63241952667bb8e9655)** _(Nov 27, 2026)_
-- **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [Refresh TUI screenshot galleries with Gist workflows](https://github.com/sametcn99/repotruck/commit/05ccf01895c8e132a64d3d88ca92beef2ace5da1)** _(Nov 27, 2026)_
-- **Pushed 1 commit to &#x60;feat/standalone-distribution&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [Verify persistent Windows PATH and separate the packaging entry](https://github.com/sametcn99/repotruck/commit/7d5e781a09dab3bde064dc54d11cfb27baec3406)** _(Nov 27, 2026)_
 
 <details>
-  <summary>Show 193 more pushes...</summary>
+  <summary>Show 195 more pushes...</summary>
 
+- **Pushed to &#x60;main&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [4633143...05ccf01](https://github.com/sametcn99/repotruck/compare/4633143df4e6823b9efef41f7d3482d8e6600a30...05ccf01895c8e132a64d3d88ca92beef2ace5da1)** _(Nov 27, 2026)_
+- **Pushed to &#x60;feat/standalone-distribution&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [92e9af7...7d5e781](https://github.com/sametcn99/repotruck/compare/92e9af7b22e29532f8e3423e50eec0f94d0a8caa...7d5e781a09dab3bde064dc54d11cfb27baec3406)** _(Nov 27, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [791923f...6231f1d](https://github.com/sametcn99/repotruck/compare/791923f858d57f4cabee2055287d9596860944a9...6231f1d1172ce86bcb112be37a32de3553512ed8)** _(Nov 27, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [4fe02c0...791923f](https://github.com/sametcn99/repotruck/compare/4fe02c02dba1de018471244c1cfb1448ab5cc99c...791923f858d57f4cabee2055287d9596860944a9)** _(Nov 27, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/booking-calendar](https://github.com/sametcn99/booking-calendar): [c992a7e...ca164b2](https://github.com/sametcn99/booking-calendar/compare/c992a7e901defbcd79bd11cdc3f101e4d703901d...ca164b24f48c4ef31668506d2fc5b312c8beb6e0)** _(Nov 26, 2026)_
@@ -374,7 +376,7 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Merged pull request [#13: Keep tags tappable on short calendar events](https://github.com/sametcn99/booking-calendar/pull/13) in [sametcn99/booking-calendar](https://github.com/sametcn99/booking-calendar)** _(Nov 26, 2026)_
 
 <details>
-  <summary>Show 23 more pull requests...</summary>
+  <summary>Show 22 more pull requests...</summary>
 
 - **Opened pull request [#13: Keep tags tappable on short calendar events](https://github.com/sametcn99/booking-calendar/pull/13) in [sametcn99/booking-calendar](https://github.com/sametcn99/booking-calendar)** _(Nov 26, 2026)_
 - **Merged pull request [#12: Add personal tags to Events, Planner, and Appointments](https://github.com/sametcn99/booking-calendar/pull/12) in [sametcn99/booking-calendar](https://github.com/sametcn99/booking-calendar)** _(Nov 26, 2026)_
@@ -398,7 +400,6 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Closed pull request [#6](https://github.com/sametcn99/tg-bot-studio/pull/6) in [sametcn99/tg-bot-studio](https://github.com/sametcn99/tg-bot-studio)** _(Oct 19, 2026)_
 - **Closed pull request [#1](https://github.com/sametcn99/tg-bot-studio/pull/1) in [sametcn99/tg-bot-studio](https://github.com/sametcn99/tg-bot-studio)** _(Oct 16, 2026)_
 - **Closed pull request [#6](https://github.com/sametcn99/libredirect-mobile/pull/6) in [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile)** _(Nov 3, 2026)_
-- **Closed pull request [#8](https://github.com/sametcn99/libredirect-mobile/pull/8) in [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile)** _(Nov 6, 2026)_
 
 </details>
 
