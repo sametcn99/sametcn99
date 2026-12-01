@@ -112,7 +112,7 @@ I publish notes, guides, and project write-ups about software engineering, tooli
 | Metric                    | Value                                   |
 | :------------------------ | :-------------------------------------- |
 | **Total Stars Earned**    | 239                                     |
-| **Commits (7d)**          | 100+                                    |
+| **Commits (7d)**          | 70+                                     |
 | **Total Repositories**    | 86                                      |
 | **Active Repositories**   | 76                                      |
 | **Forked Repositories**   | 10                                      |
@@ -160,15 +160,16 @@ Recent public activity across pull requests, discussions, releases, and other op
 
 ### Pushes
 
+- **Pushed 1 commit to &#x60;master&#x60; in [sametcn99/linkedin-hide-viewed-jobs](https://github.com/sametcn99/linkedin-hide-viewed-jobs): [Release v1.2.4 with improved job detection and settings](https://github.com/sametcn99/linkedin-hide-viewed-jobs/commit/a447c81bb131bf93f1032d2e7b07ede86c8b6df0)** _(Nov 29, 2026)_
 - **Pushed 1 commit to &#x60;master&#x60; in [sametcn99/orhan-elektronik](https://github.com/sametcn99/orhan-elektronik): [.](https://github.com/sametcn99/orhan-elektronik/commit/cf6c231dc4c232bfcedc630f2b171456ff8b6d41)** _(Nov 29, 2026)_
 - **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/catchapage](https://github.com/sametcn99/catchapage): [Release Catchapage v1.0.1](https://github.com/sametcn99/catchapage/commit/2cde458709e965df7f4716f0a212155b66e008a0)** _(Nov 29, 2026)_
 - **Pushed 1 commit to &#x60;feat/standalone-distribution&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [Use the native Bun PTY for installed terminal smoke tests](https://github.com/sametcn99/repotruck/commit/092d159e0fbdaf050bea37d27d8f3bb8261724aa)** _(Nov 27, 2026)_
 - **Pushed 1 commit to &#x60;feat/standalone-distribution&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [Give the Windows TUI smoke the attached console handles](https://github.com/sametcn99/repotruck/commit/ea425c0953efb7822686242ae7217c23dd793045)** _(Nov 27, 2026)_
-- **Pushed 1 commit to &#x60;feat/standalone-distribution&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [Wait for Settings persistence before asserting concurrency](https://github.com/sametcn99/repotruck/commit/b71c20fe2a6d98bad0eda63241952667bb8e9655)** _(Nov 27, 2026)_
 
 <details>
-  <summary>Show 193 more pushes...</summary>
+  <summary>Show 192 more pushes...</summary>
 
+- **Pushed to &#x60;feat/standalone-distribution&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [092d159...b71c20f](https://github.com/sametcn99/repotruck/compare/092d159e0fbdaf050bea37d27d8f3bb8261724aa...b71c20fe2a6d98bad0eda63241952667bb8e9655)** _(Nov 27, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [4633143...05ccf01](https://github.com/sametcn99/repotruck/compare/4633143df4e6823b9efef41f7d3482d8e6600a30...05ccf01895c8e132a64d3d88ca92beef2ace5da1)** _(Nov 27, 2026)_
 - **Pushed to &#x60;feat/standalone-distribution&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [92e9af7...7d5e781](https://github.com/sametcn99/repotruck/compare/92e9af7b22e29532f8e3423e50eec0f94d0a8caa...7d5e781a09dab3bde064dc54d11cfb27baec3406)** _(Nov 27, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [791923f...6231f1d](https://github.com/sametcn99/repotruck/compare/791923f858d57f4cabee2055287d9596860944a9...6231f1d1172ce86bcb112be37a32de3553512ed8)** _(Nov 27, 2026)_
@@ -360,8 +361,6 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Pushed to &#x60;main&#x60; in [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile): [0526ea3...35e3a2d](https://github.com/sametcn99/libredirect-mobile/compare/0526ea3452892c7cb181f8ffc60609e3ad89ae2f...35e3a2d0c9563a92fb163ef4d1d1b9889bd0bafe)** _(Nov 7, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/ArcDrop](https://github.com/sametcn99/ArcDrop): [18cad4e...4ee5dbb](https://github.com/sametcn99/ArcDrop/compare/18cad4e459588d1333b4de9b1a83924cdc53e6ef...4ee5dbbff1deef6a94dba44ccff7bedd36825c9c)** _(Nov 6, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile): [546e74e...0526ea3](https://github.com/sametcn99/libredirect-mobile/compare/546e74e0485bd3d384d490d0e92495cbf447b104...0526ea3452892c7cb181f8ffc60609e3ad89ae2f)** _(Nov 6, 2026)_
-- **Pushed to &#x60;main&#x60; in [sametcn99/ArcDrop](https://github.com/sametcn99/ArcDrop): [9f24286...cf2c111](https://github.com/sametcn99/ArcDrop/compare/9f2428653dea16aeb7a05763437917a86eea0922...cf2c111a6b4bd322b216fd9fb8fd233b1928168d)** _(Nov 6, 2026)_
-- **Pushed to &#x60;main&#x60; in [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile): [3b7b04c...feb393d](https://github.com/sametcn99/libredirect-mobile/compare/3b7b04c7099d2733de8bbe8a0019aab444ee18d6...feb393dc4d6de0ececa8af64f52d24c2df18adc4)** _(Nov 6, 2026)_
 
 </details>
 
@@ -419,15 +418,16 @@ Recent public activity across pull requests, discussions, releases, and other op
 
 ### Starred Repositories
 
+- **Starred [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything)** _(Nov 30, 2026)_
 - **Starred [tailscale/tailcat](https://github.com/tailscale/tailcat)** _(Nov 30, 2026)_
 - **Starred [remix-run/remix](https://github.com/remix-run/remix)** _(Nov 30, 2026)_
 - **Starred [mscdex/busboy](https://github.com/mscdex/busboy)** _(Nov 30, 2026)_
 - **Starred [uBlockOrigin/uBOL-home](https://github.com/uBlockOrigin/uBOL-home)** _(Nov 29, 2026)_
-- **Starred [GoogleChrome/modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance)** _(Nov 29, 2026)_
 
 <details>
-  <summary>Show 27 more starred repositories...</summary>
+  <summary>Show 28 more starred repositories...</summary>
 
+- **Starred [GoogleChrome/modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance)** _(Nov 29, 2026)_
 - **Starred [cberner/redb](https://github.com/cberner/redb)** _(Nov 26, 2026)_
 - **Starred [cmu-db/dbdb.io](https://github.com/cmu-db/dbdb.io)** _(Nov 26, 2026)_
 - **Starred [LMDB/lmdb](https://github.com/LMDB/lmdb)** _(Nov 26, 2026)_
