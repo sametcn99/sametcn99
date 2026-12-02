@@ -160,15 +160,16 @@ Recent public activity across pull requests, discussions, releases, and other op
 
 ### Pushes
 
+- **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/catchapage](https://github.com/sametcn99/catchapage): [Configure Chromium sandbox permissions in Ubuntu CI](https://github.com/sametcn99/catchapage/commit/115ce868c8da930d6efdb39c7c797071e015f380)** _(Dec 1, 2026)_
 - **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/catchapage](https://github.com/sametcn99/catchapage): [Release Catchapage v1.0.2](https://github.com/sametcn99/catchapage/commit/b5278d67b096a3868bd4202978440a4abd951cc8)** _(Dec 1, 2026)_
 - **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/catchapage](https://github.com/sametcn99/catchapage): [docs: complete community standards and adopt MIT license](https://github.com/sametcn99/catchapage/commit/20ebaf5766a657f3f119992ecd654769f80e7961)** _(Nov 29, 2026)_
 - **Pushed 1 commit to &#x60;master&#x60; in [sametcn99/linkedin-hide-viewed-jobs](https://github.com/sametcn99/linkedin-hide-viewed-jobs): [Release v1.2.4 with improved job detection and settings](https://github.com/sametcn99/linkedin-hide-viewed-jobs/commit/a447c81bb131bf93f1032d2e7b07ede86c8b6df0)** _(Nov 29, 2026)_
 - **Pushed 1 commit to &#x60;master&#x60; in [sametcn99/orhan-elektronik](https://github.com/sametcn99/orhan-elektronik): [.](https://github.com/sametcn99/orhan-elektronik/commit/cf6c231dc4c232bfcedc630f2b171456ff8b6d41)** _(Nov 29, 2026)_
-- **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/catchapage](https://github.com/sametcn99/catchapage): [Release Catchapage v1.0.1](https://github.com/sametcn99/catchapage/commit/2cde458709e965df7f4716f0a212155b66e008a0)** _(Nov 29, 2026)_
 
 <details>
   <summary>Show 189 more pushes...</summary>
 
+- **Pushed to &#x60;main&#x60; in [sametcn99/catchapage](https://github.com/sametcn99/catchapage): [20ebaf5...2cde458](https://github.com/sametcn99/catchapage/compare/20ebaf5766a657f3f119992ecd654769f80e7961...2cde458709e965df7f4716f0a212155b66e008a0)** _(Nov 29, 2026)_
 - **Pushed to &#x60;feat/standalone-distribution&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [ea425c0...092d159](https://github.com/sametcn99/repotruck/compare/ea425c0953efb7822686242ae7217c23dd793045...092d159e0fbdaf050bea37d27d8f3bb8261724aa)** _(Nov 27, 2026)_
 - **Pushed to &#x60;feat/standalone-distribution&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [ab6bb38...ea425c0](https://github.com/sametcn99/repotruck/compare/ab6bb38bbaec8919188d98af2914be3ec2326e73...ea425c0953efb7822686242ae7217c23dd793045)** _(Nov 27, 2026)_
 - **Pushed to &#x60;feat/standalone-distribution&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [092d159...b71c20f](https://github.com/sametcn99/repotruck/compare/092d159e0fbdaf050bea37d27d8f3bb8261724aa...b71c20fe2a6d98bad0eda63241952667bb8e9655)** _(Nov 27, 2026)_
@@ -357,7 +358,6 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Pushed to &#x60;main&#x60; in [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile): [dcc6848...218da6d](https://github.com/sametcn99/libredirect-mobile/compare/dcc6848795b170838c1eae59a91fb536dcaaaa6a...218da6d5758c0a94ae56bf9f8f87115abc65a098)** _(Nov 7, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile): [ab509b3...970cd1e](https://github.com/sametcn99/libredirect-mobile/compare/ab509b321211513dd0d019f67ef228355165d9ed...970cd1e0fdd168100d279405a663c6386638b2ac)** _(Nov 7, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/ArcDrop](https://github.com/sametcn99/ArcDrop): [4ee5dbb...9f24286](https://github.com/sametcn99/ArcDrop/compare/4ee5dbbff1deef6a94dba44ccff7bedd36825c9c...9f2428653dea16aeb7a05763437917a86eea0922)** _(Nov 6, 2026)_
-- **Pushed to &#x60;main&#x60; in [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile): [d5644d9...3b7b04c](https://github.com/sametcn99/libredirect-mobile/compare/d5644d98f493a2e8d31ea9a7fec62834bc898cb0...3b7b04c7099d2733de8bbe8a0019aab444ee18d6)** _(Nov 6, 2026)_
 
 </details>
 
