@@ -30,7 +30,7 @@
 | [**mermaid-viewer**](https://github.com/sametcn99/mermaid-viewer)                         | A powerful, modern web application that transforms your ideas into stunning diagrams with live prev…   | TypeScript |  ★ 10 | Mar 30, 2026 | [Repo](https://github.com/sametcn99/mermaid-viewer) · [Demo](https://mermaid.sametcc.me/home)                                            |
 | [**instaloader-api**](https://github.com/sametcn99/instaloader-api)                       | A FastAPI-based wrapper around Instaloader that downloads Instagram profile content                    |   Python   |     — | Jun 18, 2026 | [Repo](https://github.com/sametcn99/instaloader-api)                                                                                     |
 | [**golter**](https://github.com/sametcn99/golter)                                         | TUI file converter built with Go                                                                       |     Go     |     — | Nov 26, 2026 | [Repo](https://github.com/sametcn99/golter) · [Demo](https://golter.vercel.app)                                                          |
-| [**catchapage**](https://github.com/sametcn99/catchapage)                                 | an automated page capture toolkit that crawls a curated list of URLs, renders each page in multiple…   | TypeScript |     — | Nov 29, 2026 | [Repo](https://github.com/sametcn99/catchapage)                                                                                          |
+| [**catchapage**](https://github.com/sametcn99/catchapage)                                 | an automated page capture toolkit that crawls a curated list of URLs, renders each page in multiple…   | TypeScript |     — | Dec 1, 2026  | [Repo](https://github.com/sametcn99/catchapage)                                                                                          |
 | [**libredirect-mobile**](https://github.com/sametcn99/libredirect-mobile)                 | LibRedirect Mobile is an Android URL routing app. It intercepts links to services such as YouTube,…    |   Kotlin   |   ★ 4 | Nov 25, 2026 | [Repo](https://github.com/sametcn99/libredirect-mobile)                                                                                  |
 | [**computer-science-resources**](https://github.com/sametcn99/computer-science-resources) | Curated collection of computer science learning resources, coding exercises, practice platforms, an…   | JavaScript |   ★ 1 | Sep 1, 2026  | [Repo](https://github.com/sametcn99/computer-science-resources) · [Demo](https://computer-science-resources.vercel.app)                  |
 | [**gotify-web-extension**](https://github.com/sametcn99/gotify-web-extension)             | A browser extension for monitoring a self-hosted Gotify server and receiving native desktop notific…   | TypeScript |   ★ 2 | Oct 26, 2026 | [Repo](https://github.com/sametcn99/gotify-web-extension)                                                                                |
@@ -127,15 +127,16 @@ Recent releases across my repositories:
 
 | Release                                                                                                  | Repository                                                                                        |  Published   | Status |
 | :------------------------------------------------------------------------------------------------------- | :------------------------------------------------------------------------------------------------ | :----------: | :----: |
+| [**v1.0.2**](https://github.com/sametcn99/catchapage/releases/tag/v1.0.2) — Catchapage v1.0.2            | [catchapage](https://github.com/sametcn99/catchapage)                                             | Dec 1, 2026  | Stable |
 | [**v1.0.1**](https://github.com/sametcn99/catchapage/releases/tag/v1.0.1) — Catchapage v1.0.1            | [catchapage](https://github.com/sametcn99/catchapage)                                             | Nov 29, 2026 | Stable |
 | [**v1.0.0**](https://github.com/sametcn99/catchapage/releases/tag/v1.0.0) — Catchapage v1.0.0            | [catchapage](https://github.com/sametcn99/catchapage)                                             | Nov 29, 2026 | Stable |
 | [**v1.2.4**](https://github.com/sametcn99/linkedin-hide-viewed-jobs/releases/tag/v1.2.4) — v1.2.4        | [linkedin-hide-viewed-jobs](https://github.com/sametcn99/linkedin-hide-viewed-jobs)               | Nov 29, 2026 | Stable |
 | [**v0.1.2**](https://github.com/sametcn99/linkedin-job-tracker-auto-scroll/releases/tag/v0.1.2) — v0.1.2 | [linkedin-job-tracker-auto-scroll](https://github.com/sametcn99/linkedin-job-tracker-auto-scroll) | Nov 29, 2026 | Stable |
-| [**v1.0.8**](https://github.com/sametcn99/repotruck/releases/tag/v1.0.8) — v1.0.8                        | [repotruck](https://github.com/sametcn99/repotruck)                                               | Nov 29, 2026 | Stable |
 
 <details>
   <summary>Show 15 more releases...</summary>
 
+- [**v1.0.8**](https://github.com/sametcn99/repotruck/releases/tag/v1.0.8) — v1.0.8 in [repotruck](https://github.com/sametcn99/repotruck) _(Nov 29, 2026)_
 - [**v1.0.7**](https://github.com/sametcn99/repotruck/releases/tag/v1.0.7) — v1.0.7 in [repotruck](https://github.com/sametcn99/repotruck) _(Nov 27, 2026)_
 - [**v1.0.6**](https://github.com/sametcn99/repotruck/releases/tag/v1.0.6) — v1.0.6 in [repotruck](https://github.com/sametcn99/repotruck) _(Nov 26, 2026)_
 - [**v1.4.0**](https://github.com/sametcn99/tcptui/releases/tag/v1.4.0) — tcptui v1.4.0 in [tcptui](https://github.com/sametcn99/tcptui) _(Nov 26, 2026)_
@@ -150,7 +151,6 @@ Recent releases across my repositories:
 - [**v1.3.15**](https://github.com/sametcn99/libredirect-mobile/releases/tag/v1.3.15) — LibRedirect Mobile v1.3.15 in [libredirect-mobile](https://github.com/sametcn99/libredirect-mobile) _(Nov 25, 2026)_
 - [**v1.3.14**](https://github.com/sametcn99/libredirect-mobile/releases/tag/v1.3.14) — LibRedirect Mobile v1.3.14 in [libredirect-mobile](https://github.com/sametcn99/libredirect-mobile) _(Nov 24, 2026)_
 - [**v1.0.5**](https://github.com/sametcn99/repotruck/releases/tag/v1.0.5) — v1.0.5 in [repotruck](https://github.com/sametcn99/repotruck) _(Nov 24, 2026)_
-- [**v0.3.2**](https://github.com/sametcn99/HTWind/releases/tag/v0.3.2) — HTWind v0.3.2 in [HTWind](https://github.com/sametcn99/HTWind) _(Nov 23, 2026)_
 
 </details>
 
