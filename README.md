@@ -160,15 +160,16 @@ Recent public activity across pull requests, discussions, releases, and other op
 
 ### Pushes
 
+- **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/personal-website-blazor](https://github.com/sametcn99/personal-website-blazor): [Connect profiles, project notes and agent discovery with contextual l...](https://github.com/sametcn99/personal-website-blazor/commit/374afb2b5edad35bd7405f59e9cf7e13ac62ea35)** _(Dec 2, 2026)_
 - **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/catchapage](https://github.com/sametcn99/catchapage): [Configure Chromium sandbox permissions in Ubuntu CI](https://github.com/sametcn99/catchapage/commit/115ce868c8da930d6efdb39c7c797071e015f380)** _(Dec 1, 2026)_
 - **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/catchapage](https://github.com/sametcn99/catchapage): [Release Catchapage v1.0.2](https://github.com/sametcn99/catchapage/commit/b5278d67b096a3868bd4202978440a4abd951cc8)** _(Dec 1, 2026)_
 - **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/catchapage](https://github.com/sametcn99/catchapage): [docs: complete community standards and adopt MIT license](https://github.com/sametcn99/catchapage/commit/20ebaf5766a657f3f119992ecd654769f80e7961)** _(Nov 29, 2026)_
 - **Pushed 1 commit to &#x60;master&#x60; in [sametcn99/linkedin-hide-viewed-jobs](https://github.com/sametcn99/linkedin-hide-viewed-jobs): [Release v1.2.4 with improved job detection and settings](https://github.com/sametcn99/linkedin-hide-viewed-jobs/commit/a447c81bb131bf93f1032d2e7b07ede86c8b6df0)** _(Nov 29, 2026)_
-- **Pushed 1 commit to &#x60;master&#x60; in [sametcn99/orhan-elektronik](https://github.com/sametcn99/orhan-elektronik): [.](https://github.com/sametcn99/orhan-elektronik/commit/cf6c231dc4c232bfcedc630f2b171456ff8b6d41)** _(Nov 29, 2026)_
 
 <details>
-  <summary>Show 189 more pushes...</summary>
+  <summary>Show 188 more pushes...</summary>
 
+- **Pushed to &#x60;master&#x60; in [sametcn99/orhan-elektronik](https://github.com/sametcn99/orhan-elektronik): [17730da...cf6c231](https://github.com/sametcn99/orhan-elektronik/compare/17730da71549dee3c58c3dc22b7155fa1e923740...cf6c231dc4c232bfcedc630f2b171456ff8b6d41)** _(Nov 29, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/catchapage](https://github.com/sametcn99/catchapage): [20ebaf5...2cde458](https://github.com/sametcn99/catchapage/compare/20ebaf5766a657f3f119992ecd654769f80e7961...2cde458709e965df7f4716f0a212155b66e008a0)** _(Nov 29, 2026)_
 - **Pushed to &#x60;feat/standalone-distribution&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [ea425c0...092d159](https://github.com/sametcn99/repotruck/compare/ea425c0953efb7822686242ae7217c23dd793045...092d159e0fbdaf050bea37d27d8f3bb8261724aa)** _(Nov 27, 2026)_
 - **Pushed to &#x60;feat/standalone-distribution&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [ab6bb38...ea425c0](https://github.com/sametcn99/repotruck/compare/ab6bb38bbaec8919188d98af2914be3ec2326e73...ea425c0953efb7822686242ae7217c23dd793045)** _(Nov 27, 2026)_
@@ -356,8 +357,6 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Pushed to &#x60;main&#x60; in [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile): [2f63b9e...dcc6848](https://github.com/sametcn99/libredirect-mobile/compare/2f63b9e3e92868da1e1033f966b46c308a51e180...dcc6848795b170838c1eae59a91fb536dcaaaa6a)** _(Nov 7, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile): [970cd1e...2f63b9e](https://github.com/sametcn99/libredirect-mobile/compare/970cd1e0fdd168100d279405a663c6386638b2ac...2f63b9e3e92868da1e1033f966b46c308a51e180)** _(Nov 7, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile): [dcc6848...218da6d](https://github.com/sametcn99/libredirect-mobile/compare/dcc6848795b170838c1eae59a91fb536dcaaaa6a...218da6d5758c0a94ae56bf9f8f87115abc65a098)** _(Nov 7, 2026)_
-- **Pushed to &#x60;main&#x60; in [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile): [ab509b3...970cd1e](https://github.com/sametcn99/libredirect-mobile/compare/ab509b321211513dd0d019f67ef228355165d9ed...970cd1e0fdd168100d279405a663c6386638b2ac)** _(Nov 7, 2026)_
-- **Pushed to &#x60;main&#x60; in [sametcn99/ArcDrop](https://github.com/sametcn99/ArcDrop): [4ee5dbb...9f24286](https://github.com/sametcn99/ArcDrop/compare/4ee5dbbff1deef6a94dba44ccff7bedd36825c9c...9f2428653dea16aeb7a05763437917a86eea0922)** _(Nov 6, 2026)_
 
 </details>
 
@@ -415,15 +414,16 @@ Recent public activity across pull requests, discussions, releases, and other op
 
 ### Starred Repositories
 
+- **Starred [nightly-labs/openbot](https://github.com/nightly-labs/openbot)** _(Dec 2, 2026)_
 - **Starred [Mermaid-Chart/vscode-mermaid-preview](https://github.com/Mermaid-Chart/vscode-mermaid-preview)** _(Dec 1, 2026)_
 - **Starred [whatwg/spec-ai](https://github.com/whatwg/spec-ai)** _(Dec 1, 2026)_
 - **Starred [whatwg/dom](https://github.com/whatwg/dom)** _(Dec 1, 2026)_
 - **Starred [whatwg/streams](https://github.com/whatwg/streams)** _(Dec 1, 2026)_
-- **Starred [whatwg/html](https://github.com/whatwg/html)** _(Dec 1, 2026)_
 
 <details>
-  <summary>Show 33 more starred repositories...</summary>
+  <summary>Show 34 more starred repositories...</summary>
 
+- **Starred [whatwg/html](https://github.com/whatwg/html)** _(Dec 1, 2026)_
 - **Starred [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything)** _(Nov 30, 2026)_
 - **Starred [tailscale/tailcat](https://github.com/tailscale/tailcat)** _(Nov 30, 2026)_
 - **Starred [remix-run/remix](https://github.com/remix-run/remix)** _(Nov 30, 2026)_
