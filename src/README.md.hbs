@@ -243,10 +243,10 @@ Issues, pull requests, and community discussions across my repositories.
 ### Discussions
 
 {{#*inline "discussionTable"}}
-| Discussion | Repository | Category | Status | Comments | Last comment |
-| :-- | :-- | :-- | :-- | --: | :-- |
+| Discussion | Repository | Category | Status | Comments | Last comment | Discussion started |
+| :-- | :-- | :-- | :-- | --: | :-- | :-- |
 {{#each this}}
-| [**{{tableLinkLabel title 90}}**]({{url}}) | [{{repoName}}]({{repoUrl}}/discussions) | {{tableLinkLabel category 30}} | {{status}} | {{commentCount}} | {{#if lastComment}}[{{lastCommentDate}}]({{lastComment.url}}){{else}}—{{/if}} |
+| [**{{tableLinkLabel title 90}}**]({{url}}) | [{{repoName}}]({{repoUrl}}/discussions) | {{tableLinkLabel category 30}} | {{status}} | {{commentCount}} | {{#if lastComment}}[{{lastCommentDate}}]({{lastComment.url}}){{else}}—{{/if}} | {{startedDate}} |
 {{/each}}
 {{/inline}}
 {{> discussionTable discussions.visible}}

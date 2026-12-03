@@ -332,6 +332,7 @@ export class DataFormatter {
 			.map((discussion) => ({
 				...discussion,
 				lastCommentDate: formatDateLong(discussion.lastComment?.createdAt),
+				startedDate: formatDateLong(discussion.createdAt),
 			}));
 
 		return {
