@@ -26,7 +26,7 @@
 | [**my-stars-atlas**](https://github.com/sametcn99/my-stars-atlas)                         | A generated catalog of starred GitHub repositories, grouped into stable categories.                    | TypeScript |   ★ 6 | Sep 19, 2026 | [Repo](https://github.com/sametcn99/my-stars-atlas) · [Demo](https://sametcn99.github.io/my-stars-atlas/)                                |
 | [**booking-calendar**](https://github.com/sametcn99/booking-calendar)                     | Booking Calendar is a self-hosted PWA designed for single-admin appointment management. It runs on…    | TypeScript |  ★ 12 | Nov 26, 2026 | [Repo](https://github.com/sametcn99/booking-calendar) · [Demo](https://booking-calendar-docs.vercel.app)                                 |
 | [**HTWind**](https://github.com/sametcn99/HTWind)                                         | the missing html based widget manager created with .net                                                |     C#     |  ★ 11 | Nov 23, 2026 | [Repo](https://github.com/sametcn99/HTWind) · [Demo](https://htwind.vercel.app)                                                          |
-| [**repotruck**](https://github.com/sametcn99/repotruck)                                   | Clone and mirror your GitHub repositories into organized local directory layouts, with an AGENTS.md…   | TypeScript |   ★ 5 | Dec 2, 2026  | [Repo](https://github.com/sametcn99/repotruck) · [Demo](https://sametcn99.github.io/repotruck/)                                          |
+| [**repotruck**](https://github.com/sametcn99/repotruck)                                   | Clone and mirror your GitHub repositories into organized local directory layouts, with an AGENTS.md…   | TypeScript |   ★ 5 | Dec 3, 2026  | [Repo](https://github.com/sametcn99/repotruck) · [Demo](https://sametcn99.github.io/repotruck/)                                          |
 | [**mermaid-viewer**](https://github.com/sametcn99/mermaid-viewer)                         | A powerful, modern web application that transforms your ideas into stunning diagrams with live prev…   | TypeScript |  ★ 10 | Mar 30, 2026 | [Repo](https://github.com/sametcn99/mermaid-viewer) · [Demo](https://mermaid.sametcc.me/home)                                            |
 | [**instaloader-api**](https://github.com/sametcn99/instaloader-api)                       | A FastAPI-based wrapper around Instaloader that downloads Instagram profile content                    |   Python   |     — | Jun 18, 2026 | [Repo](https://github.com/sametcn99/instaloader-api)                                                                                     |
 | [**golter**](https://github.com/sametcn99/golter)                                         | TUI file converter built with Go                                                                       |     Go     |     — | Nov 26, 2026 | [Repo](https://github.com/sametcn99/golter) · [Demo](https://golter.vercel.app)                                                          |
@@ -126,17 +126,18 @@ I publish notes, guides, and project write-ups about software engineering, tooli
 
 Recent releases across my repositories:
 
-| Release                                                                                           | Repository                                                                          |  Published   | Status |
-| :------------------------------------------------------------------------------------------------ | :---------------------------------------------------------------------------------- | :----------: | :----: |
-| [**v1.0.3**](https://github.com/sametcn99/catchapage/releases/tag/v1.0.3) — Catchapage v1.0.3     | [catchapage](https://github.com/sametcn99/catchapage)                               | Dec 2, 2026  | Stable |
-| [**v1.0.2**](https://github.com/sametcn99/catchapage/releases/tag/v1.0.2) — Catchapage v1.0.2     | [catchapage](https://github.com/sametcn99/catchapage)                               | Dec 1, 2026  | Stable |
-| [**v1.0.1**](https://github.com/sametcn99/catchapage/releases/tag/v1.0.1) — Catchapage v1.0.1     | [catchapage](https://github.com/sametcn99/catchapage)                               | Nov 29, 2026 | Stable |
-| [**v1.0.0**](https://github.com/sametcn99/catchapage/releases/tag/v1.0.0) — Catchapage v1.0.0     | [catchapage](https://github.com/sametcn99/catchapage)                               | Nov 29, 2026 | Stable |
-| [**v1.2.4**](https://github.com/sametcn99/linkedin-hide-viewed-jobs/releases/tag/v1.2.4) — v1.2.4 | [linkedin-hide-viewed-jobs](https://github.com/sametcn99/linkedin-hide-viewed-jobs) | Nov 29, 2026 | Stable |
+| Release                                                                                       | Repository                                            |  Published   | Status |
+| :-------------------------------------------------------------------------------------------- | :---------------------------------------------------- | :----------: | :----: |
+| [**v1.0.9**](https://github.com/sametcn99/repotruck/releases/tag/v1.0.9) — v1.0.9             | [repotruck](https://github.com/sametcn99/repotruck)   | Dec 3, 2026  | Stable |
+| [**v1.0.3**](https://github.com/sametcn99/catchapage/releases/tag/v1.0.3) — Catchapage v1.0.3 | [catchapage](https://github.com/sametcn99/catchapage) | Dec 2, 2026  | Stable |
+| [**v1.0.2**](https://github.com/sametcn99/catchapage/releases/tag/v1.0.2) — Catchapage v1.0.2 | [catchapage](https://github.com/sametcn99/catchapage) | Dec 1, 2026  | Stable |
+| [**v1.0.1**](https://github.com/sametcn99/catchapage/releases/tag/v1.0.1) — Catchapage v1.0.1 | [catchapage](https://github.com/sametcn99/catchapage) | Nov 29, 2026 | Stable |
+| [**v1.0.0**](https://github.com/sametcn99/catchapage/releases/tag/v1.0.0) — Catchapage v1.0.0 | [catchapage](https://github.com/sametcn99/catchapage) | Nov 29, 2026 | Stable |
 
 <details>
   <summary>Show 15 more releases...</summary>
 
+- [**v1.2.4**](https://github.com/sametcn99/linkedin-hide-viewed-jobs/releases/tag/v1.2.4) — v1.2.4 in [linkedin-hide-viewed-jobs](https://github.com/sametcn99/linkedin-hide-viewed-jobs) _(Nov 29, 2026)_
 - [**v0.1.2**](https://github.com/sametcn99/linkedin-job-tracker-auto-scroll/releases/tag/v0.1.2) — v0.1.2 in [linkedin-job-tracker-auto-scroll](https://github.com/sametcn99/linkedin-job-tracker-auto-scroll) _(Nov 29, 2026)_
 - [**v1.0.8**](https://github.com/sametcn99/repotruck/releases/tag/v1.0.8) — v1.0.8 in [repotruck](https://github.com/sametcn99/repotruck) _(Nov 29, 2026)_
 - [**v1.0.7**](https://github.com/sametcn99/repotruck/releases/tag/v1.0.7) — v1.0.7 in [repotruck](https://github.com/sametcn99/repotruck) _(Nov 27, 2026)_
@@ -151,7 +152,6 @@ Recent releases across my repositories:
 - [**v1.3.17**](https://github.com/sametcn99/libredirect-mobile/releases/tag/v1.3.17) — LibRedirect Mobile v1.3.17 in [libredirect-mobile](https://github.com/sametcn99/libredirect-mobile) _(Nov 25, 2026)_
 - [**v1.3.16**](https://github.com/sametcn99/libredirect-mobile/releases/tag/v1.3.16) — LibRedirect Mobile v1.3.16 in [libredirect-mobile](https://github.com/sametcn99/libredirect-mobile) _(Nov 25, 2026)_
 - [**v1.3.15**](https://github.com/sametcn99/libredirect-mobile/releases/tag/v1.3.15) — LibRedirect Mobile v1.3.15 in [libredirect-mobile](https://github.com/sametcn99/libredirect-mobile) _(Nov 25, 2026)_
-- [**v1.3.14**](https://github.com/sametcn99/libredirect-mobile/releases/tag/v1.3.14) — LibRedirect Mobile v1.3.14 in [libredirect-mobile](https://github.com/sametcn99/libredirect-mobile) _(Nov 24, 2026)_
 
 </details>
 
@@ -161,15 +161,18 @@ Recent public activity across pull requests, discussions, releases, and other op
 
 ### Pushes
 
+- **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/personal-website-blazor](https://github.com/sametcn99/personal-website-blazor): [Publish th0ughts project entry](https://github.com/sametcn99/personal-website-blazor/commit/e603033fe360261f416f34aefaabff9596fcfebe)** _(Dec 2, 2026)_
+- **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/personal-website-blazor](https://github.com/sametcn99/personal-website-blazor): [.](https://github.com/sametcn99/personal-website-blazor/commit/cefea408ad61b6e5b255739025e041bc7148a6c0)** _(Dec 1, 2026)_
+- **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/personal-website-blazor](https://github.com/sametcn99/personal-website-blazor): [.](https://github.com/sametcn99/personal-website-blazor/commit/e92252e25fee46fda7493008917a4f536906945e)** _(Dec 1, 2026)_
 - **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/personal-website-blazor](https://github.com/sametcn99/personal-website-blazor): [.](https://github.com/sametcn99/personal-website-blazor/commit/c28cd4f580444e3e3704d87efef5ca9b541455ae)** _(Dec 2, 2026)_
 - **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/personal-website-blazor](https://github.com/sametcn99/personal-website-blazor): [Connect profiles, project notes and agent discovery with contextual l...](https://github.com/sametcn99/personal-website-blazor/commit/374afb2b5edad35bd7405f59e9cf7e13ac62ea35)** _(Dec 2, 2026)_
-- **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/catchapage](https://github.com/sametcn99/catchapage): [Configure Chromium sandbox permissions in Ubuntu CI](https://github.com/sametcn99/catchapage/commit/115ce868c8da930d6efdb39c7c797071e015f380)** _(Dec 1, 2026)_
-- **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/catchapage](https://github.com/sametcn99/catchapage): [Release Catchapage v1.0.2](https://github.com/sametcn99/catchapage/commit/b5278d67b096a3868bd4202978440a4abd951cc8)** _(Dec 1, 2026)_
-- **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/catchapage](https://github.com/sametcn99/catchapage): [docs: complete community standards and adopt MIT license](https://github.com/sametcn99/catchapage/commit/20ebaf5766a657f3f119992ecd654769f80e7961)** _(Nov 29, 2026)_
 
 <details>
   <summary>Show 187 more pushes...</summary>
 
+- **Pushed to &#x60;main&#x60; in [sametcn99/catchapage](https://github.com/sametcn99/catchapage): [b5278d6...115ce86](https://github.com/sametcn99/catchapage/compare/b5278d67b096a3868bd4202978440a4abd951cc8...115ce868c8da930d6efdb39c7c797071e015f380)** _(Dec 1, 2026)_
+- **Pushed to &#x60;main&#x60; in [sametcn99/catchapage](https://github.com/sametcn99/catchapage): [24d3f91...b5278d6](https://github.com/sametcn99/catchapage/compare/24d3f9132a10987e3c88ce36a588e6093cc3958a...b5278d67b096a3868bd4202978440a4abd951cc8)** _(Dec 1, 2026)_
+- **Pushed to &#x60;main&#x60; in [sametcn99/catchapage](https://github.com/sametcn99/catchapage): [7bf2fa1...20ebaf5](https://github.com/sametcn99/catchapage/compare/7bf2fa15964b053bc25a33b061979f7c2501b026...20ebaf5766a657f3f119992ecd654769f80e7961)** _(Nov 29, 2026)_
 - **Pushed to &#x60;master&#x60; in [sametcn99/linkedin-hide-viewed-jobs](https://github.com/sametcn99/linkedin-hide-viewed-jobs): [d174fe6...a447c81](https://github.com/sametcn99/linkedin-hide-viewed-jobs/compare/d174fe64c6ef0d02dba82853a66ae91aad08bf48...a447c81bb131bf93f1032d2e7b07ede86c8b6df0)** _(Nov 29, 2026)_
 - **Pushed to &#x60;master&#x60; in [sametcn99/orhan-elektronik](https://github.com/sametcn99/orhan-elektronik): [17730da...cf6c231](https://github.com/sametcn99/orhan-elektronik/compare/17730da71549dee3c58c3dc22b7155fa1e923740...cf6c231dc4c232bfcedc630f2b171456ff8b6d41)** _(Nov 29, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/catchapage](https://github.com/sametcn99/catchapage): [20ebaf5...2cde458](https://github.com/sametcn99/catchapage/compare/20ebaf5766a657f3f119992ecd654769f80e7961...2cde458709e965df7f4716f0a212155b66e008a0)** _(Nov 29, 2026)_
@@ -354,9 +357,6 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Pushed to &#x60;main&#x60; in [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile): [9a17556...ab509b3](https://github.com/sametcn99/libredirect-mobile/compare/9a175564cf64eb5d3b6e328fda5071854a3be248...ab509b321211513dd0d019f67ef228355165d9ed)** _(Nov 7, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile): [b238456...546e74e](https://github.com/sametcn99/libredirect-mobile/compare/b238456872be473f992a8fc34ae90ce2e4a7357a...546e74e0485bd3d384d490d0e92495cbf447b104)** _(Nov 6, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile): [f78bf37...b238456](https://github.com/sametcn99/libredirect-mobile/compare/f78bf376de2e7776714342d7b0bcb56406256646...b238456872be473f992a8fc34ae90ce2e4a7357a)** _(Nov 6, 2026)_
-- **Pushed to &#x60;main&#x60; in [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile): [9afb25f...d3fd50f](https://github.com/sametcn99/libredirect-mobile/compare/9afb25fb17c20594fd9a481909297f97da5f5aba...d3fd50f75e891fe565ec2d24a0b0a8c9bf01d572)** _(Nov 6, 2026)_
-- **Pushed to &#x60;main&#x60; in [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile): [20b5d8b...9afb25f](https://github.com/sametcn99/libredirect-mobile/compare/20b5d8b5cb3f3fd84e041526e1c0a7b968752ee1...9afb25fb17c20594fd9a481909297f97da5f5aba)** _(Nov 6, 2026)_
-- **Pushed to &#x60;main&#x60; in [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile): [2f63b9e...dcc6848](https://github.com/sametcn99/libredirect-mobile/compare/2f63b9e3e92868da1e1033f966b46c308a51e180...dcc6848795b170838c1eae59a91fb536dcaaaa6a)** _(Nov 7, 2026)_
 
 </details>
 
