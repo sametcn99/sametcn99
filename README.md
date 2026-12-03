@@ -26,7 +26,7 @@
 | [**my-stars-atlas**](https://github.com/sametcn99/my-stars-atlas)                         | A generated catalog of starred GitHub repositories, grouped into stable categories.                    | TypeScript |   ★ 6 | Sep 19, 2026 | [Repo](https://github.com/sametcn99/my-stars-atlas) · [Demo](https://sametcn99.github.io/my-stars-atlas/)                                |
 | [**booking-calendar**](https://github.com/sametcn99/booking-calendar)                     | Booking Calendar is a self-hosted PWA designed for single-admin appointment management. It runs on…    | TypeScript |  ★ 12 | Nov 26, 2026 | [Repo](https://github.com/sametcn99/booking-calendar) · [Demo](https://booking-calendar-docs.vercel.app)                                 |
 | [**HTWind**](https://github.com/sametcn99/HTWind)                                         | the missing html based widget manager created with .net                                                |     C#     |  ★ 11 | Nov 23, 2026 | [Repo](https://github.com/sametcn99/HTWind) · [Demo](https://htwind.vercel.app)                                                          |
-| [**repotruck**](https://github.com/sametcn99/repotruck)                                   | Clone and mirror your GitHub repositories into organized local directory layouts, with an AGENTS.md…   | TypeScript |   ★ 5 | Nov 30, 2026 | [Repo](https://github.com/sametcn99/repotruck) · [Demo](https://sametcn99.github.io/repotruck/)                                          |
+| [**repotruck**](https://github.com/sametcn99/repotruck)                                   | Clone and mirror your GitHub repositories into organized local directory layouts, with an AGENTS.md…   | TypeScript |   ★ 5 | Dec 2, 2026  | [Repo](https://github.com/sametcn99/repotruck) · [Demo](https://sametcn99.github.io/repotruck/)                                          |
 | [**mermaid-viewer**](https://github.com/sametcn99/mermaid-viewer)                         | A powerful, modern web application that transforms your ideas into stunning diagrams with live prev…   | TypeScript |  ★ 10 | Mar 30, 2026 | [Repo](https://github.com/sametcn99/mermaid-viewer) · [Demo](https://mermaid.sametcc.me/home)                                            |
 | [**instaloader-api**](https://github.com/sametcn99/instaloader-api)                       | A FastAPI-based wrapper around Instaloader that downloads Instagram profile content                    |   Python   |     — | Jun 18, 2026 | [Repo](https://github.com/sametcn99/instaloader-api)                                                                                     |
 | [**golter**](https://github.com/sametcn99/golter)                                         | TUI file converter built with Go                                                                       |     Go     |     — | Nov 26, 2026 | [Repo](https://github.com/sametcn99/golter) · [Demo](https://golter.vercel.app)                                                          |
@@ -42,15 +42,16 @@
 
 I publish notes, guides, and project write-ups about software engineering, tooling, and things I learn while building.
 
+- [**th0ughts**](https://sametcc.me/project/th0ughts) _(published: Dec 2, 2026)_<br />A self-hosted microblog for one author. Publish Markdown posts on your own domain, host threaded discussions, and customize the timeline with a single HTML file.
 - [**Hype-Driven Development in the Age of AI**](https://sametcc.me/blog/hype-driven-development) _(published: Nov 14, 2026)_<br />Model launches increasingly feel the same, and the fatigue is measurable. What research actually says about homogenization, benchmark gaming and the psychology of hype, and a calmer way to build.
 - [**rcptx**](https://sametcc.me/project/rcptx) _(published: Nov 10, 2026)_<br />A command-line tool that checks whether email addresses on a domain really exist — by asking the mail server directly, without sending a single email.
 - [**Hiretea**](https://sametcc.me/project/hiretea) _(published: Oct 31, 2026)_<br />A transparent, evidence-driven technical hiring platform that runs applications, structured assessments, repository-based challenges, live interviews and auditable decisions in one workspace, deployable self-hosted or as SaaS.
 - [**repotruck**](https://sametcc.me/project/repotruck) _(published: Oct 24, 2026)_<br />One tool that mirrors your whole GitHub into a tidy local folder layout and keeps it in sync — with a built-in map for AI coding agents.
-- [**tcptui**](https://sametcc.me/project/tcptui) _(published: Oct 12, 2026)_<br />A terminal version of the classic Sysinternals TCPView for Windows — see every network connection on your system, live, with the process that owns it.
 
 <details>
-  <summary>Show 41 more posts...</summary>
+  <summary>Show 42 more posts...</summary>
 
+- [**tcptui**](https://sametcc.me/project/tcptui) _(published: Oct 12, 2026)_<br />A terminal version of the classic Sysinternals TCPView for Windows — see every network connection on your system, live, with the process that owns it.
 - [**TG Bot Studio**](https://sametcc.me/project/tg-bot-studio) _(published: Oct 12, 2026)_<br />A self-hosted web dashboard for running and managing multiple Telegram bots and Mini Apps from one place — flows, broadcasts, AI replies, and a shop included.
 - [**Cloudflare Tunnel ile Local Ortamı Güvenle Paylaşmak**](https://sametcc.me/gist/cloudflare-tunnel-ile-local-ortami-paylasmak) _(published: Sep 13, 2026)_<br />Cloudflare Tunnel ve Access ile yerel geliştirme ortamını port açmadan; HTTPS, kimlik doğrulama ve tenant yönlendirmesiyle internete açmak.
 - [**LibRedirect Mobile**](https://sametcc.me/project/libredirect-mobile) _(published: Aug 23, 2026)_<br />An Android app that quietly rewrites links to YouTube, Reddit, X and other big services so they open in privacy-friendly alternative frontends instead.
@@ -112,7 +113,7 @@ I publish notes, guides, and project write-ups about software engineering, tooli
 | Metric                    | Value                                   |
 | :------------------------ | :-------------------------------------- |
 | **Total Stars Earned**    | 239                                     |
-| **Commits (7d)**          | 70+                                     |
+| **Commits (7d)**          | 30+                                     |
 | **Total Repositories**    | 86                                      |
 | **Active Repositories**   | 76                                      |
 | **Forked Repositories**   | 10                                      |
@@ -160,15 +161,16 @@ Recent public activity across pull requests, discussions, releases, and other op
 
 ### Pushes
 
+- **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/personal-website-blazor](https://github.com/sametcn99/personal-website-blazor): [.](https://github.com/sametcn99/personal-website-blazor/commit/c28cd4f580444e3e3704d87efef5ca9b541455ae)** _(Dec 2, 2026)_
 - **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/personal-website-blazor](https://github.com/sametcn99/personal-website-blazor): [Connect profiles, project notes and agent discovery with contextual l...](https://github.com/sametcn99/personal-website-blazor/commit/374afb2b5edad35bd7405f59e9cf7e13ac62ea35)** _(Dec 2, 2026)_
 - **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/catchapage](https://github.com/sametcn99/catchapage): [Configure Chromium sandbox permissions in Ubuntu CI](https://github.com/sametcn99/catchapage/commit/115ce868c8da930d6efdb39c7c797071e015f380)** _(Dec 1, 2026)_
 - **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/catchapage](https://github.com/sametcn99/catchapage): [Release Catchapage v1.0.2](https://github.com/sametcn99/catchapage/commit/b5278d67b096a3868bd4202978440a4abd951cc8)** _(Dec 1, 2026)_
 - **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/catchapage](https://github.com/sametcn99/catchapage): [docs: complete community standards and adopt MIT license](https://github.com/sametcn99/catchapage/commit/20ebaf5766a657f3f119992ecd654769f80e7961)** _(Nov 29, 2026)_
-- **Pushed 1 commit to &#x60;master&#x60; in [sametcn99/linkedin-hide-viewed-jobs](https://github.com/sametcn99/linkedin-hide-viewed-jobs): [Release v1.2.4 with improved job detection and settings](https://github.com/sametcn99/linkedin-hide-viewed-jobs/commit/a447c81bb131bf93f1032d2e7b07ede86c8b6df0)** _(Nov 29, 2026)_
 
 <details>
-  <summary>Show 188 more pushes...</summary>
+  <summary>Show 187 more pushes...</summary>
 
+- **Pushed to &#x60;master&#x60; in [sametcn99/linkedin-hide-viewed-jobs](https://github.com/sametcn99/linkedin-hide-viewed-jobs): [d174fe6...a447c81](https://github.com/sametcn99/linkedin-hide-viewed-jobs/compare/d174fe64c6ef0d02dba82853a66ae91aad08bf48...a447c81bb131bf93f1032d2e7b07ede86c8b6df0)** _(Nov 29, 2026)_
 - **Pushed to &#x60;master&#x60; in [sametcn99/orhan-elektronik](https://github.com/sametcn99/orhan-elektronik): [17730da...cf6c231](https://github.com/sametcn99/orhan-elektronik/compare/17730da71549dee3c58c3dc22b7155fa1e923740...cf6c231dc4c232bfcedc630f2b171456ff8b6d41)** _(Nov 29, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/catchapage](https://github.com/sametcn99/catchapage): [20ebaf5...2cde458](https://github.com/sametcn99/catchapage/compare/20ebaf5766a657f3f119992ecd654769f80e7961...2cde458709e965df7f4716f0a212155b66e008a0)** _(Nov 29, 2026)_
 - **Pushed to &#x60;feat/standalone-distribution&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [ea425c0...092d159](https://github.com/sametcn99/repotruck/compare/ea425c0953efb7822686242ae7217c23dd793045...092d159e0fbdaf050bea37d27d8f3bb8261724aa)** _(Nov 27, 2026)_
@@ -355,8 +357,6 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Pushed to &#x60;main&#x60; in [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile): [9afb25f...d3fd50f](https://github.com/sametcn99/libredirect-mobile/compare/9afb25fb17c20594fd9a481909297f97da5f5aba...d3fd50f75e891fe565ec2d24a0b0a8c9bf01d572)** _(Nov 6, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile): [20b5d8b...9afb25f](https://github.com/sametcn99/libredirect-mobile/compare/20b5d8b5cb3f3fd84e041526e1c0a7b968752ee1...9afb25fb17c20594fd9a481909297f97da5f5aba)** _(Nov 6, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile): [2f63b9e...dcc6848](https://github.com/sametcn99/libredirect-mobile/compare/2f63b9e3e92868da1e1033f966b46c308a51e180...dcc6848795b170838c1eae59a91fb536dcaaaa6a)** _(Nov 7, 2026)_
-- **Pushed to &#x60;main&#x60; in [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile): [970cd1e...2f63b9e](https://github.com/sametcn99/libredirect-mobile/compare/970cd1e0fdd168100d279405a663c6386638b2ac...2f63b9e3e92868da1e1033f966b46c308a51e180)** _(Nov 7, 2026)_
-- **Pushed to &#x60;main&#x60; in [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile): [dcc6848...218da6d](https://github.com/sametcn99/libredirect-mobile/compare/dcc6848795b170838c1eae59a91fb536dcaaaa6a...218da6d5758c0a94ae56bf9f8f87115abc65a098)** _(Nov 7, 2026)_
 
 </details>
 
@@ -414,15 +414,16 @@ Recent public activity across pull requests, discussions, releases, and other op
 
 ### Starred Repositories
 
+- **Starred [it-at-m/sonar](https://github.com/it-at-m/sonar)** _(Dec 2, 2026)_
 - **Starred [nightly-labs/openbot](https://github.com/nightly-labs/openbot)** _(Dec 2, 2026)_
 - **Starred [Mermaid-Chart/vscode-mermaid-preview](https://github.com/Mermaid-Chart/vscode-mermaid-preview)** _(Dec 1, 2026)_
 - **Starred [whatwg/spec-ai](https://github.com/whatwg/spec-ai)** _(Dec 1, 2026)_
 - **Starred [whatwg/dom](https://github.com/whatwg/dom)** _(Dec 1, 2026)_
-- **Starred [whatwg/streams](https://github.com/whatwg/streams)** _(Dec 1, 2026)_
 
 <details>
-  <summary>Show 34 more starred repositories...</summary>
+  <summary>Show 35 more starred repositories...</summary>
 
+- **Starred [whatwg/streams](https://github.com/whatwg/streams)** _(Dec 1, 2026)_
 - **Starred [whatwg/html](https://github.com/whatwg/html)** _(Dec 1, 2026)_
 - **Starred [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything)** _(Nov 30, 2026)_
 - **Starred [tailscale/tailcat](https://github.com/tailscale/tailcat)** _(Nov 30, 2026)_
