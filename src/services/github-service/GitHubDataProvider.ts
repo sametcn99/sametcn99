@@ -1,4 +1,5 @@
 import { Octokit } from "@octokit/rest";
+import { DiscussionFetcher } from "./DiscussionFetcher";
 import { EventFetcher } from "./EventFetcher";
 import { ForkFetcher } from "./ForkFetcher";
 import { GitHubService } from "./GitHubService";
@@ -15,13 +16,20 @@ import { WorkflowFetcher } from "./WorkflowFetcher";
 export class GitHubDataProvider {
 	private readonly octokit: Octokit;
 	private readonly service: GitHubService;
+	private readonly discussionsClient?: Octokit;
 
 	/**
 	 * Initializes the shared Octokit client and GitHub service helpers.
 	 */
-	constructor(username: string, token?: string) {
+	constructor(username: string, token?: string, discussionsToken = token) {
 		this.service = new GitHubService(username, token);
 		this.octokit = new Octokit({ auth: token });
+		if (discussionsToken) {
+			this.discussionsClient =
+				discussionsToken === token
+					? this.octokit
+					: new Octokit({ auth: discussionsToken });
+		}
 	}
 
 	/** Returns the owner's repositories sorted by stargazers+activity. */
@@ -50,6 +58,19 @@ export class GitHubDataProvider {
 	): Promise<RepoPullRequest[]> {
 		const fetcher = new PullRequestFetcher(this.octokit, reposData);
 		return fetcher.fetch();
+	}
+
+	/** Returns discussions from owned public repositories with Discussions enabled. */
+	async fetchDiscussions(
+		reposData: Promise<Repository[]>,
+	): Promise<RepoDiscussion[]> {
+		if (!this.discussionsClient) {
+			console.warn(
+				"Skipping discussions because the GitHub GraphQL API requires a token.",
+			);
+			return [];
+		}
+		return new DiscussionFetcher(this.discussionsClient, reposData).fetch();
 	}
 
 	/** Retrieves the user profile, returning null when the request fails. */

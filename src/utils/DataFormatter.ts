@@ -318,6 +318,29 @@ export class DataFormatter {
 		};
 	}
 
+	/** Sorts by the last comment, then lists threads awaiting a first comment by creation date. */
+	static prepareDiscussionsData(discussions: RepoDiscussion[]) {
+		const activityDate = (discussion: RepoDiscussion) =>
+			discussion.lastComment?.createdAt ?? discussion.createdAt;
+		const formatted = discussions
+			.toSorted(
+				(a, b) =>
+					Number(Boolean(b.lastComment)) - Number(Boolean(a.lastComment)) ||
+					activityDate(b).localeCompare(activityDate(a)) ||
+					a.url.localeCompare(b.url),
+			)
+			.map((discussion) => ({
+				...discussion,
+				lastCommentDate: formatDateLong(discussion.lastComment?.createdAt),
+			}));
+
+		return {
+			visible: formatted.slice(0, 5),
+			hidden: formatted.slice(5),
+			length: formatted.length,
+		};
+	}
+
 	/** Shares a single newest-first limit across stars and forks. */
 	static prepareStarsAndForksData(entries: StarOrFork[]) {
 		const recent = entries

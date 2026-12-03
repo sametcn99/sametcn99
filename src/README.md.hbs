@@ -194,10 +194,10 @@ Recent public activity across pull requests, discussions, releases, and other op
 {{/if}}
 {{/if}}
 
-{{#if (or issues.hasAny pullRequests.hasAny)}}
+{{#if (any issues.hasAny pullRequests.hasAny discussions.length)}}
 ## Collaboration
 
-Open issues and pull requests that I am currently tracking or planning to work on.
+Issues, pull requests, and community discussions across my repositories.
 
 {{#if issues.length}}
 ### Issues
@@ -235,6 +235,27 @@ Open issues and pull requests that I am currently tracking or planning to work o
 {{#each pullRequests.hidden}}
 - [**{{title}}**]({{html_url}}) in [{{repositoryName}}]({{repositoryUrl}}) *({{status}}{{#if dateStr}}, {{dateStr}}{{/if}})*
 {{/each}}
+</details>
+{{/if}}
+{{/if}}
+
+{{#if discussions.length}}
+### Discussions
+
+{{#*inline "discussionTable"}}
+| Discussion | Repository | Category | Status | Comments | Last comment |
+| :-- | :-- | :-- | :-- | --: | :-- |
+{{#each this}}
+| [**{{tableLinkLabel title 90}}**]({{url}}) | [{{repoName}}]({{repoUrl}}/discussions) | {{tableLinkLabel category 30}} | {{status}} | {{commentCount}} | {{#if lastComment}}[{{lastCommentDate}}]({{lastComment.url}}){{else}}—{{/if}} |
+{{/each}}
+{{/inline}}
+{{> discussionTable discussions.visible}}
+{{#if discussions.hidden.length}}
+
+<details>
+  <summary>Show {{discussions.hidden.length}} more discussions...</summary>
+
+{{> discussionTable discussions.hidden}}
 </details>
 {{/if}}
 {{/if}}

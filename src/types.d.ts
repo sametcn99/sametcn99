@@ -73,6 +73,24 @@ type RepoIssue =
 type RepoPullRequest =
 	import("@octokit/rest").RestEndpointMethodTypes["pulls"]["list"]["response"]["data"][number];
 
+type DiscussionComment = {
+	createdAt: string;
+	url: string;
+};
+
+/** Public discussion and its visible comments, including threaded replies. */
+type RepoDiscussion = {
+	title: string;
+	url: string;
+	createdAt: string;
+	repoName: string;
+	repoUrl: string;
+	category: string;
+	status: "Answered" | "Closed" | "Unanswered" | "Open";
+	commentCount: number;
+	lastComment: DiscussionComment | null;
+};
+
 /** Contract implemented by each GitHub/feed fetcher in this repo. */
 interface IDataFetcher<T> {
 	fetch(): Promise<T>;

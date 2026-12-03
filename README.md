@@ -505,7 +505,7 @@ Recent public activity across pull requests, discussions, releases, and other op
 
 ## Collaboration
 
-Open issues and pull requests that I am currently tracking or planning to work on.
+Issues, pull requests, and community discussions across my repositories.
 
 ### Issues
 
@@ -564,6 +564,41 @@ Open issues and pull requests that I am currently tracking or planning to work o
 - [**clock update**](https://github.com/sametcn99/electron-widgets/pull/11) in [sametcn99/electron-widgets](https://github.com/sametcn99/electron-widgets) _(merged, Updated Mar 26, 2024)_
 - [**init**](https://github.com/sametcn99/electron-widgets/pull/9) in [sametcn99/electron-widgets](https://github.com/sametcn99/electron-widgets) _(merged, Updated Mar 26, 2024)_
 - [**Create LICENSE**](https://github.com/sametcn99/ResumeBuilder/pull/1) in [sametcn99/ResumeBuilder](https://github.com/sametcn99/ResumeBuilder) _(closed, Updated Jan 12, 2023)_
+
+</details>
+
+### Discussions
+
+| Discussion                                                                                                                                          | Repository                                                                                      | Category       | Status     | Comments | Last comment                                                                                        |
+| :-------------------------------------------------------------------------------------------------------------------------------------------------- | :---------------------------------------------------------------------------------------------- | :------------- | :--------- | -------: | :-------------------------------------------------------------------------------------------------- |
+| [**Win11 Native Like Clock&amp;Weather**](https://github.com/sametcn99/HTWind/discussions/5)                                                        | [HTWind](https://github.com/sametcn99/HTWind/discussions)                                       | Widget Sharing | Open       |        1 | [Feb 27, 2026](https://github.com/sametcn99/HTWind/discussions/5#discussioncomment-15945910)        |
+| [**New Rainmeter-style widgets for HTWind (Clock, System Monitor, Network Tools)**](https://github.com/sametcn99/HTWind/discussions/4)              | [HTWind](https://github.com/sametcn99/HTWind/discussions)                                       | Widget Sharing | Open       |        1 | [Feb 27, 2026](https://github.com/sametcn99/HTWind/discussions/4#discussioncomment-15940769)        |
+| [**Need help building vsix**](https://github.com/sametcn99/env-protector/discussions/5)                                                             | [env-protector](https://github.com/sametcn99/env-protector/discussions)                         | Q&amp;A        | Unanswered |        1 | [Aug 15, 2025](https://github.com/sametcn99/env-protector/discussions/5#discussioncomment-14118259) |
+| [**Another picture or two needed on main page, to show the addon in-action**](https://github.com/sametcn99/linkedin-hide-viewed-jobs/discussions/7) | [linkedin-hide-viewed-jobs](https://github.com/sametcn99/linkedin-hide-viewed-jobs/discussions) | Ideas          | Open       |        0 | —                                                                                                   |
+| [**So, you&#x27;re no longer supporting a Userscript version**](https://github.com/sametcn99/linkedin-hide-viewed-jobs/discussions/6)               | [linkedin-hide-viewed-jobs](https://github.com/sametcn99/linkedin-hide-viewed-jobs/discussions) | General        | Open       |        0 | —                                                                                                   |
+
+<details>
+  <summary>Show 17 more discussions...</summary>
+
+| Discussion                                                                                                                                 | Repository                                                                                      | Category         | Status | Comments | Last comment |
+| :----------------------------------------------------------------------------------------------------------------------------------------- | :---------------------------------------------------------------------------------------------- | :--------------- | :----- | -------: | :----------- |
+| [**Welcome to repotruck Discussions!**](https://github.com/sametcn99/repotruck/discussions/25)                                             | [repotruck](https://github.com/sametcn99/repotruck/discussions)                                 | Announcements    | Open   |        0 | —            |
+| [**Welcome to sametcn99 Discussions!**](https://github.com/sametcn99/sametcn99/discussions/1)                                              | [sametcn99](https://github.com/sametcn99/sametcn99/discussions)                                 | Announcements    | Open   |        0 | —            |
+| [**Welcome to linkedin-hide-viewed-jobs Discussions!**](https://github.com/sametcn99/linkedin-hide-viewed-jobs/discussions/4)              | [linkedin-hide-viewed-jobs](https://github.com/sametcn99/linkedin-hide-viewed-jobs/discussions) | Announcements    | Open   |        0 | —            |
+| [**HTWind Lain Aesthetic Widget Pack**](https://github.com/sametcn99/HTWind/discussions/7)                                                 | [HTWind](https://github.com/sametcn99/HTWind/discussions)                                       | Widget Sharing   | Open   |        0 | —            |
+| [**HTWind Widget Generator Prompt Is Live - Build Better Widgets with LLM Assistance**](https://github.com/sametcn99/HTWind/discussions/6) | [HTWind](https://github.com/sametcn99/HTWind/discussions)                                       | Announcements    | Open   |        0 | —            |
+| [**Welcome to HTWind Discussions!**](https://github.com/sametcn99/HTWind/discussions/1)                                                    | [HTWind](https://github.com/sametcn99/HTWind/discussions)                                       | Announcements    | Open   |        0 | —            |
+| [**Welcome to booking-calendar Discussions!**](https://github.com/sametcn99/booking-calendar/discussions/8)                                | [booking-calendar](https://github.com/sametcn99/booking-calendar/discussions)                   | Announcements    | Open   |        0 | —            |
+| [**Welcome to maalesef-tr Discussions!**](https://github.com/sametcn99/maalesef-tr/discussions/1)                                          | [maalesef-tr](https://github.com/sametcn99/maalesef-tr/discussions)                             | Announcements    | Open   |        0 | —            |
+| [**Welcome to dreamtui Discussions!**](https://github.com/sametcn99/dreamtui/discussions/1)                                                | [dreamtui](https://github.com/sametcn99/dreamtui/discussions)                                   | Announcements    | Open   |        0 | —            |
+| [**Welcome to env-protector Discussions!**](https://github.com/sametcn99/env-protector/discussions/2)                                      | [env-protector](https://github.com/sametcn99/env-protector/discussions)                         | Announcements    | Open   |        0 | —            |
+| [**v2.1.2**](https://github.com/sametcn99/electron-widgets/discussions/31)                                                                 | [electron-widgets](https://github.com/sametcn99/electron-widgets/discussions)                   | Announcements    | Open   |        0 | —            |
+| [**2 New Witgets 1 Update Widgets**](https://github.com/sametcn99/electron-widgets/discussions/30)                                         | [electron-widgets](https://github.com/sametcn99/electron-widgets/discussions)                   | Community Widget | Open   |        0 | —            |
+| [**2.1.0 Release**](https://github.com/sametcn99/electron-widgets/discussions/27)                                                          | [electron-widgets](https://github.com/sametcn99/electron-widgets/discussions)                   | Announcements    | Open   |        0 | —            |
+| [**2.0.5 Release**](https://github.com/sametcn99/electron-widgets/discussions/25)                                                          | [electron-widgets](https://github.com/sametcn99/electron-widgets/discussions)                   | Announcements    | Open   |        0 | —            |
+| [**2.0.4**](https://github.com/sametcn99/electron-widgets/discussions/24)                                                                  | [electron-widgets](https://github.com/sametcn99/electron-widgets/discussions)                   | Announcements    | Open   |        0 | —            |
+| [**Welcome to electron-widgets Discussions!**](https://github.com/sametcn99/electron-widgets/discussions/8)                                | [electron-widgets](https://github.com/sametcn99/electron-widgets/discussions)                   | Announcements    | Open   |        0 | —            |
+| [**Welcome to github-profile-viewer Discussions!**](https://github.com/sametcn99/github-profile-viewer/discussions/9)                      | [github-profile-viewer](https://github.com/sametcn99/github-profile-viewer/discussions)         | Announcements    | Open   |        0 | —            |
 
 </details>
 

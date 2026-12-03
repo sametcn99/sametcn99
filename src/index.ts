@@ -6,13 +6,18 @@ import { DataFormatter } from "./utils/DataFormatter"
 // Register Handlebars helpers
 Handlebars.registerHelper("or", (a, b) => a || b)
 Handlebars.registerHelper("any", (...args) => args.slice(0, -1).some(Boolean))
-Handlebars.registerHelper("tableCell", (value: unknown, maxLength?: unknown) => {
-  const raw = value == null ? "" : String(value)
-  const normalized = raw.replace(/\r?\n/g, " ").replace(/\s+/g, " ").replace(/\|/g, "\\|").trim()
+function compactTableCell(value: string, maxLength: unknown) {
+  const normalized = value.replace(/\s+/g, " ").trim()
   const limit = typeof maxLength === "number" && Number.isFinite(maxLength) ? Math.max(1, maxLength) : 120
 
   return normalized.length > limit ? `${normalized.slice(0, limit - 1).trimEnd()}…` : normalized
-})
+}
+Handlebars.registerHelper("tableCell", (value: unknown, limit: unknown) =>
+  compactTableCell(String(value ?? "").replace(/\|/g, "\\|"), limit),
+)
+Handlebars.registerHelper("tableLinkLabel", (value: unknown, limit: unknown) =>
+  compactTableCell(String(value ?? ""), limit).replace(/[\\[\]`*_~|]/g, "\\$&"),
+)
 
 const HIGHLIGHT_REPOSITORY_NAMES = [
   "vitepress-mermaid-renderer",
@@ -59,7 +64,7 @@ class Application {
       outputPath: config?.outputPath ?? "README.md",
     }
 
-    this.githubProvider = new GitHubDataProvider(this.config.username, token)
+    this.githubProvider = new GitHubDataProvider(this.config.username, token, process.env.DISCUSSIONS_TOKEN || token)
     this.feedService = new FeedService(this.config.feedUrl)
   }
 
@@ -73,6 +78,7 @@ class Application {
     const eventsDataPromise = this.githubProvider.fetchEvents()
     const issuesPromise = this.githubProvider.fetchOpenIssues(reposDataPromise)
     const pullRequestsPromise = this.githubProvider.fetchPullRequests(reposDataPromise)
+    const discussionsPromise = this.githubProvider.fetchDiscussions(reposDataPromise)
     const userProfilePromise = this.githubProvider.fetchProfile()
     const workflowPromise = this.githubProvider.fetchWorkflow()
     const starsAndForksPromise = this.githubProvider.fetchStarsAndForks(reposDataPromise)
@@ -80,13 +86,14 @@ class Application {
 
     const userStatsPromise = this.githubProvider.fetchUserStats(reposDataPromise, userProfilePromise)
 
-    const [recentPosts, reposData, eventsData, openIssues, pullRequests, userProfile, workflowData, userStats, starsAndForks, releases] =
+    const [recentPosts, reposData, eventsData, openIssues, pullRequests, discussions, userProfile, workflowData, userStats, starsAndForks, releases] =
       await Promise.all([
         recentPostsPromise,
         reposDataPromise,
         eventsDataPromise,
         issuesPromise,
         pullRequestsPromise,
+        discussionsPromise,
         userProfilePromise,
         workflowPromise,
         userStatsPromise,
@@ -116,6 +123,7 @@ class Application {
       activity: DataFormatter.prepareActivityData(eventsData, releases),
       issues: DataFormatter.prepareIssuesData(openIssues),
       pullRequests: DataFormatter.preparePullRequestsData(pullRequests),
+      discussions: DataFormatter.prepareDiscussionsData(discussions),
       stats: userStats,
       repos: DataFormatter.prepareRepoData(reposData, HIGHLIGHT_REPOSITORY_NAMES),
       starsAndForks: DataFormatter.prepareStarsAndForksData(starsAndForks),
