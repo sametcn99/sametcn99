@@ -128,15 +128,16 @@ Recent releases across my repositories:
 
 | Release                                                                                       | Repository                                            |  Published   | Status |
 | :-------------------------------------------------------------------------------------------- | :---------------------------------------------------- | :----------: | :----: |
+| [**v1.0.10**](https://github.com/sametcn99/repotruck/releases/tag/v1.0.10) — v1.0.10          | [repotruck](https://github.com/sametcn99/repotruck)   | Dec 3, 2026  | Stable |
 | [**v1.0.9**](https://github.com/sametcn99/repotruck/releases/tag/v1.0.9) — v1.0.9             | [repotruck](https://github.com/sametcn99/repotruck)   | Dec 3, 2026  | Stable |
 | [**v1.0.3**](https://github.com/sametcn99/catchapage/releases/tag/v1.0.3) — Catchapage v1.0.3 | [catchapage](https://github.com/sametcn99/catchapage) | Dec 2, 2026  | Stable |
 | [**v1.0.2**](https://github.com/sametcn99/catchapage/releases/tag/v1.0.2) — Catchapage v1.0.2 | [catchapage](https://github.com/sametcn99/catchapage) | Dec 1, 2026  | Stable |
 | [**v1.0.1**](https://github.com/sametcn99/catchapage/releases/tag/v1.0.1) — Catchapage v1.0.1 | [catchapage](https://github.com/sametcn99/catchapage) | Nov 29, 2026 | Stable |
-| [**v1.0.0**](https://github.com/sametcn99/catchapage/releases/tag/v1.0.0) — Catchapage v1.0.0 | [catchapage](https://github.com/sametcn99/catchapage) | Nov 29, 2026 | Stable |
 
 <details>
   <summary>Show 15 more releases...</summary>
 
+- [**v1.0.0**](https://github.com/sametcn99/catchapage/releases/tag/v1.0.0) — Catchapage v1.0.0 in [catchapage](https://github.com/sametcn99/catchapage) _(Nov 29, 2026)_
 - [**v1.2.4**](https://github.com/sametcn99/linkedin-hide-viewed-jobs/releases/tag/v1.2.4) — v1.2.4 in [linkedin-hide-viewed-jobs](https://github.com/sametcn99/linkedin-hide-viewed-jobs) _(Nov 29, 2026)_
 - [**v0.1.2**](https://github.com/sametcn99/linkedin-job-tracker-auto-scroll/releases/tag/v0.1.2) — v0.1.2 in [linkedin-job-tracker-auto-scroll](https://github.com/sametcn99/linkedin-job-tracker-auto-scroll) _(Nov 29, 2026)_
 - [**v1.0.8**](https://github.com/sametcn99/repotruck/releases/tag/v1.0.8) — v1.0.8 in [repotruck](https://github.com/sametcn99/repotruck) _(Nov 29, 2026)_
@@ -151,7 +152,6 @@ Recent releases across my repositories:
 - [**v0.1.0**](https://github.com/sametcn99/th0ughts/releases/tag/v0.1.0) — v0.1.0 in [th0ughts](https://github.com/sametcn99/th0ughts) _(Nov 26, 2026)_
 - [**v1.3.17**](https://github.com/sametcn99/libredirect-mobile/releases/tag/v1.3.17) — LibRedirect Mobile v1.3.17 in [libredirect-mobile](https://github.com/sametcn99/libredirect-mobile) _(Nov 25, 2026)_
 - [**v1.3.16**](https://github.com/sametcn99/libredirect-mobile/releases/tag/v1.3.16) — LibRedirect Mobile v1.3.16 in [libredirect-mobile](https://github.com/sametcn99/libredirect-mobile) _(Nov 25, 2026)_
-- [**v1.3.15**](https://github.com/sametcn99/libredirect-mobile/releases/tag/v1.3.15) — LibRedirect Mobile v1.3.15 in [libredirect-mobile](https://github.com/sametcn99/libredirect-mobile) _(Nov 25, 2026)_
 
 </details>
 
@@ -168,7 +168,7 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/personal-website-blazor](https://github.com/sametcn99/personal-website-blazor): [.](https://github.com/sametcn99/personal-website-blazor/commit/cefea408ad61b6e5b255739025e041bc7148a6c0)** _(Dec 1, 2026)_
 
 <details>
-  <summary>Show 187 more pushes...</summary>
+  <summary>Show 186 more pushes...</summary>
 
 - **Pushed to &#x60;main&#x60; in [sametcn99/personal-website-blazor](https://github.com/sametcn99/personal-website-blazor): [8ea4057...e92252e](https://github.com/sametcn99/personal-website-blazor/compare/8ea4057b2ceb83e9b73cbbd047993b470e99a8f0...e92252e25fee46fda7493008917a4f536906945e)** _(Dec 1, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/personal-website-blazor](https://github.com/sametcn99/personal-website-blazor): [374afb2...c28cd4f](https://github.com/sametcn99/personal-website-blazor/compare/374afb2b5edad35bd7405f59e9cf7e13ac62ea35...c28cd4f580444e3e3704d87efef5ca9b541455ae)** _(Dec 2, 2026)_
@@ -356,7 +356,6 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Pushed to &#x60;main&#x60; in [sametcn99/tcptui](https://github.com/sametcn99/tcptui): [1be79b6...37aa01c](https://github.com/sametcn99/tcptui/compare/1be79b636f2703f0db50dce9028c133bb0957602...37aa01c428be2614435d55807df82613eec29d22)** _(Nov 10, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/rcptx](https://github.com/sametcn99/rcptx): [a6d81a2...577b47f](https://github.com/sametcn99/rcptx/compare/a6d81a2168e00fa75f6388e9bacf4099436b1def...577b47f11745785c6d162783116f09978879d1b8)** _(Nov 10, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/personal-website-blazor](https://github.com/sametcn99/personal-website-blazor): [f04d97d...f411577](https://github.com/sametcn99/personal-website-blazor/compare/f04d97dbe4d6cdb6f561b1de81b7131c7149b9f2...f4115776e2be253ef33a638ba273831ed27eff01)** _(Nov 7, 2026)_
-- **Pushed to &#x60;main&#x60; in [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile): [218da6d...8f18222](https://github.com/sametcn99/libredirect-mobile/compare/218da6d5758c0a94ae56bf9f8f87115abc65a098...8f182227159561b388a494b4c4ea9df5d91bda38)** _(Nov 8, 2026)_
 
 </details>
 
@@ -414,15 +413,17 @@ Recent public activity across pull requests, discussions, releases, and other op
 
 ### Starred Repositories
 
+- **Starred [linuxmint/cinnamon](https://github.com/linuxmint/cinnamon)** _(Dec 3, 2026)_
+- **Starred [pop-os/cosmic-epoch](https://github.com/pop-os/cosmic-epoch)** _(Dec 3, 2026)_
 - **Starred [it-at-m/sonar](https://github.com/it-at-m/sonar)** _(Dec 2, 2026)_
 - **Starred [nightly-labs/openbot](https://github.com/nightly-labs/openbot)** _(Dec 2, 2026)_
 - **Starred [Mermaid-Chart/vscode-mermaid-preview](https://github.com/Mermaid-Chart/vscode-mermaid-preview)** _(Dec 1, 2026)_
-- **Starred [whatwg/spec-ai](https://github.com/whatwg/spec-ai)** _(Dec 1, 2026)_
-- **Starred [whatwg/dom](https://github.com/whatwg/dom)** _(Dec 1, 2026)_
 
 <details>
-  <summary>Show 35 more starred repositories...</summary>
+  <summary>Show 37 more starred repositories...</summary>
 
+- **Starred [whatwg/spec-ai](https://github.com/whatwg/spec-ai)** _(Dec 1, 2026)_
+- **Starred [whatwg/dom](https://github.com/whatwg/dom)** _(Dec 1, 2026)_
 - **Starred [whatwg/streams](https://github.com/whatwg/streams)** _(Dec 1, 2026)_
 - **Starred [whatwg/html](https://github.com/whatwg/html)** _(Dec 1, 2026)_
 - **Starred [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything)** _(Nov 30, 2026)_
@@ -470,7 +471,7 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Created branch &#x60;fix/calendar-tag-hit-area&#x60; in [sametcn99/booking-calendar](https://github.com/sametcn99/booking-calendar)** _(Nov 26, 2026)_
 
 <details>
-  <summary>Show 28 more other activity...</summary>
+  <summary>Show 27 more other activity...</summary>
 
 - **Created branch &#x60;feat/cross-platform&#x60; in [sametcn99/tcptui](https://github.com/sametcn99/tcptui)** _(Nov 26, 2026)_
 - **Closed issue [#6](https://github.com/sametcn99/booking-calendar/issues/6) in [sametcn99/booking-calendar](https://github.com/sametcn99/booking-calendar)** _(Nov 26, 2026)_
@@ -499,7 +500,6 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Closed issue [#7](https://github.com/sametcn99/env-protector/issues/7) in [sametcn99/env-protector](https://github.com/sametcn99/env-protector)** _(Nov 14, 2026)_
 - **Created branch &#x60;main&#x60; in [sametcn99/rcptx](https://github.com/sametcn99/rcptx)** _(Nov 10, 2026)_
 - **Deleted tag &#x60;v0.1.0&#x60; in [sametcn99/rcptx](https://github.com/sametcn99/rcptx)** _(Nov 10, 2026)_
-- **Deleted branch &#x60;dependabot/gradle/android/androidx.webkit-webkit-1.18.0&#x60; in [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile)** _(Nov 6, 2026)_
 
 </details>
 
