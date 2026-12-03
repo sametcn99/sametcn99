@@ -168,7 +168,7 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/personal-website-blazor](https://github.com/sametcn99/personal-website-blazor): [.](https://github.com/sametcn99/personal-website-blazor/commit/cefea408ad61b6e5b255739025e041bc7148a6c0)** _(Dec 1, 2026)_
 
 <details>
-  <summary>Show 186 more pushes...</summary>
+  <summary>Show 185 more pushes...</summary>
 
 - **Pushed to &#x60;main&#x60; in [sametcn99/personal-website-blazor](https://github.com/sametcn99/personal-website-blazor): [8ea4057...e92252e](https://github.com/sametcn99/personal-website-blazor/compare/8ea4057b2ceb83e9b73cbbd047993b470e99a8f0...e92252e25fee46fda7493008917a4f536906945e)** _(Dec 1, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/personal-website-blazor](https://github.com/sametcn99/personal-website-blazor): [374afb2...c28cd4f](https://github.com/sametcn99/personal-website-blazor/compare/374afb2b5edad35bd7405f59e9cf7e13ac62ea35...c28cd4f580444e3e3704d87efef5ca9b541455ae)** _(Dec 2, 2026)_
@@ -355,7 +355,6 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Pushed to &#x60;main&#x60; in [sametcn99/tcptui](https://github.com/sametcn99/tcptui): [40386a4...1be79b6](https://github.com/sametcn99/tcptui/compare/40386a46ec529d6648a42a3c99f543bc725e974b...1be79b636f2703f0db50dce9028c133bb0957602)** _(Nov 10, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/tcptui](https://github.com/sametcn99/tcptui): [1be79b6...37aa01c](https://github.com/sametcn99/tcptui/compare/1be79b636f2703f0db50dce9028c133bb0957602...37aa01c428be2614435d55807df82613eec29d22)** _(Nov 10, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/rcptx](https://github.com/sametcn99/rcptx): [a6d81a2...577b47f](https://github.com/sametcn99/rcptx/compare/a6d81a2168e00fa75f6388e9bacf4099436b1def...577b47f11745785c6d162783116f09978879d1b8)** _(Nov 10, 2026)_
-- **Pushed to &#x60;main&#x60; in [sametcn99/personal-website-blazor](https://github.com/sametcn99/personal-website-blazor): [f04d97d...f411577](https://github.com/sametcn99/personal-website-blazor/compare/f04d97dbe4d6cdb6f561b1de81b7131c7149b9f2...f4115776e2be253ef33a638ba273831ed27eff01)** _(Nov 7, 2026)_
 
 </details>
 
@@ -368,7 +367,7 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Merged pull request [#13: Keep tags tappable on short calendar events](https://github.com/sametcn99/booking-calendar/pull/13) in [sametcn99/booking-calendar](https://github.com/sametcn99/booking-calendar)** _(Nov 26, 2026)_
 
 <details>
-  <summary>Show 21 more pull requests...</summary>
+  <summary>Show 20 more pull requests...</summary>
 
 - **Opened pull request [#13: Keep tags tappable on short calendar events](https://github.com/sametcn99/booking-calendar/pull/13) in [sametcn99/booking-calendar](https://github.com/sametcn99/booking-calendar)** _(Nov 26, 2026)_
 - **Merged pull request [#12: Add personal tags to Events, Planner, and Appointments](https://github.com/sametcn99/booking-calendar/pull/12) in [sametcn99/booking-calendar](https://github.com/sametcn99/booking-calendar)** _(Nov 26, 2026)_
@@ -390,7 +389,6 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Opened pull request [#15](https://github.com/sametcn99/repotruck/pull/15) in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Nov 20, 2026)_
 - **Closed pull request [#9](https://github.com/sametcn99/env-protector/pull/9) in [sametcn99/env-protector](https://github.com/sametcn99/env-protector)** _(Jul 19, 2026)_
 - **Closed pull request [#6](https://github.com/sametcn99/tg-bot-studio/pull/6) in [sametcn99/tg-bot-studio](https://github.com/sametcn99/tg-bot-studio)** _(Oct 19, 2026)_
-- **Closed pull request [#1](https://github.com/sametcn99/tg-bot-studio/pull/1) in [sametcn99/tg-bot-studio](https://github.com/sametcn99/tg-bot-studio)** _(Oct 16, 2026)_
 
 </details>
 
@@ -413,15 +411,18 @@ Recent public activity across pull requests, discussions, releases, and other op
 
 ### Starred Repositories
 
+- **Starred [ersinkoc/phonebox](https://github.com/ersinkoc/phonebox)** _(Dec 3, 2026)_
+- **Starred [opencloud-eu/opencloud](https://github.com/opencloud-eu/opencloud)** _(Dec 3, 2026)_
+- **Starred [niri-wm/niri](https://github.com/niri-wm/niri)** _(Dec 3, 2026)_
 - **Starred [linuxmint/cinnamon](https://github.com/linuxmint/cinnamon)** _(Dec 3, 2026)_
 - **Starred [pop-os/cosmic-epoch](https://github.com/pop-os/cosmic-epoch)** _(Dec 3, 2026)_
+
+<details>
+  <summary>Show 39 more starred repositories...</summary>
+
 - **Starred [it-at-m/sonar](https://github.com/it-at-m/sonar)** _(Dec 2, 2026)_
 - **Starred [nightly-labs/openbot](https://github.com/nightly-labs/openbot)** _(Dec 2, 2026)_
 - **Starred [Mermaid-Chart/vscode-mermaid-preview](https://github.com/Mermaid-Chart/vscode-mermaid-preview)** _(Dec 1, 2026)_
-
-<details>
-  <summary>Show 37 more starred repositories...</summary>
-
 - **Starred [whatwg/spec-ai](https://github.com/whatwg/spec-ai)** _(Dec 1, 2026)_
 - **Starred [whatwg/dom](https://github.com/whatwg/dom)** _(Dec 1, 2026)_
 - **Starred [whatwg/streams](https://github.com/whatwg/streams)** _(Dec 1, 2026)_
@@ -458,7 +459,6 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Starred [sametcn99/rcptx](https://github.com/sametcn99/rcptx)** _(Nov 12, 2026)_
 - **Starred [sametcn99/tcptui](https://github.com/sametcn99/tcptui)** _(Nov 12, 2026)_
 - **Starred [anefzaoui/misterdownloadmanager](https://github.com/anefzaoui/misterdownloadmanager)** _(Nov 10, 2026)_
-- **Starred [TarteelAI/quranic-universal-library](https://github.com/TarteelAI/quranic-universal-library)** _(Nov 9, 2026)_
 
 </details>
 
@@ -569,13 +569,13 @@ Issues, pull requests, and community discussions across my repositories.
 
 ### Discussions
 
-| Discussion                                                                                                                                          | Repository                                                                                      | Category       | Status | Comments | Last comment                                                                                        | Discussion started |
-| :-------------------------------------------------------------------------------------------------------------------------------------------------- | :---------------------------------------------------------------------------------------------- | :------------- | :----- | -------: | :-------------------------------------------------------------------------------------------------- | :----------------- |
-| [**Win11 Native Like Clock&amp;Weather**](https://github.com/sametcn99/HTWind/discussions/5)                                                        | [HTWind](https://github.com/sametcn99/HTWind/discussions)                                       | Widget Sharing | Open   |        1 | [Feb 27, 2026](https://github.com/sametcn99/HTWind/discussions/5#discussioncomment-15945910)        | Feb 27, 2026       |
-| [**New Rainmeter-style widgets for HTWind (Clock, System Monitor, Network Tools)**](https://github.com/sametcn99/HTWind/discussions/4)              | [HTWind](https://github.com/sametcn99/HTWind/discussions)                                       | Widget Sharing | Open   |        1 | [Feb 27, 2026](https://github.com/sametcn99/HTWind/discussions/4#discussioncomment-15940769)        | Feb 27, 2026       |
-| [**Need help building vsix**](https://github.com/sametcn99/env-protector/discussions/5)                                                             | [env-protector](https://github.com/sametcn99/env-protector/discussions)                         | Q&amp;A        | Closed |        1 | [Aug 15, 2025](https://github.com/sametcn99/env-protector/discussions/5#discussioncomment-14118259) | Aug 14, 2025       |
-| [**Another picture or two needed on main page, to show the addon in-action**](https://github.com/sametcn99/linkedin-hide-viewed-jobs/discussions/7) | [linkedin-hide-viewed-jobs](https://github.com/sametcn99/linkedin-hide-viewed-jobs/discussions) | Ideas          | Open   |        0 | —                                                                                                   | Dec 3, 2026        |
-| [**So, you&#x27;re no longer supporting a Userscript version**](https://github.com/sametcn99/linkedin-hide-viewed-jobs/discussions/6)               | [linkedin-hide-viewed-jobs](https://github.com/sametcn99/linkedin-hide-viewed-jobs/discussions) | General        | Open   |        0 | —                                                                                                   | Dec 3, 2026        |
+| Discussion                                                                                                                                          | Repository                                                                                      | Category       | Status | Comments | Last comment                                                                                                   | Discussion started |
+| :-------------------------------------------------------------------------------------------------------------------------------------------------- | :---------------------------------------------------------------------------------------------- | :------------- | :----- | -------: | :------------------------------------------------------------------------------------------------------------- | :----------------- |
+| [**Another picture or two needed on main page, to show the addon in-action**](https://github.com/sametcn99/linkedin-hide-viewed-jobs/discussions/7) | [linkedin-hide-viewed-jobs](https://github.com/sametcn99/linkedin-hide-viewed-jobs/discussions) | Ideas          | Open   |        1 | [Dec 3, 2026](https://github.com/sametcn99/linkedin-hide-viewed-jobs/discussions/7#discussioncomment-20114328) | Dec 3, 2026        |
+| [**Win11 Native Like Clock&amp;Weather**](https://github.com/sametcn99/HTWind/discussions/5)                                                        | [HTWind](https://github.com/sametcn99/HTWind/discussions)                                       | Widget Sharing | Open   |        1 | [Feb 27, 2026](https://github.com/sametcn99/HTWind/discussions/5#discussioncomment-15945910)                   | Feb 27, 2026       |
+| [**New Rainmeter-style widgets for HTWind (Clock, System Monitor, Network Tools)**](https://github.com/sametcn99/HTWind/discussions/4)              | [HTWind](https://github.com/sametcn99/HTWind/discussions)                                       | Widget Sharing | Open   |        1 | [Feb 27, 2026](https://github.com/sametcn99/HTWind/discussions/4#discussioncomment-15940769)                   | Feb 27, 2026       |
+| [**Need help building vsix**](https://github.com/sametcn99/env-protector/discussions/5)                                                             | [env-protector](https://github.com/sametcn99/env-protector/discussions)                         | Q&amp;A        | Closed |        1 | [Aug 15, 2025](https://github.com/sametcn99/env-protector/discussions/5#discussioncomment-14118259)            | Aug 14, 2025       |
+| [**So, you&#x27;re no longer supporting a Userscript version**](https://github.com/sametcn99/linkedin-hide-viewed-jobs/discussions/6)               | [linkedin-hide-viewed-jobs](https://github.com/sametcn99/linkedin-hide-viewed-jobs/discussions) | General        | Open   |        0 | —                                                                                                              | Dec 3, 2026        |
 
 <details>
   <summary>Show 17 more discussions...</summary>
