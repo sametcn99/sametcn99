@@ -26,7 +26,7 @@
 | [**my-stars-atlas**](https://github.com/sametcn99/my-stars-atlas)                         | A generated catalog of starred GitHub repositories, grouped into stable categories.                    | TypeScript |   ★ 6 | Sep 19, 2026 | [Repo](https://github.com/sametcn99/my-stars-atlas) · [Demo](https://sametcn99.github.io/my-stars-atlas/)                                |
 | [**booking-calendar**](https://github.com/sametcn99/booking-calendar)                     | Booking Calendar is a self-hosted PWA designed for single-admin appointment management. It runs on…    | TypeScript |  ★ 12 | Nov 26, 2026 | [Repo](https://github.com/sametcn99/booking-calendar) · [Demo](https://booking-calendar-docs.vercel.app)                                 |
 | [**HTWind**](https://github.com/sametcn99/HTWind)                                         | the missing html based widget manager created with .net                                                |     C#     |  ★ 11 | Nov 23, 2026 | [Repo](https://github.com/sametcn99/HTWind) · [Demo](https://htwind.vercel.app)                                                          |
-| [**repotruck**](https://github.com/sametcn99/repotruck)                                   | Clone and mirror your GitHub repositories into organized local directory layouts, with an AGENTS.md…   | TypeScript |   ★ 5 | Dec 3, 2026  | [Repo](https://github.com/sametcn99/repotruck) · [Demo](https://sametcn99.github.io/repotruck/)                                          |
+| [**repotruck**](https://github.com/sametcn99/repotruck)                                   | Clone and mirror your GitHub repositories into organized local directory layouts, with an AGENTS.md…   | TypeScript |   ★ 5 | Dec 4, 2026  | [Repo](https://github.com/sametcn99/repotruck) · [Demo](https://sametcn99.github.io/repotruck/)                                          |
 | [**mermaid-viewer**](https://github.com/sametcn99/mermaid-viewer)                         | A powerful, modern web application that transforms your ideas into stunning diagrams with live prev…   | TypeScript |  ★ 10 | Mar 30, 2026 | [Repo](https://github.com/sametcn99/mermaid-viewer) · [Demo](https://mermaid.sametcc.me/home)                                            |
 | [**instaloader-api**](https://github.com/sametcn99/instaloader-api)                       | A FastAPI-based wrapper around Instaloader that downloads Instagram profile content                    |   Python   |     — | Jun 18, 2026 | [Repo](https://github.com/sametcn99/instaloader-api)                                                                                     |
 | [**golter**](https://github.com/sametcn99/golter)                                         | TUI file converter built with Go                                                                       |     Go     |     — | Nov 26, 2026 | [Repo](https://github.com/sametcn99/golter) · [Demo](https://golter.vercel.app)                                                          |
@@ -113,7 +113,7 @@ I publish notes, guides, and project write-ups about software engineering, tooli
 | Metric                    | Value                                   |
 | :------------------------ | :-------------------------------------- |
 | **Total Stars Earned**    | 239                                     |
-| **Commits (7d)**          | 30+                                     |
+| **Commits (7d)**          | 40+                                     |
 | **Total Repositories**    | 87                                      |
 | **Active Repositories**   | 76                                      |
 | **Forked Repositories**   | 11                                      |
@@ -161,15 +161,16 @@ Recent public activity across pull requests, discussions, releases, and other op
 
 ### Pushes
 
+- **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [Install Bun without runner cache on Windows ARM64](https://github.com/sametcn99/repotruck/commit/e8cb80e4b09db3c5532f762f45c9293e1750bdef)** _(Dec 2, 2026)_
 - **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/catchapage](https://github.com/sametcn99/catchapage): [Release Catchapage v1.0.3 with desktop installers](https://github.com/sametcn99/catchapage/commit/17ad8acfff97854f4d313232c0748b4e69a9f684)** _(Dec 2, 2026)_
 - **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/personal-website-blazor](https://github.com/sametcn99/personal-website-blazor): [Add site search for agents and Poppy website discovery](https://github.com/sametcn99/personal-website-blazor/commit/12277220e95ca739a625899a773359a291ea1a4c)** _(Dec 2, 2026)_
 - **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/personal-website-blazor](https://github.com/sametcn99/personal-website-blazor): [.](https://github.com/sametcn99/personal-website-blazor/commit/fe997caebd482595a641bbbf601858db6f46583d)** _(Dec 2, 2026)_
 - **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/personal-website-blazor](https://github.com/sametcn99/personal-website-blazor): [Publish th0ughts project entry](https://github.com/sametcn99/personal-website-blazor/commit/e603033fe360261f416f34aefaabff9596fcfebe)** _(Dec 2, 2026)_
-- **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/personal-website-blazor](https://github.com/sametcn99/personal-website-blazor): [.](https://github.com/sametcn99/personal-website-blazor/commit/cefea408ad61b6e5b255739025e041bc7148a6c0)** _(Dec 1, 2026)_
 
 <details>
-  <summary>Show 182 more pushes...</summary>
+  <summary>Show 183 more pushes...</summary>
 
+- **Pushed to &#x60;main&#x60; in [sametcn99/personal-website-blazor](https://github.com/sametcn99/personal-website-blazor): [e92252e...cefea40](https://github.com/sametcn99/personal-website-blazor/compare/e92252e25fee46fda7493008917a4f536906945e...cefea408ad61b6e5b255739025e041bc7148a6c0)** _(Dec 1, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/personal-website-blazor](https://github.com/sametcn99/personal-website-blazor): [8ea4057...e92252e](https://github.com/sametcn99/personal-website-blazor/compare/8ea4057b2ceb83e9b73cbbd047993b470e99a8f0...e92252e25fee46fda7493008917a4f536906945e)** _(Dec 1, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/personal-website-blazor](https://github.com/sametcn99/personal-website-blazor): [374afb2...c28cd4f](https://github.com/sametcn99/personal-website-blazor/compare/374afb2b5edad35bd7405f59e9cf7e13ac62ea35...c28cd4f580444e3e3704d87efef5ca9b541455ae)** _(Dec 2, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/personal-website-blazor](https://github.com/sametcn99/personal-website-blazor): [8f90b56...374afb2](https://github.com/sametcn99/personal-website-blazor/compare/8f90b5626496d807d8876fed3ada47a15673d0f2...374afb2b5edad35bd7405f59e9cf7e13ac62ea35)** _(Dec 2, 2026)_
@@ -470,7 +471,7 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Created branch &#x60;feat/personal-tags&#x60; in [sametcn99/booking-calendar](https://github.com/sametcn99/booking-calendar)** _(Nov 26, 2026)_
 
 <details>
-  <summary>Show 28 more other activity...</summary>
+  <summary>Show 27 more other activity...</summary>
 
 - **Created branch &#x60;fix/calendar-tag-hit-area&#x60; in [sametcn99/booking-calendar](https://github.com/sametcn99/booking-calendar)** _(Nov 26, 2026)_
 - **Created branch &#x60;feat/cross-platform&#x60; in [sametcn99/tcptui](https://github.com/sametcn99/tcptui)** _(Nov 26, 2026)_
@@ -499,7 +500,6 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Closed issue [#8](https://github.com/sametcn99/env-protector/issues/8) in [sametcn99/env-protector](https://github.com/sametcn99/env-protector)** _(Nov 14, 2026)_
 - **Closed issue [#7](https://github.com/sametcn99/env-protector/issues/7) in [sametcn99/env-protector](https://github.com/sametcn99/env-protector)** _(Nov 14, 2026)_
 - **Created branch &#x60;main&#x60; in [sametcn99/rcptx](https://github.com/sametcn99/rcptx)** _(Nov 10, 2026)_
-- **Deleted tag &#x60;v0.1.0&#x60; in [sametcn99/rcptx](https://github.com/sametcn99/rcptx)** _(Nov 10, 2026)_
 
 </details>
 
