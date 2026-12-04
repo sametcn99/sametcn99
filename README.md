@@ -34,7 +34,7 @@
 | [**libredirect-mobile**](https://github.com/sametcn99/libredirect-mobile)                 | LibRedirect Mobile is an Android URL routing app. It intercepts links to services such as YouTube,…    |   Kotlin   |   ★ 4 | Nov 25, 2026 | [Repo](https://github.com/sametcn99/libredirect-mobile)                                                                                  |
 | [**computer-science-resources**](https://github.com/sametcn99/computer-science-resources) | Curated collection of computer science learning resources, coding exercises, practice platforms, an…   | JavaScript |   ★ 1 | Sep 1, 2026  | [Repo](https://github.com/sametcn99/computer-science-resources) · [Demo](https://computer-science-resources.vercel.app)                  |
 | [**gotify-web-extension**](https://github.com/sametcn99/gotify-web-extension)             | A browser extension for monitoring a self-hosted Gotify server and receiving native desktop notific…   | TypeScript |   ★ 2 | Oct 26, 2026 | [Repo](https://github.com/sametcn99/gotify-web-extension)                                                                                |
-| [**tg-bot-studio**](https://github.com/sametcn99/tg-bot-studio)                           | A self-hosted web application for managing multiple Telegram bots and Telegram Mini Apps (TMAs) fro…   | TypeScript |   ★ 3 | Oct 21, 2026 | [Repo](https://github.com/sametcn99/tg-bot-studio)                                                                                       |
+| [**tg-bot-studio**](https://github.com/sametcn99/tg-bot-studio)                           | A self-hosted web application for managing multiple Telegram bots and Telegram Mini Apps (TMAs) fro…   | TypeScript |   ★ 3 | Dec 4, 2026  | [Repo](https://github.com/sametcn99/tg-bot-studio)                                                                                       |
 | [**tcptui**](https://github.com/sametcn99/tcptui)                                         | Terminal TCP and UDP monitor for Windows, Linux, and macOS. Built in Rust with Ratatui, with a scri…   |    Rust    |   ★ 1 | Nov 26, 2026 | [Repo](https://github.com/sametcn99/tcptui) · [Demo](https://sametcn99.github.io/tcptui/)                                                |
 | [**rcptx**](https://github.com/sametcn99/rcptx)                                           | Smart, asynchronous SMTP reconnaissance &amp; deliverability probing — without sending a single email. |    Rust    |   ★ 1 | Nov 12, 2026 | [Repo](https://github.com/sametcn99/rcptx) · [Demo](https://sametcn99.github.io/rcptx/)                                                  |
 
@@ -113,7 +113,7 @@ I publish notes, guides, and project write-ups about software engineering, tooli
 | Metric                    | Value                                   |
 | :------------------------ | :-------------------------------------- |
 | **Total Stars Earned**    | 239                                     |
-| **Commits (7d)**          | 40+                                     |
+| **Commits (7d)**          | 50+                                     |
 | **Total Repositories**    | 87                                      |
 | **Active Repositories**   | 76                                      |
 | **Forked Repositories**   | 11                                      |
@@ -126,17 +126,20 @@ I publish notes, guides, and project write-ups about software engineering, tooli
 
 Recent releases across my repositories:
 
-| Release                                                                                       | Repository                                            |  Published   | Status |
-| :-------------------------------------------------------------------------------------------- | :---------------------------------------------------- | :----------: | :----: |
-| [**v1.0.10**](https://github.com/sametcn99/repotruck/releases/tag/v1.0.10) — v1.0.10          | [repotruck](https://github.com/sametcn99/repotruck)   | Dec 3, 2026  | Stable |
-| [**v1.0.9**](https://github.com/sametcn99/repotruck/releases/tag/v1.0.9) — v1.0.9             | [repotruck](https://github.com/sametcn99/repotruck)   | Dec 3, 2026  | Stable |
-| [**v1.0.3**](https://github.com/sametcn99/catchapage/releases/tag/v1.0.3) — Catchapage v1.0.3 | [catchapage](https://github.com/sametcn99/catchapage) | Dec 2, 2026  | Stable |
-| [**v1.0.2**](https://github.com/sametcn99/catchapage/releases/tag/v1.0.2) — Catchapage v1.0.2 | [catchapage](https://github.com/sametcn99/catchapage) | Dec 1, 2026  | Stable |
-| [**v1.0.1**](https://github.com/sametcn99/catchapage/releases/tag/v1.0.1) — Catchapage v1.0.1 | [catchapage](https://github.com/sametcn99/catchapage) | Nov 29, 2026 | Stable |
+| Release                                                                               | Repository                                                  |  Published  | Status |
+| :------------------------------------------------------------------------------------ | :---------------------------------------------------------- | :---------: | :----: |
+| [**v1.0.2**](https://github.com/sametcn99/tg-bot-studio/releases/tag/v1.0.2) — v1.0.2 | [tg-bot-studio](https://github.com/sametcn99/tg-bot-studio) | Dec 4, 2026 | Stable |
+| [**v1.0.1**](https://github.com/sametcn99/tg-bot-studio/releases/tag/v1.0.1) — v1.0.1 | [tg-bot-studio](https://github.com/sametcn99/tg-bot-studio) | Dec 4, 2026 | Stable |
+| [**v1.0.0**](https://github.com/sametcn99/tg-bot-studio/releases/tag/v1.0.0) — v1.0.0 | [tg-bot-studio](https://github.com/sametcn99/tg-bot-studio) | Dec 4, 2026 | Stable |
+| [**v1.0.10**](https://github.com/sametcn99/repotruck/releases/tag/v1.0.10) — v1.0.10  | [repotruck](https://github.com/sametcn99/repotruck)         | Dec 3, 2026 | Stable |
+| [**v1.0.9**](https://github.com/sametcn99/repotruck/releases/tag/v1.0.9) — v1.0.9     | [repotruck](https://github.com/sametcn99/repotruck)         | Dec 3, 2026 | Stable |
 
 <details>
   <summary>Show 15 more releases...</summary>
 
+- [**v1.0.3**](https://github.com/sametcn99/catchapage/releases/tag/v1.0.3) — Catchapage v1.0.3 in [catchapage](https://github.com/sametcn99/catchapage) _(Dec 2, 2026)_
+- [**v1.0.2**](https://github.com/sametcn99/catchapage/releases/tag/v1.0.2) — Catchapage v1.0.2 in [catchapage](https://github.com/sametcn99/catchapage) _(Dec 1, 2026)_
+- [**v1.0.1**](https://github.com/sametcn99/catchapage/releases/tag/v1.0.1) — Catchapage v1.0.1 in [catchapage](https://github.com/sametcn99/catchapage) _(Nov 29, 2026)_
 - [**v1.0.0**](https://github.com/sametcn99/catchapage/releases/tag/v1.0.0) — Catchapage v1.0.0 in [catchapage](https://github.com/sametcn99/catchapage) _(Nov 29, 2026)_
 - [**v1.2.4**](https://github.com/sametcn99/linkedin-hide-viewed-jobs/releases/tag/v1.2.4) — v1.2.4 in [linkedin-hide-viewed-jobs](https://github.com/sametcn99/linkedin-hide-viewed-jobs) _(Nov 29, 2026)_
 - [**v0.1.2**](https://github.com/sametcn99/linkedin-job-tracker-auto-scroll/releases/tag/v0.1.2) — v0.1.2 in [linkedin-job-tracker-auto-scroll](https://github.com/sametcn99/linkedin-job-tracker-auto-scroll) _(Nov 29, 2026)_
@@ -149,9 +152,6 @@ Recent releases across my repositories:
 - [**v0.2.1**](https://github.com/sametcn99/ArcDrop/releases/tag/v0.2.1) — ArcDrop v0.2.1 in [ArcDrop](https://github.com/sametcn99/ArcDrop) _(Nov 26, 2026)_
 - [**1.2.0**](https://github.com/sametcn99/booking-calendar/releases/tag/1.2.0) — Release 1.2.0 in [booking-calendar](https://github.com/sametcn99/booking-calendar) _(Nov 26, 2026)_
 - [**v0.1.1**](https://github.com/sametcn99/th0ughts/releases/tag/v0.1.1) — v0.1.1 in [th0ughts](https://github.com/sametcn99/th0ughts) _(Nov 26, 2026)_
-- [**v0.1.0**](https://github.com/sametcn99/th0ughts/releases/tag/v0.1.0) — v0.1.0 in [th0ughts](https://github.com/sametcn99/th0ughts) _(Nov 26, 2026)_
-- [**v1.3.17**](https://github.com/sametcn99/libredirect-mobile/releases/tag/v1.3.17) — LibRedirect Mobile v1.3.17 in [libredirect-mobile](https://github.com/sametcn99/libredirect-mobile) _(Nov 25, 2026)_
-- [**v1.3.16**](https://github.com/sametcn99/libredirect-mobile/releases/tag/v1.3.16) — LibRedirect Mobile v1.3.16 in [libredirect-mobile](https://github.com/sametcn99/libredirect-mobile) _(Nov 25, 2026)_
 
 </details>
 
@@ -161,15 +161,17 @@ Recent public activity across pull requests, discussions, releases, and other op
 
 ### Pushes
 
+- **Pushed 1 commit to &#x60;master&#x60; in [sametcn99/tg-bot-studio](https://github.com/sametcn99/tg-bot-studio): [test: handle Windows SQLite fixture cleanup](https://github.com/sametcn99/tg-bot-studio/commit/a2830a83c07e5e08c1024de3853389975675554d)** _(Dec 4, 2026)_
+- **Pushed 1 commit to &#x60;master&#x60; in [sametcn99/linkedin-hide-viewed-jobs](https://github.com/sametcn99/linkedin-hide-viewed-jobs): [.](https://github.com/sametcn99/linkedin-hide-viewed-jobs/commit/88eb73a3051597cdbe9ab534930e898ebf31d3b1)** _(Dec 3, 2026)_
 - **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [Make launcher and Gist dashboard tests portable](https://github.com/sametcn99/repotruck/commit/cb26dd7aef5cde3e1ca4b96b9dc0d1cc0c9d7116)** _(Dec 2, 2026)_
 - **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [Release Repotruck v1.0.9 with workspace dashboard and global state](https://github.com/sametcn99/repotruck/commit/971df23c02b945ee051483ae9f3574d18ee22526)** _(Dec 2, 2026)_
 - **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [Release Repotruck v1.0.10 with a shared Open in picker](https://github.com/sametcn99/repotruck/commit/5016a829bc3d1c0aa98da4568c179b316efd93f3)** _(Dec 3, 2026)_
-- **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [Install Bun without runner cache on Windows ARM64](https://github.com/sametcn99/repotruck/commit/e8cb80e4b09db3c5532f762f45c9293e1750bdef)** _(Dec 2, 2026)_
-- **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/catchapage](https://github.com/sametcn99/catchapage): [Release Catchapage v1.0.3 with desktop installers](https://github.com/sametcn99/catchapage/commit/17ad8acfff97854f4d313232c0748b4e69a9f684)** _(Dec 2, 2026)_
 
 <details>
-  <summary>Show 184 more pushes...</summary>
+  <summary>Show 185 more pushes...</summary>
 
+- **Pushed to &#x60;main&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [971df23...e8cb80e](https://github.com/sametcn99/repotruck/compare/971df23c02b945ee051483ae9f3574d18ee22526...e8cb80e4b09db3c5532f762f45c9293e1750bdef)** _(Dec 2, 2026)_
+- **Pushed to &#x60;main&#x60; in [sametcn99/catchapage](https://github.com/sametcn99/catchapage): [115ce86...17ad8ac](https://github.com/sametcn99/catchapage/compare/115ce868c8da930d6efdb39c7c797071e015f380...17ad8acfff97854f4d313232c0748b4e69a9f684)** _(Dec 2, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/personal-website-blazor](https://github.com/sametcn99/personal-website-blazor): [fe997ca...1227722](https://github.com/sametcn99/personal-website-blazor/compare/fe997caebd482595a641bbbf601858db6f46583d...12277220e95ca739a625899a773359a291ea1a4c)** _(Dec 2, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/personal-website-blazor](https://github.com/sametcn99/personal-website-blazor): [c28cd4f...fe997ca](https://github.com/sametcn99/personal-website-blazor/compare/c28cd4f580444e3e3704d87efef5ca9b541455ae...fe997caebd482595a641bbbf601858db6f46583d)** _(Dec 2, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/personal-website-blazor](https://github.com/sametcn99/personal-website-blazor): [1227722...e603033](https://github.com/sametcn99/personal-website-blazor/compare/12277220e95ca739a625899a773359a291ea1a4c...e603033fe360261f416f34aefaabff9596fcfebe)** _(Dec 2, 2026)_
@@ -353,7 +355,6 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Pushed to &#x60;main&#x60; in [sametcn99/HTWind](https://github.com/sametcn99/HTWind): [623d60a...0d4cc2c](https://github.com/sametcn99/HTWind/compare/623d60a8451579b74714d148b1f78e7609d3d86e...0d4cc2cc7866d5151f9fb64a577d78b9a698f5f4)** _(Nov 11, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/personal-website-blazor](https://github.com/sametcn99/personal-website-blazor): [f411577...fe6ece4](https://github.com/sametcn99/personal-website-blazor/compare/f4115776e2be253ef33a638ba273831ed27eff01...fe6ece4e342637d7b9b4e23441c6028912ee3522)** _(Nov 11, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/rcptx](https://github.com/sametcn99/rcptx): [373fb1e...6353001](https://github.com/sametcn99/rcptx/compare/373fb1eba5ad3d1d688ccf3b7c1786309329613b...6353001f4f34d1b66c6c2bafe018def239e60de1)** _(Nov 10, 2026)_
-- **Pushed to &#x60;main&#x60; in [sametcn99/rcptx](https://github.com/sametcn99/rcptx): [42ecb2c...4ac0890](https://github.com/sametcn99/rcptx/compare/42ecb2c3fe628ce6323c305706fb9f0a280246cb...4ac08904f221e83f1a486d24b3ebad34b00aebd4)** _(Nov 10, 2026)_
 
 </details>
 
@@ -471,7 +472,7 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Created branch &#x60;feat/personal-tags&#x60; in [sametcn99/booking-calendar](https://github.com/sametcn99/booking-calendar)** _(Nov 26, 2026)_
 
 <details>
-  <summary>Show 27 more other activity...</summary>
+  <summary>Show 26 more other activity...</summary>
 
 - **Created branch &#x60;fix/calendar-tag-hit-area&#x60; in [sametcn99/booking-calendar](https://github.com/sametcn99/booking-calendar)** _(Nov 26, 2026)_
 - **Created branch &#x60;feat/cross-platform&#x60; in [sametcn99/tcptui](https://github.com/sametcn99/tcptui)** _(Nov 26, 2026)_
@@ -499,7 +500,6 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Closed issue [#12](https://github.com/sametcn99/libredirect-mobile/issues/12) in [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile)** _(Nov 15, 2026)_
 - **Closed issue [#8](https://github.com/sametcn99/env-protector/issues/8) in [sametcn99/env-protector](https://github.com/sametcn99/env-protector)** _(Nov 14, 2026)_
 - **Closed issue [#7](https://github.com/sametcn99/env-protector/issues/7) in [sametcn99/env-protector](https://github.com/sametcn99/env-protector)** _(Nov 14, 2026)_
-- **Created branch &#x60;main&#x60; in [sametcn99/rcptx](https://github.com/sametcn99/rcptx)** _(Nov 10, 2026)_
 
 </details>
 
