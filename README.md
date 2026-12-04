@@ -114,9 +114,9 @@ I publish notes, guides, and project write-ups about software engineering, tooli
 | :------------------------ | :-------------------------------------- |
 | **Total Stars Earned**    | 239                                     |
 | **Commits (7d)**          | 30+                                     |
-| **Total Repositories**    | 86                                      |
+| **Total Repositories**    | 87                                      |
 | **Active Repositories**   | 76                                      |
-| **Forked Repositories**   | 10                                      |
+| **Forked Repositories**   | 11                                      |
 | **Archived Repositories** | 0                                       |
 | **Total Gists**           | [56](https://gist.github.com/sametcn99) |
 | **Top Languages**         | TypeScript, C#, JavaScript, HTML, Rust  |
@@ -168,7 +168,7 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/personal-website-blazor](https://github.com/sametcn99/personal-website-blazor): [.](https://github.com/sametcn99/personal-website-blazor/commit/cefea408ad61b6e5b255739025e041bc7148a6c0)** _(Dec 1, 2026)_
 
 <details>
-  <summary>Show 185 more pushes...</summary>
+  <summary>Show 182 more pushes...</summary>
 
 - **Pushed to &#x60;main&#x60; in [sametcn99/personal-website-blazor](https://github.com/sametcn99/personal-website-blazor): [8ea4057...e92252e](https://github.com/sametcn99/personal-website-blazor/compare/8ea4057b2ceb83e9b73cbbd047993b470e99a8f0...e92252e25fee46fda7493008917a4f536906945e)** _(Dec 1, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/personal-website-blazor](https://github.com/sametcn99/personal-website-blazor): [374afb2...c28cd4f](https://github.com/sametcn99/personal-website-blazor/compare/374afb2b5edad35bd7405f59e9cf7e13ac62ea35...c28cd4f580444e3e3704d87efef5ca9b541455ae)** _(Dec 2, 2026)_
@@ -352,28 +352,26 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Pushed to &#x60;main&#x60; in [sametcn99/rcptx](https://github.com/sametcn99/rcptx): [42ecb2c...4ac0890](https://github.com/sametcn99/rcptx/compare/42ecb2c3fe628ce6323c305706fb9f0a280246cb...4ac08904f221e83f1a486d24b3ebad34b00aebd4)** _(Nov 10, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/rcptx](https://github.com/sametcn99/rcptx): [4ac0890...4943d42](https://github.com/sametcn99/rcptx/compare/4ac08904f221e83f1a486d24b3ebad34b00aebd4...4943d42bb582391224a4099dc5b5c080d288dd35)** _(Nov 10, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/rcptx](https://github.com/sametcn99/rcptx): [4943d42...c57891a](https://github.com/sametcn99/rcptx/compare/4943d42bb582391224a4099dc5b5c080d288dd35...c57891a07630dbcfefb6bbbaa3650915822845ee)** _(Nov 10, 2026)_
-- **Pushed to &#x60;main&#x60; in [sametcn99/tcptui](https://github.com/sametcn99/tcptui): [40386a4...1be79b6](https://github.com/sametcn99/tcptui/compare/40386a46ec529d6648a42a3c99f543bc725e974b...1be79b636f2703f0db50dce9028c133bb0957602)** _(Nov 10, 2026)_
-- **Pushed to &#x60;main&#x60; in [sametcn99/tcptui](https://github.com/sametcn99/tcptui): [1be79b6...37aa01c](https://github.com/sametcn99/tcptui/compare/1be79b636f2703f0db50dce9028c133bb0957602...37aa01c428be2614435d55807df82613eec29d22)** _(Nov 10, 2026)_
-- **Pushed to &#x60;main&#x60; in [sametcn99/rcptx](https://github.com/sametcn99/rcptx): [a6d81a2...577b47f](https://github.com/sametcn99/rcptx/compare/a6d81a2168e00fa75f6388e9bacf4099436b1def...577b47f11745785c6d162783116f09978879d1b8)** _(Nov 10, 2026)_
 
 </details>
 
 ### Pull Requests
 
+- **Opened pull request [#220: Add a clear button and Escape support to the search field](https://github.com/CachyOS/packageinstaller/pull/220) in [CachyOS/packageinstaller](https://github.com/CachyOS/packageinstaller)** _(Dec 3, 2026)_
 - **Merged pull request [#24: Ship standalone installers and release archives](https://github.com/sametcn99/repotruck/pull/24) in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Nov 27, 2026)_
 - **Opened pull request [#24: Ship standalone installers and release archives](https://github.com/sametcn99/repotruck/pull/24) in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Nov 27, 2026)_
 - **Merged pull request [#23: Add GitHub Gist management for v1.0.6](https://github.com/sametcn99/repotruck/pull/23) in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Nov 26, 2026)_
 - **Opened pull request [#23: Add GitHub Gist management for v1.0.6](https://github.com/sametcn99/repotruck/pull/23) in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Nov 26, 2026)_
-- **Merged pull request [#13: Keep tags tappable on short calendar events](https://github.com/sametcn99/booking-calendar/pull/13) in [sametcn99/booking-calendar](https://github.com/sametcn99/booking-calendar)** _(Nov 26, 2026)_
 
 <details>
   <summary>Show 20 more pull requests...</summary>
 
+- **Merged pull request [#13: Keep tags tappable on short calendar events](https://github.com/sametcn99/booking-calendar/pull/13) in [sametcn99/booking-calendar](https://github.com/sametcn99/booking-calendar)** _(Nov 26, 2026)_
 - **Opened pull request [#13: Keep tags tappable on short calendar events](https://github.com/sametcn99/booking-calendar/pull/13) in [sametcn99/booking-calendar](https://github.com/sametcn99/booking-calendar)** _(Nov 26, 2026)_
 - **Merged pull request [#12: Add personal tags to Events, Planner, and Appointments](https://github.com/sametcn99/booking-calendar/pull/12) in [sametcn99/booking-calendar](https://github.com/sametcn99/booking-calendar)** _(Nov 26, 2026)_
 - **Opened pull request [#12: Add personal tags to Events, Planner, and Appointments](https://github.com/sametcn99/booking-calendar/pull/12) in [sametcn99/booking-calendar](https://github.com/sametcn99/booking-calendar)** _(Nov 26, 2026)_
 - **Merged pull request [#22: test(cache): wait for the completed atomic cache replacement](https://github.com/sametcn99/repotruck/pull/22) in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Nov 24, 2026)_
-- **Opened pull request [#22: test(cache): wait for the completed atomic cache replacement](https://github.com/sametcn99/repotruck/pull/22) in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Nov 24, 2026)_
+- **Opened pull request [#22](https://github.com/sametcn99/repotruck/pull/22) in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Nov 24, 2026)_
 - **Merged pull request [#21](https://github.com/sametcn99/repotruck/pull/21) in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Nov 24, 2026)_
 - **Opened pull request [#21](https://github.com/sametcn99/repotruck/pull/21) in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Nov 24, 2026)_
 - **Merged pull request [#19](https://github.com/sametcn99/repotruck/pull/19) in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Nov 24, 2026)_
@@ -388,7 +386,6 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Opened pull request [#16](https://github.com/sametcn99/repotruck/pull/16) in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Nov 20, 2026)_
 - **Opened pull request [#15](https://github.com/sametcn99/repotruck/pull/15) in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Nov 20, 2026)_
 - **Closed pull request [#9](https://github.com/sametcn99/env-protector/pull/9) in [sametcn99/env-protector](https://github.com/sametcn99/env-protector)** _(Jul 19, 2026)_
-- **Closed pull request [#6](https://github.com/sametcn99/tg-bot-studio/pull/6) in [sametcn99/tg-bot-studio](https://github.com/sametcn99/tg-bot-studio)** _(Oct 19, 2026)_
 
 </details>
 
@@ -411,15 +408,18 @@ Recent public activity across pull requests, discussions, releases, and other op
 
 ### Starred Repositories
 
+- **Starred [omacom/omarchy](https://github.com/omacom/omarchy)** _(Dec 3, 2026)_
+- **Starred [CachyOS/packageinstaller](https://github.com/CachyOS/packageinstaller)** _(Dec 3, 2026)_
+- **Starred [iced-rs/iced](https://github.com/iced-rs/iced)** _(Dec 3, 2026)_
 - **Starred [ersinkoc/phonebox](https://github.com/ersinkoc/phonebox)** _(Dec 3, 2026)_
 - **Starred [opencloud-eu/opencloud](https://github.com/opencloud-eu/opencloud)** _(Dec 3, 2026)_
+
+<details>
+  <summary>Show 41 more starred repositories...</summary>
+
 - **Starred [niri-wm/niri](https://github.com/niri-wm/niri)** _(Dec 3, 2026)_
 - **Starred [linuxmint/cinnamon](https://github.com/linuxmint/cinnamon)** _(Dec 3, 2026)_
 - **Starred [pop-os/cosmic-epoch](https://github.com/pop-os/cosmic-epoch)** _(Dec 3, 2026)_
-
-<details>
-  <summary>Show 39 more starred repositories...</summary>
-
 - **Starred [it-at-m/sonar](https://github.com/it-at-m/sonar)** _(Dec 2, 2026)_
 - **Starred [nightly-labs/openbot](https://github.com/nightly-labs/openbot)** _(Dec 2, 2026)_
 - **Starred [Mermaid-Chart/vscode-mermaid-preview](https://github.com/Mermaid-Chart/vscode-mermaid-preview)** _(Dec 1, 2026)_
@@ -458,21 +458,21 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Starred [QwenLM/qwen-code](https://github.com/QwenLM/qwen-code)** _(Nov 12, 2026)_
 - **Starred [sametcn99/rcptx](https://github.com/sametcn99/rcptx)** _(Nov 12, 2026)_
 - **Starred [sametcn99/tcptui](https://github.com/sametcn99/tcptui)** _(Nov 12, 2026)_
-- **Starred [anefzaoui/misterdownloadmanager](https://github.com/anefzaoui/misterdownloadmanager)** _(Nov 10, 2026)_
 
 </details>
 
 ### Other Activity
 
+- **Forked [CachyOS/packageinstaller](https://github.com/CachyOS/packageinstaller) to [sametcn99/packageinstaller](https://github.com/sametcn99/packageinstaller)** _(Dec 3, 2026)_
 - **Public in [sametcn99/linkedin-job-tracker-auto-scroll](https://github.com/sametcn99/linkedin-job-tracker-auto-scroll)** _(Nov 29, 2026)_
 - **Created branch &#x60;feat/standalone-distribution&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Nov 27, 2026)_
 - **Discussion in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Nov 29, 2026)_
 - **Created branch &#x60;feat/personal-tags&#x60; in [sametcn99/booking-calendar](https://github.com/sametcn99/booking-calendar)** _(Nov 26, 2026)_
-- **Created branch &#x60;fix/calendar-tag-hit-area&#x60; in [sametcn99/booking-calendar](https://github.com/sametcn99/booking-calendar)** _(Nov 26, 2026)_
 
 <details>
-  <summary>Show 27 more other activity...</summary>
+  <summary>Show 28 more other activity...</summary>
 
+- **Created branch &#x60;fix/calendar-tag-hit-area&#x60; in [sametcn99/booking-calendar](https://github.com/sametcn99/booking-calendar)** _(Nov 26, 2026)_
 - **Created branch &#x60;feat/cross-platform&#x60; in [sametcn99/tcptui](https://github.com/sametcn99/tcptui)** _(Nov 26, 2026)_
 - **Closed issue [#6](https://github.com/sametcn99/booking-calendar/issues/6) in [sametcn99/booking-calendar](https://github.com/sametcn99/booking-calendar)** _(Nov 26, 2026)_
 - **Public in [sametcn99/th0ughts](https://github.com/sametcn99/th0ughts)** _(Nov 26, 2026)_
@@ -607,12 +607,13 @@ Issues, pull requests, and community discussions across my repositories.
 ### Forked Repositories
 
 <details>
-  <summary>Show 10 forked repositories...</summary>
+  <summary>Show 11 forked repositories...</summary>
 
+- [**CachyOS/packageinstaller**](https://github.com/sametcn99/packageinstaller) · Updated Dec 3, 2026<br />Simple Software Application Package Installer for CachyOS which helps setting up &amp; installing applications
 - [**gotify/server**](https://github.com/sametcn99/server) — Go · Updated Nov 21, 2026<br />A simple server for sending and receiving messages in real-time per WebSocket. (Includes a sleek web-ui)
 - [**bitdruid/python-wayback-machine-downloader**](https://github.com/sametcn99/python-wayback-machine-downloader) · Updated Jul 7, 2026<br />Query and download archive.org as simple as possible.
-- [**f/wvw.dev**](https://github.com/sametcn99/wvw.dev) — JavaScript · Updated May 24, 2026<br />World Vibe Web — The distributed app store for vibe-coded projects. Aggregates apps from multiple GitHub repos.
 
+- [**f/wvw.dev**](https://github.com/sametcn99/wvw.dev) — JavaScript · Updated May 24, 2026<br />World Vibe Web — The distributed app store for vibe-coded projects. Aggregates apps from multiple GitHub repos.
 - [**libredirect/instances**](https://github.com/sametcn99/instances) · Updated May 6, 2026<br />Automated instances list for LibRedirect
 - [**belikellwyd/vitepress-image-viewer**](https://github.com/sametcn99/vitepress-image-viewer) — JavaScript · Updated Feb 23, 2026<br />VitePress image viewer with zoom, drag, fullscreen overlay, captions and download button. Automatically enhances all images on the page. Built with Vue 3.
 - [**alexander4096/crono-event**](https://github.com/sametcn99/crono-event) · Updated Feb 7, 2026<br />This program is a timer for events and activities that allows you to set the time and set alarms.
