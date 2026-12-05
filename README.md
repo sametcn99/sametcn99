@@ -161,15 +161,17 @@ Recent public activity across pull requests, discussions, releases, and other op
 
 ### Pushes
 
+- **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [Allow Windows process-tree termination to finish](https://github.com/sametcn99/repotruck/commit/84701acc1219f1bc954ae43f39539601f9340706)** _(Dec 4, 2026)_
+- **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [Retry Windows installer directory moves on transient locks](https://github.com/sametcn99/repotruck/commit/6d2cee381248f27ca81b563412eddec44d958c0c)** _(Dec 4, 2026)_
 - **Pushed 1 commit to &#x60;master&#x60; in [sametcn99/tg-bot-studio](https://github.com/sametcn99/tg-bot-studio): [test: handle Windows SQLite fixture cleanup](https://github.com/sametcn99/tg-bot-studio/commit/a2830a83c07e5e08c1024de3853389975675554d)** _(Dec 4, 2026)_
 - **Pushed 1 commit to &#x60;master&#x60; in [sametcn99/linkedin-hide-viewed-jobs](https://github.com/sametcn99/linkedin-hide-viewed-jobs): [.](https://github.com/sametcn99/linkedin-hide-viewed-jobs/commit/88eb73a3051597cdbe9ab534930e898ebf31d3b1)** _(Dec 3, 2026)_
 - **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [Make launcher and Gist dashboard tests portable](https://github.com/sametcn99/repotruck/commit/cb26dd7aef5cde3e1ca4b96b9dc0d1cc0c9d7116)** _(Dec 2, 2026)_
-- **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [Release Repotruck v1.0.9 with workspace dashboard and global state](https://github.com/sametcn99/repotruck/commit/971df23c02b945ee051483ae9f3574d18ee22526)** _(Dec 2, 2026)_
-- **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [Release Repotruck v1.0.10 with a shared Open in picker](https://github.com/sametcn99/repotruck/commit/5016a829bc3d1c0aa98da4568c179b316efd93f3)** _(Dec 3, 2026)_
 
 <details>
-  <summary>Show 184 more pushes...</summary>
+  <summary>Show 185 more pushes...</summary>
 
+- **Pushed to &#x60;main&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [3dbc17d...971df23](https://github.com/sametcn99/repotruck/compare/3dbc17d77de99af85beb8e553cb39b15e46507a3...971df23c02b945ee051483ae9f3574d18ee22526)** _(Dec 2, 2026)_
+- **Pushed to &#x60;main&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [015e1d8...5016a82](https://github.com/sametcn99/repotruck/compare/015e1d8a05e1cbbd257e8a5f9fd2b494d8591783...5016a829bc3d1c0aa98da4568c179b316efd93f3)** _(Dec 3, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [971df23...e8cb80e](https://github.com/sametcn99/repotruck/compare/971df23c02b945ee051483ae9f3574d18ee22526...e8cb80e4b09db3c5532f762f45c9293e1750bdef)** _(Dec 2, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/catchapage](https://github.com/sametcn99/catchapage): [115ce86...17ad8ac](https://github.com/sametcn99/catchapage/compare/115ce868c8da930d6efdb39c7c797071e015f380...17ad8acfff97854f4d313232c0748b4e69a9f684)** _(Dec 2, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/personal-website-blazor](https://github.com/sametcn99/personal-website-blazor): [fe997ca...1227722](https://github.com/sametcn99/personal-website-blazor/compare/fe997caebd482595a641bbbf601858db6f46583d...12277220e95ca739a625899a773359a291ea1a4c)** _(Dec 2, 2026)_
@@ -353,7 +355,6 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Pushed to &#x60;main&#x60; in [sametcn99/HTWind](https://github.com/sametcn99/HTWind): [52ab262...b984226](https://github.com/sametcn99/HTWind/compare/52ab2624b8f90adac42c90f809f402abc773ef26...b9842265e6bdf6182f2db17622e2984340064e0e)** _(Nov 11, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/personal-website-blazor](https://github.com/sametcn99/personal-website-blazor): [fe6ece4...b2f8975](https://github.com/sametcn99/personal-website-blazor/compare/fe6ece4e342637d7b9b4e23441c6028912ee3522...b2f8975bddf416023cb5a21574724a9bdbb05f67)** _(Nov 11, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/HTWind](https://github.com/sametcn99/HTWind): [623d60a...0d4cc2c](https://github.com/sametcn99/HTWind/compare/623d60a8451579b74714d148b1f78e7609d3d86e...0d4cc2cc7866d5151f9fb64a577d78b9a698f5f4)** _(Nov 11, 2026)_
-- **Pushed to &#x60;main&#x60; in [sametcn99/personal-website-blazor](https://github.com/sametcn99/personal-website-blazor): [f411577...fe6ece4](https://github.com/sametcn99/personal-website-blazor/compare/f4115776e2be253ef33a638ba273831ed27eff01...fe6ece4e342637d7b9b4e23441c6028912ee3522)** _(Nov 11, 2026)_
 
 </details>
 
@@ -417,7 +418,7 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Starred [iced-rs/iced](https://github.com/iced-rs/iced)** _(Dec 3, 2026)_
 
 <details>
-  <summary>Show 41 more starred repositories...</summary>
+  <summary>Show 40 more starred repositories...</summary>
 
 - **Starred [ersinkoc/phonebox](https://github.com/ersinkoc/phonebox)** _(Dec 3, 2026)_
 - **Starred [opencloud-eu/opencloud](https://github.com/opencloud-eu/opencloud)** _(Dec 3, 2026)_
@@ -459,7 +460,6 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Starred [XiaoYouChR/Ghost-Downloader-3](https://github.com/XiaoYouChR/Ghost-Downloader-3)** _(Nov 17, 2026)_
 - **Starred [ImranR98/Obtainium](https://github.com/ImranR98/Obtainium)** _(Nov 16, 2026)_
 - **Starred [YildizDikme/zeyvola-screen-recorder](https://github.com/YildizDikme/zeyvola-screen-recorder)** _(Nov 14, 2026)_
-- **Starred [QwenLM/qwen-code](https://github.com/QwenLM/qwen-code)** _(Nov 12, 2026)_
 
 </details>
 
