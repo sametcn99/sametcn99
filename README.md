@@ -34,7 +34,7 @@
 | [**libredirect-mobile**](https://github.com/sametcn99/libredirect-mobile)                 | LibRedirect Mobile is an Android URL routing app. It intercepts links to services such as YouTube,…    |   Kotlin   |   ★ 4 | Nov 25, 2026 | [Repo](https://github.com/sametcn99/libredirect-mobile)                                                                                  |
 | [**computer-science-resources**](https://github.com/sametcn99/computer-science-resources) | Curated collection of computer science learning resources, coding exercises, practice platforms, an…   | JavaScript |   ★ 1 | Sep 1, 2026  | [Repo](https://github.com/sametcn99/computer-science-resources) · [Demo](https://computer-science-resources.vercel.app)                  |
 | [**gotify-web-extension**](https://github.com/sametcn99/gotify-web-extension)             | A browser extension for monitoring a self-hosted Gotify server and receiving native desktop notific…   | TypeScript |   ★ 2 | Oct 26, 2026 | [Repo](https://github.com/sametcn99/gotify-web-extension)                                                                                |
-| [**tg-bot-studio**](https://github.com/sametcn99/tg-bot-studio)                           | A self-hosted web application for managing multiple Telegram bots and Telegram Mini Apps (TMAs) fro…   | TypeScript |   ★ 3 | Dec 4, 2026  | [Repo](https://github.com/sametcn99/tg-bot-studio)                                                                                       |
+| [**tg-bot-studio**](https://github.com/sametcn99/tg-bot-studio)                           | A self-hosted web application for managing multiple Telegram bots and Telegram Mini Apps (TMAs) fro…   | TypeScript |   ★ 4 | Dec 4, 2026  | [Repo](https://github.com/sametcn99/tg-bot-studio)                                                                                       |
 | [**tcptui**](https://github.com/sametcn99/tcptui)                                         | Terminal TCP and UDP monitor for Windows, Linux, and macOS. Built in Rust with Ratatui, with a scri…   |    Rust    |   ★ 1 | Nov 26, 2026 | [Repo](https://github.com/sametcn99/tcptui) · [Demo](https://sametcn99.github.io/tcptui/)                                                |
 | [**rcptx**](https://github.com/sametcn99/rcptx)                                           | Smart, asynchronous SMTP reconnaissance &amp; deliverability probing — without sending a single email. |    Rust    |   ★ 1 | Nov 12, 2026 | [Repo](https://github.com/sametcn99/rcptx) · [Demo](https://sametcn99.github.io/rcptx/)                                                  |
 
@@ -112,7 +112,7 @@ I publish notes, guides, and project write-ups about software engineering, tooli
 
 | Metric                    | Value                                   |
 | :------------------------ | :-------------------------------------- |
-| **Total Stars Earned**    | 239                                     |
+| **Total Stars Earned**    | 240                                     |
 | **Commits (7d)**          | 50+                                     |
 | **Total Repositories**    | 87                                      |
 | **Active Repositories**   | 76                                      |
@@ -161,15 +161,18 @@ Recent public activity across pull requests, discussions, releases, and other op
 
 ### Pushes
 
+- **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [Keep Gist shortcuts ready when closing the app picker](https://github.com/sametcn99/repotruck/commit/54cba9b40085715cc75ae57bfb271eea0fc571d6)** _(Dec 3, 2026)_
+- **Pushed 1 commit to &#x60;master&#x60; in [sametcn99/linkedin-hide-viewed-jobs](https://github.com/sametcn99/linkedin-hide-viewed-jobs): [Add LinkedIn Hide Viewed Jobs marketing cover](https://github.com/sametcn99/linkedin-hide-viewed-jobs/commit/4046f4bae611207fbe47b07eba4086e319a19227)** _(Dec 3, 2026)_
+- **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/sametcn99](https://github.com/sametcn99/sametcn99): [Show repository discussions on the profile README](https://github.com/sametcn99/sametcn99/commit/1facd5a76c40e79548e929c4148fd8fdc4342cd5)** _(Dec 3, 2026)_
 - **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [Allow Windows process-tree termination to finish](https://github.com/sametcn99/repotruck/commit/84701acc1219f1bc954ae43f39539601f9340706)** _(Dec 4, 2026)_
 - **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [Retry Windows installer directory moves on transient locks](https://github.com/sametcn99/repotruck/commit/6d2cee381248f27ca81b563412eddec44d958c0c)** _(Dec 4, 2026)_
-- **Pushed 1 commit to &#x60;master&#x60; in [sametcn99/tg-bot-studio](https://github.com/sametcn99/tg-bot-studio): [test: handle Windows SQLite fixture cleanup](https://github.com/sametcn99/tg-bot-studio/commit/a2830a83c07e5e08c1024de3853389975675554d)** _(Dec 4, 2026)_
-- **Pushed 1 commit to &#x60;master&#x60; in [sametcn99/linkedin-hide-viewed-jobs](https://github.com/sametcn99/linkedin-hide-viewed-jobs): [.](https://github.com/sametcn99/linkedin-hide-viewed-jobs/commit/88eb73a3051597cdbe9ab534930e898ebf31d3b1)** _(Dec 3, 2026)_
-- **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [Make launcher and Gist dashboard tests portable](https://github.com/sametcn99/repotruck/commit/cb26dd7aef5cde3e1ca4b96b9dc0d1cc0c9d7116)** _(Dec 2, 2026)_
 
 <details>
   <summary>Show 185 more pushes...</summary>
 
+- **Pushed to &#x60;master&#x60; in [sametcn99/tg-bot-studio](https://github.com/sametcn99/tg-bot-studio): [5fa5110...a2830a8](https://github.com/sametcn99/tg-bot-studio/compare/5fa51107d1e4406d72d4965331b89b11d5c4c745...a2830a83c07e5e08c1024de3853389975675554d)** _(Dec 4, 2026)_
+- **Pushed to &#x60;master&#x60; in [sametcn99/linkedin-hide-viewed-jobs](https://github.com/sametcn99/linkedin-hide-viewed-jobs): [1dd17e2...88eb73a](https://github.com/sametcn99/linkedin-hide-viewed-jobs/compare/1dd17e2b03a91b966e47814910a7a85e89b52dcd...88eb73a3051597cdbe9ab534930e898ebf31d3b1)** _(Dec 3, 2026)_
+- **Pushed to &#x60;main&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [e8cb80e...cb26dd7](https://github.com/sametcn99/repotruck/compare/e8cb80e4b09db3c5532f762f45c9293e1750bdef...cb26dd7aef5cde3e1ca4b96b9dc0d1cc0c9d7116)** _(Dec 2, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [3dbc17d...971df23](https://github.com/sametcn99/repotruck/compare/3dbc17d77de99af85beb8e553cb39b15e46507a3...971df23c02b945ee051483ae9f3574d18ee22526)** _(Dec 2, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [015e1d8...5016a82](https://github.com/sametcn99/repotruck/compare/015e1d8a05e1cbbd257e8a5f9fd2b494d8591783...5016a829bc3d1c0aa98da4568c179b316efd93f3)** _(Dec 3, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [971df23...e8cb80e](https://github.com/sametcn99/repotruck/compare/971df23c02b945ee051483ae9f3574d18ee22526...e8cb80e4b09db3c5532f762f45c9293e1750bdef)** _(Dec 2, 2026)_
@@ -352,9 +355,6 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Pushed to &#x60;main&#x60; in [sametcn99/personal-website-blazor](https://github.com/sametcn99/personal-website-blazor): [b2f8975...2e471f7](https://github.com/sametcn99/personal-website-blazor/compare/b2f8975bddf416023cb5a21574724a9bdbb05f67...2e471f72db023f2150b3693c36995a985a8d95da)** _(Nov 11, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/sametcn99](https://github.com/sametcn99/sametcn99): [2386fa5...390625e](https://github.com/sametcn99/sametcn99/compare/2386fa5863cd6a746f652f0f6de69120ca850a27...390625ed43f5a1c76657f40a329d428ade1f9c41)** _(Nov 12, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/HTWind](https://github.com/sametcn99/HTWind): [b984226...623d60a](https://github.com/sametcn99/HTWind/compare/b9842265e6bdf6182f2db17622e2984340064e0e...623d60a8451579b74714d148b1f78e7609d3d86e)** _(Nov 11, 2026)_
-- **Pushed to &#x60;main&#x60; in [sametcn99/HTWind](https://github.com/sametcn99/HTWind): [52ab262...b984226](https://github.com/sametcn99/HTWind/compare/52ab2624b8f90adac42c90f809f402abc773ef26...b9842265e6bdf6182f2db17622e2984340064e0e)** _(Nov 11, 2026)_
-- **Pushed to &#x60;main&#x60; in [sametcn99/personal-website-blazor](https://github.com/sametcn99/personal-website-blazor): [fe6ece4...b2f8975](https://github.com/sametcn99/personal-website-blazor/compare/fe6ece4e342637d7b9b4e23441c6028912ee3522...b2f8975bddf416023cb5a21574724a9bdbb05f67)** _(Nov 11, 2026)_
-- **Pushed to &#x60;main&#x60; in [sametcn99/HTWind](https://github.com/sametcn99/HTWind): [623d60a...0d4cc2c](https://github.com/sametcn99/HTWind/compare/623d60a8451579b74714d148b1f78e7609d3d86e...0d4cc2cc7866d5151f9fb64a577d78b9a698f5f4)** _(Nov 11, 2026)_
 
 </details>
 
@@ -626,15 +626,16 @@ Issues, pull requests, and community discussions across my repositories.
 
 ## Recent Stars and Forks
 
+- **[@tgp520888-ship-it](https://github.com/tgp520888-ship-it)** starred **[tg-bot-studio](https://github.com/sametcn99/tg-bot-studio)** _(Dec 5, 2026)_
 - **[@maelchiotti](https://github.com/maelchiotti)** starred **[vitepress-mermaid-renderer](https://github.com/sametcn99/vitepress-mermaid-renderer)** _(Nov 26, 2026)_
 - **[@oldman20](https://github.com/oldman20)** starred **[libredirect-mobile](https://github.com/sametcn99/libredirect-mobile)** _(Nov 26, 2026)_
 - **[@Petr-Kozlov](https://github.com/Petr-Kozlov)** forked **[tg-bot-studio](https://github.com/sametcn99/tg-bot-studio)** _(Nov 20, 2026)_
 - **[@nmendozas](https://github.com/nmendozas)** forked **[booking-calendar](https://github.com/sametcn99/booking-calendar)** _(Nov 20, 2026)_
-- **[@ussrlongbow](https://github.com/ussrlongbow)** starred **[booking-calendar](https://github.com/sametcn99/booking-calendar)** _(Nov 18, 2026)_
 
 <details>
   <summary>Show 15 more stars and forks...</summary>
 
+- **[@ussrlongbow](https://github.com/ussrlongbow)** starred **[booking-calendar](https://github.com/sametcn99/booking-calendar)** _(Nov 18, 2026)_
 - **[@shirokuma-xv](https://github.com/shirokuma-xv)** starred **[env-protector](https://github.com/sametcn99/env-protector)** _(Nov 17, 2026)_
 - **[@anvarmehrani](https://github.com/anvarmehrani)** starred **[linkedin-hide-viewed-jobs](https://github.com/sametcn99/linkedin-hide-viewed-jobs)** _(Nov 15, 2026)_
 - **[@Hill-TreX](https://github.com/Hill-TreX)** starred **[tg-bot-studio](https://github.com/sametcn99/tg-bot-studio)** _(Nov 14, 2026)_
@@ -649,7 +650,6 @@ Issues, pull requests, and community discussions across my repositories.
 - **[@PawelBalcerek](https://github.com/PawelBalcerek)** starred **[vitepress-mermaid-renderer](https://github.com/sametcn99/vitepress-mermaid-renderer)** _(Nov 6, 2026)_
 - **[@nikescar](https://github.com/nikescar)** starred **[vitepress-mermaid-renderer](https://github.com/sametcn99/vitepress-mermaid-renderer)** _(Nov 4, 2026)_
 - **[@YarikMix](https://github.com/YarikMix)** forked **[vitepress-mermaid-renderer](https://github.com/sametcn99/vitepress-mermaid-renderer)** _(Nov 1, 2026)_
-- **[@Cringe-Driven-Development-Team](https://github.com/Cringe-Driven-Development-Team)** forked **[vitepress-mermaid-renderer](https://github.com/sametcn99/vitepress-mermaid-renderer)** _(Nov 1, 2026)_
 
 </details>
 
