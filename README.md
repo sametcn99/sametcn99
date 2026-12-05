@@ -128,15 +128,18 @@ Recent releases across my repositories:
 
 | Release                                                                               | Repository                                                  |  Published  | Status |
 | :------------------------------------------------------------------------------------ | :---------------------------------------------------------- | :---------: | :----: |
+| [**v1.0.5**](https://github.com/sametcn99/tg-bot-studio/releases/tag/v1.0.5) — v1.0.5 | [tg-bot-studio](https://github.com/sametcn99/tg-bot-studio) | Dec 4, 2026 | Stable |
+| [**v1.0.4**](https://github.com/sametcn99/tg-bot-studio/releases/tag/v1.0.4) — v1.0.4 | [tg-bot-studio](https://github.com/sametcn99/tg-bot-studio) | Dec 4, 2026 | Stable |
+| [**v1.0.3**](https://github.com/sametcn99/tg-bot-studio/releases/tag/v1.0.3) — v1.0.3 | [tg-bot-studio](https://github.com/sametcn99/tg-bot-studio) | Dec 4, 2026 | Stable |
 | [**v1.0.2**](https://github.com/sametcn99/tg-bot-studio/releases/tag/v1.0.2) — v1.0.2 | [tg-bot-studio](https://github.com/sametcn99/tg-bot-studio) | Dec 4, 2026 | Stable |
 | [**v1.0.1**](https://github.com/sametcn99/tg-bot-studio/releases/tag/v1.0.1) — v1.0.1 | [tg-bot-studio](https://github.com/sametcn99/tg-bot-studio) | Dec 4, 2026 | Stable |
-| [**v1.0.0**](https://github.com/sametcn99/tg-bot-studio/releases/tag/v1.0.0) — v1.0.0 | [tg-bot-studio](https://github.com/sametcn99/tg-bot-studio) | Dec 4, 2026 | Stable |
-| [**v1.0.10**](https://github.com/sametcn99/repotruck/releases/tag/v1.0.10) — v1.0.10  | [repotruck](https://github.com/sametcn99/repotruck)         | Dec 3, 2026 | Stable |
-| [**v1.0.9**](https://github.com/sametcn99/repotruck/releases/tag/v1.0.9) — v1.0.9     | [repotruck](https://github.com/sametcn99/repotruck)         | Dec 3, 2026 | Stable |
 
 <details>
   <summary>Show 15 more releases...</summary>
 
+- [**v1.0.0**](https://github.com/sametcn99/tg-bot-studio/releases/tag/v1.0.0) — v1.0.0 in [tg-bot-studio](https://github.com/sametcn99/tg-bot-studio) _(Dec 4, 2026)_
+- [**v1.0.10**](https://github.com/sametcn99/repotruck/releases/tag/v1.0.10) — v1.0.10 in [repotruck](https://github.com/sametcn99/repotruck) _(Dec 3, 2026)_
+- [**v1.0.9**](https://github.com/sametcn99/repotruck/releases/tag/v1.0.9) — v1.0.9 in [repotruck](https://github.com/sametcn99/repotruck) _(Dec 3, 2026)_
 - [**v1.0.3**](https://github.com/sametcn99/catchapage/releases/tag/v1.0.3) — Catchapage v1.0.3 in [catchapage](https://github.com/sametcn99/catchapage) _(Dec 2, 2026)_
 - [**v1.0.2**](https://github.com/sametcn99/catchapage/releases/tag/v1.0.2) — Catchapage v1.0.2 in [catchapage](https://github.com/sametcn99/catchapage) _(Dec 1, 2026)_
 - [**v1.0.1**](https://github.com/sametcn99/catchapage/releases/tag/v1.0.1) — Catchapage v1.0.1 in [catchapage](https://github.com/sametcn99/catchapage) _(Nov 29, 2026)_
@@ -149,9 +152,6 @@ Recent releases across my repositories:
 - [**v1.4.0**](https://github.com/sametcn99/tcptui/releases/tag/v1.4.0) — tcptui v1.4.0 in [tcptui](https://github.com/sametcn99/tcptui) _(Nov 26, 2026)_
 - [**v2026.11.26.195711**](https://github.com/sametcn99/golter/releases/tag/v2026.11.26.195711) — Release v2026.11.26.195711 in [golter](https://github.com/sametcn99/golter) _(Nov 26, 2026)_
 - [**1.2.1**](https://github.com/sametcn99/booking-calendar/releases/tag/1.2.1) — Release 1.2.1 in [booking-calendar](https://github.com/sametcn99/booking-calendar) _(Nov 26, 2026)_
-- [**v0.2.1**](https://github.com/sametcn99/ArcDrop/releases/tag/v0.2.1) — ArcDrop v0.2.1 in [ArcDrop](https://github.com/sametcn99/ArcDrop) _(Nov 26, 2026)_
-- [**1.2.0**](https://github.com/sametcn99/booking-calendar/releases/tag/1.2.0) — Release 1.2.0 in [booking-calendar](https://github.com/sametcn99/booking-calendar) _(Nov 26, 2026)_
-- [**v0.1.1**](https://github.com/sametcn99/th0ughts/releases/tag/v0.1.1) — v0.1.1 in [th0ughts](https://github.com/sametcn99/th0ughts) _(Nov 26, 2026)_
 
 </details>
 
@@ -168,7 +168,7 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [Release Repotruck v1.0.10 with a shared Open in picker](https://github.com/sametcn99/repotruck/commit/5016a829bc3d1c0aa98da4568c179b316efd93f3)** _(Dec 3, 2026)_
 
 <details>
-  <summary>Show 185 more pushes...</summary>
+  <summary>Show 184 more pushes...</summary>
 
 - **Pushed to &#x60;main&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [971df23...e8cb80e](https://github.com/sametcn99/repotruck/compare/971df23c02b945ee051483ae9f3574d18ee22526...e8cb80e4b09db3c5532f762f45c9293e1750bdef)** _(Dec 2, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/catchapage](https://github.com/sametcn99/catchapage): [115ce86...17ad8ac](https://github.com/sametcn99/catchapage/compare/115ce868c8da930d6efdb39c7c797071e015f380...17ad8acfff97854f4d313232c0748b4e69a9f684)** _(Dec 2, 2026)_
@@ -354,7 +354,6 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Pushed to &#x60;main&#x60; in [sametcn99/personal-website-blazor](https://github.com/sametcn99/personal-website-blazor): [fe6ece4...b2f8975](https://github.com/sametcn99/personal-website-blazor/compare/fe6ece4e342637d7b9b4e23441c6028912ee3522...b2f8975bddf416023cb5a21574724a9bdbb05f67)** _(Nov 11, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/HTWind](https://github.com/sametcn99/HTWind): [623d60a...0d4cc2c](https://github.com/sametcn99/HTWind/compare/623d60a8451579b74714d148b1f78e7609d3d86e...0d4cc2cc7866d5151f9fb64a577d78b9a698f5f4)** _(Nov 11, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/personal-website-blazor](https://github.com/sametcn99/personal-website-blazor): [f411577...fe6ece4](https://github.com/sametcn99/personal-website-blazor/compare/f4115776e2be253ef33a638ba273831ed27eff01...fe6ece4e342637d7b9b4e23441c6028912ee3522)** _(Nov 11, 2026)_
-- **Pushed to &#x60;main&#x60; in [sametcn99/rcptx](https://github.com/sametcn99/rcptx): [373fb1e...6353001](https://github.com/sametcn99/rcptx/compare/373fb1eba5ad3d1d688ccf3b7c1786309329613b...6353001f4f34d1b66c6c2bafe018def239e60de1)** _(Nov 10, 2026)_
 
 </details>
 
@@ -411,15 +410,16 @@ Recent public activity across pull requests, discussions, releases, and other op
 
 ### Starred Repositories
 
+- **Starred [isaac-btw/AmericasLauncher](https://github.com/isaac-btw/AmericasLauncher)** _(Dec 4, 2026)_
 - **Starred [ublue-os/bazzite](https://github.com/ublue-os/bazzite)** _(Dec 4, 2026)_
 - **Starred [omacom/omarchy](https://github.com/omacom/omarchy)** _(Dec 3, 2026)_
 - **Starred [CachyOS/packageinstaller](https://github.com/CachyOS/packageinstaller)** _(Dec 3, 2026)_
 - **Starred [iced-rs/iced](https://github.com/iced-rs/iced)** _(Dec 3, 2026)_
-- **Starred [ersinkoc/phonebox](https://github.com/ersinkoc/phonebox)** _(Dec 3, 2026)_
 
 <details>
-  <summary>Show 40 more starred repositories...</summary>
+  <summary>Show 41 more starred repositories...</summary>
 
+- **Starred [ersinkoc/phonebox](https://github.com/ersinkoc/phonebox)** _(Dec 3, 2026)_
 - **Starred [opencloud-eu/opencloud](https://github.com/opencloud-eu/opencloud)** _(Dec 3, 2026)_
 - **Starred [niri-wm/niri](https://github.com/niri-wm/niri)** _(Dec 3, 2026)_
 - **Starred [linuxmint/cinnamon](https://github.com/linuxmint/cinnamon)** _(Dec 3, 2026)_
