@@ -34,7 +34,7 @@
 | [**libredirect-mobile**](https://github.com/sametcn99/libredirect-mobile)                 | LibRedirect Mobile is an Android URL routing app. It intercepts links to services such as YouTube,…    |   Kotlin   |   ★ 4 | Nov 25, 2026 | [Repo](https://github.com/sametcn99/libredirect-mobile)                                                                                  |
 | [**computer-science-resources**](https://github.com/sametcn99/computer-science-resources) | Curated collection of computer science learning resources, coding exercises, practice platforms, an…   | JavaScript |   ★ 1 | Sep 1, 2026  | [Repo](https://github.com/sametcn99/computer-science-resources) · [Demo](https://computer-science-resources.vercel.app)                  |
 | [**gotify-web-extension**](https://github.com/sametcn99/gotify-web-extension)             | A browser extension for monitoring a self-hosted Gotify server and receiving native desktop notific…   | TypeScript |   ★ 2 | Oct 26, 2026 | [Repo](https://github.com/sametcn99/gotify-web-extension)                                                                                |
-| [**tg-bot-studio**](https://github.com/sametcn99/tg-bot-studio)                           | A self-hosted web application for managing multiple Telegram bots and Telegram Mini Apps (TMAs) fro…   | TypeScript |   ★ 4 | Dec 4, 2026  | [Repo](https://github.com/sametcn99/tg-bot-studio)                                                                                       |
+| [**tg-bot-studio**](https://github.com/sametcn99/tg-bot-studio)                           | A self-hosted web application for managing multiple Telegram bots and Telegram Mini Apps (TMAs) fro…   | TypeScript |   ★ 4 | Dec 5, 2026  | [Repo](https://github.com/sametcn99/tg-bot-studio) · [Demo](https://sametcn99.github.io/tg-bot-studio/)                                  |
 | [**tcptui**](https://github.com/sametcn99/tcptui)                                         | Terminal TCP and UDP monitor for Windows, Linux, and macOS. Built in Rust with Ratatui, with a scri…   |    Rust    |   ★ 1 | Nov 26, 2026 | [Repo](https://github.com/sametcn99/tcptui) · [Demo](https://sametcn99.github.io/tcptui/)                                                |
 | [**rcptx**](https://github.com/sametcn99/rcptx)                                           | Smart, asynchronous SMTP reconnaissance &amp; deliverability probing — without sending a single email. |    Rust    |   ★ 1 | Nov 12, 2026 | [Repo](https://github.com/sametcn99/rcptx) · [Demo](https://sametcn99.github.io/rcptx/)                                                  |
 
@@ -113,13 +113,13 @@ I publish notes, guides, and project write-ups about software engineering, tooli
 | Metric                    | Value                                   |
 | :------------------------ | :-------------------------------------- |
 | **Total Stars Earned**    | 240                                     |
-| **Commits (7d)**          | 50+                                     |
-| **Total Repositories**    | 87                                      |
-| **Active Repositories**   | 76                                      |
+| **Commits (7d)**          | 70+                                     |
+| **Total Repositories**    | 88                                      |
+| **Active Repositories**   | 77                                      |
 | **Forked Repositories**   | 11                                      |
 | **Archived Repositories** | 0                                       |
 | **Total Gists**           | [56](https://gist.github.com/sametcn99) |
-| **Top Languages**         | TypeScript, C#, JavaScript, HTML, Rust  |
+| **Top Languages**         | TypeScript, C#, JavaScript, HTML, Go    |
 | **Account Age**           | 7 years                                 |
 
 ## Releases
@@ -161,15 +161,17 @@ Recent public activity across pull requests, discussions, releases, and other op
 
 ### Pushes
 
+- **Pushed 1 commit to &#x60;master&#x60; in [sametcn99/tg-bot-studio](https://github.com/sametcn99/tg-bot-studio): [feat(studio): add bot avatars and large file uploads](https://github.com/sametcn99/tg-bot-studio/commit/9af8165c6937699994e1cf84aa0d03b4f7619679)** _(Dec 4, 2026)_
+- **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/sametcn99](https://github.com/sametcn99/sametcn99): [Show discussion opening dates in the profile README](https://github.com/sametcn99/sametcn99/commit/e7feb9dda949041ee17e267723d81c469c2d69e9)** _(Dec 3, 2026)_
 - **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [Keep Gist shortcuts ready when closing the app picker](https://github.com/sametcn99/repotruck/commit/54cba9b40085715cc75ae57bfb271eea0fc571d6)** _(Dec 3, 2026)_
 - **Pushed 1 commit to &#x60;master&#x60; in [sametcn99/linkedin-hide-viewed-jobs](https://github.com/sametcn99/linkedin-hide-viewed-jobs): [Add LinkedIn Hide Viewed Jobs marketing cover](https://github.com/sametcn99/linkedin-hide-viewed-jobs/commit/4046f4bae611207fbe47b07eba4086e319a19227)** _(Dec 3, 2026)_
 - **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/sametcn99](https://github.com/sametcn99/sametcn99): [Show repository discussions on the profile README](https://github.com/sametcn99/sametcn99/commit/1facd5a76c40e79548e929c4148fd8fdc4342cd5)** _(Dec 3, 2026)_
-- **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [Allow Windows process-tree termination to finish](https://github.com/sametcn99/repotruck/commit/84701acc1219f1bc954ae43f39539601f9340706)** _(Dec 4, 2026)_
-- **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [Retry Windows installer directory moves on transient locks](https://github.com/sametcn99/repotruck/commit/6d2cee381248f27ca81b563412eddec44d958c0c)** _(Dec 4, 2026)_
 
 <details>
-  <summary>Show 185 more pushes...</summary>
+  <summary>Show 184 more pushes...</summary>
 
+- **Pushed to &#x60;main&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [c2f2bd9...84701ac](https://github.com/sametcn99/repotruck/compare/c2f2bd93a2b396f6b10c40ffdbc2a3619697473b...84701acc1219f1bc954ae43f39539601f9340706)** _(Dec 4, 2026)_
+- **Pushed to &#x60;main&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [136ed50...6d2cee3](https://github.com/sametcn99/repotruck/compare/136ed50b8a0e9c272e8ae07dcfce232b45073b08...6d2cee381248f27ca81b563412eddec44d958c0c)** _(Dec 4, 2026)_
 - **Pushed to &#x60;master&#x60; in [sametcn99/tg-bot-studio](https://github.com/sametcn99/tg-bot-studio): [5fa5110...a2830a8](https://github.com/sametcn99/tg-bot-studio/compare/5fa51107d1e4406d72d4965331b89b11d5c4c745...a2830a83c07e5e08c1024de3853389975675554d)** _(Dec 4, 2026)_
 - **Pushed to &#x60;master&#x60; in [sametcn99/linkedin-hide-viewed-jobs](https://github.com/sametcn99/linkedin-hide-viewed-jobs): [1dd17e2...88eb73a](https://github.com/sametcn99/linkedin-hide-viewed-jobs/compare/1dd17e2b03a91b966e47814910a7a85e89b52dcd...88eb73a3051597cdbe9ab534930e898ebf31d3b1)** _(Dec 3, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [e8cb80e...cb26dd7](https://github.com/sametcn99/repotruck/compare/e8cb80e4b09db3c5532f762f45c9293e1750bdef...cb26dd7aef5cde3e1ca4b96b9dc0d1cc0c9d7116)** _(Dec 2, 2026)_
@@ -352,9 +354,6 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Pushed to &#x60;main&#x60; in [sametcn99/ArcDrop](https://github.com/sametcn99/ArcDrop): [337e1d8...7ef7b7a](https://github.com/sametcn99/ArcDrop/compare/337e1d874e4e61f613a9c2d239fc5b8b43c2f229...7ef7b7abeb8d2a59053114b34201b86369b7cb67)** _(Nov 13, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile): [76e416d...d7b3203](https://github.com/sametcn99/libredirect-mobile/compare/76e416da59adb74bd1024def8e71cab1210c971e...d7b3203f9dfef1415db6f70e6e7b1a1f46cc836a)** _(Nov 13, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/personal-website-blazor](https://github.com/sametcn99/personal-website-blazor): [2e471f7...12f08e3](https://github.com/sametcn99/personal-website-blazor/compare/2e471f72db023f2150b3693c36995a985a8d95da...12f08e38553bb61c85286730792fafc2de5ba2ce)** _(Nov 12, 2026)_
-- **Pushed to &#x60;main&#x60; in [sametcn99/personal-website-blazor](https://github.com/sametcn99/personal-website-blazor): [b2f8975...2e471f7](https://github.com/sametcn99/personal-website-blazor/compare/b2f8975bddf416023cb5a21574724a9bdbb05f67...2e471f72db023f2150b3693c36995a985a8d95da)** _(Nov 11, 2026)_
-- **Pushed to &#x60;main&#x60; in [sametcn99/sametcn99](https://github.com/sametcn99/sametcn99): [2386fa5...390625e](https://github.com/sametcn99/sametcn99/compare/2386fa5863cd6a746f652f0f6de69120ca850a27...390625ed43f5a1c76657f40a329d428ade1f9c41)** _(Nov 12, 2026)_
-- **Pushed to &#x60;main&#x60; in [sametcn99/HTWind](https://github.com/sametcn99/HTWind): [b984226...623d60a](https://github.com/sametcn99/HTWind/compare/b9842265e6bdf6182f2db17622e2984340064e0e...623d60a8451579b74714d148b1f78e7609d3d86e)** _(Nov 11, 2026)_
 
 </details>
 
@@ -401,11 +400,10 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Commented on issue [fix: preserve Source Control diff view for env files](https://github.com/sametcn99/env-protector/pull/9) in [sametcn99/env-protector](https://github.com/sametcn99/env-protector)** _(Nov 14, 2026)_
 
 <details>
-  <summary>Show 3 more comments...</summary>
+  <summary>Show 2 more comments...</summary>
 
 - **Commented on issue [[Bug] Git diff not showing properly when wanting to open diff view](https://github.com/sametcn99/env-protector/issues/8) in [sametcn99/env-protector](https://github.com/sametcn99/env-protector)** _(Nov 14, 2026)_
 - **Commented on issue [[Bug] Env file not protected when starting repository with env last opened](https://github.com/sametcn99/env-protector/issues/7) in [sametcn99/env-protector](https://github.com/sametcn99/env-protector)** _(Nov 14, 2026)_
-- **Commented on issue [[Bug] Can&#x27;t open Instagram links with parameter](https://github.com/sametcn99/libredirect-mobile/issues/12) in [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile)** _(Nov 13, 2026)_
 
 </details>
 
@@ -465,15 +463,17 @@ Recent public activity across pull requests, discussions, releases, and other op
 
 ### Other Activity
 
+- **Discussion in [sametcn99/go-embedded-db-benchmarks](https://github.com/sametcn99/go-embedded-db-benchmarks)** _(Dec 5, 2026)_
+- **Created branch &#x60;benchmark-history&#x60; in [sametcn99/go-embedded-db-benchmarks](https://github.com/sametcn99/go-embedded-db-benchmarks)** _(Dec 5, 2026)_
 - **Forked [CachyOS/packageinstaller](https://github.com/CachyOS/packageinstaller) to [sametcn99/packageinstaller](https://github.com/sametcn99/packageinstaller)** _(Dec 3, 2026)_
 - **Public in [sametcn99/linkedin-job-tracker-auto-scroll](https://github.com/sametcn99/linkedin-job-tracker-auto-scroll)** _(Nov 29, 2026)_
 - **Created branch &#x60;feat/standalone-distribution&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Nov 27, 2026)_
-- **Discussion in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Nov 29, 2026)_
-- **Created branch &#x60;feat/personal-tags&#x60; in [sametcn99/booking-calendar](https://github.com/sametcn99/booking-calendar)** _(Nov 26, 2026)_
 
 <details>
-  <summary>Show 26 more other activity...</summary>
+  <summary>Show 28 more other activity...</summary>
 
+- **Discussion in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Nov 29, 2026)_
+- **Created branch &#x60;feat/personal-tags&#x60; in [sametcn99/booking-calendar](https://github.com/sametcn99/booking-calendar)** _(Nov 26, 2026)_
 - **Created branch &#x60;fix/calendar-tag-hit-area&#x60; in [sametcn99/booking-calendar](https://github.com/sametcn99/booking-calendar)** _(Nov 26, 2026)_
 - **Created branch &#x60;feat/cross-platform&#x60; in [sametcn99/tcptui](https://github.com/sametcn99/tcptui)** _(Nov 26, 2026)_
 - **Closed issue [#6](https://github.com/sametcn99/booking-calendar/issues/6) in [sametcn99/booking-calendar](https://github.com/sametcn99/booking-calendar)** _(Nov 26, 2026)_
@@ -575,13 +575,14 @@ Issues, pull requests, and community discussions across my repositories.
 | [**Win11 Native Like Clock&amp;Weather**](https://github.com/sametcn99/HTWind/discussions/5)                                                        | [HTWind](https://github.com/sametcn99/HTWind/discussions)                                       | Widget Sharing | Open   |        1 | [Feb 27, 2026](https://github.com/sametcn99/HTWind/discussions/5#discussioncomment-15945910)                   | Feb 27, 2026       |
 | [**New Rainmeter-style widgets for HTWind (Clock, System Monitor, Network Tools)**](https://github.com/sametcn99/HTWind/discussions/4)              | [HTWind](https://github.com/sametcn99/HTWind/discussions)                                       | Widget Sharing | Open   |        1 | [Feb 27, 2026](https://github.com/sametcn99/HTWind/discussions/4#discussioncomment-15940769)                   | Feb 27, 2026       |
 | [**Need help building vsix**](https://github.com/sametcn99/env-protector/discussions/5)                                                             | [env-protector](https://github.com/sametcn99/env-protector/discussions)                         | Q&amp;A        | Closed |        1 | [Aug 15, 2025](https://github.com/sametcn99/env-protector/discussions/5#discussioncomment-14118259)            | Aug 14, 2025       |
-| [**So, you&#x27;re no longer supporting a Userscript version**](https://github.com/sametcn99/linkedin-hide-viewed-jobs/discussions/6)               | [linkedin-hide-viewed-jobs](https://github.com/sametcn99/linkedin-hide-viewed-jobs/discussions) | General        | Open   |        0 | —                                                                                                              | Dec 3, 2026        |
+| [**Welcome to db-benchmarks Discussions!**](https://github.com/sametcn99/go-embedded-db-benchmarks/discussions/1)                                   | [go-embedded-db-benchmarks](https://github.com/sametcn99/go-embedded-db-benchmarks/discussions) | Announcements  | Open   |        0 | —                                                                                                              | Dec 5, 2026        |
 
 <details>
-  <summary>Show 17 more discussions...</summary>
+  <summary>Show 18 more discussions...</summary>
 
 | Discussion                                                                                                                                 | Repository                                                                                      | Category         | Status | Comments | Last comment | Discussion started |
 | :----------------------------------------------------------------------------------------------------------------------------------------- | :---------------------------------------------------------------------------------------------- | :--------------- | :----- | -------: | :----------- | :----------------- |
+| [**So, you&#x27;re no longer supporting a Userscript version**](https://github.com/sametcn99/linkedin-hide-viewed-jobs/discussions/6)      | [linkedin-hide-viewed-jobs](https://github.com/sametcn99/linkedin-hide-viewed-jobs/discussions) | General          | Open   |        0 | —            | Dec 3, 2026        |
 | [**Welcome to repotruck Discussions!**](https://github.com/sametcn99/repotruck/discussions/25)                                             | [repotruck](https://github.com/sametcn99/repotruck/discussions)                                 | Announcements    | Open   |        0 | —            | Nov 29, 2026       |
 | [**Welcome to sametcn99 Discussions!**](https://github.com/sametcn99/sametcn99/discussions/1)                                              | [sametcn99](https://github.com/sametcn99/sametcn99/discussions)                                 | Announcements    | Open   |        0 | —            | Jul 29, 2026       |
 | [**Welcome to linkedin-hide-viewed-jobs Discussions!**](https://github.com/sametcn99/linkedin-hide-viewed-jobs/discussions/4)              | [linkedin-hide-viewed-jobs](https://github.com/sametcn99/linkedin-hide-viewed-jobs/discussions) | Announcements    | Open   |        0 | —            | Mar 23, 2026       |
