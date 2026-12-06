@@ -114,9 +114,9 @@ I publish notes, guides, and project write-ups about software engineering, tooli
 | :------------------------ | :-------------------------------------- |
 | **Total Stars Earned**    | 240                                     |
 | **Commits (7d)**          | 80+                                     |
-| **Total Repositories**    | 92                                      |
+| **Total Repositories**    | 93                                      |
 | **Active Repositories**   | 80                                      |
-| **Forked Repositories**   | 12                                      |
+| **Forked Repositories**   | 13                                      |
 | **Archived Repositories** | 0                                       |
 | **Total Gists**           | [56](https://gist.github.com/sametcn99) |
 | **Top Languages**         | TypeScript, C#, JavaScript, HTML, Go    |
@@ -128,15 +128,16 @@ Recent releases across my repositories:
 
 | Release                                                                                                      | Repository                                                            |  Published  | Status |
 | :----------------------------------------------------------------------------------------------------------- | :-------------------------------------------------------------------- | :---------: | :----: |
+| [**v1.0.1**](https://github.com/sametcn99/omarchy-bar-scroll/releases/tag/v1.0.1) — Omarchy Bar Scroll 1.0.1 | [omarchy-bar-scroll](https://github.com/sametcn99/omarchy-bar-scroll) | Dec 6, 2026 | Stable |
 | [**v1.0.0**](https://github.com/sametcn99/omarchy-bar-scroll/releases/tag/v1.0.0) — Omarchy Bar Scroll 1.0.0 | [omarchy-bar-scroll](https://github.com/sametcn99/omarchy-bar-scroll) | Dec 6, 2026 | Stable |
 | [**v1.0.12**](https://github.com/sametcn99/repotruck/releases/tag/v1.0.12) — v1.0.12                         | [repotruck](https://github.com/sametcn99/repotruck)                   | Dec 5, 2026 | Stable |
 | [**v1.0.11**](https://github.com/sametcn99/repotruck/releases/tag/v1.0.11) — v1.0.11                         | [repotruck](https://github.com/sametcn99/repotruck)                   | Dec 5, 2026 | Stable |
 | [**v1.0.5**](https://github.com/sametcn99/tg-bot-studio/releases/tag/v1.0.5) — v1.0.5                        | [tg-bot-studio](https://github.com/sametcn99/tg-bot-studio)           | Dec 4, 2026 | Stable |
-| [**v1.0.4**](https://github.com/sametcn99/tg-bot-studio/releases/tag/v1.0.4) — v1.0.4                        | [tg-bot-studio](https://github.com/sametcn99/tg-bot-studio)           | Dec 4, 2026 | Stable |
 
 <details>
   <summary>Show 15 more releases...</summary>
 
+- [**v1.0.4**](https://github.com/sametcn99/tg-bot-studio/releases/tag/v1.0.4) — v1.0.4 in [tg-bot-studio](https://github.com/sametcn99/tg-bot-studio) _(Dec 4, 2026)_
 - [**v1.0.3**](https://github.com/sametcn99/tg-bot-studio/releases/tag/v1.0.3) — v1.0.3 in [tg-bot-studio](https://github.com/sametcn99/tg-bot-studio) _(Dec 4, 2026)_
 - [**v1.0.2**](https://github.com/sametcn99/tg-bot-studio/releases/tag/v1.0.2) — v1.0.2 in [tg-bot-studio](https://github.com/sametcn99/tg-bot-studio) _(Dec 4, 2026)_
 - [**v1.0.1**](https://github.com/sametcn99/tg-bot-studio/releases/tag/v1.0.1) — v1.0.1 in [tg-bot-studio](https://github.com/sametcn99/tg-bot-studio) _(Dec 4, 2026)_
@@ -151,7 +152,6 @@ Recent releases across my repositories:
 - [**v0.1.2**](https://github.com/sametcn99/linkedin-job-tracker-auto-scroll/releases/tag/v0.1.2) — v0.1.2 in [linkedin-job-tracker-auto-scroll](https://github.com/sametcn99/linkedin-job-tracker-auto-scroll) _(Nov 29, 2026)_
 - [**v1.0.8**](https://github.com/sametcn99/repotruck/releases/tag/v1.0.8) — v1.0.8 in [repotruck](https://github.com/sametcn99/repotruck) _(Nov 29, 2026)_
 - [**v1.0.7**](https://github.com/sametcn99/repotruck/releases/tag/v1.0.7) — v1.0.7 in [repotruck](https://github.com/sametcn99/repotruck) _(Nov 27, 2026)_
-- [**v1.0.6**](https://github.com/sametcn99/repotruck/releases/tag/v1.0.6) — v1.0.6 in [repotruck](https://github.com/sametcn99/repotruck) _(Nov 26, 2026)_
 
 </details>
 
@@ -161,15 +161,16 @@ Recent public activity across pull requests, discussions, releases, and other op
 
 ### Pushes
 
+- **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/omarchy-bar-scroll](https://github.com/sametcn99/omarchy-bar-scroll): [Release Omarchy Bar Scroll 1.0.1](https://github.com/sametcn99/omarchy-bar-scroll/commit/979d6836c7b651c1120332634bd92a2b9780fb7a)** _(Dec 6, 2026)_
 - **Pushed 1 commit to &#x60;master&#x60; in [sametcn99/tg-bot-studio](https://github.com/sametcn99/tg-bot-studio): [Add dedicated documentation for all Studio modules](https://github.com/sametcn99/tg-bot-studio/commit/751e89579c64d48398e0a018700064dd980137b5)** _(Dec 5, 2026)_
 - **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/bulk-data-pipeline](https://github.com/sametcn99/bulk-data-pipeline): [Link benchmark results from README](https://github.com/sametcn99/bulk-data-pipeline/commit/9191414a17bbb63926b62f03bbabf151d395a073)** _(Dec 6, 2026)_
 - **Pushed 1 commit to &#x60;master&#x60; in [sametcn99/tg-bot-studio](https://github.com/sametcn99/tg-bot-studio): [Release 1.0.4 with reliable deliveries and accessible bot workflows](https://github.com/sametcn99/tg-bot-studio/commit/f486e828e6cf218159de092235e24f896df14c89)** _(Dec 4, 2026)_
 - **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/bulk-data-pipeline](https://github.com/sametcn99/bulk-data-pipeline): [Translate saved-record message in import details](https://github.com/sametcn99/bulk-data-pipeline/commit/e49ae8aae8aef0e4a5f93cfc049498489e44502d)** _(Dec 6, 2026)_
-- **Pushed 1 commit to &#x60;master&#x60; in [sametcn99/tg-bot-studio](https://github.com/sametcn99/tg-bot-studio): [test: keep SQLite cleanup outside finally control flow](https://github.com/sametcn99/tg-bot-studio/commit/488f351bb8faab28f2b541f5fa0d4fc232e39cbc)** _(Dec 4, 2026)_
 
 <details>
-  <summary>Show 171 more pushes...</summary>
+  <summary>Show 169 more pushes...</summary>
 
+- **Pushed to &#x60;master&#x60; in [sametcn99/tg-bot-studio](https://github.com/sametcn99/tg-bot-studio): [378a9c9...488f351](https://github.com/sametcn99/tg-bot-studio/compare/378a9c9e0432d9fd9eeb5cbc6a9d00c5ef36252e...488f351bb8faab28f2b541f5fa0d4fc232e39cbc)** _(Dec 4, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/repotruck-omarchy](https://github.com/sametcn99/repotruck-omarchy): [64dff33...2954db5](https://github.com/sametcn99/repotruck-omarchy/compare/64dff33e90da55b762fdf4a26d2cfbdc90728938...2954db59c7c8834ed92b6bb1eb421144831fcebf)** _(Dec 5, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/repotruck-omarchy](https://github.com/sametcn99/repotruck-omarchy): [a7dfc7b...d13336d](https://github.com/sametcn99/repotruck-omarchy/compare/a7dfc7b51430872c5f2c61cef03ef57e73bade65...d13336d9a1a098a675eb766370f2a3253973915f)** _(Dec 5, 2026)_
 - **Pushed to &#x60;master&#x60; in [sametcn99/tg-bot-studio](https://github.com/sametcn99/tg-bot-studio): [4f81e7c...b4d7c62](https://github.com/sametcn99/tg-bot-studio/compare/4f81e7c8bdbec2ece69471a6d3601e5cbd107818...b4d7c6236c07d043a7111c7b9dfa59d07e0e94d8)** _(Dec 4, 2026)_
@@ -338,9 +339,6 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Pushed to &#x60;main&#x60; in [sametcn99/ArcDrop](https://github.com/sametcn99/ArcDrop): [ffe0a2e...f0fe0d3](https://github.com/sametcn99/ArcDrop/compare/ffe0a2ea4b79502f6238c7ae10f348cf257b9059...f0fe0d3da13cc383b7ffb44a9a6ce2ea4db0dfff)** _(Nov 18, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/ArcDrop](https://github.com/sametcn99/ArcDrop): [d841470...2018cc1](https://github.com/sametcn99/ArcDrop/compare/d84147090247e753fb9ed20fdc80086cb1612a02...2018cc1ab719dbc592eb956bf177d5f8c3b311d8)** _(Nov 18, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/ArcDrop](https://github.com/sametcn99/ArcDrop): [83efa44...ffe0a2e](https://github.com/sametcn99/ArcDrop/compare/83efa4460bc661ea450e4161b7edceccc1029c0d...ffe0a2ea4b79502f6238c7ae10f348cf257b9059)** _(Nov 18, 2026)_
-- **Pushed to &#x60;main&#x60; in [sametcn99/ArcDrop](https://github.com/sametcn99/ArcDrop): [1b3c48f...6a0014c](https://github.com/sametcn99/ArcDrop/compare/1b3c48fd2adcf007d95f8ccbb87f6377abeb64e6...6a0014c16aceb2aaf41a82427c7108ef67152e16)** _(Nov 18, 2026)_
-- **Pushed to &#x60;main&#x60; in [sametcn99/ArcDrop](https://github.com/sametcn99/ArcDrop): [81365a6...659516e](https://github.com/sametcn99/ArcDrop/compare/81365a66a398fad711f5708cbd90679b8caf05cf...659516ef39bc7ff997b9e75348a834a7b65ac7d5)** _(Nov 18, 2026)_
-- **Pushed to &#x60;main&#x60; in [sametcn99/ArcDrop](https://github.com/sametcn99/ArcDrop): [5a55388...1b6a674](https://github.com/sametcn99/ArcDrop/compare/5a5538862f5a4cecc090bb61df4e1e584ee2d0b4...1b6a674f6d72880d1a1d02bf685a68a66c556f3a)** _(Nov 17, 2026)_
 
 </details>
 
@@ -395,7 +393,7 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Starred [danjonesio/coolwatch](https://github.com/danjonesio/coolwatch)** _(Dec 5, 2026)_
 
 <details>
-  <summary>Show 53 more starred repositories...</summary>
+  <summary>Show 52 more starred repositories...</summary>
 
 - **Starred [jankeesvw/omarchy-github-build-monitor](https://github.com/jankeesvw/omarchy-github-build-monitor)** _(Dec 5, 2026)_
 - **Starred [robzolkos/omarchy-github](https://github.com/robzolkos/omarchy-github)** _(Dec 5, 2026)_
@@ -449,21 +447,22 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Starred [LoopyLuci/VM-Harness](https://github.com/LoopyLuci/VM-Harness)** _(Nov 19, 2026)_
 - **Starred [VannsanNin/angkor-displayctl](https://github.com/VannsanNin/angkor-displayctl)** _(Nov 19, 2026)_
 - **Starred [synle/display-dj](https://github.com/synle/display-dj)** _(Nov 19, 2026)_
-- **Starred [tzawezin/gnome-ddc-brightness-contrast-extra-dimming](https://github.com/tzawezin/gnome-ddc-brightness-contrast-extra-dimming)** _(Nov 19, 2026)_
 
 </details>
 
 ### Other Activity
 
+- **Created branch &#x60;ci/board-connectivity&#x60; in [sametcn99/tahta-kilit](https://github.com/sametcn99/tahta-kilit)** _(Dec 6, 2026)_
+- **Forked [k-eren-k/tahta-kilit](https://github.com/k-eren-k/tahta-kilit) to [sametcn99/tahta-kilit](https://github.com/sametcn99/tahta-kilit)** _(Dec 6, 2026)_
 - **Deleted branch &#x60;fix/cache-persistence-await-20261124&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Dec 5, 2026)_
 - **Deleted branch &#x60;fix/acceptance-async-boundaries-20261124&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Dec 5, 2026)_
 - **Deleted branch &#x60;dependabot/github_actions/actions-871292981e&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Dec 5, 2026)_
-- **Created branch &#x60;search-field-clear&#x60; in [sametcn99/packageinstaller](https://github.com/sametcn99/packageinstaller)** _(Dec 3, 2026)_
-- **Deleted branch &#x60;dependabot/bun/website/dev-dependencies-0dc227c09d&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Dec 5, 2026)_
 
 <details>
-  <summary>Show 30 more other activity...</summary>
+  <summary>Show 32 more other activity...</summary>
 
+- **Created branch &#x60;search-field-clear&#x60; in [sametcn99/packageinstaller](https://github.com/sametcn99/packageinstaller)** _(Dec 3, 2026)_
+- **Deleted branch &#x60;dependabot/bun/website/dev-dependencies-0dc227c09d&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Dec 5, 2026)_
 - **Forked [traycerai/traycer](https://github.com/traycerai/traycer) to [sametcn99/traycer](https://github.com/sametcn99/traycer)** _(Dec 5, 2026)_
 - **Opened issue [#4881](https://github.com/traycerai/traycer/issues/4881) in [traycerai/traycer](https://github.com/traycerai/traycer)** _(Dec 5, 2026)_
 - **Discussion in [sametcn99/go-embedded-db-benchmarks](https://github.com/sametcn99/go-embedded-db-benchmarks)** _(Dec 5, 2026)_
@@ -603,12 +602,13 @@ Issues, pull requests, and community discussions across my repositories.
 ### Forked Repositories
 
 <details>
-  <summary>Show 12 forked repositories...</summary>
+  <summary>Show 13 forked repositories...</summary>
 
+- [**k-eren-k/tahta-kilit**](https://github.com/sametcn99/tahta-kilit) · Updated Dec 6, 2026<br />No description provided.
 - [**traycerai/traycer**](https://github.com/sametcn99/traycer) · Updated Dec 5, 2026<br />Traycer: Nerve Center for Agentic Coding
 - [**CachyOS/packageinstaller**](https://github.com/sametcn99/packageinstaller) · Updated Dec 3, 2026<br />Simple Software Application Package Installer for CachyOS which helps setting up &amp; installing applications
-- [**gotify/server**](https://github.com/sametcn99/server) — Go · Updated Nov 21, 2026<br />A simple server for sending and receiving messages in real-time per WebSocket. (Includes a sleek web-ui)
 
+- [**gotify/server**](https://github.com/sametcn99/server) — Go · Updated Nov 21, 2026<br />A simple server for sending and receiving messages in real-time per WebSocket. (Includes a sleek web-ui)
 - [**bitdruid/python-wayback-machine-downloader**](https://github.com/sametcn99/python-wayback-machine-downloader) · Updated Jul 7, 2026<br />Query and download archive.org as simple as possible.
 - [**f/wvw.dev**](https://github.com/sametcn99/wvw.dev) — JavaScript · Updated May 24, 2026<br />World Vibe Web — The distributed app store for vibe-coded projects. Aggregates apps from multiple GitHub repos.
 - [**libredirect/instances**](https://github.com/sametcn99/instances) · Updated May 6, 2026<br />Automated instances list for LibRedirect
