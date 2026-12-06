@@ -161,15 +161,17 @@ Recent public activity across pull requests, discussions, releases, and other op
 
 ### Pushes
 
+- **Pushed 1 commit to &#x60;master&#x60; in [sametcn99/tg-bot-studio](https://github.com/sametcn99/tg-bot-studio): [Release 1.0.4 with reliable deliveries and accessible bot workflows](https://github.com/sametcn99/tg-bot-studio/commit/f486e828e6cf218159de092235e24f896df14c89)** _(Dec 4, 2026)_
+- **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/bulk-data-pipeline](https://github.com/sametcn99/bulk-data-pipeline): [Translate saved-record message in import details](https://github.com/sametcn99/bulk-data-pipeline/commit/e49ae8aae8aef0e4a5f93cfc049498489e44502d)** _(Dec 6, 2026)_
 - **Pushed 1 commit to &#x60;master&#x60; in [sametcn99/tg-bot-studio](https://github.com/sametcn99/tg-bot-studio): [test: keep SQLite cleanup outside finally control flow](https://github.com/sametcn99/tg-bot-studio/commit/488f351bb8faab28f2b541f5fa0d4fc232e39cbc)** _(Dec 4, 2026)_
 - **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/repotruck-omarchy](https://github.com/sametcn99/repotruck-omarchy): [Handle the fullscreen flag on Omarchy 4.6 and later](https://github.com/sametcn99/repotruck-omarchy/commit/2954db59c7c8834ed92b6bb1eb421144831fcebf)** _(Dec 5, 2026)_
 - **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/repotruck-omarchy](https://github.com/sametcn99/repotruck-omarchy): [Refresh README captures with the themed icon](https://github.com/sametcn99/repotruck-omarchy/commit/d13336d9a1a098a675eb766370f2a3253973915f)** _(Dec 5, 2026)_
-- **Pushed 1 commit to &#x60;master&#x60; in [sametcn99/tg-bot-studio](https://github.com/sametcn99/tg-bot-studio): [test(scheduler): tolerate temporary SQLite locks on Windows](https://github.com/sametcn99/tg-bot-studio/commit/b4d7c6236c07d043a7111c7b9dfa59d07e0e94d8)** _(Dec 4, 2026)_
-- **Pushed 1 commit to &#x60;master&#x60; in [sametcn99/tg-bot-studio](https://github.com/sametcn99/tg-bot-studio): [feat(autoresponder): send documents and file albums](https://github.com/sametcn99/tg-bot-studio/commit/1214af145ff6025210ae902a0d5d343a83edb95f)** _(Dec 4, 2026)_
 
 <details>
   <summary>Show 172 more pushes...</summary>
 
+- **Pushed to &#x60;master&#x60; in [sametcn99/tg-bot-studio](https://github.com/sametcn99/tg-bot-studio): [4f81e7c...b4d7c62](https://github.com/sametcn99/tg-bot-studio/compare/4f81e7c8bdbec2ece69471a6d3601e5cbd107818...b4d7c6236c07d043a7111c7b9dfa59d07e0e94d8)** _(Dec 4, 2026)_
+- **Pushed to &#x60;master&#x60; in [sametcn99/tg-bot-studio](https://github.com/sametcn99/tg-bot-studio): [aadeb56...1214af1](https://github.com/sametcn99/tg-bot-studio/compare/aadeb562a1e047b271ceab144b6b220343ed2837...1214af145ff6025210ae902a0d5d343a83edb95f)** _(Dec 4, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [1f65980...6f62994](https://github.com/sametcn99/repotruck/compare/1f65980f1f01babf2cc40d78f027a72c4781ef8c...6f6299404ea067832ed732740bf47b12715ee6b9)** _(Dec 3, 2026)_
 - **Pushed to &#x60;feat/arch-linux-package&#x60; in [sametcn99/traycer](https://github.com/sametcn99/traycer): [8f00c0c...e8b495c](https://github.com/sametcn99/traycer/compare/8f00c0cfc315ba93bbcdf9b96111c6a1a38b2972...e8b495c513a604171d5c8e8fda2af1e41b879bba)** _(Dec 5, 2026)_
 - **Pushed to &#x60;feat/arch-linux-package&#x60; in [sametcn99/traycer](https://github.com/sametcn99/traycer): [4478102...8f00c0c](https://github.com/sametcn99/traycer/compare/447810231fa9fd6b5677d23eec0f0feb56494335...8f00c0cfc315ba93bbcdf9b96111c6a1a38b2972)** _(Dec 5, 2026)_
@@ -340,8 +342,6 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Pushed to &#x60;main&#x60; in [sametcn99/ArcDrop](https://github.com/sametcn99/ArcDrop): [0c06102...d841470](https://github.com/sametcn99/ArcDrop/compare/0c06102e65f5a5a8ae72931c85402dbef7981ebf...d84147090247e753fb9ed20fdc80086cb1612a02)** _(Nov 18, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/ArcDrop](https://github.com/sametcn99/ArcDrop): [1c462bc...1380231](https://github.com/sametcn99/ArcDrop/compare/1c462bcd5533e7378c87cdd41b049e89798c1510...1380231d552fa11eb8194d16fd5e6990bc6eff71)** _(Nov 14, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/ArcDrop](https://github.com/sametcn99/ArcDrop): [61916b9...1c462bc](https://github.com/sametcn99/ArcDrop/compare/61916b9459df20a56f6096a8a3b07dab3c907674...1c462bcd5533e7378c87cdd41b049e89798c1510)** _(Nov 14, 2026)_
-- **Pushed to &#x60;main&#x60; in [sametcn99/personal-website-blazor](https://github.com/sametcn99/personal-website-blazor): [12f08e3...beca4f1](https://github.com/sametcn99/personal-website-blazor/compare/12f08e38553bb61c85286730792fafc2de5ba2ce...beca4f111ff4b3d373ceba41628ff04741780ff0)** _(Nov 14, 2026)_
-- **Pushed to &#x60;main&#x60; in [sametcn99/ArcDrop](https://github.com/sametcn99/ArcDrop): [7a8e807...b108c88](https://github.com/sametcn99/ArcDrop/compare/7a8e8075ebc45a313a2d682b71c0b1780a4044de...b108c881371fcfd74c177871c711b9818cba8a90)** _(Nov 14, 2026)_
 
 </details>
 
