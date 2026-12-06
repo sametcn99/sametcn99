@@ -114,8 +114,8 @@ I publish notes, guides, and project write-ups about software engineering, tooli
 | :------------------------ | :-------------------------------------- |
 | **Total Stars Earned**    | 240                                     |
 | **Commits (7d)**          | 70+                                     |
-| **Total Repositories**    | 90                                      |
-| **Active Repositories**   | 78                                      |
+| **Total Repositories**    | 91                                      |
+| **Active Repositories**   | 79                                      |
 | **Forked Repositories**   | 12                                      |
 | **Archived Repositories** | 0                                       |
 | **Total Gists**           | [56](https://gist.github.com/sametcn99) |
@@ -161,15 +161,19 @@ Recent public activity across pull requests, discussions, releases, and other op
 
 ### Pushes
 
+- **Pushed 1 commit to &#x60;master&#x60; in [sametcn99/tg-bot-studio](https://github.com/sametcn99/tg-bot-studio): [feat(autoresponder): send documents and file albums](https://github.com/sametcn99/tg-bot-studio/commit/1214af145ff6025210ae902a0d5d343a83edb95f)** _(Dec 4, 2026)_
+- **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [Update Repotruck dependencies](https://github.com/sametcn99/repotruck/commit/6f6299404ea067832ed732740bf47b12715ee6b9)** _(Dec 3, 2026)_
+- **Pushed 1 commit to &#x60;feat/arch-linux-package&#x60; in [sametcn99/traycer](https://github.com/sametcn99/traycer): [docs(desktop): scope manual updates to pacman installs](https://github.com/sametcn99/traycer/commit/e8b495c513a604171d5c8e8fda2af1e41b879bba)** _(Dec 5, 2026)_
+- **Pushed 1 commit to &#x60;feat/arch-linux-package&#x60; in [sametcn99/traycer](https://github.com/sametcn99/traycer): [docs(desktop): explain manual Arch update checks](https://github.com/sametcn99/traycer/commit/8f00c0cfc315ba93bbcdf9b96111c6a1a38b2972)** _(Dec 5, 2026)_
 - **Pushed 1 commit to &#x60;feat/arch-linux-package&#x60; in [sametcn99/traycer](https://github.com/sametcn99/traycer): [docs(desktop): clarify Arch package availability](https://github.com/sametcn99/traycer/commit/447810231fa9fd6b5677d23eec0f0feb56494335)** _(Dec 5, 2026)_
-- **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/repotruck-omarchy](https://github.com/sametcn99/repotruck-omarchy): [Match the repotruck icon to Omarchy theme colors](https://github.com/sametcn99/repotruck-omarchy/commit/a7dfc7b51430872c5f2c61cef03ef57e73bade65)** _(Dec 5, 2026)_
-- **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [chore(release): prepare repotruck v1.0.11](https://github.com/sametcn99/repotruck/commit/1dafe8c41a3c4cae02317a6b49a3c5cc207b9c2e)** _(Dec 5, 2026)_
-- **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/repotruck-omarchy](https://github.com/sametcn99/repotruck-omarchy): [Show the Omarchy widget in README screenshots](https://github.com/sametcn99/repotruck-omarchy/commit/48d63464043d055c30822fccbcb791f5f000b495)** _(Dec 5, 2026)_
-- **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [Retry Windows workspace locks during pending deletion](https://github.com/sametcn99/repotruck/commit/c2f2bd93a2b396f6b10c40ffdbc2a3619697473b)** _(Dec 4, 2026)_
 
 <details>
-  <summary>Show 172 more pushes...</summary>
+  <summary>Show 174 more pushes...</summary>
 
+- **Pushed to &#x60;main&#x60; in [sametcn99/repotruck-omarchy](https://github.com/sametcn99/repotruck-omarchy): [48d6346...a7dfc7b](https://github.com/sametcn99/repotruck-omarchy/compare/48d63464043d055c30822fccbcb791f5f000b495...a7dfc7b51430872c5f2c61cef03ef57e73bade65)** _(Dec 5, 2026)_
+- **Pushed to &#x60;main&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [e7b5de0...1dafe8c](https://github.com/sametcn99/repotruck/compare/e7b5de08b1993bcb8b4b6902fe2db83a0b3ff4de...1dafe8c41a3c4cae02317a6b49a3c5cc207b9c2e)** _(Dec 5, 2026)_
+- **Pushed to &#x60;main&#x60; in [sametcn99/repotruck-omarchy](https://github.com/sametcn99/repotruck-omarchy): [2784355...48d6346](https://github.com/sametcn99/repotruck-omarchy/compare/2784355de326e674e95f73e9dc803e4ce6b1611d...48d63464043d055c30822fccbcb791f5f000b495)** _(Dec 5, 2026)_
+- **Pushed to &#x60;main&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [6d2cee3...c2f2bd9](https://github.com/sametcn99/repotruck/compare/6d2cee381248f27ca81b563412eddec44d958c0c...c2f2bd93a2b396f6b10c40ffdbc2a3619697473b)** _(Dec 4, 2026)_
 - **Pushed to &#x60;master&#x60; in [sametcn99/tg-bot-studio](https://github.com/sametcn99/tg-bot-studio): [b04b47b...ec1e52d](https://github.com/sametcn99/tg-bot-studio/compare/b04b47b0def8df7df82849f89a4fa8505a7a1a00...ec1e52d57a15613c8d52f3830fd20e482a34799c)** _(Dec 5, 2026)_
 - **Pushed to &#x60;master&#x60; in [sametcn99/tg-bot-studio](https://github.com/sametcn99/tg-bot-studio): [47eb006...ced6493](https://github.com/sametcn99/tg-bot-studio/compare/47eb0065b7a867041da9c4c43ff549e30e5c455b...ced6493acee7eb0102679e58ab2ce34951ba7d01)** _(Dec 5, 2026)_
 - **Pushed to &#x60;master&#x60; in [sametcn99/tg-bot-studio](https://github.com/sametcn99/tg-bot-studio): [488f351...f696e86](https://github.com/sametcn99/tg-bot-studio/compare/488f351bb8faab28f2b541f5fa0d4fc232e39cbc...f696e86ce12a088892a3cd1d95b4f570b8789f33)** _(Dec 4, 2026)_
@@ -340,8 +344,6 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Pushed to &#x60;main&#x60; in [sametcn99/personal-website-blazor](https://github.com/sametcn99/personal-website-blazor): [56b2821...8abc188](https://github.com/sametcn99/personal-website-blazor/compare/56b28217b0023e482abec6babff073d4dcce322d...8abc18813a3a3def0b48791e1711fc897a604b6f)** _(Nov 14, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile): [3d43ed0...76e416d](https://github.com/sametcn99/libredirect-mobile/compare/3d43ed0f9cd0c2990b93399877c03c2972f80440...76e416da59adb74bd1024def8e71cab1210c971e)** _(Nov 13, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/env-protector](https://github.com/sametcn99/env-protector): [e79a722...7f999ca](https://github.com/sametcn99/env-protector/compare/e79a7228ea1ad2020872b40f1d2140c51e38c3d8...7f999ca14da4b8ef3f1f1a0fed19bbf3773046db)** _(Nov 13, 2026)_
-- **Pushed to &#x60;main&#x60; in [sametcn99/ArcDrop](https://github.com/sametcn99/ArcDrop): [a354358...6436994](https://github.com/sametcn99/ArcDrop/compare/a354358c9f8147db5310d7c2f7ce24921b53e5bb...6436994988e6244ea59333216862609633d2291b)** _(Nov 15, 2026)_
-- **Pushed to &#x60;main&#x60; in [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile): [8f18222...3d43ed0](https://github.com/sametcn99/libredirect-mobile/compare/8f182227159561b388a494b4c4ea9df5d91bda38...3d43ed0f9cd0c2990b93399877c03c2972f80440)** _(Nov 13, 2026)_
 
 </details>
 
@@ -386,7 +388,6 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Commented on issue [Add native Arch Linux packaging for Traycer Desktop](https://github.com/traycerai/traycer/pull/4904) in [traycerai/traycer](https://github.com/traycerai/traycer)** _(Dec 5, 2026)_
 - **Commented on issue [Add native Arch Linux packaging for Traycer Desktop](https://github.com/traycerai/traycer/pull/4904) in [traycerai/traycer](https://github.com/traycerai/traycer)** _(Dec 5, 2026)_
 - **Commented on issue [Can&#x27;t access settings](https://github.com/sametcn99/HTWind/issues/8) in [sametcn99/HTWind](https://github.com/sametcn99/HTWind)** _(Nov 19, 2026)_
-- **Commented on issue [[Bug] Can&#x27;t open Instagram links with parameter](https://github.com/sametcn99/libredirect-mobile/issues/12) in [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile)** _(Nov 15, 2026)_
 
 ### Starred Repositories
 
@@ -397,7 +398,7 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Starred [jankeesvw/omarchy-github-build-monitor](https://github.com/jankeesvw/omarchy-github-build-monitor)** _(Dec 5, 2026)_
 
 <details>
-  <summary>Show 54 more starred repositories...</summary>
+  <summary>Show 53 more starred repositories...</summary>
 
 - **Starred [robzolkos/omarchy-github](https://github.com/robzolkos/omarchy-github)** _(Dec 5, 2026)_
 - **Starred [ipkalid/omarchy-dev-ports](https://github.com/ipkalid/omarchy-dev-ports)** _(Dec 5, 2026)_
@@ -452,21 +453,22 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Starred [synle/display-dj](https://github.com/synle/display-dj)** _(Nov 19, 2026)_
 - **Starred [tzawezin/gnome-ddc-brightness-contrast-extra-dimming](https://github.com/tzawezin/gnome-ddc-brightness-contrast-extra-dimming)** _(Nov 19, 2026)_
 - **Starred [XiaoYouChR/Ghost-Downloader-3](https://github.com/XiaoYouChR/Ghost-Downloader-3)** _(Nov 17, 2026)_
-- **Starred [ImranR98/Obtainium](https://github.com/ImranR98/Obtainium)** _(Nov 16, 2026)_
 
 </details>
 
 ### Other Activity
 
+- **Deleted branch &#x60;dependabot/github_actions/actions-871292981e&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Dec 5, 2026)_
+- **Created branch &#x60;search-field-clear&#x60; in [sametcn99/packageinstaller](https://github.com/sametcn99/packageinstaller)** _(Dec 3, 2026)_
 - **Deleted branch &#x60;dependabot/bun/website/dev-dependencies-0dc227c09d&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Dec 5, 2026)_
 - **Forked [traycerai/traycer](https://github.com/traycerai/traycer) to [sametcn99/traycer](https://github.com/sametcn99/traycer)** _(Dec 5, 2026)_
 - **Opened issue [#4881](https://github.com/traycerai/traycer/issues/4881) in [traycerai/traycer](https://github.com/traycerai/traycer)** _(Dec 5, 2026)_
-- **Discussion in [sametcn99/go-embedded-db-benchmarks](https://github.com/sametcn99/go-embedded-db-benchmarks)** _(Dec 5, 2026)_
-- **Created branch &#x60;benchmark-history&#x60; in [sametcn99/go-embedded-db-benchmarks](https://github.com/sametcn99/go-embedded-db-benchmarks)** _(Dec 5, 2026)_
 
 <details>
-  <summary>Show 27 more other activity...</summary>
+  <summary>Show 28 more other activity...</summary>
 
+- **Discussion in [sametcn99/go-embedded-db-benchmarks](https://github.com/sametcn99/go-embedded-db-benchmarks)** _(Dec 5, 2026)_
+- **Created branch &#x60;benchmark-history&#x60; in [sametcn99/go-embedded-db-benchmarks](https://github.com/sametcn99/go-embedded-db-benchmarks)** _(Dec 5, 2026)_
 - **Forked [CachyOS/packageinstaller](https://github.com/CachyOS/packageinstaller) to [sametcn99/packageinstaller](https://github.com/sametcn99/packageinstaller)** _(Dec 3, 2026)_
 - **Public in [sametcn99/linkedin-job-tracker-auto-scroll](https://github.com/sametcn99/linkedin-job-tracker-auto-scroll)** _(Nov 29, 2026)_
 - **Created branch &#x60;feat/standalone-distribution&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Nov 27, 2026)_
@@ -493,7 +495,6 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Deleted branch &#x60;probe/bisect-41d0b91&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Nov 20, 2026)_
 - **Deleted tag &#x60;v0.1.0&#x60; in [sametcn99/ArcDrop](https://github.com/sametcn99/ArcDrop)** _(Nov 18, 2026)_
 - **Deleted tag &#x60;v0.1.0&#x60; in [sametcn99/ArcDrop](https://github.com/sametcn99/ArcDrop)** _(Nov 18, 2026)_
-- **Closed issue [#12](https://github.com/sametcn99/libredirect-mobile/issues/12) in [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile)** _(Nov 15, 2026)_
 
 </details>
 
