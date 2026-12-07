@@ -113,7 +113,7 @@ I publish notes, guides, and project write-ups about software engineering, tooli
 | Metric                    | Value                                   |
 | :------------------------ | :-------------------------------------- |
 | **Total Stars Earned**    | 240                                     |
-| **Commits (7d)**          | 80+                                     |
+| **Commits (7d)**          | 90+                                     |
 | **Total Repositories**    | 93                                      |
 | **Active Repositories**   | 80                                      |
 | **Forked Repositories**   | 13                                      |
@@ -128,15 +128,18 @@ Recent releases across my repositories:
 
 | Release                                                                                                      | Repository                                                            |  Published  | Status |
 | :----------------------------------------------------------------------------------------------------------- | :-------------------------------------------------------------------- | :---------: | :----: |
+| [**v1.0.4**](https://github.com/sametcn99/omarchy-bar-scroll/releases/tag/v1.0.4) — Omarchy Bar Scroll 1.0.4 | [omarchy-bar-scroll](https://github.com/sametcn99/omarchy-bar-scroll) | Dec 6, 2026 | Stable |
+| [**v1.0.3**](https://github.com/sametcn99/omarchy-bar-scroll/releases/tag/v1.0.3) — Omarchy Bar Scroll 1.0.3 | [omarchy-bar-scroll](https://github.com/sametcn99/omarchy-bar-scroll) | Dec 6, 2026 | Stable |
+| [**v1.0.2**](https://github.com/sametcn99/omarchy-bar-scroll/releases/tag/v1.0.2) — Omarchy Bar Scroll 1.0.2 | [omarchy-bar-scroll](https://github.com/sametcn99/omarchy-bar-scroll) | Dec 6, 2026 | Stable |
 | [**v1.0.1**](https://github.com/sametcn99/omarchy-bar-scroll/releases/tag/v1.0.1) — Omarchy Bar Scroll 1.0.1 | [omarchy-bar-scroll](https://github.com/sametcn99/omarchy-bar-scroll) | Dec 6, 2026 | Stable |
 | [**v1.0.0**](https://github.com/sametcn99/omarchy-bar-scroll/releases/tag/v1.0.0) — Omarchy Bar Scroll 1.0.0 | [omarchy-bar-scroll](https://github.com/sametcn99/omarchy-bar-scroll) | Dec 6, 2026 | Stable |
-| [**v1.0.12**](https://github.com/sametcn99/repotruck/releases/tag/v1.0.12) — v1.0.12                         | [repotruck](https://github.com/sametcn99/repotruck)                   | Dec 5, 2026 | Stable |
-| [**v1.0.11**](https://github.com/sametcn99/repotruck/releases/tag/v1.0.11) — v1.0.11                         | [repotruck](https://github.com/sametcn99/repotruck)                   | Dec 5, 2026 | Stable |
-| [**v1.0.5**](https://github.com/sametcn99/tg-bot-studio/releases/tag/v1.0.5) — v1.0.5                        | [tg-bot-studio](https://github.com/sametcn99/tg-bot-studio)           | Dec 4, 2026 | Stable |
 
 <details>
   <summary>Show 15 more releases...</summary>
 
+- [**v1.0.12**](https://github.com/sametcn99/repotruck/releases/tag/v1.0.12) — v1.0.12 in [repotruck](https://github.com/sametcn99/repotruck) _(Dec 5, 2026)_
+- [**v1.0.11**](https://github.com/sametcn99/repotruck/releases/tag/v1.0.11) — v1.0.11 in [repotruck](https://github.com/sametcn99/repotruck) _(Dec 5, 2026)_
+- [**v1.0.5**](https://github.com/sametcn99/tg-bot-studio/releases/tag/v1.0.5) — v1.0.5 in [tg-bot-studio](https://github.com/sametcn99/tg-bot-studio) _(Dec 4, 2026)_
 - [**v1.0.4**](https://github.com/sametcn99/tg-bot-studio/releases/tag/v1.0.4) — v1.0.4 in [tg-bot-studio](https://github.com/sametcn99/tg-bot-studio) _(Dec 4, 2026)_
 - [**v1.0.3**](https://github.com/sametcn99/tg-bot-studio/releases/tag/v1.0.3) — v1.0.3 in [tg-bot-studio](https://github.com/sametcn99/tg-bot-studio) _(Dec 4, 2026)_
 - [**v1.0.2**](https://github.com/sametcn99/tg-bot-studio/releases/tag/v1.0.2) — v1.0.2 in [tg-bot-studio](https://github.com/sametcn99/tg-bot-studio) _(Dec 4, 2026)_
@@ -149,9 +152,6 @@ Recent releases across my repositories:
 - [**v1.0.1**](https://github.com/sametcn99/catchapage/releases/tag/v1.0.1) — Catchapage v1.0.1 in [catchapage](https://github.com/sametcn99/catchapage) _(Nov 29, 2026)_
 - [**v1.0.0**](https://github.com/sametcn99/catchapage/releases/tag/v1.0.0) — Catchapage v1.0.0 in [catchapage](https://github.com/sametcn99/catchapage) _(Nov 29, 2026)_
 - [**v1.2.4**](https://github.com/sametcn99/linkedin-hide-viewed-jobs/releases/tag/v1.2.4) — v1.2.4 in [linkedin-hide-viewed-jobs](https://github.com/sametcn99/linkedin-hide-viewed-jobs) _(Nov 29, 2026)_
-- [**v0.1.2**](https://github.com/sametcn99/linkedin-job-tracker-auto-scroll/releases/tag/v0.1.2) — v0.1.2 in [linkedin-job-tracker-auto-scroll](https://github.com/sametcn99/linkedin-job-tracker-auto-scroll) _(Nov 29, 2026)_
-- [**v1.0.8**](https://github.com/sametcn99/repotruck/releases/tag/v1.0.8) — v1.0.8 in [repotruck](https://github.com/sametcn99/repotruck) _(Nov 29, 2026)_
-- [**v1.0.7**](https://github.com/sametcn99/repotruck/releases/tag/v1.0.7) — v1.0.7 in [repotruck](https://github.com/sametcn99/repotruck) _(Nov 27, 2026)_
 
 </details>
 
@@ -161,15 +161,19 @@ Recent public activity across pull requests, discussions, releases, and other op
 
 ### Pushes
 
+- **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/omarchy-bar-scroll](https://github.com/sametcn99/omarchy-bar-scroll): [Set GitHub Sponsors username to &#x27;sametcn99&#x27;](https://github.com/sametcn99/omarchy-bar-scroll/commit/c0ba8900085dedcaac5eb8dae9ff4bd899253bc4)** _(Dec 6, 2026)_
+- **Pushed 1 commit to &#x60;master&#x60; in [sametcn99/tg-bot-studio](https://github.com/sametcn99/tg-bot-studio): [feat(studio): apply Zinc theme and improve attachment previews](https://github.com/sametcn99/tg-bot-studio/commit/06dbac16b541e75a60597baddbbd197fa3447416)** _(Dec 4, 2026)_
+- **Pushed 1 commit to &#x60;ci/board-connectivity&#x60; in [sametcn99/tahta-kilit](https://github.com/sametcn99/tahta-kilit): [Expand board recovery, kiosk, and installed-package tests](https://github.com/sametcn99/tahta-kilit/commit/99ccadb8d966e4ba4c1daf7d844438505b52c981)** _(Dec 6, 2026)_
+- **Pushed 1 commit to &#x60;ci/board-connectivity&#x60; in [sametcn99/tahta-kilit](https://github.com/sametcn99/tahta-kilit): [Verify device packages and document field diagnosis](https://github.com/sametcn99/tahta-kilit/commit/570bcd7346b6114dc9c14ef22382669c03432d23)** _(Dec 6, 2026)_
 - **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/omarchy-bar-scroll](https://github.com/sametcn99/omarchy-bar-scroll): [Release Omarchy Bar Scroll 1.0.1](https://github.com/sametcn99/omarchy-bar-scroll/commit/979d6836c7b651c1120332634bd92a2b9780fb7a)** _(Dec 6, 2026)_
-- **Pushed 1 commit to &#x60;master&#x60; in [sametcn99/tg-bot-studio](https://github.com/sametcn99/tg-bot-studio): [Add dedicated documentation for all Studio modules](https://github.com/sametcn99/tg-bot-studio/commit/751e89579c64d48398e0a018700064dd980137b5)** _(Dec 5, 2026)_
-- **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/bulk-data-pipeline](https://github.com/sametcn99/bulk-data-pipeline): [Link benchmark results from README](https://github.com/sametcn99/bulk-data-pipeline/commit/9191414a17bbb63926b62f03bbabf151d395a073)** _(Dec 6, 2026)_
-- **Pushed 1 commit to &#x60;master&#x60; in [sametcn99/tg-bot-studio](https://github.com/sametcn99/tg-bot-studio): [Release 1.0.4 with reliable deliveries and accessible bot workflows](https://github.com/sametcn99/tg-bot-studio/commit/f486e828e6cf218159de092235e24f896df14c89)** _(Dec 4, 2026)_
-- **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/bulk-data-pipeline](https://github.com/sametcn99/bulk-data-pipeline): [Translate saved-record message in import details](https://github.com/sametcn99/bulk-data-pipeline/commit/e49ae8aae8aef0e4a5f93cfc049498489e44502d)** _(Dec 6, 2026)_
 
 <details>
-  <summary>Show 169 more pushes...</summary>
+  <summary>Show 164 more pushes...</summary>
 
+- **Pushed to &#x60;master&#x60; in [sametcn99/tg-bot-studio](https://github.com/sametcn99/tg-bot-studio): [7138fb8...751e895](https://github.com/sametcn99/tg-bot-studio/compare/7138fb8d839b1e217cb8bc752aeeb37a1466a2d9...751e89579c64d48398e0a018700064dd980137b5)** _(Dec 5, 2026)_
+- **Pushed to &#x60;main&#x60; in [sametcn99/bulk-data-pipeline](https://github.com/sametcn99/bulk-data-pipeline): [ef5b57e...9191414](https://github.com/sametcn99/bulk-data-pipeline/compare/ef5b57e8bbc0f82723705a69bc700dddf1e9b336...9191414a17bbb63926b62f03bbabf151d395a073)** _(Dec 6, 2026)_
+- **Pushed to &#x60;master&#x60; in [sametcn99/tg-bot-studio](https://github.com/sametcn99/tg-bot-studio): [f696e86...f486e82](https://github.com/sametcn99/tg-bot-studio/compare/f696e86ce12a088892a3cd1d95b4f570b8789f33...f486e828e6cf218159de092235e24f896df14c89)** _(Dec 4, 2026)_
+- **Pushed to &#x60;main&#x60; in [sametcn99/bulk-data-pipeline](https://github.com/sametcn99/bulk-data-pipeline): [29f10c5...e49ae8a](https://github.com/sametcn99/bulk-data-pipeline/compare/29f10c5388e6770cff8cb05c394236c3ea0462e2...e49ae8aae8aef0e4a5f93cfc049498489e44502d)** _(Dec 6, 2026)_
 - **Pushed to &#x60;master&#x60; in [sametcn99/tg-bot-studio](https://github.com/sametcn99/tg-bot-studio): [378a9c9...488f351](https://github.com/sametcn99/tg-bot-studio/compare/378a9c9e0432d9fd9eeb5cbc6a9d00c5ef36252e...488f351bb8faab28f2b541f5fa0d4fc232e39cbc)** _(Dec 4, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/repotruck-omarchy](https://github.com/sametcn99/repotruck-omarchy): [64dff33...2954db5](https://github.com/sametcn99/repotruck-omarchy/compare/64dff33e90da55b762fdf4a26d2cfbdc90728938...2954db59c7c8834ed92b6bb1eb421144831fcebf)** _(Dec 5, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/repotruck-omarchy](https://github.com/sametcn99/repotruck-omarchy): [a7dfc7b...d13336d](https://github.com/sametcn99/repotruck-omarchy/compare/a7dfc7b51430872c5f2c61cef03ef57e73bade65...d13336d9a1a098a675eb766370f2a3253973915f)** _(Dec 5, 2026)_
@@ -330,34 +334,26 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Pushed to &#x60;main&#x60; in [sametcn99/ArcDrop](https://github.com/sametcn99/ArcDrop): [0ae6db9...2f36ee3](https://github.com/sametcn99/ArcDrop/compare/0ae6db991e62d32b65335674a4cfecc424139bb7...2f36ee37613199dad0728dcf4e6b934e7efde09d)** _(Nov 18, 2026)_
 - **Pushed to &#x60;master&#x60; in [sametcn99/linkedin-hide-viewed-jobs](https://github.com/sametcn99/linkedin-hide-viewed-jobs): [5847999...d174fe6](https://github.com/sametcn99/linkedin-hide-viewed-jobs/compare/5847999bb3e799a17226c68f261224b973657f19...d174fe64c6ef0d02dba82853a66ae91aad08bf48)** _(Nov 20, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/ArcDrop](https://github.com/sametcn99/ArcDrop): [2f36ee3...7f9179f](https://github.com/sametcn99/ArcDrop/compare/2f36ee37613199dad0728dcf4e6b934e7efde09d...7f9179f08c5de241e3f0a22e4e0bede2cb8d373b)** _(Nov 18, 2026)_
-- **Pushed to &#x60;main&#x60; in [sametcn99/ArcDrop](https://github.com/sametcn99/ArcDrop): [ecdc783...53a3154](https://github.com/sametcn99/ArcDrop/compare/ecdc7830acc9d642361117b03814dcb77faa2d4f...53a315412f56ef40e8cb6d9c17531e9572d1ecf7)** _(Nov 18, 2026)_
-- **Pushed to &#x60;main&#x60; in [sametcn99/ArcDrop](https://github.com/sametcn99/ArcDrop): [53a3154...ce398f2](https://github.com/sametcn99/ArcDrop/compare/53a315412f56ef40e8cb6d9c17531e9572d1ecf7...ce398f2305803d9aec7bb02182aaea1cea427349)** _(Nov 18, 2026)_
-- **Pushed to &#x60;main&#x60; in [sametcn99/ArcDrop](https://github.com/sametcn99/ArcDrop): [7f9179f...e1d6e20](https://github.com/sametcn99/ArcDrop/compare/7f9179f08c5de241e3f0a22e4e0bede2cb8d373b...e1d6e20747205fd10066160918921ad6533d8f1e)** _(Nov 18, 2026)_
-- **Pushed to &#x60;main&#x60; in [sametcn99/ArcDrop](https://github.com/sametcn99/ArcDrop): [6a0014c...6191452](https://github.com/sametcn99/ArcDrop/compare/6a0014c16aceb2aaf41a82427c7108ef67152e16...6191452072538cf563ea4332203ecc8b42b5bccc)** _(Nov 18, 2026)_
-- **Pushed to &#x60;main&#x60; in [sametcn99/ArcDrop](https://github.com/sametcn99/ArcDrop): [28b6db3...83efa44](https://github.com/sametcn99/ArcDrop/compare/28b6db340d304be806b8fcac3f513975185fa44d...83efa4460bc661ea450e4161b7edceccc1029c0d)** _(Nov 18, 2026)_
-- **Pushed to &#x60;main&#x60; in [sametcn99/ArcDrop](https://github.com/sametcn99/ArcDrop): [f0fe0d3...b00e0be](https://github.com/sametcn99/ArcDrop/compare/f0fe0d3da13cc383b7ffb44a9a6ce2ea4db0dfff...b00e0be7d1578bc2badd0637401b6d08462fde5e)** _(Nov 18, 2026)_
-- **Pushed to &#x60;main&#x60; in [sametcn99/ArcDrop](https://github.com/sametcn99/ArcDrop): [ffe0a2e...f0fe0d3](https://github.com/sametcn99/ArcDrop/compare/ffe0a2ea4b79502f6238c7ae10f348cf257b9059...f0fe0d3da13cc383b7ffb44a9a6ce2ea4db0dfff)** _(Nov 18, 2026)_
-- **Pushed to &#x60;main&#x60; in [sametcn99/ArcDrop](https://github.com/sametcn99/ArcDrop): [d841470...2018cc1](https://github.com/sametcn99/ArcDrop/compare/d84147090247e753fb9ed20fdc80086cb1612a02...2018cc1ab719dbc592eb956bf177d5f8c3b311d8)** _(Nov 18, 2026)_
-- **Pushed to &#x60;main&#x60; in [sametcn99/ArcDrop](https://github.com/sametcn99/ArcDrop): [83efa44...ffe0a2e](https://github.com/sametcn99/ArcDrop/compare/83efa4460bc661ea450e4161b7edceccc1029c0d...ffe0a2ea4b79502f6238c7ae10f348cf257b9059)** _(Nov 18, 2026)_
 
 </details>
 
 ### Pull Requests
 
+- **Opened pull request [#1: TahtaKilit bağlantı sorunlarının teşhisi, güvenilir kilit komutları,...](https://github.com/k-eren-k/tahta-kilit/pull/1) in [k-eren-k/tahta-kilit](https://github.com/k-eren-k/tahta-kilit)** _(Dec 6, 2026)_
 - **Opened pull request [#4904: Add native Arch Linux packaging for Traycer Desktop](https://github.com/traycerai/traycer/pull/4904) in [traycerai/traycer](https://github.com/traycerai/traycer)** _(Dec 5, 2026)_
 - **Merged pull request [#29: Support the repotruck Omarchy widget](https://github.com/sametcn99/repotruck/pull/29) in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Dec 5, 2026)_
 - **Opened pull request [#29: Support the repotruck Omarchy widget](https://github.com/sametcn99/repotruck/pull/29) in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Dec 5, 2026)_
 - **Opened pull request [#220: Add a clear button and Escape support to the search field](https://github.com/CachyOS/packageinstaller/pull/220) in [CachyOS/packageinstaller](https://github.com/CachyOS/packageinstaller)** _(Dec 3, 2026)_
-- **Merged pull request [#24: Ship standalone installers and release archives](https://github.com/sametcn99/repotruck/pull/24) in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Nov 27, 2026)_
 
 <details>
-  <summary>Show 22 more pull requests...</summary>
+  <summary>Show 23 more pull requests...</summary>
 
+- **Merged pull request [#24: Ship standalone installers and release archives](https://github.com/sametcn99/repotruck/pull/24) in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Nov 27, 2026)_
 - **Opened pull request [#24: Ship standalone installers and release archives](https://github.com/sametcn99/repotruck/pull/24) in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Nov 27, 2026)_
 - **Merged pull request [#23: Add GitHub Gist management for v1.0.6](https://github.com/sametcn99/repotruck/pull/23) in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Nov 26, 2026)_
 - **Opened pull request [#23: Add GitHub Gist management for v1.0.6](https://github.com/sametcn99/repotruck/pull/23) in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Nov 26, 2026)_
 - **Merged pull request [#13: Keep tags tappable on short calendar events](https://github.com/sametcn99/booking-calendar/pull/13) in [sametcn99/booking-calendar](https://github.com/sametcn99/booking-calendar)** _(Nov 26, 2026)_
-- **Opened pull request [#13: Keep tags tappable on short calendar events](https://github.com/sametcn99/booking-calendar/pull/13) in [sametcn99/booking-calendar](https://github.com/sametcn99/booking-calendar)** _(Nov 26, 2026)_
+- **Opened pull request [#13](https://github.com/sametcn99/booking-calendar/pull/13) in [sametcn99/booking-calendar](https://github.com/sametcn99/booking-calendar)** _(Nov 26, 2026)_
 - **Merged pull request [#12](https://github.com/sametcn99/booking-calendar/pull/12) in [sametcn99/booking-calendar](https://github.com/sametcn99/booking-calendar)** _(Nov 26, 2026)_
 - **Opened pull request [#12](https://github.com/sametcn99/booking-calendar/pull/12) in [sametcn99/booking-calendar](https://github.com/sametcn99/booking-calendar)** _(Nov 26, 2026)_
 - **Merged pull request [#22](https://github.com/sametcn99/repotruck/pull/22) in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Nov 24, 2026)_
@@ -380,21 +376,24 @@ Recent public activity across pull requests, discussions, releases, and other op
 
 ### Comments
 
+- **Commented on issue [[Plugin]: repotruck](https://github.com/omacom/omarchy-plugin-marketplace/issues/17238) in [omacom/omarchy-plugin-marketplace](https://github.com/omacom/omarchy-plugin-marketplace)** _(Dec 6, 2026)_
+- **Commented on issue [[Plugin]: Bar Scroll](https://github.com/omacom/omarchy-plugin-marketplace/issues/17237) in [omacom/omarchy-plugin-marketplace](https://github.com/omacom/omarchy-plugin-marketplace)** _(Dec 6, 2026)_
 - **Commented on issue [Add native Arch Linux packaging for Traycer Desktop](https://github.com/traycerai/traycer/pull/4904) in [traycerai/traycer](https://github.com/traycerai/traycer)** _(Dec 5, 2026)_
 - **Commented on issue [Add native Arch Linux packaging for Traycer Desktop](https://github.com/traycerai/traycer/pull/4904) in [traycerai/traycer](https://github.com/traycerai/traycer)** _(Dec 5, 2026)_
-- **Commented on issue [Can&#x27;t access settings](https://github.com/sametcn99/HTWind/issues/8) in [sametcn99/HTWind](https://github.com/sametcn99/HTWind)** _(Nov 19, 2026)_
 
 ### Starred Repositories
 
+- **Starred [OpenBMB/MiniCPM](https://github.com/OpenBMB/MiniCPM)** _(Dec 6, 2026)_
+- **Starred [peternaame-boop/ytm-player](https://github.com/peternaame-boop/ytm-player)** _(Dec 6, 2026)_
 - **Starred [hugorolimf/omarchy-bar](https://github.com/hugorolimf/omarchy-bar)** _(Dec 6, 2026)_
 - **Starred [TheLinuxITGuy/Toolbox](https://github.com/TheLinuxITGuy/Toolbox)** _(Dec 5, 2026)_
 - **Starred [apex-compute/ANR](https://github.com/apex-compute/ANR)** _(Dec 5, 2026)_
-- **Starred [GreyforgeLabs/reprieve](https://github.com/GreyforgeLabs/reprieve)** _(Dec 5, 2026)_
-- **Starred [danjonesio/coolwatch](https://github.com/danjonesio/coolwatch)** _(Dec 5, 2026)_
 
 <details>
-  <summary>Show 52 more starred repositories...</summary>
+  <summary>Show 47 more starred repositories...</summary>
 
+- **Starred [GreyforgeLabs/reprieve](https://github.com/GreyforgeLabs/reprieve)** _(Dec 5, 2026)_
+- **Starred [danjonesio/coolwatch](https://github.com/danjonesio/coolwatch)** _(Dec 5, 2026)_
 - **Starred [jankeesvw/omarchy-github-build-monitor](https://github.com/jankeesvw/omarchy-github-build-monitor)** _(Dec 5, 2026)_
 - **Starred [robzolkos/omarchy-github](https://github.com/robzolkos/omarchy-github)** _(Dec 5, 2026)_
 - **Starred [ipkalid/omarchy-dev-ports](https://github.com/ipkalid/omarchy-dev-ports)** _(Dec 5, 2026)_
@@ -440,27 +439,23 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Starred [konstaui/konsta](https://github.com/konstaui/konsta)** _(Nov 25, 2026)_
 - **Starred [omergulcicek/gitscout](https://github.com/omergulcicek/gitscout)** _(Nov 25, 2026)_
 - **Starred [avenoxai/avenoxbeyin](https://github.com/avenoxai/avenoxbeyin)** _(Nov 20, 2026)_
-- **Starred [storytold/craft-anything](https://github.com/storytold/craft-anything)** _(Nov 19, 2026)_
-- **Starred [UCSLabs/mailcraft](https://github.com/UCSLabs/mailcraft)** _(Nov 19, 2026)_
-- **Starred [gotify/cli](https://github.com/gotify/cli)** _(Nov 19, 2026)_
-- **Starred [Status-Labs/boxcar](https://github.com/Status-Labs/boxcar)** _(Nov 19, 2026)_
-- **Starred [LoopyLuci/VM-Harness](https://github.com/LoopyLuci/VM-Harness)** _(Nov 19, 2026)_
-- **Starred [VannsanNin/angkor-displayctl](https://github.com/VannsanNin/angkor-displayctl)** _(Nov 19, 2026)_
-- **Starred [synle/display-dj](https://github.com/synle/display-dj)** _(Nov 19, 2026)_
 
 </details>
 
 ### Other Activity
 
+- **Opened issue [#17238](https://github.com/omacom/omarchy-plugin-marketplace/issues/17238) in [omacom/omarchy-plugin-marketplace](https://github.com/omacom/omarchy-plugin-marketplace)** _(Dec 6, 2026)_
+- **Opened issue [#17237](https://github.com/omacom/omarchy-plugin-marketplace/issues/17237) in [omacom/omarchy-plugin-marketplace](https://github.com/omacom/omarchy-plugin-marketplace)** _(Dec 6, 2026)_
+- **Discussion in [sametcn99/omarchy-bar-scroll](https://github.com/sametcn99/omarchy-bar-scroll)** _(Dec 6, 2026)_
 - **Created branch &#x60;ci/board-connectivity&#x60; in [sametcn99/tahta-kilit](https://github.com/sametcn99/tahta-kilit)** _(Dec 6, 2026)_
 - **Forked [k-eren-k/tahta-kilit](https://github.com/k-eren-k/tahta-kilit) to [sametcn99/tahta-kilit](https://github.com/sametcn99/tahta-kilit)** _(Dec 6, 2026)_
+
+<details>
+  <summary>Show 35 more other activity...</summary>
+
 - **Deleted branch &#x60;fix/cache-persistence-await-20261124&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Dec 5, 2026)_
 - **Deleted branch &#x60;fix/acceptance-async-boundaries-20261124&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Dec 5, 2026)_
 - **Deleted branch &#x60;dependabot/github_actions/actions-871292981e&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Dec 5, 2026)_
-
-<details>
-  <summary>Show 32 more other activity...</summary>
-
 - **Created branch &#x60;search-field-clear&#x60; in [sametcn99/packageinstaller](https://github.com/sametcn99/packageinstaller)** _(Dec 3, 2026)_
 - **Deleted branch &#x60;dependabot/bun/website/dev-dependencies-0dc227c09d&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Dec 5, 2026)_
 - **Forked [traycerai/traycer](https://github.com/traycerai/traycer) to [sametcn99/traycer](https://github.com/sametcn99/traycer)** _(Dec 5, 2026)_
@@ -569,13 +564,14 @@ Issues, pull requests, and community discussions across my repositories.
 | [**Win11 Native Like Clock&amp;Weather**](https://github.com/sametcn99/HTWind/discussions/5)                                                        | [HTWind](https://github.com/sametcn99/HTWind/discussions)                                       | Widget Sharing | Open   |        1 | [Feb 27, 2026](https://github.com/sametcn99/HTWind/discussions/5#discussioncomment-15945910)                   | Feb 27, 2026       |
 | [**New Rainmeter-style widgets for HTWind (Clock, System Monitor, Network Tools)**](https://github.com/sametcn99/HTWind/discussions/4)              | [HTWind](https://github.com/sametcn99/HTWind/discussions)                                       | Widget Sharing | Open   |        1 | [Feb 27, 2026](https://github.com/sametcn99/HTWind/discussions/4#discussioncomment-15940769)                   | Feb 27, 2026       |
 | [**Need help building vsix**](https://github.com/sametcn99/env-protector/discussions/5)                                                             | [env-protector](https://github.com/sametcn99/env-protector/discussions)                         | Q&amp;A        | Closed |        1 | [Aug 15, 2025](https://github.com/sametcn99/env-protector/discussions/5#discussioncomment-14118259)            | Aug 14, 2025       |
-| [**Welcome to db-benchmarks Discussions!**](https://github.com/sametcn99/go-embedded-db-benchmarks/discussions/1)                                   | [go-embedded-db-benchmarks](https://github.com/sametcn99/go-embedded-db-benchmarks/discussions) | Announcements  | Open   |        0 | —                                                                                                              | Dec 5, 2026        |
+| [**Welcome to omarchy-bar-scroll Discussions!**](https://github.com/sametcn99/omarchy-bar-scroll/discussions/1)                                     | [omarchy-bar-scroll](https://github.com/sametcn99/omarchy-bar-scroll/discussions)               | Announcements  | Open   |        0 | —                                                                                                              | Dec 6, 2026        |
 
 <details>
-  <summary>Show 18 more discussions...</summary>
+  <summary>Show 19 more discussions...</summary>
 
 | Discussion                                                                                                                                 | Repository                                                                                      | Category         | Status | Comments | Last comment | Discussion started |
 | :----------------------------------------------------------------------------------------------------------------------------------------- | :---------------------------------------------------------------------------------------------- | :--------------- | :----- | -------: | :----------- | :----------------- |
+| [**Welcome to db-benchmarks Discussions!**](https://github.com/sametcn99/go-embedded-db-benchmarks/discussions/1)                          | [go-embedded-db-benchmarks](https://github.com/sametcn99/go-embedded-db-benchmarks/discussions) | Announcements    | Open   |        0 | —            | Dec 5, 2026        |
 | [**So, you&#x27;re no longer supporting a Userscript version**](https://github.com/sametcn99/linkedin-hide-viewed-jobs/discussions/6)      | [linkedin-hide-viewed-jobs](https://github.com/sametcn99/linkedin-hide-viewed-jobs/discussions) | General          | Open   |        0 | —            | Dec 3, 2026        |
 | [**Welcome to repotruck Discussions!**](https://github.com/sametcn99/repotruck/discussions/25)                                             | [repotruck](https://github.com/sametcn99/repotruck/discussions)                                 | Announcements    | Open   |        0 | —            | Nov 29, 2026       |
 | [**Welcome to sametcn99 Discussions!**](https://github.com/sametcn99/sametcn99/discussions/1)                                              | [sametcn99](https://github.com/sametcn99/sametcn99/discussions)                                 | Announcements    | Open   |        0 | —            | Jul 29, 2026       |
@@ -604,7 +600,7 @@ Issues, pull requests, and community discussions across my repositories.
 <details>
   <summary>Show 13 forked repositories...</summary>
 
-- [**k-eren-k/tahta-kilit**](https://github.com/sametcn99/tahta-kilit) · Updated Dec 6, 2026<br />No description provided.
+- [**k-eren-k/tahta-kilit**](https://github.com/sametcn99/tahta-kilit) — JavaScript · Updated Dec 6, 2026<br />No description provided.
 - [**traycerai/traycer**](https://github.com/sametcn99/traycer) · Updated Dec 5, 2026<br />Traycer: Nerve Center for Agentic Coding
 - [**CachyOS/packageinstaller**](https://github.com/sametcn99/packageinstaller) · Updated Dec 3, 2026<br />Simple Software Application Package Installer for CachyOS which helps setting up &amp; installing applications
 
