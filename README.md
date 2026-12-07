@@ -161,15 +161,17 @@ Recent public activity across pull requests, discussions, releases, and other op
 
 ### Pushes
 
+- **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/dotfiles](https://github.com/sametcn99/dotfiles): [Record desktop power and idle settings](https://github.com/sametcn99/dotfiles/commit/ee994a48b856a2bdb11594783449026b1c973639)** _(Dec 7, 2026)_
+- **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [docs: add a first-sync quick start](https://github.com/sametcn99/repotruck/commit/2b13b80ac954074091d7a4713070f612956c473c)** _(Dec 5, 2026)_
 - **Pushed 1 commit to &#x60;ci/board-connectivity&#x60; in [sametcn99/tahta-kilit](https://github.com/sametcn99/tahta-kilit): [Cache the Android NDK and Gradle distribution in CI](https://github.com/sametcn99/tahta-kilit/commit/6cf3e74b22845381b0989f8672f70708c386afc6)** _(Dec 6, 2026)_
 - **Pushed 1 commit to &#x60;ci/board-connectivity&#x60; in [sametcn99/tahta-kilit](https://github.com/sametcn99/tahta-kilit): [Close board browser fixture connections during teardown](https://github.com/sametcn99/tahta-kilit/commit/924f7c6ec4dcaed5e895068389ec26f18539da9c)** _(Dec 6, 2026)_
 - **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/go-embedded-db-benchmarks](https://github.com/sametcn99/go-embedded-db-benchmarks): [Archive benchmark reports on the main branch](https://github.com/sametcn99/go-embedded-db-benchmarks/commit/cdad50ce280731bbc817930b53185abfdd95a1be)** _(Dec 5, 2026)_
-- **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/go-embedded-db-benchmarks](https://github.com/sametcn99/go-embedded-db-benchmarks): [Deploy verified benchmark artifacts independently](https://github.com/sametcn99/go-embedded-db-benchmarks/commit/1915be39ed636e768f837c29564039c360ddb996)** _(Dec 5, 2026)_
-- **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/go-embedded-db-benchmarks](https://github.com/sametcn99/go-embedded-db-benchmarks): [Strengthen randomized traces and report verification](https://github.com/sametcn99/go-embedded-db-benchmarks/commit/657178f3868a7fff3be70d110ba1afcd689afdd5)** _(Dec 5, 2026)_
 
 <details>
-  <summary>Show 179 more pushes...</summary>
+  <summary>Show 180 more pushes...</summary>
 
+- **Pushed to &#x60;main&#x60; in [sametcn99/go-embedded-db-benchmarks](https://github.com/sametcn99/go-embedded-db-benchmarks): [657178f...1915be3](https://github.com/sametcn99/go-embedded-db-benchmarks/compare/657178f3868a7fff3be70d110ba1afcd689afdd5...1915be39ed636e768f837c29564039c360ddb996)** _(Dec 5, 2026)_
+- **Pushed to &#x60;main&#x60; in [sametcn99/go-embedded-db-benchmarks](https://github.com/sametcn99/go-embedded-db-benchmarks): [0b558a8...657178f](https://github.com/sametcn99/go-embedded-db-benchmarks/compare/0b558a84ac816e8b1241d7bff4646e9a43b65723...657178f3868a7fff3be70d110ba1afcd689afdd5)** _(Dec 5, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/tahta-kilit](https://github.com/sametcn99/tahta-kilit): [03d1b9a...0b5e363](https://github.com/sametcn99/tahta-kilit/compare/03d1b9a6662eb1fb25da48c66d77cc3357772435...0b5e363bca1ba73007a0ecebb2f2594997d42546)** _(Dec 6, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/bulk-data-pipeline](https://github.com/sametcn99/bulk-data-pipeline): [790677a...29f10c5](https://github.com/sametcn99/bulk-data-pipeline/compare/790677a98630f1cf76822e2b89f026b7341e93b3...29f10c5388e6770cff8cb05c394236c3ea0462e2)** _(Dec 6, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/omarchy-bar-scroll](https://github.com/sametcn99/omarchy-bar-scroll): [990453b...546ca74](https://github.com/sametcn99/omarchy-bar-scroll/compare/990453ba011a63e9498cdc9136156d1ead6800d3...546ca7423c1b0497e2d48ee1b03c8fe8482d4bfe)** _(Dec 6, 2026)_
@@ -348,7 +350,6 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Pushed to &#x60;main&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [68bea40...0850259](https://github.com/sametcn99/repotruck/compare/68bea409bbd99a3c46babc9b8352c0915f6bec39...0850259fa5bfc351aada0a14510bbe1ff69fe295)** _(Nov 20, 2026)_
 - **Pushed to &#x60;tuiv2&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [6641c72...e1056c4](https://github.com/sametcn99/repotruck/compare/6641c72ab932e4977b5adfe93813a148eeb0694e...e1056c48d8608d597139c223d311f7b4baa3b4d5)** _(Nov 19, 2026)_
 - **Pushed to &#x60;tuiv2&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [ea56c41...718e411](https://github.com/sametcn99/repotruck/compare/ea56c41aaaa25700f6ef23be7acc2d8f56b0f666...718e4113287d0d89402729dd854918ef5807ccdd)** _(Nov 19, 2026)_
-- **Pushed to &#x60;probe/bisect-41d0b91&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [41d0b91...6fc1d28](https://github.com/sametcn99/repotruck/compare/41d0b91a7e0a5c7dfe1b1b3720754c80483d6042...6fc1d2851e4992fb02e49e5e46625575a2829efc)** _(Nov 20, 2026)_
 
 </details>
 
@@ -456,7 +457,7 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Forked [k-eren-k/tahta-kilit](https://github.com/k-eren-k/tahta-kilit) to [sametcn99/tahta-kilit](https://github.com/sametcn99/tahta-kilit)** _(Dec 6, 2026)_
 
 <details>
-  <summary>Show 30 more other activity...</summary>
+  <summary>Show 29 more other activity...</summary>
 
 - **Deleted branch &#x60;fix/acceptance-async-boundaries-20261124&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Dec 5, 2026)_
 - **Deleted branch &#x60;fix/cache-persistence-await-20261124&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Dec 5, 2026)_
@@ -487,7 +488,6 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Created branch &#x60;probe/bisect-41d0b91&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Nov 20, 2026)_
 - **Deleted branch &#x60;probe/main-ci-health&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Nov 20, 2026)_
 - **Created branch &#x60;probe/main-ci-health&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Nov 20, 2026)_
-- **Created branch &#x60;probe/bisect-3bbf544&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Nov 20, 2026)_
 
 </details>
 
