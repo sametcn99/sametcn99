@@ -161,15 +161,27 @@ Recent public activity across pull requests, discussions, releases, and other op
 
 ### Pushes
 
-- **Pushed 1 commit to &#x60;refactor/repository-layout&#x60; in [sametcn99/tahta-kilit](https://github.com/sametcn99/tahta-kilit): [Reserve real listener ports for parallel board tests](https://github.com/sametcn99/tahta-kilit/commit/2e9a247631573a6bedf757d5a350e1f4085b3545)** _(Dec 6, 2026)_
-- **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/omarchy-bar-scroll](https://github.com/sametcn99/omarchy-bar-scroll): [Add a one-step installer for the Omarchy menu shortcut](https://github.com/sametcn99/omarchy-bar-scroll/commit/140b56759b660a47b5e8d643fdb2251c35632247)** _(Dec 6, 2026)_
-- **Pushed 1 commit to &#x60;ci/board-connectivity&#x60; in [sametcn99/tahta-kilit](https://github.com/sametcn99/tahta-kilit): [Stabilize Linux screen and Android dependency checks](https://github.com/sametcn99/tahta-kilit/commit/0b5e363bca1ba73007a0ecebb2f2594997d42546)** _(Dec 6, 2026)_
-- **Pushed 1 commit to &#x60;ci/board-connectivity&#x60; in [sametcn99/tahta-kilit](https://github.com/sametcn99/tahta-kilit): [Reserve real listener ports for parallel board tests](https://github.com/sametcn99/tahta-kilit/commit/2e9a247631573a6bedf757d5a350e1f4085b3545)** _(Dec 6, 2026)_
-- **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/tahta-kilit](https://github.com/sametcn99/tahta-kilit): [Add a manually dispatchable GitHub release workflow](https://github.com/sametcn99/tahta-kilit/commit/03d1b9a6662eb1fb25da48c66d77cc3357772435)** _(Dec 6, 2026)_
+- **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/go-embedded-db-benchmarks](https://github.com/sametcn99/go-embedded-db-benchmarks): [Deploy verified benchmark artifacts independently](https://github.com/sametcn99/go-embedded-db-benchmarks/commit/1915be39ed636e768f837c29564039c360ddb996)** _(Dec 5, 2026)_
+- **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/go-embedded-db-benchmarks](https://github.com/sametcn99/go-embedded-db-benchmarks): [Strengthen randomized traces and report verification](https://github.com/sametcn99/go-embedded-db-benchmarks/commit/657178f3868a7fff3be70d110ba1afcd689afdd5)** _(Dec 5, 2026)_
+- **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/tahta-kilit](https://github.com/sametcn99/tahta-kilit): [Stabilize Linux screen and Android dependency checks](https://github.com/sametcn99/tahta-kilit/commit/0b5e363bca1ba73007a0ecebb2f2594997d42546)** _(Dec 6, 2026)_
+- **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/bulk-data-pipeline](https://github.com/sametcn99/bulk-data-pipeline): [Translate test descriptions and assertions](https://github.com/sametcn99/bulk-data-pipeline/commit/29f10c5388e6770cff8cb05c394236c3ea0462e2)** _(Dec 6, 2026)_
+- **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/omarchy-bar-scroll](https://github.com/sametcn99/omarchy-bar-scroll): [Release Omarchy Bar Scroll 1.0.2](https://github.com/sametcn99/omarchy-bar-scroll/commit/546ca7423c1b0497e2d48ee1b03c8fe8482d4bfe)** _(Dec 6, 2026)_
 
 <details>
-  <summary>Show 168 more pushes...</summary>
+  <summary>Show 176 more pushes...</summary>
 
+- **Pushed to &#x60;main&#x60; in [sametcn99/omarchy-bar-scroll](https://github.com/sametcn99/omarchy-bar-scroll): [028ebf2...990453b](https://github.com/sametcn99/omarchy-bar-scroll/compare/028ebf273a2fc5cf26d789f35fedb1ef901d2bc9...990453ba011a63e9498cdc9136156d1ead6800d3)** _(Dec 6, 2026)_
+- **Pushed to &#x60;main&#x60; in [sametcn99/omarchy-bar-scroll](https://github.com/sametcn99/omarchy-bar-scroll): [9709178...028ebf2](https://github.com/sametcn99/omarchy-bar-scroll/compare/970917895dc42a305d0c2689dea041b27e62bcca...028ebf273a2fc5cf26d789f35fedb1ef901d2bc9)** _(Dec 6, 2026)_
+- **Pushed to &#x60;main&#x60; in [sametcn99/repotruck-omarchy](https://github.com/sametcn99/repotruck-omarchy): [c599ce9...9296afa](https://github.com/sametcn99/repotruck-omarchy/compare/c599ce93899a8a6514662cf59606040652151355...9296afa9737dd77d073d0b00e5dd2db2ac180d96)** _(Dec 6, 2026)_
+- **Pushed to &#x60;main&#x60; in [sametcn99/dotfiles](https://github.com/sametcn99/dotfiles): [b38417d...7f4f9c0](https://github.com/sametcn99/dotfiles/compare/b38417dfc99cbce1f66b31ed682a831f09278f95...7f4f9c01418a866872e2fcba8a7e94f095090811)** _(Dec 7, 2026)_
+- **Pushed to &#x60;master&#x60; in [sametcn99/tg-bot-studio](https://github.com/sametcn99/tg-bot-studio): [ae8f858...1f74ea5](https://github.com/sametcn99/tg-bot-studio/compare/ae8f8589e8d13185d7222e5bea27cf8b5c108dae...1f74ea51263a0987b45138a4a1fd3f231a645056)** _(Dec 5, 2026)_
+- **Pushed to &#x60;main&#x60; in [sametcn99/dotfiles](https://github.com/sametcn99/dotfiles): [33e9122...d3fa226](https://github.com/sametcn99/dotfiles/compare/33e912247b3c2f68b23f914ab7468ff37d6e369e...d3fa22637620d6a48d9570fb739b0a461e548a14)** _(Dec 7, 2026)_
+- **Pushed to &#x60;ci/board-connectivity&#x60; in [sametcn99/tahta-kilit](https://github.com/sametcn99/tahta-kilit): [2e9a247...c360ce9](https://github.com/sametcn99/tahta-kilit/compare/2e9a247631573a6bedf757d5a350e1f4085b3545...c360ce9e7e33956625ffa50263304c6cc59d2b0c)** _(Dec 6, 2026)_
+- **Pushed to &#x60;refactor/repository-layout&#x60; in [sametcn99/tahta-kilit](https://github.com/sametcn99/tahta-kilit): [f752d2a...2e9a247](https://github.com/sametcn99/tahta-kilit/compare/f752d2aa1d3afa4cb324620c147c7a96dea898a7...2e9a247631573a6bedf757d5a350e1f4085b3545)** _(Dec 6, 2026)_
+- **Pushed to &#x60;main&#x60; in [sametcn99/omarchy-bar-scroll](https://github.com/sametcn99/omarchy-bar-scroll): [5e6ff15...140b567](https://github.com/sametcn99/omarchy-bar-scroll/compare/5e6ff15233d244634d4afb15cf1e5e2c3ac191f1...140b56759b660a47b5e8d643fdb2251c35632247)** _(Dec 6, 2026)_
+- **Pushed to &#x60;ci/board-connectivity&#x60; in [sametcn99/tahta-kilit](https://github.com/sametcn99/tahta-kilit): [570bcd7...0b5e363](https://github.com/sametcn99/tahta-kilit/compare/570bcd7346b6114dc9c14ef22382669c03432d23...0b5e363bca1ba73007a0ecebb2f2594997d42546)** _(Dec 6, 2026)_
+- **Pushed to &#x60;ci/board-connectivity&#x60; in [sametcn99/tahta-kilit](https://github.com/sametcn99/tahta-kilit): [f98f96e...2e9a247](https://github.com/sametcn99/tahta-kilit/compare/f98f96ec69e08d5f1af04abc9736734071530337...2e9a247631573a6bedf757d5a350e1f4085b3545)** _(Dec 6, 2026)_
+- **Pushed to &#x60;main&#x60; in [sametcn99/tahta-kilit](https://github.com/sametcn99/tahta-kilit): [536a821...03d1b9a](https://github.com/sametcn99/tahta-kilit/compare/536a821d274b139b96d02ad583b9592edcd18d38...03d1b9a6662eb1fb25da48c66d77cc3357772435)** _(Dec 6, 2026)_
 - **Pushed to &#x60;master&#x60; in [sametcn99/tg-bot-studio](https://github.com/sametcn99/tg-bot-studio): [f27d602...5fa5110](https://github.com/sametcn99/tg-bot-studio/compare/f27d6023111c58c68931c6849d0ea3392ef60051...5fa51107d1e4406d72d4965331b89b11d5c4c745)** _(Dec 4, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/omarchy-bar-scroll](https://github.com/sametcn99/omarchy-bar-scroll): [c0ba890...af1a3c8](https://github.com/sametcn99/omarchy-bar-scroll/compare/c0ba8900085dedcaac5eb8dae9ff4bd899253bc4...af1a3c8ea44cad227b615ed437ffbbafec3c4eb0)** _(Dec 6, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/omarchy-bar-scroll](https://github.com/sametcn99/omarchy-bar-scroll): [af1a3c8...e5d86e5](https://github.com/sametcn99/omarchy-bar-scroll/compare/af1a3c8ea44cad227b615ed437ffbbafec3c4eb0...e5d86e556d3d72d2875b28cf7da9690866b8bf81)** _(Dec 6, 2026)_
@@ -334,10 +346,6 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Pushed to &#x60;tuiv2&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [6641c72...e1056c4](https://github.com/sametcn99/repotruck/compare/6641c72ab932e4977b5adfe93813a148eeb0694e...e1056c48d8608d597139c223d311f7b4baa3b4d5)** _(Nov 19, 2026)_
 - **Pushed to &#x60;tuiv2&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [ea56c41...718e411](https://github.com/sametcn99/repotruck/compare/ea56c41aaaa25700f6ef23be7acc2d8f56b0f666...718e4113287d0d89402729dd854918ef5807ccdd)** _(Nov 19, 2026)_
 - **Pushed to &#x60;probe/bisect-41d0b91&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [41d0b91...6fc1d28](https://github.com/sametcn99/repotruck/compare/41d0b91a7e0a5c7dfe1b1b3720754c80483d6042...6fc1d2851e4992fb02e49e5e46625575a2829efc)** _(Nov 20, 2026)_
-- **Pushed to &#x60;main&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [ed66163...68bea40](https://github.com/sametcn99/repotruck/compare/ed6616372ac5b136ccc50d4622fb5ec45eeb4afb...68bea409bbd99a3c46babc9b8352c0915f6bec39)** _(Nov 20, 2026)_
-- **Pushed to &#x60;tuiv2&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [9ca67cd...9a4e28a](https://github.com/sametcn99/repotruck/compare/9ca67cd47a523fbe2a72481b5327d22eda36ea7e...9a4e28adfe4ec668d29060667d77040c215bdb78)** _(Nov 20, 2026)_
-- **Pushed to &#x60;main&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [c50b6c8...a26630b](https://github.com/sametcn99/repotruck/compare/c50b6c8dc1e9be5d48db9d95f5ae3267c548e7b5...a26630b650dd4f7e5066e4a5b18c0f2dde84621f)** _(Nov 20, 2026)_
-- **Pushed to &#x60;tuiv2&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [96cead9...67cd686](https://github.com/sametcn99/repotruck/compare/96cead98aad6ecb3c3ac0e6ee939c3745701ba37...67cd6868fca4988ffd2ff8b033158f36183ee730)** _(Nov 20, 2026)_
 
 </details>
 
@@ -350,7 +358,7 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Opened pull request [#220: Add a clear button and Escape support to the search field](https://github.com/CachyOS/packageinstaller/pull/220) in [CachyOS/packageinstaller](https://github.com/CachyOS/packageinstaller)** _(Dec 3, 2026)_
 
 <details>
-  <summary>Show 21 more pull requests...</summary>
+  <summary>Show 15 more pull requests...</summary>
 
 - **Merged pull request [#24: Ship standalone installers and release archives](https://github.com/sametcn99/repotruck/pull/24) in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Nov 27, 2026)_
 - **Opened pull request [#24: Ship standalone installers and release archives](https://github.com/sametcn99/repotruck/pull/24) in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Nov 27, 2026)_
@@ -367,12 +375,6 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Merged pull request [#19](https://github.com/sametcn99/repotruck/pull/19) in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Nov 24, 2026)_
 - **Opened pull request [#19](https://github.com/sametcn99/repotruck/pull/19) in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Nov 24, 2026)_
 - **Closed pull request [#1024](https://github.com/gotify/server/pull/1024) in [gotify/server](https://github.com/gotify/server)** _(Sep 4, 2026)_
-- **Merged pull request [#15](https://github.com/sametcn99/repotruck/pull/15) in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Nov 20, 2026)_
-- **Closed pull request [#18](https://github.com/sametcn99/repotruck/pull/18) in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Nov 20, 2026)_
-- **Opened pull request [#18](https://github.com/sametcn99/repotruck/pull/18) in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Nov 20, 2026)_
-- **Closed pull request [#17](https://github.com/sametcn99/repotruck/pull/17) in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Nov 20, 2026)_
-- **Opened pull request [#17](https://github.com/sametcn99/repotruck/pull/17) in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Nov 20, 2026)_
-- **Closed pull request [#16](https://github.com/sametcn99/repotruck/pull/16) in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Nov 20, 2026)_
 
 </details>
 
@@ -392,7 +394,7 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Starred [apex-compute/ANR](https://github.com/apex-compute/ANR)** _(Dec 5, 2026)_
 
 <details>
-  <summary>Show 47 more starred repositories...</summary>
+  <summary>Show 46 more starred repositories...</summary>
 
 - **Starred [GreyforgeLabs/reprieve](https://github.com/GreyforgeLabs/reprieve)** _(Dec 5, 2026)_
 - **Starred [danjonesio/coolwatch](https://github.com/danjonesio/coolwatch)** _(Dec 5, 2026)_
@@ -440,7 +442,6 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Starred [snap24/notification-vault](https://github.com/snap24/notification-vault)** _(Nov 25, 2026)_
 - **Starred [konstaui/konsta](https://github.com/konstaui/konsta)** _(Nov 25, 2026)_
 - **Starred [omergulcicek/gitscout](https://github.com/omergulcicek/gitscout)** _(Nov 25, 2026)_
-- **Starred [avenoxai/avenoxbeyin](https://github.com/avenoxai/avenoxbeyin)** _(Nov 20, 2026)_
 
 </details>
 
@@ -453,7 +454,7 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Forked [k-eren-k/tahta-kilit](https://github.com/k-eren-k/tahta-kilit) to [sametcn99/tahta-kilit](https://github.com/sametcn99/tahta-kilit)** _(Dec 6, 2026)_
 
 <details>
-  <summary>Show 33 more other activity...</summary>
+  <summary>Show 32 more other activity...</summary>
 
 - **Deleted branch &#x60;fix/cache-persistence-await-20261124&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Dec 5, 2026)_
 - **Deleted branch &#x60;fix/acceptance-async-boundaries-20261124&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Dec 5, 2026)_
@@ -487,7 +488,6 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Created branch &#x60;probe/bisect-3bbf544&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Nov 20, 2026)_
 - **Created branch &#x60;tuiv2&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Nov 19, 2026)_
 - **Deleted branch &#x60;feature/improve-responsive-ui-shell&#x60; in [sametcn99/server](https://github.com/sametcn99/server)** _(Nov 21, 2026)_
-- **Deleted branch &#x60;probe/bisect-41d0b91&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Nov 20, 2026)_
 
 </details>
 
