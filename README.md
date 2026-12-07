@@ -26,7 +26,7 @@
 | [**my-stars-atlas**](https://github.com/sametcn99/my-stars-atlas)                         | A generated catalog of starred GitHub repositories, grouped into stable categories.                    | TypeScript |   ★ 6 | Sep 19, 2026 | [Repo](https://github.com/sametcn99/my-stars-atlas) · [Demo](https://sametcn99.github.io/my-stars-atlas/)                                |
 | [**booking-calendar**](https://github.com/sametcn99/booking-calendar)                     | Booking Calendar is a self-hosted PWA designed for single-admin appointment management. It runs on…    | TypeScript |  ★ 12 | Nov 26, 2026 | [Repo](https://github.com/sametcn99/booking-calendar) · [Demo](https://booking-calendar-docs.vercel.app)                                 |
 | [**HTWind**](https://github.com/sametcn99/HTWind)                                         | the missing html based widget manager created with .net                                                |     C#     |  ★ 11 | Nov 23, 2026 | [Repo](https://github.com/sametcn99/HTWind) · [Demo](https://htwind.vercel.app)                                                          |
-| [**repotruck**](https://github.com/sametcn99/repotruck)                                   | Clone and mirror your GitHub repositories into organized local directory layouts, with an AGENTS.md…   | TypeScript |   ★ 5 | Dec 5, 2026  | [Repo](https://github.com/sametcn99/repotruck) · [Demo](https://sametcn99.github.io/repotruck/)                                          |
+| [**repotruck**](https://github.com/sametcn99/repotruck)                                   | Clone and mirror your GitHub repositories into organized local directory layouts, with an AGENTS.md…   | TypeScript |   ★ 5 | Dec 7, 2026  | [Repo](https://github.com/sametcn99/repotruck) · [Demo](https://sametcn99.github.io/repotruck/)                                          |
 | [**mermaid-viewer**](https://github.com/sametcn99/mermaid-viewer)                         | A powerful, modern web application that transforms your ideas into stunning diagrams with live prev…   | TypeScript |  ★ 10 | Mar 30, 2026 | [Repo](https://github.com/sametcn99/mermaid-viewer) · [Demo](https://mermaid.sametcc.me/home)                                            |
 | [**instaloader-api**](https://github.com/sametcn99/instaloader-api)                       | A FastAPI-based wrapper around Instaloader that downloads Instagram profile content                    |   Python   |     — | Jun 18, 2026 | [Repo](https://github.com/sametcn99/instaloader-api)                                                                                     |
 | [**golter**](https://github.com/sametcn99/golter)                                         | TUI file converter built with Go                                                                       |     Go     |     — | Nov 26, 2026 | [Repo](https://github.com/sametcn99/golter) · [Demo](https://golter.vercel.app)                                                          |
@@ -161,15 +161,18 @@ Recent public activity across pull requests, discussions, releases, and other op
 
 ### Pushes
 
+- **Pushed 1 commit to &#x60;ci/board-connectivity&#x60; in [sametcn99/tahta-kilit](https://github.com/sametcn99/tahta-kilit): [Cache the Android NDK and Gradle distribution in CI](https://github.com/sametcn99/tahta-kilit/commit/6cf3e74b22845381b0989f8672f70708c386afc6)** _(Dec 6, 2026)_
+- **Pushed 1 commit to &#x60;ci/board-connectivity&#x60; in [sametcn99/tahta-kilit](https://github.com/sametcn99/tahta-kilit): [Close board browser fixture connections during teardown](https://github.com/sametcn99/tahta-kilit/commit/924f7c6ec4dcaed5e895068389ec26f18539da9c)** _(Dec 6, 2026)_
+- **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/go-embedded-db-benchmarks](https://github.com/sametcn99/go-embedded-db-benchmarks): [Archive benchmark reports on the main branch](https://github.com/sametcn99/go-embedded-db-benchmarks/commit/cdad50ce280731bbc817930b53185abfdd95a1be)** _(Dec 5, 2026)_
 - **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/go-embedded-db-benchmarks](https://github.com/sametcn99/go-embedded-db-benchmarks): [Deploy verified benchmark artifacts independently](https://github.com/sametcn99/go-embedded-db-benchmarks/commit/1915be39ed636e768f837c29564039c360ddb996)** _(Dec 5, 2026)_
 - **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/go-embedded-db-benchmarks](https://github.com/sametcn99/go-embedded-db-benchmarks): [Strengthen randomized traces and report verification](https://github.com/sametcn99/go-embedded-db-benchmarks/commit/657178f3868a7fff3be70d110ba1afcd689afdd5)** _(Dec 5, 2026)_
-- **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/tahta-kilit](https://github.com/sametcn99/tahta-kilit): [Stabilize Linux screen and Android dependency checks](https://github.com/sametcn99/tahta-kilit/commit/0b5e363bca1ba73007a0ecebb2f2594997d42546)** _(Dec 6, 2026)_
-- **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/bulk-data-pipeline](https://github.com/sametcn99/bulk-data-pipeline): [Translate test descriptions and assertions](https://github.com/sametcn99/bulk-data-pipeline/commit/29f10c5388e6770cff8cb05c394236c3ea0462e2)** _(Dec 6, 2026)_
-- **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/omarchy-bar-scroll](https://github.com/sametcn99/omarchy-bar-scroll): [Release Omarchy Bar Scroll 1.0.2](https://github.com/sametcn99/omarchy-bar-scroll/commit/546ca7423c1b0497e2d48ee1b03c8fe8482d4bfe)** _(Dec 6, 2026)_
 
 <details>
-  <summary>Show 176 more pushes...</summary>
+  <summary>Show 179 more pushes...</summary>
 
+- **Pushed to &#x60;main&#x60; in [sametcn99/tahta-kilit](https://github.com/sametcn99/tahta-kilit): [03d1b9a...0b5e363](https://github.com/sametcn99/tahta-kilit/compare/03d1b9a6662eb1fb25da48c66d77cc3357772435...0b5e363bca1ba73007a0ecebb2f2594997d42546)** _(Dec 6, 2026)_
+- **Pushed to &#x60;main&#x60; in [sametcn99/bulk-data-pipeline](https://github.com/sametcn99/bulk-data-pipeline): [790677a...29f10c5](https://github.com/sametcn99/bulk-data-pipeline/compare/790677a98630f1cf76822e2b89f026b7341e93b3...29f10c5388e6770cff8cb05c394236c3ea0462e2)** _(Dec 6, 2026)_
+- **Pushed to &#x60;main&#x60; in [sametcn99/omarchy-bar-scroll](https://github.com/sametcn99/omarchy-bar-scroll): [990453b...546ca74](https://github.com/sametcn99/omarchy-bar-scroll/compare/990453ba011a63e9498cdc9136156d1ead6800d3...546ca7423c1b0497e2d48ee1b03c8fe8482d4bfe)** _(Dec 6, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/omarchy-bar-scroll](https://github.com/sametcn99/omarchy-bar-scroll): [028ebf2...990453b](https://github.com/sametcn99/omarchy-bar-scroll/compare/028ebf273a2fc5cf26d789f35fedb1ef901d2bc9...990453ba011a63e9498cdc9136156d1ead6800d3)** _(Dec 6, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/omarchy-bar-scroll](https://github.com/sametcn99/omarchy-bar-scroll): [9709178...028ebf2](https://github.com/sametcn99/omarchy-bar-scroll/compare/970917895dc42a305d0c2689dea041b27e62bcca...028ebf273a2fc5cf26d789f35fedb1ef901d2bc9)** _(Dec 6, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/repotruck-omarchy](https://github.com/sametcn99/repotruck-omarchy): [c599ce9...9296afa](https://github.com/sametcn99/repotruck-omarchy/compare/c599ce93899a8a6514662cf59606040652151355...9296afa9737dd77d073d0b00e5dd2db2ac180d96)** _(Dec 6, 2026)_
@@ -358,7 +361,7 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Opened pull request [#220: Add a clear button and Escape support to the search field](https://github.com/CachyOS/packageinstaller/pull/220) in [CachyOS/packageinstaller](https://github.com/CachyOS/packageinstaller)** _(Dec 3, 2026)_
 
 <details>
-  <summary>Show 15 more pull requests...</summary>
+  <summary>Show 14 more pull requests...</summary>
 
 - **Merged pull request [#24: Ship standalone installers and release archives](https://github.com/sametcn99/repotruck/pull/24) in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Nov 27, 2026)_
 - **Opened pull request [#24: Ship standalone installers and release archives](https://github.com/sametcn99/repotruck/pull/24) in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Nov 27, 2026)_
@@ -374,7 +377,6 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Opened pull request [#21](https://github.com/sametcn99/repotruck/pull/21) in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Nov 24, 2026)_
 - **Merged pull request [#19](https://github.com/sametcn99/repotruck/pull/19) in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Nov 24, 2026)_
 - **Opened pull request [#19](https://github.com/sametcn99/repotruck/pull/19) in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Nov 24, 2026)_
-- **Closed pull request [#1024](https://github.com/gotify/server/pull/1024) in [gotify/server](https://github.com/gotify/server)** _(Sep 4, 2026)_
 
 </details>
 
@@ -454,10 +456,10 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Forked [k-eren-k/tahta-kilit](https://github.com/k-eren-k/tahta-kilit) to [sametcn99/tahta-kilit](https://github.com/sametcn99/tahta-kilit)** _(Dec 6, 2026)_
 
 <details>
-  <summary>Show 32 more other activity...</summary>
+  <summary>Show 30 more other activity...</summary>
 
-- **Deleted branch &#x60;fix/cache-persistence-await-20261124&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Dec 5, 2026)_
 - **Deleted branch &#x60;fix/acceptance-async-boundaries-20261124&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Dec 5, 2026)_
+- **Deleted branch &#x60;fix/cache-persistence-await-20261124&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Dec 5, 2026)_
 - **Deleted branch &#x60;dependabot/github_actions/actions-871292981e&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Dec 5, 2026)_
 - **Created branch &#x60;search-field-clear&#x60; in [sametcn99/packageinstaller](https://github.com/sametcn99/packageinstaller)** _(Dec 3, 2026)_
 - **Deleted branch &#x60;dependabot/bun/website/dev-dependencies-0dc227c09d&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Dec 5, 2026)_
@@ -486,8 +488,6 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Deleted branch &#x60;probe/main-ci-health&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Nov 20, 2026)_
 - **Created branch &#x60;probe/main-ci-health&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Nov 20, 2026)_
 - **Created branch &#x60;probe/bisect-3bbf544&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Nov 20, 2026)_
-- **Created branch &#x60;tuiv2&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Nov 19, 2026)_
-- **Deleted branch &#x60;feature/improve-responsive-ui-shell&#x60; in [sametcn99/server](https://github.com/sametcn99/server)** _(Nov 21, 2026)_
 
 </details>
 
