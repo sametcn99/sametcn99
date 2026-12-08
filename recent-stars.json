@@ -1,5 +1,10 @@
 [
 	{
+		"repoId": 1241027582,
+		"login": "PereyraPaula",
+		"date": "2026-12-07T23:10:35Z"
+	},
+	{
 		"repoId": 1416239012,
 		"login": "tgp520888-ship-it",
 		"date": "2026-12-05T11:21:42Z"
@@ -93,10 +98,5 @@
 		"repoId": 847993143,
 		"login": "sametcn99",
 		"date": "2026-10-27T18:52:29Z"
-	},
-	{
-		"repoId": 857205171,
-		"login": "sametcn99",
-		"date": "2026-10-27T18:52:26Z"
 	}
 ]
