@@ -113,7 +113,7 @@ I publish notes, guides, and project write-ups about software engineering, tooli
 | Metric                    | Value                                   |
 | :------------------------ | :-------------------------------------- |
 | **Total Stars Earned**    | 242                                     |
-| **Commits (7d)**          | 110+                                    |
+| **Commits (7d)**          | 120+                                    |
 | **Total Repositories**    | 94                                      |
 | **Active Repositories**   | 81                                      |
 | **Forked Repositories**   | 13                                      |
