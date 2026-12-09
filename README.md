@@ -128,15 +128,16 @@ Recent releases across my repositories:
 
 | Release                                                                                                      | Repository                                                            |  Published  | Status |
 | :----------------------------------------------------------------------------------------------------------- | :-------------------------------------------------------------------- | :---------: | :----: |
+| [**v1.0.5**](https://github.com/sametcn99/omarchy-bar-scroll/releases/tag/v1.0.5) — Omarchy Bar Scroll 1.0.5 | [omarchy-bar-scroll](https://github.com/sametcn99/omarchy-bar-scroll) | Dec 9, 2026 | Stable |
 | [**v1.0.4**](https://github.com/sametcn99/omarchy-bar-scroll/releases/tag/v1.0.4) — Omarchy Bar Scroll 1.0.4 | [omarchy-bar-scroll](https://github.com/sametcn99/omarchy-bar-scroll) | Dec 6, 2026 | Stable |
 | [**v1.0.3**](https://github.com/sametcn99/omarchy-bar-scroll/releases/tag/v1.0.3) — Omarchy Bar Scroll 1.0.3 | [omarchy-bar-scroll](https://github.com/sametcn99/omarchy-bar-scroll) | Dec 6, 2026 | Stable |
 | [**v1.0.2**](https://github.com/sametcn99/omarchy-bar-scroll/releases/tag/v1.0.2) — Omarchy Bar Scroll 1.0.2 | [omarchy-bar-scroll](https://github.com/sametcn99/omarchy-bar-scroll) | Dec 6, 2026 | Stable |
 | [**v1.0.1**](https://github.com/sametcn99/omarchy-bar-scroll/releases/tag/v1.0.1) — Omarchy Bar Scroll 1.0.1 | [omarchy-bar-scroll](https://github.com/sametcn99/omarchy-bar-scroll) | Dec 6, 2026 | Stable |
-| [**v1.0.0**](https://github.com/sametcn99/omarchy-bar-scroll/releases/tag/v1.0.0) — Omarchy Bar Scroll 1.0.0 | [omarchy-bar-scroll](https://github.com/sametcn99/omarchy-bar-scroll) | Dec 6, 2026 | Stable |
 
 <details>
   <summary>Show 15 more releases...</summary>
 
+- [**v1.0.0**](https://github.com/sametcn99/omarchy-bar-scroll/releases/tag/v1.0.0) — Omarchy Bar Scroll 1.0.0 in [omarchy-bar-scroll](https://github.com/sametcn99/omarchy-bar-scroll) _(Dec 6, 2026)_
 - [**v1.0.12**](https://github.com/sametcn99/repotruck/releases/tag/v1.0.12) — v1.0.12 in [repotruck](https://github.com/sametcn99/repotruck) _(Dec 5, 2026)_
 - [**v1.0.11**](https://github.com/sametcn99/repotruck/releases/tag/v1.0.11) — v1.0.11 in [repotruck](https://github.com/sametcn99/repotruck) _(Dec 5, 2026)_
 - [**v1.0.5**](https://github.com/sametcn99/tg-bot-studio/releases/tag/v1.0.5) — v1.0.5 in [tg-bot-studio](https://github.com/sametcn99/tg-bot-studio) _(Dec 4, 2026)_
@@ -151,7 +152,6 @@ Recent releases across my repositories:
 - [**v1.0.2**](https://github.com/sametcn99/catchapage/releases/tag/v1.0.2) — Catchapage v1.0.2 in [catchapage](https://github.com/sametcn99/catchapage) _(Dec 1, 2026)_
 - [**v1.0.1**](https://github.com/sametcn99/catchapage/releases/tag/v1.0.1) — Catchapage v1.0.1 in [catchapage](https://github.com/sametcn99/catchapage) _(Nov 29, 2026)_
 - [**v1.0.0**](https://github.com/sametcn99/catchapage/releases/tag/v1.0.0) — Catchapage v1.0.0 in [catchapage](https://github.com/sametcn99/catchapage) _(Nov 29, 2026)_
-- [**v1.2.4**](https://github.com/sametcn99/linkedin-hide-viewed-jobs/releases/tag/v1.2.4) — v1.2.4 in [linkedin-hide-viewed-jobs](https://github.com/sametcn99/linkedin-hide-viewed-jobs) _(Nov 29, 2026)_
 
 </details>
 
@@ -168,7 +168,7 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/repotruck-omarchy](https://github.com/sametcn99/repotruck-omarchy): [Move the repository folder action below the list](https://github.com/sametcn99/repotruck-omarchy/commit/c599ce93899a8a6514662cf59606040652151355)** _(Dec 5, 2026)_
 
 <details>
-  <summary>Show 179 more pushes...</summary>
+  <summary>Show 178 more pushes...</summary>
 
 - **Pushed to &#x60;main&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [b4ebd46...62d29c7](https://github.com/sametcn99/repotruck/compare/b4ebd460ad9ae0b61dc8f59ee7ba24449e0a7a2c...62d29c731fd0c5a483df62e7acef6755cb022764)** _(Dec 5, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [78f1c7d...e7b5de0](https://github.com/sametcn99/repotruck/compare/78f1c7d0b1b8ffb8b59785916049961c2d1e9f9e...e7b5de08b1993bcb8b4b6902fe2db83a0b3ff4de)** _(Dec 5, 2026)_
@@ -348,7 +348,6 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Pushed to &#x60;tuiv2&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [96af603...9ca67cd](https://github.com/sametcn99/repotruck/compare/96af6039ba3f8c139e741b8b66a3f46793910c32...9ca67cd47a523fbe2a72481b5327d22eda36ea7e)** _(Nov 20, 2026)_
 - **Pushed to &#x60;tuiv2&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [67cd686...96af603](https://github.com/sametcn99/repotruck/compare/67cd6868fca4988ffd2ff8b033158f36183ee730...96af6039ba3f8c139e741b8b66a3f46793910c32)** _(Nov 20, 2026)_
 - **Pushed to &#x60;tuiv2&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [5de8044...02c205f](https://github.com/sametcn99/repotruck/compare/5de80449ea9d8990bb55cf3a1a524dffaaf1db9e...02c205f71f04f219ab9ce3a1cb3ba3e817d887cb)** _(Nov 20, 2026)_
-- **Pushed to &#x60;tuiv2&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [718e411...75e5d7a](https://github.com/sametcn99/repotruck/compare/718e4113287d0d89402729dd854918ef5807ccdd...75e5d7a7e011ad9066861096f788774827ad1907)** _(Nov 20, 2026)_
 
 </details>
 
@@ -463,8 +462,8 @@ Recent public activity across pull requests, discussions, releases, and other op
 
 - **Created branch &#x60;ci/board-connectivity&#x60; in [sametcn99/tahta-kilit](https://github.com/sametcn99/tahta-kilit)** _(Dec 6, 2026)_
 - **Forked [k-eren-k/tahta-kilit](https://github.com/k-eren-k/tahta-kilit) to [sametcn99/tahta-kilit](https://github.com/sametcn99/tahta-kilit)** _(Dec 6, 2026)_
-- **Deleted branch &#x60;fix/acceptance-async-boundaries-20261124&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Dec 5, 2026)_
 - **Deleted branch &#x60;fix/cache-persistence-await-20261124&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Dec 5, 2026)_
+- **Deleted branch &#x60;fix/acceptance-async-boundaries-20261124&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Dec 5, 2026)_
 - **Deleted branch &#x60;dependabot/github_actions/actions-871292981e&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Dec 5, 2026)_
 - **Created branch &#x60;search-field-clear&#x60; in [sametcn99/packageinstaller](https://github.com/sametcn99/packageinstaller)** _(Dec 3, 2026)_
 - **Deleted branch &#x60;dependabot/bun/website/dev-dependencies-0dc227c09d&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Dec 5, 2026)_
