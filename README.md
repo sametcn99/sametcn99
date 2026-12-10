@@ -116,7 +116,7 @@ I publish notes, guides, and project write-ups about software engineering, tooli
 | Metric                    | Value                                    |
 | :------------------------ | :--------------------------------------- |
 | **Total Stars Earned**    | 242                                      |
-| **Commits (7d)**          | 130+                                     |
+| **Commits (7d)**          | 140+                                     |
 | **Total Repositories**    | 95                                       |
 | **Active Repositories**   | 82                                       |
 | **Forked Repositories**   | 13                                       |
@@ -164,17 +164,18 @@ Recent public activity across pull requests, discussions, releases, and other op
 
 ### Pushes
 
-| Activity                                                                                                                                                                                            | Repository                                                                    |    Date     |
-| :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :---------------------------------------------------------------------------- | :---------: |
-| Pushed 1 commit to &#x60;main&#x60;: [Describe the agent-driven Omarchy workflow](https://github.com/sametcn99/dotfiles/commit/b052d020c320c34615adef81eb1f3199830b9cf6)                            | [sametcn99/dotfiles](https://github.com/sametcn99/dotfiles)                   | Dec 9, 2026 |
-| Pushed 1 commit to &#x60;main&#x60;: [Add Fathom bindings and Glassy Bibata cursor](https://github.com/sametcn99/dotfiles/commit/f0458df1847e6d7c2cb77c7a86192227438206d9)                          | [sametcn99/dotfiles](https://github.com/sametcn99/dotfiles)                   | Dec 9, 2026 |
-| Pushed 1 commit to &#x60;main&#x60;: [Hide the border for a lone tiled window](https://github.com/sametcn99/dotfiles/commit/e4a44188d42cb8ed58be533a77ed5d26134513b4)                               | [sametcn99/dotfiles](https://github.com/sametcn99/dotfiles)                   | Dec 8, 2026 |
-| Pushed 1 commit to &#x60;main&#x60;: [Record the taller top bar and disabled dock](https://github.com/sametcn99/dotfiles/commit/a977dc7d8e33d5b1073b2e9f3ae6bb82b233320d)                           | [sametcn99/dotfiles](https://github.com/sametcn99/dotfiles)                   | Dec 9, 2026 |
-| Pushed 1 commit to &#x60;main&#x60;: [Unify the repotruck panel and clone repositories from search](https://github.com/sametcn99/repotruck-omarchy/commit/14bfdc6f170d6b062bd21275c7512bc8238f6954) | [sametcn99/repotruck-omarchy](https://github.com/sametcn99/repotruck-omarchy) | Dec 8, 2026 |
+| Activity                                                                                                                                                                                            | Repository                                                                                      |     Date     |
+| :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :---------------------------------------------------------------------------------------------- | :----------: |
+| Pushed 1 commit to &#x60;main&#x60;: [Add 200 curated computer science learning resources](https://github.com/sametcn99/computer-science-resources/commit/3f6b7a1661c3df690a6e65ab00cb1451b4a0c0ad) | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 10, 2026 |
+| Pushed 1 commit to &#x60;main&#x60;: [Describe the agent-driven Omarchy workflow](https://github.com/sametcn99/dotfiles/commit/b052d020c320c34615adef81eb1f3199830b9cf6)                            | [sametcn99/dotfiles](https://github.com/sametcn99/dotfiles)                                     | Dec 9, 2026  |
+| Pushed 1 commit to &#x60;main&#x60;: [Add Fathom bindings and Glassy Bibata cursor](https://github.com/sametcn99/dotfiles/commit/f0458df1847e6d7c2cb77c7a86192227438206d9)                          | [sametcn99/dotfiles](https://github.com/sametcn99/dotfiles)                                     | Dec 9, 2026  |
+| Pushed 1 commit to &#x60;main&#x60;: [Hide the border for a lone tiled window](https://github.com/sametcn99/dotfiles/commit/e4a44188d42cb8ed58be533a77ed5d26134513b4)                               | [sametcn99/dotfiles](https://github.com/sametcn99/dotfiles)                                     | Dec 8, 2026  |
+| Pushed 1 commit to &#x60;main&#x60;: [Record the taller top bar and disabled dock](https://github.com/sametcn99/dotfiles/commit/a977dc7d8e33d5b1073b2e9f3ae6bb82b233320d)                           | [sametcn99/dotfiles](https://github.com/sametcn99/dotfiles)                                     | Dec 9, 2026  |
 
 <details>
-  <summary>Show 175 more pushes...</summary>
+  <summary>Show 174 more pushes...</summary>
 
+- **Pushed to &#x60;main&#x60; in [sametcn99/repotruck-omarchy](https://github.com/sametcn99/repotruck-omarchy): [9296afa...14bfdc6](https://github.com/sametcn99/repotruck-omarchy/compare/9296afa9737dd77d073d0b00e5dd2db2ac180d96...14bfdc6f170d6b062bd21275c7512bc8238f6954)** _(Dec 8, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/dotfiles](https://github.com/sametcn99/dotfiles): [bd863f5...68dc49b](https://github.com/sametcn99/dotfiles/compare/bd863f593f5ab9c26a05a61e58be92b314325a07...68dc49bed519186c102c8cd22744310f5ffec31d)** _(Dec 7, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/dotfiles](https://github.com/sametcn99/dotfiles): [ee994a4...bd863f5](https://github.com/sametcn99/dotfiles/compare/ee994a48b856a2bdb11594783449026b1c973639...bd863f593f5ab9c26a05a61e58be92b314325a07)** _(Dec 7, 2026)_
 - **Pushed to &#x60;feat/arch-linux-package&#x60; in [sametcn99/traycer](https://github.com/sametcn99/traycer): [e8b495c...3517a1c](https://github.com/sametcn99/traycer/compare/e8b495c513a604171d5c8e8fda2af1e41b879bba...3517a1c9fd06c62c59d7689f71acbb4780f98015)** _(Dec 5, 2026)_
@@ -348,8 +349,6 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Pushed to &#x60;main&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [44574d9...6eedc1e](https://github.com/sametcn99/repotruck/compare/44574d9a0b9768523a8faa51b0bd90d067f277b3...6eedc1ee6593ad9c7392cf04518a7c882aa82c05)** _(Nov 21, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [77f6b69...e94588a](https://github.com/sametcn99/repotruck/compare/77f6b690fad922cf86601abf2d0e724e08c37de0...e94588a30427c3dc9bcd5ad219bad58f68ac136f)** _(Nov 20, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [a26630b...ed66163](https://github.com/sametcn99/repotruck/compare/a26630b650dd4f7e5066e4a5b18c0f2dde84621f...ed6616372ac5b136ccc50d4622fb5ec45eeb4afb)** _(Nov 20, 2026)_
-- **Pushed to &#x60;main&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [0ed1878...d1d7d20](https://github.com/sametcn99/repotruck/compare/0ed1878ce3ffb43345b90ea427d206dbdeb9d73b...d1d7d20ac6dcc906c9e980c09048ec890abd938a)** _(Nov 20, 2026)_
-- **Pushed to &#x60;tuiv2&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [1ca5fc0...41d0b91](https://github.com/sametcn99/repotruck/compare/1ca5fc07fd4b6c4464e0eaf987d6a635785a208c...41d0b91a7e0a5c7dfe1b1b3720754c80483d6042)** _(Nov 20, 2026)_
 
 </details>
 
@@ -395,17 +394,18 @@ Recent public activity across pull requests, discussions, releases, and other op
 
 ### Starred Repositories
 
-| Repository                                                                                      |   Starred   |
-| :---------------------------------------------------------------------------------------------- | :---------: |
-| [**DistriNet/tranco-list**](https://github.com/DistriNet/tranco-list)                           | Dec 9, 2026 |
-| [**jrmmhm/omarchy-pocket**](https://github.com/jrmmhm/omarchy-pocket)                           | Dec 9, 2026 |
-| [**programmersd21/the_quickshell_book**](https://github.com/programmersd21/the_quickshell_book) | Dec 8, 2026 |
-| [**alibaba/open-code-review**](https://github.com/alibaba/open-code-review)                     | Dec 7, 2026 |
-| [**OpenBMB/MiniCPM**](https://github.com/OpenBMB/MiniCPM)                                       | Dec 6, 2026 |
+| Repository                                                                                      |   Starred    |
+| :---------------------------------------------------------------------------------------------- | :----------: |
+| [**owainharris/omarchy-notifications**](https://github.com/owainharris/omarchy-notifications)   | Dec 10, 2026 |
+| [**DistriNet/tranco-list**](https://github.com/DistriNet/tranco-list)                           | Dec 9, 2026  |
+| [**jrmmhm/omarchy-pocket**](https://github.com/jrmmhm/omarchy-pocket)                           | Dec 9, 2026  |
+| [**programmersd21/the_quickshell_book**](https://github.com/programmersd21/the_quickshell_book) | Dec 8, 2026  |
+| [**alibaba/open-code-review**](https://github.com/alibaba/open-code-review)                     | Dec 7, 2026  |
 
 <details>
-  <summary>Show 50 more starred repositories...</summary>
+  <summary>Show 51 more starred repositories...</summary>
 
+- **Starred [OpenBMB/MiniCPM](https://github.com/OpenBMB/MiniCPM)** _(Dec 6, 2026)_
 - **Starred [peternaame-boop/ytm-player](https://github.com/peternaame-boop/ytm-player)** _(Dec 6, 2026)_
 - **Starred [hugorolimf/omarchy-bar](https://github.com/hugorolimf/omarchy-bar)** _(Dec 6, 2026)_
 - **Starred [TheLinuxITGuy/Toolbox](https://github.com/TheLinuxITGuy/Toolbox)** _(Dec 5, 2026)_
