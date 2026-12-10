@@ -511,7 +511,7 @@ Issues, pull requests, and community discussions across my repositories.
 | [**test(tui): await page writes before cleaning acceptance fixtures**](https://github.com/sametcn99/repotruck/pull/21) | [sametcn99/repotruck](https://github.com/sametcn99/repotruck) | merged | Updated Dec 5, 2026 |
 
 <details>
-  <summary>Show 39 more pull requests...</summary>
+  <summary>Show 27 more pull requests...</summary>
 
 - [**Harden workspace workflows and deepen CLI/TUI acceptance coverage**](https://github.com/sametcn99/repotruck/pull/19) in [sametcn99/repotruck](https://github.com/sametcn99/repotruck) _(merged, Updated Dec 5, 2026)_
 - [**Keep tags tappable on short calendar events**](https://github.com/sametcn99/booking-calendar/pull/13) in [sametcn99/booking-calendar](https://github.com/sametcn99/booking-calendar) _(merged, Updated Nov 26, 2026)_
@@ -526,7 +526,6 @@ Issues, pull requests, and community discussions across my repositories.
 - [**refactor extension UI and frame detection**](https://github.com/sametcn99/linkedin-hide-viewed-jobs/pull/5) in [sametcn99/linkedin-hide-viewed-jobs](https://github.com/sametcn99/linkedin-hide-viewed-jobs) _(merged, Updated Aug 14, 2026)_
 - [**Install Vercel Web Analytics**](https://github.com/sametcn99/gh-block-spam-accounts/pull/1) in [sametcn99/gh-block-spam-accounts](https://github.com/sametcn99/gh-block-spam-accounts) _(closed, Updated Jun 16, 2026)_
 - [**Install Vercel Speed Insights**](https://github.com/sametcn99/gh-block-spam-accounts/pull/2) in [sametcn99/gh-block-spam-accounts](https://github.com/sametcn99/gh-block-spam-accounts) _(merged, Updated Jun 13, 2026)_
-- [**[codex] fix css export path**](https://github.com/sametcn99/vitepress-mermaid-renderer/pull/11) in [sametcn99/vitepress-mermaid-renderer](https://github.com/sametcn99/vitepress-mermaid-renderer) _(merged, Updated Jun 13, 2026)_
 - [**chore: update dependencies in package.json**](https://github.com/sametcn99/booking-calendar/pull/11) in [sametcn99/booking-calendar](https://github.com/sametcn99/booking-calendar) _(merged, Updated Apr 4, 2026)_
 - [**Caldav**](https://github.com/sametcn99/booking-calendar/pull/10) in [sametcn99/booking-calendar](https://github.com/sametcn99/booking-calendar) _(merged, Updated Apr 4, 2026)_
 - [**Dev**](https://github.com/sametcn99/booking-calendar/pull/9) in [sametcn99/booking-calendar](https://github.com/sametcn99/booking-calendar) _(merged, Updated Mar 16, 2026)_
@@ -539,18 +538,7 @@ Issues, pull requests, and community discussions across my repositories.
 - [**.**](https://github.com/sametcn99/mermaid-viewer/pull/1) in [sametcn99/mermaid-viewer](https://github.com/sametcn99/mermaid-viewer) _(merged, Updated May 8, 2025)_
 - [**feat: add edit env var without opening the file**](https://github.com/sametcn99/env-protector/pull/3) in [sametcn99/env-protector](https://github.com/sametcn99/env-protector) _(merged, Updated Nov 29, 2024)_
 - [**Dev**](https://github.com/sametcn99/env-protector/pull/1) in [sametcn99/env-protector](https://github.com/sametcn99/env-protector) _(merged, Updated Sep 16, 2024)_
-- [**Dev**](https://github.com/sametcn99/electron-widgets/pull/23) in [sametcn99/electron-widgets](https://github.com/sametcn99/electron-widgets) _(merged, Updated May 8, 2024)_
-- [**Update package.json and src/types/index.d.ts, add rss-feed-parser and…**](https://github.com/sametcn99/electron-widgets/pull/22) in [sametcn99/electron-widgets](https://github.com/sametcn99/electron-widgets) _(merged, Updated May 3, 2024)_
 - [**Update next.config.js and package.json**](https://github.com/sametcn99/personal-website/pull/1) in [sametcn99/personal-website](https://github.com/sametcn99/personal-website) _(merged, Updated May 1, 2024)_
-- [**Update renderer.js**](https://github.com/sametcn99/electron-widgets/pull/21) in [sametcn99/electron-widgets](https://github.com/sametcn99/electron-widgets) _(merged, Updated Apr 30, 2024)_
-- [**Merge pull request #19 from sametcn99/master**](https://github.com/sametcn99/electron-widgets/pull/20) in [sametcn99/electron-widgets](https://github.com/sametcn99/electron-widgets) _(merged, Updated Apr 23, 2024)_
-- [**2.0.2 Release**](https://github.com/sametcn99/electron-widgets/pull/19) in [sametcn99/electron-widgets](https://github.com/sametcn99/electron-widgets) _(merged, Updated Apr 23, 2024)_
-- [**Merge pull request #16 from sametcn99/master**](https://github.com/sametcn99/electron-widgets/pull/17) in [sametcn99/electron-widgets](https://github.com/sametcn99/electron-widgets) _(merged, Updated Apr 20, 2024)_
-- [**merge**](https://github.com/sametcn99/electron-widgets/pull/16) in [sametcn99/electron-widgets](https://github.com/sametcn99/electron-widgets) _(merged, Updated Apr 16, 2024)_
-- [**widget ui**](https://github.com/sametcn99/electron-widgets/pull/15) in [sametcn99/electron-widgets](https://github.com/sametcn99/electron-widgets) _(merged, Updated Apr 14, 2024)_
-- [**Update README.md**](https://github.com/sametcn99/electron-widgets/pull/13) in [sametcn99/electron-widgets](https://github.com/sametcn99/electron-widgets) _(merged, Updated Mar 29, 2024)_
-- [**clock update**](https://github.com/sametcn99/electron-widgets/pull/11) in [sametcn99/electron-widgets](https://github.com/sametcn99/electron-widgets) _(merged, Updated Mar 26, 2024)_
-- [**init**](https://github.com/sametcn99/electron-widgets/pull/9) in [sametcn99/electron-widgets](https://github.com/sametcn99/electron-widgets) _(merged, Updated Mar 26, 2024)_
 - [**Create LICENSE**](https://github.com/sametcn99/ResumeBuilder/pull/1) in [sametcn99/ResumeBuilder](https://github.com/sametcn99/ResumeBuilder) _(closed, Updated Jan 12, 2023)_
 
 </details>
@@ -599,8 +587,8 @@ Issues, pull requests, and community discussions across my repositories.
 <details>
   <summary>Show 13 forked repositories...</summary>
 
-- [**k-eren-k/tahta-kilit**](https://github.com/sametcn99/tahta-kilit) — JavaScript · Updated Dec 6, 2026<br />No description provided.
-- [**traycerai/traycer**](https://github.com/sametcn99/traycer) · Updated Dec 5, 2026<br />Traycer: Nerve Center for Agentic Coding
+- [**sametcn99/tahta-kilit**](https://github.com/sametcn99/tahta-kilit) — JavaScript · Updated Dec 6, 2026<br />No description provided.
+- [**sametcn99/traycer**](https://github.com/sametcn99/traycer) · Updated Dec 5, 2026<br />Traycer: Nerve Center for Agentic Coding
 - [**CachyOS/packageinstaller**](https://github.com/sametcn99/packageinstaller) · Updated Dec 3, 2026<br />Simple Software Application Package Installer for CachyOS which helps setting up &amp; installing applications
 
 - [**gotify/server**](https://github.com/sametcn99/server) — Go · Updated Nov 21, 2026<br />A simple server for sending and receiving messages in real-time per WebSocket. (Includes a sleek web-ui)
@@ -609,7 +597,7 @@ Issues, pull requests, and community discussions across my repositories.
 - [**libredirect/instances**](https://github.com/sametcn99/instances) · Updated May 6, 2026<br />Automated instances list for LibRedirect
 - [**belikellwyd/vitepress-image-viewer**](https://github.com/sametcn99/vitepress-image-viewer) — JavaScript · Updated Feb 23, 2026<br />VitePress image viewer with zoom, drag, fullscreen overlay, captions and download button. Automatically enhances all images on the page. Built with Vue 3.
 - [**alexander4096/crono-event**](https://github.com/sametcn99/crono-event) · Updated Feb 7, 2026<br />This program is a timer for events and activities that allows you to set the time and set alarms.
-- [**LetterBoxd-Stats/letterboxd-api**](https://github.com/sametcn99/letterboxd-api) — Python · Updated Feb 2, 2026<br />An API to expose scraped Letterboxd data
+- [**sametcn99/letterboxd-api**](https://github.com/sametcn99/letterboxd-api) — Python · Updated Feb 2, 2026<br />An API to expose scraped Letterboxd data
 - [**mogretici/nestlens**](https://github.com/sametcn99/nestlens) — TypeScript · Updated Jan 25, 2026<br />Laravel Telescope-inspired debugging and monitoring for NestJS. Track requests, queries, exceptions, jobs, and 14 more watchers with a beautiful real-time dashboard.
 - [**yusufipk/RepoHub**](https://github.com/sametcn99/RepoHub) — TypeScript · Updated Dec 5, 2025<br />RepoHub provides a unified interface for package discovery and installation across different operating systems.
 - [**TobiasPankner/Letterboxd-to-IMDb**](https://github.com/sametcn99/Letterboxd-to-IMDb) — Python · Updated Jun 28, 2025<br />Import your Letterboxd ratings into IMDb
