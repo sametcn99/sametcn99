@@ -32,7 +32,7 @@
 | [**golter**](https://github.com/sametcn99/golter)                                         | TUI file converter built with Go                                                                       |     Go     |     — | Nov 26, 2026 | [Repo](https://github.com/sametcn99/golter) · [Demo](https://golter.vercel.app)                                                          |
 | [**catchapage**](https://github.com/sametcn99/catchapage)                                 | an automated page capture toolkit that crawls a curated list of URLs, renders each page in multiple…   | TypeScript |     — | Dec 2, 2026  | [Repo](https://github.com/sametcn99/catchapage)                                                                                          |
 | [**libredirect-mobile**](https://github.com/sametcn99/libredirect-mobile)                 | LibRedirect Mobile is an Android URL routing app. It intercepts links to services such as YouTube,…    |   Kotlin   |   ★ 5 | Nov 25, 2026 | [Repo](https://github.com/sametcn99/libredirect-mobile)                                                                                  |
-| [**computer-science-resources**](https://github.com/sametcn99/computer-science-resources) | A community-curated computer science resource archive with coding challenges, open university cours…   | TypeScript |   ★ 2 | Dec 9, 2026  | [Repo](https://github.com/sametcn99/computer-science-resources) · [Demo](https://computer-science-resources.vercel.app)                  |
+| [**computer-science-resources**](https://github.com/sametcn99/computer-science-resources) | A community-curated computer science resource archive with coding challenges, open university cours…   | TypeScript |   ★ 2 | Dec 10, 2026 | [Repo](https://github.com/sametcn99/computer-science-resources) · [Demo](https://computer-science-resources.vercel.app)                  |
 | [**gotify-web-extension**](https://github.com/sametcn99/gotify-web-extension)             | A browser extension for monitoring a self-hosted Gotify server and receiving native desktop notific…   | TypeScript |   ★ 2 | Oct 26, 2026 | [Repo](https://github.com/sametcn99/gotify-web-extension)                                                                                |
 | [**tg-bot-studio**](https://github.com/sametcn99/tg-bot-studio)                           | A self-hosted web application for managing multiple Telegram bots and Telegram Mini Apps (TMAs) fro…   | TypeScript |   ★ 4 | Dec 5, 2026  | [Repo](https://github.com/sametcn99/tg-bot-studio) · [Demo](https://sametcn99.github.io/tg-bot-studio/)                                  |
 | [**tcptui**](https://github.com/sametcn99/tcptui)                                         | Terminal TCP and UDP monitor for Windows, Linux, and macOS. Built in Rust with Ratatui, with a scri…   |    Rust    |   ★ 1 | Nov 26, 2026 | [Repo](https://github.com/sametcn99/tcptui) · [Demo](https://sametcn99.github.io/tcptui/)                                                |
@@ -113,7 +113,7 @@ I publish notes, guides, and project write-ups about software engineering, tooli
 | Metric                    | Value                                    |
 | :------------------------ | :--------------------------------------- |
 | **Total Stars Earned**    | 242                                      |
-| **Commits (7d)**          | 120+                                     |
+| **Commits (7d)**          | 130+                                     |
 | **Total Repositories**    | 95                                       |
 | **Active Repositories**   | 82                                       |
 | **Forked Repositories**   | 13                                       |
@@ -161,15 +161,17 @@ Recent public activity across pull requests, discussions, releases, and other op
 
 ### Pushes
 
+- **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/dotfiles](https://github.com/sametcn99/dotfiles): [Hide the border for a lone tiled window](https://github.com/sametcn99/dotfiles/commit/e4a44188d42cb8ed58be533a77ed5d26134513b4)** _(Dec 8, 2026)_
+- **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/dotfiles](https://github.com/sametcn99/dotfiles): [Record the taller top bar and disabled dock](https://github.com/sametcn99/dotfiles/commit/a977dc7d8e33d5b1073b2e9f3ae6bb82b233320d)** _(Dec 9, 2026)_
 - **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/repotruck-omarchy](https://github.com/sametcn99/repotruck-omarchy): [Unify the repotruck panel and clone repositories from search](https://github.com/sametcn99/repotruck-omarchy/commit/14bfdc6f170d6b062bd21275c7512bc8238f6954)** _(Dec 8, 2026)_
 - **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/dotfiles](https://github.com/sametcn99/dotfiles): [Add desktop overview and rename theme to Glassy Black](https://github.com/sametcn99/dotfiles/commit/68dc49bed519186c102c8cd22744310f5ffec31d)** _(Dec 7, 2026)_
 - **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/dotfiles](https://github.com/sametcn99/dotfiles): [Record Flatpak menu and Spaces settings](https://github.com/sametcn99/dotfiles/commit/bd863f593f5ab9c26a05a61e58be92b314325a07)** _(Dec 7, 2026)_
-- **Pushed 1 commit to &#x60;feat/arch-linux-package&#x60; in [sametcn99/traycer](https://github.com/sametcn99/traycer): [docs(desktop): match the pacman update notification](https://github.com/sametcn99/traycer/commit/3517a1c9fd06c62c59d7689f71acbb4780f98015)** _(Dec 5, 2026)_
-- **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/repotruck-omarchy](https://github.com/sametcn99/repotruck-omarchy): [Move the repository folder action below the list](https://github.com/sametcn99/repotruck-omarchy/commit/c599ce93899a8a6514662cf59606040652151355)** _(Dec 5, 2026)_
 
 <details>
   <summary>Show 176 more pushes...</summary>
 
+- **Pushed to &#x60;feat/arch-linux-package&#x60; in [sametcn99/traycer](https://github.com/sametcn99/traycer): [e8b495c...3517a1c](https://github.com/sametcn99/traycer/compare/e8b495c513a604171d5c8e8fda2af1e41b879bba...3517a1c9fd06c62c59d7689f71acbb4780f98015)** _(Dec 5, 2026)_
+- **Pushed to &#x60;main&#x60; in [sametcn99/repotruck-omarchy](https://github.com/sametcn99/repotruck-omarchy): [2954db5...c599ce9](https://github.com/sametcn99/repotruck-omarchy/compare/2954db59c7c8834ed92b6bb1eb421144831fcebf...c599ce93899a8a6514662cf59606040652151355)** _(Dec 5, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [b4ebd46...62d29c7](https://github.com/sametcn99/repotruck/compare/b4ebd460ad9ae0b61dc8f59ee7ba24449e0a7a2c...62d29c731fd0c5a483df62e7acef6755cb022764)** _(Dec 5, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [78f1c7d...e7b5de0](https://github.com/sametcn99/repotruck/compare/78f1c7d0b1b8ffb8b59785916049961c2d1e9f9e...e7b5de08b1993bcb8b4b6902fe2db83a0b3ff4de)** _(Dec 5, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/dotfiles](https://github.com/sametcn99/dotfiles): [d3fa226...ee994a4](https://github.com/sametcn99/dotfiles/compare/d3fa22637620d6a48d9570fb739b0a461e548a14...ee994a48b856a2bdb11594783449026b1c973639)** _(Dec 7, 2026)_
@@ -344,8 +346,6 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Pushed to &#x60;tuiv2&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [64a4032...7155204](https://github.com/sametcn99/repotruck/compare/64a40322304e8bb8f093255a194d8c7c5d558fdd...715520400b201c534dab249d847b5070c0a54c00)** _(Nov 20, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/reddit-rss-api](https://github.com/sametcn99/reddit-rss-api): [c6d15ea...61e4815](https://github.com/sametcn99/reddit-rss-api/compare/c6d15eacbfb5ae4caae8acd1a758271ea48948c2...61e4815a5057deb6345df2d1d3148398df07329a)** _(Nov 21, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [3c8ea63...0ed1878](https://github.com/sametcn99/repotruck/compare/3c8ea63ac8c87e7f852ae1d5d821c3518e731a83...0ed1878ce3ffb43345b90ea427d206dbdeb9d73b)** _(Nov 20, 2026)_
-- **Pushed to &#x60;tuiv2&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [3bbf544...1ca5fc0](https://github.com/sametcn99/repotruck/compare/3bbf54445908440a2898dcc29c280628628cd295...1ca5fc07fd4b6c4464e0eaf987d6a635785a208c)** _(Nov 20, 2026)_
-- **Pushed to &#x60;tuiv2&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [96af603...9ca67cd](https://github.com/sametcn99/repotruck/compare/96af6039ba3f8c139e741b8b66a3f46793910c32...9ca67cd47a523fbe2a72481b5327d22eda36ea7e)** _(Nov 20, 2026)_
 
 </details>
 
