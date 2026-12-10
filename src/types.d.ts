@@ -91,6 +91,19 @@ type RepoDiscussion = {
 	lastComment: DiscussionComment | null;
 };
 
+/** A public issue, pull request or discussion in another owner's repository. */
+type Contribution = {
+	kind: "Issue" | "PullRequest" | "Discussion";
+	title: string;
+	url: string;
+	repoName: string;
+	repoUrl: string;
+	status: "Open" | "Closed" | "Merged" | "Answered";
+	authored: boolean;
+	action?: { label: "Commented" | "Reviewed"; url: string; date: string };
+	date: string;
+};
+
 /** Contract implemented by each GitHub/feed fetcher in this repo. */
 interface IDataFetcher<T> {
 	fetch(): Promise<T>;

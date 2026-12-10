@@ -12,6 +12,7 @@
 - [Releases](#releases)
 - [Recent GitHub Activity](#recent-github-activity)
 - [Collaboration](#collaboration)
+- [Contribution](#contribution)
 - [More Repositories](#more-repositories)
 - [Recent Stars and Forks](#recent-stars-and-forks)
 
@@ -42,11 +43,13 @@
 
 I publish notes, guides, and project write-ups about software engineering, tooling, and things I learn while building.
 
-- [**th0ughts**](https://sametcc.me/project/th0ughts) _(published: Dec 2, 2026)_<br />A self-hosted microblog for one author. Publish Markdown posts on your own domain, host threaded discussions, and customize the timeline with a single HTML file.
-- [**Hype-Driven Development in the Age of AI**](https://sametcc.me/blog/hype-driven-development) _(published: Nov 14, 2026)_<br />Model launches increasingly feel the same, and the fatigue is measurable. What research actually says about homogenization, benchmark gaming and the psychology of hype, and a calmer way to build.
-- [**rcptx**](https://sametcc.me/project/rcptx) _(published: Nov 10, 2026)_<br />A command-line tool that checks whether email addresses on a domain really exist — by asking the mail server directly, without sending a single email.
-- [**Hiretea**](https://sametcc.me/project/hiretea) _(published: Oct 31, 2026)_<br />A transparent, evidence-driven technical hiring platform that runs applications, structured assessments, repository-based challenges, live interviews and auditable decisions in one workspace, deployable self-hosted or as SaaS.
-- [**repotruck**](https://sametcc.me/project/repotruck) _(published: Oct 24, 2026)_<br />One tool that mirrors your whole GitHub into a tidy local folder layout and keeps it in sync — with a built-in map for AI coding agents.
+| Title                                                                                           | Summary                                                                                                                                                                                                                            |  Published   |
+| :---------------------------------------------------------------------------------------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :----------: |
+| [**th0ughts**](https://sametcc.me/project/th0ughts)                                             | A self-hosted microblog for one author. Publish Markdown posts on your own domain, host threaded discussions, and customize the timeline with a single HTML file.                                                                  | Dec 2, 2026  |
+| [**Hype-Driven Development in the Age of AI**](https://sametcc.me/blog/hype-driven-development) | Model launches increasingly feel the same, and the fatigue is measurable. What research actually says about homogenization, benchmark gaming and the psychology of hype, and a calmer way to build.                                | Nov 14, 2026 |
+| [**rcptx**](https://sametcc.me/project/rcptx)                                                   | A command-line tool that checks whether email addresses on a domain really exist — by asking the mail server directly, without sending a single email.                                                                             | Nov 10, 2026 |
+| [**Hiretea**](https://sametcc.me/project/hiretea)                                               | A transparent, evidence-driven technical hiring platform that runs applications, structured assessments, repository-based challenges, live interviews and auditable decisions in one workspace, deployable self-hosted or as SaaS. | Oct 31, 2026 |
+| [**repotruck**](https://sametcc.me/project/repotruck)                                           | One tool that mirrors your whole GitHub into a tidy local folder layout and keeps it in sync — with a built-in map for AI coding agents.                                                                                           | Oct 24, 2026 |
 
 <details>
   <summary>Show 42 more posts...</summary>
@@ -161,11 +164,13 @@ Recent public activity across pull requests, discussions, releases, and other op
 
 ### Pushes
 
-- **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/dotfiles](https://github.com/sametcn99/dotfiles): [Hide the border for a lone tiled window](https://github.com/sametcn99/dotfiles/commit/e4a44188d42cb8ed58be533a77ed5d26134513b4)** _(Dec 8, 2026)_
-- **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/dotfiles](https://github.com/sametcn99/dotfiles): [Record the taller top bar and disabled dock](https://github.com/sametcn99/dotfiles/commit/a977dc7d8e33d5b1073b2e9f3ae6bb82b233320d)** _(Dec 9, 2026)_
-- **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/repotruck-omarchy](https://github.com/sametcn99/repotruck-omarchy): [Unify the repotruck panel and clone repositories from search](https://github.com/sametcn99/repotruck-omarchy/commit/14bfdc6f170d6b062bd21275c7512bc8238f6954)** _(Dec 8, 2026)_
-- **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/dotfiles](https://github.com/sametcn99/dotfiles): [Add desktop overview and rename theme to Glassy Black](https://github.com/sametcn99/dotfiles/commit/68dc49bed519186c102c8cd22744310f5ffec31d)** _(Dec 7, 2026)_
-- **Pushed 1 commit to &#x60;main&#x60; in [sametcn99/dotfiles](https://github.com/sametcn99/dotfiles): [Record Flatpak menu and Spaces settings](https://github.com/sametcn99/dotfiles/commit/bd863f593f5ab9c26a05a61e58be92b314325a07)** _(Dec 7, 2026)_
+| Activity                                                                                                                                                                                            | Repository                                                                    |    Date     |
+| :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :---------------------------------------------------------------------------- | :---------: |
+| Pushed 1 commit to &#x60;main&#x60;: [Hide the border for a lone tiled window](https://github.com/sametcn99/dotfiles/commit/e4a44188d42cb8ed58be533a77ed5d26134513b4)                               | [sametcn99/dotfiles](https://github.com/sametcn99/dotfiles)                   | Dec 8, 2026 |
+| Pushed 1 commit to &#x60;main&#x60;: [Record the taller top bar and disabled dock](https://github.com/sametcn99/dotfiles/commit/a977dc7d8e33d5b1073b2e9f3ae6bb82b233320d)                           | [sametcn99/dotfiles](https://github.com/sametcn99/dotfiles)                   | Dec 9, 2026 |
+| Pushed 1 commit to &#x60;main&#x60;: [Unify the repotruck panel and clone repositories from search](https://github.com/sametcn99/repotruck-omarchy/commit/14bfdc6f170d6b062bd21275c7512bc8238f6954) | [sametcn99/repotruck-omarchy](https://github.com/sametcn99/repotruck-omarchy) | Dec 8, 2026 |
+| Pushed 1 commit to &#x60;main&#x60;: [Add desktop overview and rename theme to Glassy Black](https://github.com/sametcn99/dotfiles/commit/68dc49bed519186c102c8cd22744310f5ffec31d)                 | [sametcn99/dotfiles](https://github.com/sametcn99/dotfiles)                   | Dec 7, 2026 |
+| Pushed 1 commit to &#x60;main&#x60;: [Record Flatpak menu and Spaces settings](https://github.com/sametcn99/dotfiles/commit/bd863f593f5ab9c26a05a61e58be92b314325a07)                               | [sametcn99/dotfiles](https://github.com/sametcn99/dotfiles)                   | Dec 7, 2026 |
 
 <details>
   <summary>Show 175 more pushes...</summary>
@@ -350,11 +355,13 @@ Recent public activity across pull requests, discussions, releases, and other op
 
 ### Pull Requests
 
-- **Merged pull request [#1: TahtaKilit bağlantı sorunlarının teşhisi, güvenilir kilit komutları,...](https://github.com/k-eren-k/tahta-kilit/pull/1) in [k-eren-k/tahta-kilit](https://github.com/k-eren-k/tahta-kilit)** _(Dec 7, 2026)_
-- **Opened pull request [#1: TahtaKilit bağlantı sorunlarının teşhisi, güvenilir kilit komutları,...](https://github.com/k-eren-k/tahta-kilit/pull/1) in [k-eren-k/tahta-kilit](https://github.com/k-eren-k/tahta-kilit)** _(Dec 6, 2026)_
-- **Opened pull request [#4904: Add native Arch Linux packaging for Traycer Desktop](https://github.com/traycerai/traycer/pull/4904) in [traycerai/traycer](https://github.com/traycerai/traycer)** _(Dec 5, 2026)_
-- **Merged pull request [#29: Support the repotruck Omarchy widget](https://github.com/sametcn99/repotruck/pull/29) in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Dec 5, 2026)_
-- **Opened pull request [#29: Support the repotruck Omarchy widget](https://github.com/sametcn99/repotruck/pull/29) in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Dec 5, 2026)_
+| Activity                                                                                                                                          | Repository                                                      |    Date     |
+| :------------------------------------------------------------------------------------------------------------------------------------------------ | :-------------------------------------------------------------- | :---------: |
+| Merged pull request [#1: TahtaKilit bağlantı sorunlarının teşhisi, güvenilir kilit komutları,...](https://github.com/k-eren-k/tahta-kilit/pull/1) | [k-eren-k/tahta-kilit](https://github.com/k-eren-k/tahta-kilit) | Dec 7, 2026 |
+| Opened pull request [#1: TahtaKilit bağlantı sorunlarının teşhisi, güvenilir kilit komutları,...](https://github.com/k-eren-k/tahta-kilit/pull/1) | [k-eren-k/tahta-kilit](https://github.com/k-eren-k/tahta-kilit) | Dec 6, 2026 |
+| Opened pull request [#4904: Add native Arch Linux packaging for Traycer Desktop](https://github.com/traycerai/traycer/pull/4904)                  | [traycerai/traycer](https://github.com/traycerai/traycer)       | Dec 5, 2026 |
+| Merged pull request [#29: Support the repotruck Omarchy widget](https://github.com/sametcn99/repotruck/pull/29)                                   | [sametcn99/repotruck](https://github.com/sametcn99/repotruck)   | Dec 5, 2026 |
+| Opened pull request [#29: Support the repotruck Omarchy widget](https://github.com/sametcn99/repotruck/pull/29)                                   | [sametcn99/repotruck](https://github.com/sametcn99/repotruck)   | Dec 5, 2026 |
 
 <details>
   <summary>Show 15 more pull requests...</summary>
@@ -379,18 +386,22 @@ Recent public activity across pull requests, discussions, releases, and other op
 
 ### Comments
 
-- **Commented on issue [[Plugin]: repotruck](https://github.com/omacom/omarchy-plugin-marketplace/issues/17238) in [omacom/omarchy-plugin-marketplace](https://github.com/omacom/omarchy-plugin-marketplace)** _(Dec 6, 2026)_
-- **Commented on issue [[Plugin]: Bar Scroll](https://github.com/omacom/omarchy-plugin-marketplace/issues/17237) in [omacom/omarchy-plugin-marketplace](https://github.com/omacom/omarchy-plugin-marketplace)** _(Dec 6, 2026)_
-- **Commented on issue [Add native Arch Linux packaging for Traycer Desktop](https://github.com/traycerai/traycer/pull/4904) in [traycerai/traycer](https://github.com/traycerai/traycer)** _(Dec 5, 2026)_
-- **Commented on issue [Add native Arch Linux packaging for Traycer Desktop](https://github.com/traycerai/traycer/pull/4904) in [traycerai/traycer](https://github.com/traycerai/traycer)** _(Dec 5, 2026)_
+| Activity                                                                                                                 | Repository                                                                                |    Date     |
+| :----------------------------------------------------------------------------------------------------------------------- | :---------------------------------------------------------------------------------------- | :---------: |
+| Commented on issue [[Plugin]: repotruck](https://github.com/omacom/omarchy-plugin-marketplace/issues/17238)              | [omacom/omarchy-plugin-marketplace](https://github.com/omacom/omarchy-plugin-marketplace) | Dec 6, 2026 |
+| Commented on issue [[Plugin]: Bar Scroll](https://github.com/omacom/omarchy-plugin-marketplace/issues/17237)             | [omacom/omarchy-plugin-marketplace](https://github.com/omacom/omarchy-plugin-marketplace) | Dec 6, 2026 |
+| Commented on issue [Add native Arch Linux packaging for Traycer Desktop](https://github.com/traycerai/traycer/pull/4904) | [traycerai/traycer](https://github.com/traycerai/traycer)                                 | Dec 5, 2026 |
+| Commented on issue [Add native Arch Linux packaging for Traycer Desktop](https://github.com/traycerai/traycer/pull/4904) | [traycerai/traycer](https://github.com/traycerai/traycer)                                 | Dec 5, 2026 |
 
 ### Starred Repositories
 
-- **Starred [DistriNet/tranco-list](https://github.com/DistriNet/tranco-list)** _(Dec 9, 2026)_
-- **Starred [jrmmhm/omarchy-pocket](https://github.com/jrmmhm/omarchy-pocket)** _(Dec 9, 2026)_
-- **Starred [programmersd21/the_quickshell_book](https://github.com/programmersd21/the_quickshell_book)** _(Dec 8, 2026)_
-- **Starred [alibaba/open-code-review](https://github.com/alibaba/open-code-review)** _(Dec 7, 2026)_
-- **Starred [OpenBMB/MiniCPM](https://github.com/OpenBMB/MiniCPM)** _(Dec 6, 2026)_
+| Repository                                                                                      |   Starred   |
+| :---------------------------------------------------------------------------------------------- | :---------: |
+| [**DistriNet/tranco-list**](https://github.com/DistriNet/tranco-list)                           | Dec 9, 2026 |
+| [**jrmmhm/omarchy-pocket**](https://github.com/jrmmhm/omarchy-pocket)                           | Dec 9, 2026 |
+| [**programmersd21/the_quickshell_book**](https://github.com/programmersd21/the_quickshell_book) | Dec 8, 2026 |
+| [**alibaba/open-code-review**](https://github.com/alibaba/open-code-review)                     | Dec 7, 2026 |
+| [**OpenBMB/MiniCPM**](https://github.com/OpenBMB/MiniCPM)                                       | Dec 6, 2026 |
 
 <details>
   <summary>Show 50 more starred repositories...</summary>
@@ -450,11 +461,13 @@ Recent public activity across pull requests, discussions, releases, and other op
 
 ### Other Activity
 
-- **Created branch &#x60;main&#x60; in [sametcn99/desktop-inventory-skill](https://github.com/sametcn99/desktop-inventory-skill)** _(Dec 9, 2026)_
-- **Deleted branch &#x60;fix/complete-artifact-acceptance-20261124&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Dec 5, 2026)_
-- **Created branch &#x60;main&#x60; in [sametcn99/repotruck-omarchy](https://github.com/sametcn99/repotruck-omarchy)** _(Dec 5, 2026)_
-- **Opened issue [#17238](https://github.com/omacom/omarchy-plugin-marketplace/issues/17238) in [omacom/omarchy-plugin-marketplace](https://github.com/omacom/omarchy-plugin-marketplace)** _(Dec 6, 2026)_
-- **Opened issue [#17237](https://github.com/omacom/omarchy-plugin-marketplace/issues/17237) in [omacom/omarchy-plugin-marketplace](https://github.com/omacom/omarchy-plugin-marketplace)** _(Dec 6, 2026)_
+| Activity                                                                                 | Repository                                                                                |    Date     |
+| :--------------------------------------------------------------------------------------- | :---------------------------------------------------------------------------------------- | :---------: |
+| Created branch &#x60;main&#x60;                                                          | [sametcn99/desktop-inventory-skill](https://github.com/sametcn99/desktop-inventory-skill) | Dec 9, 2026 |
+| Deleted branch &#x60;fix/complete-artifact-acceptance-20261124&#x60;                     | [sametcn99/repotruck](https://github.com/sametcn99/repotruck)                             | Dec 5, 2026 |
+| Created branch &#x60;main&#x60;                                                          | [sametcn99/repotruck-omarchy](https://github.com/sametcn99/repotruck-omarchy)             | Dec 5, 2026 |
+| Opened issue [#17238](https://github.com/omacom/omarchy-plugin-marketplace/issues/17238) | [omacom/omarchy-plugin-marketplace](https://github.com/omacom/omarchy-plugin-marketplace) | Dec 6, 2026 |
+| Opened issue [#17237](https://github.com/omacom/omarchy-plugin-marketplace/issues/17237) | [omacom/omarchy-plugin-marketplace](https://github.com/omacom/omarchy-plugin-marketplace) | Dec 6, 2026 |
 
 <details>
   <summary>Show 28 more other activity...</summary>
@@ -579,6 +592,75 @@ Issues, pull requests, and community discussions across my repositories.
 | [**Welcome to github-profile-viewer Discussions!**](https://github.com/sametcn99/github-profile-viewer/discussions/9)                      | [github-profile-viewer](https://github.com/sametcn99/github-profile-viewer/discussions)         | Announcements    | Open   |        0 | —            | Feb 2, 2024        |
 
 </details>
+
+## Contribution
+
+My latest activity on issues, pull requests, and discussions in other public repositories.
+
+### Issues
+
+| Issue                                                                                                                          | Repository                                                                                | My contribution                                                                                                 | Status | Last active  |
+| :----------------------------------------------------------------------------------------------------------------------------- | :---------------------------------------------------------------------------------------- | :-------------------------------------------------------------------------------------------------------------- | :----: | :----------: |
+| [**\[Plugin\]: repotruck**](https://github.com/omacom/omarchy-plugin-marketplace/issues/17238)                                 | [omacom/omarchy-plugin-marketplace](https://github.com/omacom/omarchy-plugin-marketplace) | Opened · [Commented](https://github.com/omacom/omarchy-plugin-marketplace/issues/17238#issuecomment-7467361265) | Closed | Dec 6, 2026  |
+| [**\[Plugin\]: Bar Scroll**](https://github.com/omacom/omarchy-plugin-marketplace/issues/17237)                                | [omacom/omarchy-plugin-marketplace](https://github.com/omacom/omarchy-plugin-marketplace) | Opened · [Commented](https://github.com/omacom/omarchy-plugin-marketplace/issues/17237#issuecomment-7467147187) | Closed | Dec 6, 2026  |
+| [**Add a native Arch Linux installation option for Traycer Desktop**](https://github.com/traycerai/traycer/issues/4881)        | [traycerai/traycer](https://github.com/traycerai/traycer)                                 | Opened                                                                                                          |  Open  | Dec 5, 2026  |
+| [**New app: LibRedirect Mobile**](https://github.com/mobilenetworkltd/openapk/issues/64)                                       | [mobilenetworkltd/openapk](https://github.com/mobilenetworkltd/openapk)                   | Opened                                                                                                          |  Open  | Nov 25, 2026 |
+| [**Feature: Multi-select and send multiple next-step suggestions together**](https://github.com/traycerai/traycer/issues/1754) | [traycerai/traycer](https://github.com/traycerai/traycer)                                 | Opened                                                                                                          | Closed | Sep 6, 2026  |
+
+<details>
+  <summary>Show 9 more issues...</summary>
+
+| Issue                                                                                                                                                          | Repository                                                                                                  | My contribution                                                                                              | Status | Last active  |
+| :------------------------------------------------------------------------------------------------------------------------------------------------------------- | :---------------------------------------------------------------------------------------------------------- | :----------------------------------------------------------------------------------------------------------- | :----: | :----------: |
+| [**Feature: Allow switching single-select interview options to multi-select before submitting**](https://github.com/traycerai/traycer/issues/1753)             | [traycerai/traycer](https://github.com/traycerai/traycer)                                                   | Opened                                                                                                       | Closed | Sep 6, 2026  |
+| [**Add CLI flag to customize HTML snapshot filenames or preserve extensions**](https://github.com/bitdruid/python-wayback-machine-downloader/issues/59)        | [bitdruid/python-wayback-machine-downloader](https://github.com/bitdruid/python-wayback-machine-downloader) | Opened                                                                                                       | Closed | Jul 11, 2026 |
+| [**\[request\]: Official documentation website for better accessibility**](https://github.com/ownpilot/OwnPilot/issues/18)                                     | [ownpilot/OwnPilot](https://github.com/ownpilot/OwnPilot)                                                   | Opened                                                                                                       | Closed | Mar 16, 2026 |
+| [**&#x60;next build&#x60; fails while prerendering internal /\_global-error route that does not exist i…**](https://github.com/vercel/next.js/issues/87719)    | [vercel/next.js](https://github.com/vercel/next.js)                                                         | [Commented](https://github.com/vercel/next.js/issues/87719#issuecomment-3863305458)                          |  Open  | Feb 7, 2026  |
+| [**Claiming namespace sametcn99**](https://github.com/EclipseFdn/open-vsx.org/issues/7278)                                                                     | [EclipseFdn/open-vsx.org](https://github.com/EclipseFdn/open-vsx.org)                                       | Opened                                                                                                       | Closed | Jan 10, 2026 |
+| [**Feature Request: Create IMDb List for Unrated Movies Instead of Assigning Default Ratings**](https://github.com/TobiasPankner/Letterboxd-to-IMDb/issues/20) | [TobiasPankner/Letterboxd-to-IMDb](https://github.com/TobiasPankner/Letterboxd-to-IMDb)                     | Opened · [Commented](https://github.com/TobiasPankner/Letterboxd-to-IMDb/issues/20#issuecomment-3015971629)  | Closed | Jun 28, 2025 |
+| [**No lowest priority node found (path: Qde) (at tsx element mO)**](https://github.com/microsoft/vscode-copilot-release/issues/8117)                           | [microsoft/vscode-copilot-release](https://github.com/microsoft/vscode-copilot-release)                     | [Commented](https://github.com/microsoft/vscode-copilot-release/issues/8117#issuecomment-2817238661)         | Closed | Apr 20, 2025 |
+| [**\[Bug\] Can&#x27;t export PDF when resume title is contains special characters**](https://github.com/reactive-resume/reactive-resume/issues/1913)           | [reactive-resume/reactive-resume](https://github.com/reactive-resume/reactive-resume)                       | Opened · [Commented](https://github.com/reactive-resume/reactive-resume/issues/1913#issuecomment-2156922982) | Closed | Jun 10, 2024 |
+| [**Multiple Windows Support**](https://github.com/Deluze/electron-vue-template/issues/60)                                                                      | [Deluze/electron-vue-template](https://github.com/Deluze/electron-vue-template)                             | [Commented](https://github.com/Deluze/electron-vue-template/issues/60#issuecomment-2109134794)               | Closed | May 14, 2024 |
+
+</details>
+
+### Pull Requests
+
+| Pull Request                                                                                                                                     | Repository                                                              | My contribution                                                                              | Status | Last active  |
+| :----------------------------------------------------------------------------------------------------------------------------------------------- | :---------------------------------------------------------------------- | :------------------------------------------------------------------------------------------- | :----: | :----------: |
+| [**TahtaKilit bağlantı sorunlarının teşhisi, güvenilir kilit komutları, CI ve Release akışı,…**](https://github.com/k-eren-k/tahta-kilit/pull/1) | [k-eren-k/tahta-kilit](https://github.com/k-eren-k/tahta-kilit)         | Opened                                                                                       | Merged | Dec 6, 2026  |
+| [**Add native Arch Linux packaging for Traycer Desktop**](https://github.com/traycerai/traycer/pull/4904)                                        | [traycerai/traycer](https://github.com/traycerai/traycer)               | Opened · [Commented](https://github.com/traycerai/traycer/pull/4904#issuecomment-7447697357) |  Open  | Dec 5, 2026  |
+| [**Add a clear button and Escape support to the search field**](https://github.com/CachyOS/packageinstaller/pull/220)                            | [CachyOS/packageinstaller](https://github.com/CachyOS/packageinstaller) | Opened                                                                                       |  Open  | Dec 3, 2026  |
+| [**Improve responsive UI shell behavior**](https://github.com/gotify/server/pull/1024)                                                           | [gotify/server](https://github.com/gotify/server)                       | Opened · [Commented](https://github.com/gotify/server/pull/1024#issuecomment-5544903452)     | Closed | Sep 4, 2026  |
+| [**&#x60;.env.example&#x60; eklendi**](https://github.com/diyanet-bid/Kuran/pull/53)                                                             | [diyanet-bid/Kuran](https://github.com/diyanet-bid/Kuran)               | Opened                                                                                       | Closed | May 10, 2026 |
+
+<details>
+  <summary>Show 12 more pull requests...</summary>
+
+| Pull Request                                                                                                                                      | Repository                                                                                            | My contribution                                                                                           | Status | Last active  |
+| :------------------------------------------------------------------------------------------------------------------------------------------------ | :---------------------------------------------------------------------------------------------------- | :-------------------------------------------------------------------------------------------------------- | :----: | :----------: |
+| [**Add See All link to app detail More by section**](https://github.com/f/wvw.dev/pull/42)                                                        | [f/wvw.dev](https://github.com/f/wvw.dev)                                                             | Opened                                                                                                    | Closed | Mar 16, 2026 |
+| [**Improve search with by: publisher/developer filtering and exact-match prioritization**](https://github.com/f/wvw.dev/pull/21)                  | [f/wvw.dev](https://github.com/f/wvw.dev)                                                             | Opened                                                                                                    | Merged | Mar 14, 2026 |
+| [**Adds &#x27;sametcn99/apps&#x27; to the list of store**](https://github.com/f/wvw.dev/pull/11)                                                  | [f/wvw.dev](https://github.com/f/wvw.dev)                                                             | Opened                                                                                                    | Merged | Mar 13, 2026 |
+| [**add ignoreLinkedImages option to enhance image viewer functionality**](https://github.com/belikellwyd/vitepress-image-viewer/pull/1)           | [belikellwyd/vitepress-image-viewer](https://github.com/belikellwyd/vitepress-image-viewer)           | Opened                                                                                                    | Closed | Feb 23, 2026 |
+| [**feat: Add Turkish translation file**](https://github.com/alexander4096/crono-event/pull/2)                                                     | [alexander4096/crono-event](https://github.com/alexander4096/crono-event)                             | Opened                                                                                                    |  Open  | Feb 7, 2026  |
+| [**feat: Add fullscreen mode, zoom, and drag support**](https://github.com/emersonbottero/vitepress-plugin-mermaid/pull/88)                       | [emersonbottero/vitepress-plugin-mermaid](https://github.com/emersonbottero/vitepress-plugin-mermaid) | [Commented](https://github.com/emersonbottero/vitepress-plugin-mermaid/pull/88#issuecomment-3848885509)   |  Open  | Feb 4, 2026  |
+| [**feat: add OpenAPI docs and Scalar API Reference under /docs**](https://github.com/LetterBoxd-Stats/letterboxd-api/pull/20)                     | [LetterBoxd-Stats/letterboxd-api](https://github.com/LetterBoxd-Stats/letterboxd-api)                 | Opened · [Commented](https://github.com/LetterBoxd-Stats/letterboxd-api/pull/20#issuecomment-3832338785)  |  Open  | Feb 2, 2026  |
+| [**Refactor Example Project: Modular Architecture &amp; Advanced NestLens Integration**](https://github.com/mogretici/nestlens/pull/3)            | [mogretici/nestlens](https://github.com/mogretici/nestlens)                                           | Opened                                                                                                    | Merged | Jan 25, 2026 |
+| [**feat: implement infinite scroll for package loading**](https://github.com/yusufipk/RepoHub/pull/15)                                            | [yusufipk/RepoHub](https://github.com/yusufipk/RepoHub)                                               | Opened                                                                                                    |  Open  | Dec 5, 2025  |
+| [**feat: Create IMDb List for Unrated Movies Instead of Assigning Default Ratings**](https://github.com/TobiasPankner/Letterboxd-to-IMDb/pull/21) | [TobiasPankner/Letterboxd-to-IMDb](https://github.com/TobiasPankner/Letterboxd-to-IMDb)               | Opened · [Commented](https://github.com/TobiasPankner/Letterboxd-to-IMDb/pull/21#issuecomment-3016007858) | Merged | Jun 28, 2025 |
+| [**Add vitepress plugin link**](https://github.com/mermaid-js/mermaid/pull/6659)                                                                  | [mermaid-js/mermaid](https://github.com/mermaid-js/mermaid)                                           | Opened                                                                                                    | Merged | Jun 17, 2025 |
+| [**Update getting-started.md**](https://github.com/tsedio/tsed/pull/2975)                                                                         | [tsedio/tsed](https://github.com/tsedio/tsed)                                                         | Opened                                                                                                    | Closed | Jan 30, 2025 |
+
+</details>
+
+### Discussions
+
+| Discussion                                                                                               | Repository                                                                    | My contribution                                                                                   | Status | Last active  |
+| :------------------------------------------------------------------------------------------------------- | :---------------------------------------------------------------------------- | :------------------------------------------------------------------------------------------------ | :----: | :----------: |
+| [**Why do I have 500 followers?**](https://github.com/orgs/community/discussions/186782)                 | [community/community](https://github.com/community/community)                 | [Commented](https://github.com/community/community/discussions/186782#discussioncomment-17292685) | Closed | Jun 13, 2026 |
+| [**layout: breaks upon refreshing**](https://github.com/vuejs/vitepress/discussions/1539)                | [vuejs/vitepress](https://github.com/vuejs/vitepress)                         | [Commented](https://github.com/vuejs/vitepress/discussions/1539#discussioncomment-15885037)       |  Open  | Feb 21, 2026 |
+| [**Welcome to opcua-server Discussions!**](https://github.com/Mekanet-Energy/opcua-server/discussions/1) | [Mekanet-Energy/opcua-server](https://github.com/Mekanet-Energy/opcua-server) | Started                                                                                           |  Open  | May 11, 2025 |
 
 ## More Repositories
 

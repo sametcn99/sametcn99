@@ -52,96 +52,95 @@ export interface FormattedPullRequest {
 	status: "merged" | "closed" | "waiting";
 }
 
+interface ActivityRow {
+	action: string;
+	detail?: string;
+	repoJoin?: " " | " to ";
+	repoName: string;
+	repoUrl: string;
+	date: string;
+}
+
 // biome-ignore lint/complexity/noStaticOnlyClass: utility class
 export class DataFormatter {
-	/** Formats GitHub activity events into readable Markdown snippets. */
-	static formatActivity(event: GitHubEvent): string | null {
-		const date = event.created_at ? formatDateLong(event.created_at) : "";
+	/** Keep the repository and timestamp separate from the event's linked description. */
+	static formatActivity(event: GitHubEvent): ActivityRow | null {
 		const repoName = event.repo.name;
 		const repoUrl = `https://github.com/${repoName}`;
-		let activity = "";
-		const eventType = event.type ?? "";
+		const date = formatDateLong(event.created_at);
+		const base = { repoName, repoUrl, date };
+		let action: string;
 
-		switch (eventType) {
+		switch (event.type) {
 			case "CreateEvent":
-				activity = DataFormatter.formatCreateEvent(event, repoName, repoUrl);
+				if (
+					event.payload &&
+					"ref_type" in event.payload &&
+					event.payload.ref_type === "repository"
+				) {
+					return { ...base, action: "Created repository", repoJoin: " " };
+				}
+				action = DataFormatter.formatCreateEvent(event);
 				break;
 			case "DeleteEvent":
-				activity = DataFormatter.formatDeleteEvent(event, repoName, repoUrl);
+				action = DataFormatter.formatDeleteEvent(event);
 				break;
-			case "PushEvent":
-				activity = DataFormatter.formatPushEvent(event, repoName, repoUrl);
-				break;
+			case "PushEvent": {
+				const push = DataFormatter.formatPushEvent(event, repoUrl);
+				return push ? { ...base, ...push } : null;
+			}
 			case "IssuesEvent":
-				activity = DataFormatter.formatIssuesEvent(event, repoName, repoUrl);
+				action = DataFormatter.formatIssuesEvent(event);
 				break;
 			case "IssueCommentEvent":
-				activity = DataFormatter.formatIssueCommentEvent(
-					event,
-					repoName,
-					repoUrl,
-				);
+				action = DataFormatter.formatIssueCommentEvent(event);
 				break;
 			case "PullRequestEvent":
-				activity = DataFormatter.formatPullRequestEvent(
-					event,
-					repoName,
-					repoUrl,
-				);
+				action = DataFormatter.formatPullRequestEvent(event, repoUrl);
 				break;
 			case "PullRequestReviewEvent":
-				activity = DataFormatter.formatPRReviewEvent(event, repoName, repoUrl);
+				action = DataFormatter.formatPRReviewEvent(event, repoUrl);
 				break;
 			case "PullRequestReviewCommentEvent":
-				activity = DataFormatter.formatPRReviewCommentEvent(
-					event,
-					repoName,
-					repoUrl,
-				);
+				action = DataFormatter.formatPRReviewCommentEvent(event, repoUrl);
 				break;
 			case "WatchEvent":
-				activity = `Starred [${repoName}](${repoUrl})`;
-				break;
-			case "ForkEvent":
-				activity = DataFormatter.formatForkEvent(event, repoName, repoUrl);
-				break;
+				return { ...base, action: "Starred", repoJoin: " " };
+			case "ForkEvent": {
+				const detail = DataFormatter.formatForkEvent(event);
+				return detail
+					? { ...base, action: "Forked", repoJoin: " ", detail }
+					: null;
+			}
 			case "ReleaseEvent":
-				activity = DataFormatter.formatReleaseEvent(event, repoName, repoUrl);
+				action = DataFormatter.formatReleaseEvent(event);
 				break;
 			case "MemberEvent":
-				activity = DataFormatter.formatMemberEvent(event, repoName, repoUrl);
-				break;
+				action = DataFormatter.formatMemberEvent(event);
+				return action ? { ...base, action, repoJoin: " to " } : null;
 			default:
-				activity = `${eventType.replace("Event", "")} in [${repoName}](${repoUrl})`;
+				action = (event.type ?? "").replace("Event", "");
 		}
-
-		if (activity) {
-			return `**${activity}** *(${date})*`;
-		}
-		return null;
+		return action ? { ...base, action } : null;
 	}
 
-	/**
-	 * Categorizes and formats events plus repository releases into groups for the README.
-	 */
-	static prepareActivityData(
-		events: GitHubEvent[],
-		releases: Release[] = [],
-	): {
-		pushes: { visible: string[]; hidden: string[]; length: number };
-		pullRequests: { visible: string[]; hidden: string[]; length: number };
-		comments: { visible: string[]; hidden: string[]; length: number };
-		releases: { visible: string[]; hidden: string[]; length: number };
-		stars: { visible: string[]; hidden: string[]; length: number };
-		others: { visible: string[]; hidden: string[]; length: number };
-	} {
+	/** Retain the sentence format for events inside the expandable lists. */
+	private static activityListItem(row: ActivityRow): string {
+		const { action, detail, repoName, repoUrl, date } = row;
+		const link = `[${repoName}](${repoUrl})`;
+		const description = `${action}${row.repoJoin ?? " in "}${link}${detail ?? ""}`;
+		return `**${description}**${date ? ` *(${date})*` : ""}`;
+	}
+
+	/** Categorizes public events for the README. */
+	static prepareActivityData(events: GitHubEvent[], releases: Release[] = []) {
 		const groups = {
-			pushes: [] as string[],
-			pullRequests: [] as string[],
-			comments: [] as string[],
-			releases: [] as string[],
-			stars: [] as string[],
-			others: [] as string[],
+			pushes: [] as ActivityRow[],
+			pullRequests: [] as ActivityRow[],
+			comments: [] as ActivityRow[],
+			releases: [] as ActivityRow[],
+			stars: [] as ActivityRow[],
+			others: [] as ActivityRow[],
 		};
 
 		for (const event of events) {
@@ -179,22 +178,22 @@ export class DataFormatter {
 		}
 
 		for (const release of releases) {
-			const publishedAt = release.published_at
-				? formatDateLong(release.published_at)
-				: "";
-			const date = publishedAt ? ` *(${publishedAt})*` : "";
-			groups.releases.push(
-				`**Published release [${release.tag_name}](${release.html_url}) in [${release.repo_name}](${release.repo_html_url})**${date}`,
-			);
+			groups.releases.push({
+				action: `Published release [${release.tag_name}](${release.html_url})`,
+				repoName: release.repo_name,
+				repoUrl: release.repo_html_url,
+				date: formatDateLong(release.published_at),
+			});
 		}
 
-		const splitGroup = (items: string[], limit: number) => {
-			return {
-				visible: items.slice(0, limit),
-				hidden: items.slice(limit),
-				length: items.length,
-			};
-		};
+		const splitGroup = (items: ActivityRow[], limit: number) => ({
+			visible: items.slice(0, limit).map(({ action, detail, ...row }) => ({
+				...row,
+				description: action + (detail ?? ""),
+			})),
+			hidden: items.slice(limit).map(DataFormatter.activityListItem),
+			length: items.length,
+		});
 
 		return {
 			pushes: splitGroup(groups.pushes, 5),
@@ -340,6 +339,45 @@ export class DataFormatter {
 			hidden: formatted.slice(5),
 			length: formatted.length,
 		};
+	}
+
+	/** Show each thread once, ordered by the profile owner's latest action. */
+	static prepareContributionsData(contributions: Contribution[]) {
+		const latest = new Map<string, Contribution>();
+		for (const item of contributions) {
+			const previous = latest.get(item.url);
+			if (!previous || previous.date < item.date) latest.set(item.url, item);
+		}
+		const groups = [
+			{ kind: "Issue", heading: "Issues", label: "Issue" },
+			{ kind: "PullRequest", heading: "Pull Requests", label: "Pull Request" },
+			{ kind: "Discussion", heading: "Discussions", label: "Discussion" },
+		];
+		const sorted = [...latest.values()].sort(
+			(a, b) => b.date.localeCompare(a.date) || a.url.localeCompare(b.url),
+		);
+		return groups
+			.map(({ kind, heading, label }) => {
+				const rows = sorted
+					.filter((item) => item.kind === kind)
+					.map((item) => ({
+						...item,
+						opened: item.authored
+							? kind === "Discussion"
+								? "Started"
+								: "Opened"
+							: "",
+						dateStr: formatDateLong(item.date).replaceAll(" ", "\u00a0"),
+					}));
+				return {
+					heading,
+					label,
+					plural: heading.toLowerCase(),
+					visible: rows.slice(0, 5),
+					hidden: rows.slice(5),
+				};
+			})
+			.filter((group) => group.visible.length);
 	}
 
 	/** Shares a single newest-first limit across stars and forks. */
@@ -539,39 +577,28 @@ export class DataFormatter {
 	}
 
 	/**
-	 * Human readable description for CreateEvents (repo/branch/tag).
+	 * Describes new branches and tags.
 	 */
-	private static formatCreateEvent(
-		event: GitHubEvent,
-		repoName: string,
-		repoUrl: string,
-	): string {
+	private static formatCreateEvent(event: GitHubEvent): string {
 		if (event.payload && "ref_type" in event.payload) {
 			const refType = (event.payload as { ref_type?: string }).ref_type;
 			const ref = (event.payload as { ref?: string }).ref;
-			if (refType === "repository") {
-				return `Created repository [${repoName}](${repoUrl})`;
-			}
 			if (refType === "branch") {
-				return `Created branch \`${ref}\` in [${repoName}](${repoUrl})`;
+				return `Created branch \`${ref}\``;
 			}
 			if (refType === "tag") {
-				return `Created tag \`${ref}\` in [${repoName}](${repoUrl})`;
+				return `Created tag \`${ref}\``;
 			}
 		}
 		return "";
 	}
 
 	/** Describes deleted refs in repositories. */
-	private static formatDeleteEvent(
-		event: GitHubEvent,
-		repoName: string,
-		repoUrl: string,
-	): string {
+	private static formatDeleteEvent(event: GitHubEvent): string {
 		if (event.payload && "ref_type" in event.payload) {
 			const refType = (event.payload as { ref_type?: string }).ref_type;
 			const ref = (event.payload as { ref?: string }).ref;
-			return `Deleted ${refType} \`${ref}\` in [${repoName}](${repoUrl})`;
+			return `Deleted ${refType} \`${ref}\``;
 		}
 		return "";
 	}
@@ -579,9 +606,8 @@ export class DataFormatter {
 	/** Describes commits pushed to a repository branch. */
 	private static formatPushEvent(
 		event: GitHubEvent,
-		repoName: string,
 		repoUrl: string,
-	): string {
+	): Pick<ActivityRow, "action" | "detail"> | null {
 		if (event.payload) {
 			const payload = event.payload as {
 				size?: number;
@@ -592,7 +618,7 @@ export class DataFormatter {
 				commits?: { sha?: string; message?: string; url?: string }[];
 			};
 			if (!payload.ref && !payload.head && !payload.commits?.length) {
-				return "";
+				return null;
 			}
 
 			const branch = payload.ref
@@ -629,9 +655,12 @@ export class DataFormatter {
 					: `: [${shortHead}](${repoUrl}/commit/${payload.head})`;
 			}
 
-			return `${pushAction} to \`${branch}\` in [${repoName}](${repoUrl})${commitSummary}`;
+			return {
+				action: `${pushAction} to \`${branch}\``,
+				detail: commitSummary,
+			};
 		}
-		return "";
+		return null;
 	}
 
 	/** Identifies the all-zero SHA GitHub uses when a ref has no previous commit. */
@@ -651,11 +680,7 @@ export class DataFormatter {
 	}
 
 	/** Describes issues lifecycle events. */
-	private static formatIssuesEvent(
-		event: GitHubEvent,
-		repoName: string,
-		repoUrl: string,
-	): string {
+	private static formatIssuesEvent(event: GitHubEvent): string {
 		if (
 			event.payload &&
 			"action" in event.payload &&
@@ -665,17 +690,13 @@ export class DataFormatter {
 			const issue = (
 				event.payload as { issue?: { number?: number; html_url?: string } }
 			).issue;
-			return `${action?.charAt(0).toUpperCase()}${action?.slice(1)} issue [#${issue?.number}](${issue?.html_url}) in [${repoName}](${repoUrl})`;
+			return `${action?.charAt(0).toUpperCase()}${action?.slice(1)} issue [#${issue?.number}](${issue?.html_url})`;
 		}
 		return "";
 	}
 
 	/** Describes when an issue receives a comment. */
-	private static formatIssueCommentEvent(
-		event: GitHubEvent,
-		repoName: string,
-		repoUrl: string,
-	): string {
+	private static formatIssueCommentEvent(event: GitHubEvent): string {
 		if (event.payload && "issue" in event.payload) {
 			const issue = (
 				event.payload as {
@@ -683,7 +704,7 @@ export class DataFormatter {
 				}
 			).issue;
 			const issueLabel = issue?.title?.trim() || `#${issue?.number}`;
-			return `Commented on issue [${issueLabel}](${issue?.html_url}) in [${repoName}](${repoUrl})`;
+			return `Commented on issue [${issueLabel}](${issue?.html_url})`;
 		}
 		return "";
 	}
@@ -691,7 +712,6 @@ export class DataFormatter {
 	/** Notes a pull request action such as opened/closed/reopened. */
 	private static formatPullRequestEvent(
 		event: GitHubEvent,
-		repoName: string,
 		repoUrl: string,
 	): string {
 		if (
@@ -718,7 +738,7 @@ export class DataFormatter {
 							.replace("/pulls/", "/pull/")
 					: `${repoUrl}/pull/${pr?.number}`);
 			const pullRequestLink = DataFormatter.formatPullRequestLink(pr, prUrl);
-			return `${action?.charAt(0).toUpperCase()}${action?.slice(1)} pull request ${pullRequestLink} in [${repoName}](${repoUrl})`;
+			return `${action?.charAt(0).toUpperCase()}${action?.slice(1)} pull request ${pullRequestLink}`;
 		}
 		return "";
 	}
@@ -743,7 +763,6 @@ export class DataFormatter {
 	/** Documents a review written on a pull request. */
 	private static formatPRReviewEvent(
 		event: GitHubEvent,
-		repoName: string,
 		repoUrl: string,
 	): string {
 		if (event.payload && "pull_request" in event.payload) {
@@ -765,7 +784,7 @@ export class DataFormatter {
 							.replace("/pulls/", "/pull/")
 					: `${repoUrl}/pull/${pr?.number}`);
 			const pullRequestLink = DataFormatter.formatPullRequestLink(pr, prUrl);
-			return `Reviewed pull request ${pullRequestLink} in [${repoName}](${repoUrl})`;
+			return `Reviewed pull request ${pullRequestLink}`;
 		}
 		return "";
 	}
@@ -773,7 +792,6 @@ export class DataFormatter {
 	/** Notes when a review comment is created on a pull request. */
 	private static formatPRReviewCommentEvent(
 		event: GitHubEvent,
-		repoName: string,
 		repoUrl: string,
 	): string {
 		if (event.payload && "pull_request" in event.payload) {
@@ -795,50 +813,38 @@ export class DataFormatter {
 							.replace("/pulls/", "/pull/")
 					: `${repoUrl}/pull/${pr?.number}`);
 			const pullRequestLink = DataFormatter.formatPullRequestLink(pr, prUrl);
-			return `Commented on pull request ${pullRequestLink} in [${repoName}](${repoUrl})`;
+			return `Commented on pull request ${pullRequestLink}`;
 		}
 		return "";
 	}
 
 	/** Describes when the user forks a repository. */
-	private static formatForkEvent(
-		event: GitHubEvent,
-		repoName: string,
-		repoUrl: string,
-	): string {
+	private static formatForkEvent(event: GitHubEvent): string {
 		if (event.payload && "forkee" in event.payload) {
 			const forkee = (
 				event.payload as { forkee?: { full_name?: string; html_url?: string } }
 			).forkee;
-			return `Forked [${repoName}](${repoUrl}) to [${forkee?.full_name}](${forkee?.html_url})`;
+			return ` to [${forkee?.full_name}](${forkee?.html_url})`;
 		}
 		return "";
 	}
 
 	/** Notes a published release in a repository. */
-	private static formatReleaseEvent(
-		event: GitHubEvent,
-		repoName: string,
-		repoUrl: string,
-	): string {
+	private static formatReleaseEvent(event: GitHubEvent): string {
 		if (event.payload && "release" in event.payload) {
 			const release = (
 				event.payload as { release?: { tag_name?: string; html_url?: string } }
 			).release;
-			return `Published release [${release?.tag_name}](${release?.html_url}) in [${repoName}](${repoUrl})`;
+			return `Published release [${release?.tag_name}](${release?.html_url})`;
 		}
 		return "";
 	}
 
 	/** Describes adding a collaborator to a repository. */
-	private static formatMemberEvent(
-		event: GitHubEvent,
-		repoName: string,
-		repoUrl: string,
-	): string {
+	private static formatMemberEvent(event: GitHubEvent): string {
 		if (event.payload && "member" in event.payload) {
 			const member = (event.payload as { member?: { login?: string } }).member;
-			return `Added @${member?.login} as collaborator to [${repoName}](${repoUrl})`;
+			return `Added @${member?.login} as collaborator`;
 		}
 		return "";
 	}

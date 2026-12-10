@@ -8,15 +8,16 @@ Handlebars.registerHelper("or", (a, b) => a || b)
 Handlebars.registerHelper("any", (...args) => args.slice(0, -1).some(Boolean))
 function compactTableCell(value: string, maxLength: unknown) {
   const normalized = value.replace(/\s+/g, " ").trim()
-  const limit = typeof maxLength === "number" && Number.isFinite(maxLength) ? Math.max(1, maxLength) : 120
+  const limit = typeof maxLength === "number" && Number.isFinite(maxLength) ? Math.max(1, maxLength) : normalized.length
 
   return normalized.length > limit ? `${normalized.slice(0, limit - 1).trimEnd()}…` : normalized
 }
+Handlebars.registerHelper("tableDate", (value: string) => value?.replaceAll(" ", "\u00a0") || "—")
 Handlebars.registerHelper("tableCell", (value: unknown, limit: unknown) =>
   compactTableCell(String(value ?? "").replace(/\|/g, "\\|"), limit),
 )
 Handlebars.registerHelper("tableLinkLabel", (value: unknown, limit: unknown) =>
-  compactTableCell(String(value ?? ""), limit).replace(/[\\[\]`*_~|]/g, "\\$&"),
+  compactTableCell(String(value ?? ""), limit).replace(/[\\[\]*_~|]/g, "\\$&"),
 )
 
 const HIGHLIGHT_REPOSITORY_NAMES = [
@@ -79,6 +80,7 @@ class Application {
     const issuesPromise = this.githubProvider.fetchOpenIssues(reposDataPromise)
     const pullRequestsPromise = this.githubProvider.fetchPullRequests(reposDataPromise)
     const discussionsPromise = this.githubProvider.fetchDiscussions(reposDataPromise)
+    const contributionsPromise = this.githubProvider.fetchContributions()
     const userProfilePromise = this.githubProvider.fetchProfile()
     const workflowPromise = this.githubProvider.fetchWorkflow()
     const starsAndForksPromise = this.githubProvider.fetchStarsAndForks(reposDataPromise)
@@ -86,7 +88,7 @@ class Application {
 
     const userStatsPromise = this.githubProvider.fetchUserStats(reposDataPromise, userProfilePromise)
 
-    const [recentPosts, reposData, eventsData, openIssues, pullRequests, discussions, userProfile, workflowData, userStats, starsAndForks, releases] =
+    const [recentPosts, reposData, eventsData, openIssues, pullRequests, discussions, contributions, userProfile, workflowData, userStats, starsAndForks, releases] =
       await Promise.all([
         recentPostsPromise,
         reposDataPromise,
@@ -94,6 +96,7 @@ class Application {
         issuesPromise,
         pullRequestsPromise,
         discussionsPromise,
+        contributionsPromise,
         userProfilePromise,
         workflowPromise,
         userStatsPromise,
@@ -124,6 +127,7 @@ class Application {
       issues: DataFormatter.prepareIssuesData(openIssues),
       pullRequests: DataFormatter.preparePullRequestsData(pullRequests),
       discussions: DataFormatter.prepareDiscussionsData(discussions),
+      contributions: DataFormatter.prepareContributionsData(contributions),
       stats: userStats,
       repos: DataFormatter.prepareRepoData(reposData, HIGHLIGHT_REPOSITORY_NAMES),
       starsAndForks: DataFormatter.prepareStarsAndForksData(starsAndForks),

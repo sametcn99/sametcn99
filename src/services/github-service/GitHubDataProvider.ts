@@ -1,4 +1,5 @@
 import { Octokit } from "@octokit/rest";
+import { ContributionFetcher } from "./ContributionFetcher";
 import { DiscussionFetcher } from "./DiscussionFetcher";
 import { EventFetcher } from "./EventFetcher";
 import { ForkFetcher } from "./ForkFetcher";
@@ -71,6 +72,15 @@ export class GitHubDataProvider {
 			return [];
 		}
 		return new DiscussionFetcher(this.discussionsClient, reposData).fetch();
+	}
+
+	/** Collects contributions to other owners' public repositories. */
+	async fetchContributions(): Promise<Contribution[]> {
+		if (!this.discussionsClient) return [];
+		return new ContributionFetcher(
+			this.discussionsClient,
+			this.service.getUsername(),
+		).fetch();
 	}
 
 	/** Retrieves the user profile, returning null when the request fails. */

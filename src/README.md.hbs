@@ -22,6 +22,9 @@
 {{#if (or issues.hasAny pullRequests.hasAny)}}
 - [Collaboration](#collaboration)
 {{/if}}
+{{#if contributions.length}}
+- [Contribution](#contribution)
+{{/if}}
 {{#if (or repos.forked.length repos.archived.length)}}
 - [More Repositories](#more-repositories)
 {{/if}}
@@ -45,8 +48,11 @@
 ## Latest Writing
 
 I publish notes, guides, and project write-ups about software engineering, tooling, and things I learn while building.
+
+| Title | Summary | Published |
+| :-- | :-- | :--: |
 {{#each posts.recent}}
-- [**{{title}}**]({{url}}){{#if publishedDate}} *(published: {{publishedDate}}{{#if updatedDate}} • updated: {{updatedDate}}{{/if}})*{{/if}}<br />{{summary}}
+| [**{{tableLinkLabel title}}**]({{url}}) | {{tableCell summary}} | {{tableDate publishedDate}}{{#if updatedDate}}<br />Updated {{tableDate updatedDate}}{{/if}} |
 {{/each}}
 
 {{#if posts.older.length}}
@@ -113,11 +119,18 @@ Recent releases across my repositories:
 
 Recent public activity across pull requests, discussions, releases, and other open-source work.
 
+{{#*inline "activityTable"}}
+| Activity | Repository | Date |
+| :-- | :-- | :--: |
+{{#each this}}
+| {{tableCell description}} | [{{repoName}}]({{repoUrl}}) | {{tableDate date}} |
+{{/each}}
+{{/inline}}
 {{#if activity.pushes.length}}
 ### Pushes
-{{#each activity.pushes.visible}}
-- {{this}}
-{{/each}}
+
+{{> activityTable activity.pushes.visible}}
+
 {{#if activity.pushes.hidden.length}}
 <details>
   <summary>Show {{activity.pushes.hidden.length}} more pushes...</summary>
@@ -131,9 +144,9 @@ Recent public activity across pull requests, discussions, releases, and other op
 
 {{#if activity.pullRequests.length}}
 ### Pull Requests
-{{#each activity.pullRequests.visible}}
-- {{this}}
-{{/each}}
+
+{{> activityTable activity.pullRequests.visible}}
+
 {{#if activity.pullRequests.hidden.length}}
 <details>
   <summary>Show {{activity.pullRequests.hidden.length}} more pull requests...</summary>
@@ -147,9 +160,9 @@ Recent public activity across pull requests, discussions, releases, and other op
 
 {{#if activity.comments.length}}
 ### Comments
-{{#each activity.comments.visible}}
-- {{this}}
-{{/each}}
+
+{{> activityTable activity.comments.visible}}
+
 {{#if activity.comments.hidden.length}}
 <details>
   <summary>Show {{activity.comments.hidden.length}} more comments...</summary>
@@ -163,9 +176,13 @@ Recent public activity across pull requests, discussions, releases, and other op
 
 {{#if activity.stars.length}}
 ### Starred Repositories
+
+| Repository | Starred |
+| :-- | :--: |
 {{#each activity.stars.visible}}
-- {{this}}
+| [**{{repoName}}**]({{repoUrl}}) | {{tableDate date}} |
 {{/each}}
+
 {{#if activity.stars.hidden.length}}
 <details>
   <summary>Show {{activity.stars.hidden.length}} more starred repositories...</summary>
@@ -179,9 +196,9 @@ Recent public activity across pull requests, discussions, releases, and other op
 
 {{#if activity.others.length}}
 ### Other Activity
-{{#each activity.others.visible}}
-- {{this}}
-{{/each}}
+
+{{> activityTable activity.others.visible}}
+
 {{#if activity.others.hidden.length}}
 <details>
   <summary>Show {{activity.others.hidden.length}} more other activity...</summary>
@@ -259,6 +276,34 @@ Issues, pull requests, and community discussions across my repositories.
 </details>
 {{/if}}
 {{/if}}
+{{/if}}
+
+{{#if contributions.length}}
+## Contribution
+
+My latest activity on issues, pull requests, and discussions in other public repositories.
+
+{{#*inline "contributionTable"}}
+| {{label}} | Repository | My contribution | Status | Last active |
+| :-- | :-- | :-- | :--: | :--: |
+{{#each rows}}
+| [**{{tableLinkLabel title 90}}**]({{url}}) | [{{repoName}}]({{repoUrl}}) | {{opened}}{{#if action}}{{#if opened}} · {{/if}}[{{action.label}}]({{action.url}}){{/if}} | {{status}} | {{dateStr}} |
+{{/each}}
+{{/inline}}
+{{#each contributions}}
+### {{heading}}
+
+{{> contributionTable rows=visible label=label}}
+{{#if hidden.length}}
+
+<details>
+  <summary>Show {{hidden.length}} more {{plural}}...</summary>
+
+{{> contributionTable rows=hidden label=label}}
+</details>
+{{/if}}
+
+{{/each}}
 {{/if}}
 
 {{#if (or repos.forked.length repos.archived.length)}}
