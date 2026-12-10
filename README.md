@@ -166,15 +166,16 @@ Recent public activity across pull requests, discussions, releases, and other op
 
 | Activity                                                                                                                                                                                            | Repository                                                                    |    Date     |
 | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :---------------------------------------------------------------------------- | :---------: |
+| Pushed 1 commit to &#x60;main&#x60;: [Add Fathom bindings and Glassy Bibata cursor](https://github.com/sametcn99/dotfiles/commit/f0458df1847e6d7c2cb77c7a86192227438206d9)                          | [sametcn99/dotfiles](https://github.com/sametcn99/dotfiles)                   | Dec 9, 2026 |
 | Pushed 1 commit to &#x60;main&#x60;: [Hide the border for a lone tiled window](https://github.com/sametcn99/dotfiles/commit/e4a44188d42cb8ed58be533a77ed5d26134513b4)                               | [sametcn99/dotfiles](https://github.com/sametcn99/dotfiles)                   | Dec 8, 2026 |
 | Pushed 1 commit to &#x60;main&#x60;: [Record the taller top bar and disabled dock](https://github.com/sametcn99/dotfiles/commit/a977dc7d8e33d5b1073b2e9f3ae6bb82b233320d)                           | [sametcn99/dotfiles](https://github.com/sametcn99/dotfiles)                   | Dec 9, 2026 |
 | Pushed 1 commit to &#x60;main&#x60;: [Unify the repotruck panel and clone repositories from search](https://github.com/sametcn99/repotruck-omarchy/commit/14bfdc6f170d6b062bd21275c7512bc8238f6954) | [sametcn99/repotruck-omarchy](https://github.com/sametcn99/repotruck-omarchy) | Dec 8, 2026 |
 | Pushed 1 commit to &#x60;main&#x60;: [Add desktop overview and rename theme to Glassy Black](https://github.com/sametcn99/dotfiles/commit/68dc49bed519186c102c8cd22744310f5ffec31d)                 | [sametcn99/dotfiles](https://github.com/sametcn99/dotfiles)                   | Dec 7, 2026 |
-| Pushed 1 commit to &#x60;main&#x60;: [Record Flatpak menu and Spaces settings](https://github.com/sametcn99/dotfiles/commit/bd863f593f5ab9c26a05a61e58be92b314325a07)                               | [sametcn99/dotfiles](https://github.com/sametcn99/dotfiles)                   | Dec 7, 2026 |
 
 <details>
   <summary>Show 175 more pushes...</summary>
 
+- **Pushed to &#x60;main&#x60; in [sametcn99/dotfiles](https://github.com/sametcn99/dotfiles): [ee994a4...bd863f5](https://github.com/sametcn99/dotfiles/compare/ee994a48b856a2bdb11594783449026b1c973639...bd863f593f5ab9c26a05a61e58be92b314325a07)** _(Dec 7, 2026)_
 - **Pushed to &#x60;feat/arch-linux-package&#x60; in [sametcn99/traycer](https://github.com/sametcn99/traycer): [e8b495c...3517a1c](https://github.com/sametcn99/traycer/compare/e8b495c513a604171d5c8e8fda2af1e41b879bba...3517a1c9fd06c62c59d7689f71acbb4780f98015)** _(Dec 5, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/repotruck-omarchy](https://github.com/sametcn99/repotruck-omarchy): [2954db5...c599ce9](https://github.com/sametcn99/repotruck-omarchy/compare/2954db59c7c8834ed92b6bb1eb421144831fcebf...c599ce93899a8a6514662cf59606040652151355)** _(Dec 5, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [b4ebd46...62d29c7](https://github.com/sametcn99/repotruck/compare/b4ebd460ad9ae0b61dc8f59ee7ba24449e0a7a2c...62d29c731fd0c5a483df62e7acef6755cb022764)** _(Dec 5, 2026)_
@@ -349,7 +350,6 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Pushed to &#x60;main&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [0ed1878...d1d7d20](https://github.com/sametcn99/repotruck/compare/0ed1878ce3ffb43345b90ea427d206dbdeb9d73b...d1d7d20ac6dcc906c9e980c09048ec890abd938a)** _(Nov 20, 2026)_
 - **Pushed to &#x60;tuiv2&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [1ca5fc0...41d0b91](https://github.com/sametcn99/repotruck/compare/1ca5fc07fd4b6c4464e0eaf987d6a635785a208c...41d0b91a7e0a5c7dfe1b1b3720754c80483d6042)** _(Nov 20, 2026)_
 - **Pushed to &#x60;tuiv2&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [64a4032...7155204](https://github.com/sametcn99/repotruck/compare/64a40322304e8bb8f093255a194d8c7c5d558fdd...715520400b201c534dab249d847b5070c0a54c00)** _(Nov 20, 2026)_
-- **Pushed to &#x60;main&#x60; in [sametcn99/reddit-rss-api](https://github.com/sametcn99/reddit-rss-api): [c6d15ea...61e4815](https://github.com/sametcn99/reddit-rss-api/compare/c6d15eacbfb5ae4caae8acd1a758271ea48948c2...61e4815a5057deb6345df2d1d3148398df07329a)** _(Nov 21, 2026)_
 
 </details>
 
@@ -475,8 +475,8 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Discussion in [sametcn99/omarchy-bar-scroll](https://github.com/sametcn99/omarchy-bar-scroll)** _(Dec 6, 2026)_
 - **Created branch &#x60;ci/board-connectivity&#x60; in [sametcn99/tahta-kilit](https://github.com/sametcn99/tahta-kilit)** _(Dec 6, 2026)_
 - **Forked [k-eren-k/tahta-kilit](https://github.com/k-eren-k/tahta-kilit) to [sametcn99/tahta-kilit](https://github.com/sametcn99/tahta-kilit)** _(Dec 6, 2026)_
-- **Deleted branch &#x60;fix/cache-persistence-await-20261124&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Dec 5, 2026)_
 - **Deleted branch &#x60;fix/acceptance-async-boundaries-20261124&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Dec 5, 2026)_
+- **Deleted branch &#x60;fix/cache-persistence-await-20261124&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Dec 5, 2026)_
 - **Deleted branch &#x60;dependabot/github_actions/actions-871292981e&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Dec 5, 2026)_
 - **Created branch &#x60;search-field-clear&#x60; in [sametcn99/packageinstaller](https://github.com/sametcn99/packageinstaller)** _(Dec 3, 2026)_
 - **Deleted branch &#x60;dependabot/bun/website/dev-dependencies-0dc227c09d&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Dec 5, 2026)_
@@ -524,7 +524,7 @@ Issues, pull requests, and community discussions across my repositories.
 | [**test(tui): await page writes before cleaning acceptance fixtures**](https://github.com/sametcn99/repotruck/pull/21) | [sametcn99/repotruck](https://github.com/sametcn99/repotruck) | merged | Updated Dec 5, 2026 |
 
 <details>
-  <summary>Show 27 more pull requests...</summary>
+  <summary>Show 39 more pull requests...</summary>
 
 - [**Harden workspace workflows and deepen CLI/TUI acceptance coverage**](https://github.com/sametcn99/repotruck/pull/19) in [sametcn99/repotruck](https://github.com/sametcn99/repotruck) _(merged, Updated Dec 5, 2026)_
 - [**Keep tags tappable on short calendar events**](https://github.com/sametcn99/booking-calendar/pull/13) in [sametcn99/booking-calendar](https://github.com/sametcn99/booking-calendar) _(merged, Updated Nov 26, 2026)_
@@ -539,6 +539,7 @@ Issues, pull requests, and community discussions across my repositories.
 - [**refactor extension UI and frame detection**](https://github.com/sametcn99/linkedin-hide-viewed-jobs/pull/5) in [sametcn99/linkedin-hide-viewed-jobs](https://github.com/sametcn99/linkedin-hide-viewed-jobs) _(merged, Updated Aug 14, 2026)_
 - [**Install Vercel Web Analytics**](https://github.com/sametcn99/gh-block-spam-accounts/pull/1) in [sametcn99/gh-block-spam-accounts](https://github.com/sametcn99/gh-block-spam-accounts) _(closed, Updated Jun 16, 2026)_
 - [**Install Vercel Speed Insights**](https://github.com/sametcn99/gh-block-spam-accounts/pull/2) in [sametcn99/gh-block-spam-accounts](https://github.com/sametcn99/gh-block-spam-accounts) _(merged, Updated Jun 13, 2026)_
+- [**[codex] fix css export path**](https://github.com/sametcn99/vitepress-mermaid-renderer/pull/11) in [sametcn99/vitepress-mermaid-renderer](https://github.com/sametcn99/vitepress-mermaid-renderer) _(merged, Updated Jun 13, 2026)_
 - [**chore: update dependencies in package.json**](https://github.com/sametcn99/booking-calendar/pull/11) in [sametcn99/booking-calendar](https://github.com/sametcn99/booking-calendar) _(merged, Updated Apr 4, 2026)_
 - [**Caldav**](https://github.com/sametcn99/booking-calendar/pull/10) in [sametcn99/booking-calendar](https://github.com/sametcn99/booking-calendar) _(merged, Updated Apr 4, 2026)_
 - [**Dev**](https://github.com/sametcn99/booking-calendar/pull/9) in [sametcn99/booking-calendar](https://github.com/sametcn99/booking-calendar) _(merged, Updated Mar 16, 2026)_
@@ -551,7 +552,18 @@ Issues, pull requests, and community discussions across my repositories.
 - [**.**](https://github.com/sametcn99/mermaid-viewer/pull/1) in [sametcn99/mermaid-viewer](https://github.com/sametcn99/mermaid-viewer) _(merged, Updated May 8, 2025)_
 - [**feat: add edit env var without opening the file**](https://github.com/sametcn99/env-protector/pull/3) in [sametcn99/env-protector](https://github.com/sametcn99/env-protector) _(merged, Updated Nov 29, 2024)_
 - [**Dev**](https://github.com/sametcn99/env-protector/pull/1) in [sametcn99/env-protector](https://github.com/sametcn99/env-protector) _(merged, Updated Sep 16, 2024)_
+- [**Dev**](https://github.com/sametcn99/electron-widgets/pull/23) in [sametcn99/electron-widgets](https://github.com/sametcn99/electron-widgets) _(merged, Updated May 8, 2024)_
+- [**Update package.json and src/types/index.d.ts, add rss-feed-parser and…**](https://github.com/sametcn99/electron-widgets/pull/22) in [sametcn99/electron-widgets](https://github.com/sametcn99/electron-widgets) _(merged, Updated May 3, 2024)_
 - [**Update next.config.js and package.json**](https://github.com/sametcn99/personal-website/pull/1) in [sametcn99/personal-website](https://github.com/sametcn99/personal-website) _(merged, Updated May 1, 2024)_
+- [**Update renderer.js**](https://github.com/sametcn99/electron-widgets/pull/21) in [sametcn99/electron-widgets](https://github.com/sametcn99/electron-widgets) _(merged, Updated Apr 30, 2024)_
+- [**Merge pull request #19 from sametcn99/master**](https://github.com/sametcn99/electron-widgets/pull/20) in [sametcn99/electron-widgets](https://github.com/sametcn99/electron-widgets) _(merged, Updated Apr 23, 2024)_
+- [**2.0.2 Release**](https://github.com/sametcn99/electron-widgets/pull/19) in [sametcn99/electron-widgets](https://github.com/sametcn99/electron-widgets) _(merged, Updated Apr 23, 2024)_
+- [**Merge pull request #16 from sametcn99/master**](https://github.com/sametcn99/electron-widgets/pull/17) in [sametcn99/electron-widgets](https://github.com/sametcn99/electron-widgets) _(merged, Updated Apr 20, 2024)_
+- [**merge**](https://github.com/sametcn99/electron-widgets/pull/16) in [sametcn99/electron-widgets](https://github.com/sametcn99/electron-widgets) _(merged, Updated Apr 16, 2024)_
+- [**widget ui**](https://github.com/sametcn99/electron-widgets/pull/15) in [sametcn99/electron-widgets](https://github.com/sametcn99/electron-widgets) _(merged, Updated Apr 14, 2024)_
+- [**Update README.md**](https://github.com/sametcn99/electron-widgets/pull/13) in [sametcn99/electron-widgets](https://github.com/sametcn99/electron-widgets) _(merged, Updated Mar 29, 2024)_
+- [**clock update**](https://github.com/sametcn99/electron-widgets/pull/11) in [sametcn99/electron-widgets](https://github.com/sametcn99/electron-widgets) _(merged, Updated Mar 26, 2024)_
+- [**init**](https://github.com/sametcn99/electron-widgets/pull/9) in [sametcn99/electron-widgets](https://github.com/sametcn99/electron-widgets) _(merged, Updated Mar 26, 2024)_
 - [**Create LICENSE**](https://github.com/sametcn99/ResumeBuilder/pull/1) in [sametcn99/ResumeBuilder](https://github.com/sametcn99/ResumeBuilder) _(closed, Updated Jan 12, 2023)_
 
 </details>
@@ -669,8 +681,8 @@ My latest activity on issues, pull requests, and discussions in other public rep
 <details>
   <summary>Show 13 forked repositories...</summary>
 
-- [**sametcn99/tahta-kilit**](https://github.com/sametcn99/tahta-kilit) — JavaScript · Updated Dec 6, 2026<br />No description provided.
-- [**sametcn99/traycer**](https://github.com/sametcn99/traycer) · Updated Dec 5, 2026<br />Traycer: Nerve Center for Agentic Coding
+- [**k-eren-k/tahta-kilit**](https://github.com/sametcn99/tahta-kilit) — JavaScript · Updated Dec 6, 2026<br />No description provided.
+- [**traycerai/traycer**](https://github.com/sametcn99/traycer) · Updated Dec 5, 2026<br />Traycer: Nerve Center for Agentic Coding
 - [**CachyOS/packageinstaller**](https://github.com/sametcn99/packageinstaller) · Updated Dec 3, 2026<br />Simple Software Application Package Installer for CachyOS which helps setting up &amp; installing applications
 
 - [**gotify/server**](https://github.com/sametcn99/server) — Go · Updated Nov 21, 2026<br />A simple server for sending and receiving messages in real-time per WebSocket. (Includes a sleek web-ui)
@@ -679,7 +691,7 @@ My latest activity on issues, pull requests, and discussions in other public rep
 - [**libredirect/instances**](https://github.com/sametcn99/instances) · Updated May 6, 2026<br />Automated instances list for LibRedirect
 - [**belikellwyd/vitepress-image-viewer**](https://github.com/sametcn99/vitepress-image-viewer) — JavaScript · Updated Feb 23, 2026<br />VitePress image viewer with zoom, drag, fullscreen overlay, captions and download button. Automatically enhances all images on the page. Built with Vue 3.
 - [**alexander4096/crono-event**](https://github.com/sametcn99/crono-event) · Updated Feb 7, 2026<br />This program is a timer for events and activities that allows you to set the time and set alarms.
-- [**sametcn99/letterboxd-api**](https://github.com/sametcn99/letterboxd-api) — Python · Updated Feb 2, 2026<br />An API to expose scraped Letterboxd data
+- [**LetterBoxd-Stats/letterboxd-api**](https://github.com/sametcn99/letterboxd-api) — Python · Updated Feb 2, 2026<br />An API to expose scraped Letterboxd data
 - [**mogretici/nestlens**](https://github.com/sametcn99/nestlens) — TypeScript · Updated Jan 25, 2026<br />Laravel Telescope-inspired debugging and monitoring for NestJS. Track requests, queries, exceptions, jobs, and 14 more watchers with a beautiful real-time dashboard.
 - [**yusufipk/RepoHub**](https://github.com/sametcn99/RepoHub) — TypeScript · Updated Dec 5, 2025<br />RepoHub provides a unified interface for package discovery and installation across different operating systems.
 - [**TobiasPankner/Letterboxd-to-IMDb**](https://github.com/sametcn99/Letterboxd-to-IMDb) — Python · Updated Jun 28, 2025<br />Import your Letterboxd ratings into IMDb
