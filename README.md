@@ -166,15 +166,16 @@ Recent public activity across pull requests, discussions, releases, and other op
 
 | Activity                                                                                                                                                                                                                 | Repository                                                                                      |     Date     |
 | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :---------------------------------------------------------------------------------------------- | :----------: |
+| Pushed 1 commit to &#x60;main&#x60;: [Expand Articles &amp; Research with 200 written resource collections](https://github.com/sametcn99/computer-science-resources/commit/582daaed86dccb43065bebde0afdf13fcd8b5624)     | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 10, 2026 |
 | Pushed 1 commit to &#x60;main&#x60;: [Pause media and mute audio when the lock screen blanks](https://github.com/sametcn99/dotfiles/commit/bea6e660564dd817483c161cdc8790098405f1c2)                                     | [sametcn99/dotfiles](https://github.com/sametcn99/dotfiles)                                     | Dec 10, 2026 |
 | Pushed 1 commit to &#x60;main&#x60;: [Retire the temporary RSS migration and build-time metadata paths](https://github.com/sametcn99/computer-science-resources/commit/2275d48a4762c84d2809cb6ad2767d141ee03544)         | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 11, 2026 |
 | Pushed 1 commit to &#x60;main&#x60;: [Version SQLite upgrades and verify independent web and worker readine...](https://github.com/sametcn99/computer-science-resources/commit/f6657f7768cea88da78b095e2496e73d52efe6b6) | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 11, 2026 |
 | Pushed 1 commit to &#x60;main&#x60;: [Keep Hacker News comments in the catalog only and expire removed RSS...](https://github.com/sametcn99/computer-science-resources/commit/bd42c32a911b0b5b1f44227ef7a5abfee435ab0b)  | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 11, 2026 |
-| Pushed 1 commit to &#x60;main&#x60;: [Record Omarchy and Codex agent defaults](https://github.com/sametcn99/dotfiles/commit/b0959b370d1df9e2e1d6957f1065c2cd47a2f8cd)                                                    | [sametcn99/dotfiles](https://github.com/sametcn99/dotfiles)                                     | Dec 10, 2026 |
 
 <details>
   <summary>Show 174 more pushes...</summary>
 
+- **Pushed to &#x60;main&#x60; in [sametcn99/dotfiles](https://github.com/sametcn99/dotfiles): [2d77e8c...b0959b3](https://github.com/sametcn99/dotfiles/compare/2d77e8cdf2a9c77436807e113742b32c51e0c305...b0959b370d1df9e2e1d6957f1065c2cd47a2f8cd)** _(Dec 10, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/dotfiles](https://github.com/sametcn99/dotfiles): [ecdc0e3...c451b97](https://github.com/sametcn99/dotfiles/compare/ecdc0e3c11e5d63604bad42c99a837ec584df551...c451b976fc5a238fc9511c2a5a8e275b50ec92fc)** _(Dec 10, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources): [8860f5d...41cc814](https://github.com/sametcn99/computer-science-resources/compare/8860f5dad1a2d3354259090a9d91e4d581f8d408...41cc814fb0f32b6a9884e542e6b08fe65d6402ef)** _(Dec 10, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources): [5b47abc...3f6b7a1](https://github.com/sametcn99/computer-science-resources/compare/5b47abc749a7a74bf29a9ab8efaaf12ff8b12c9b...3f6b7a1661c3df690a6e65ab00cb1451b4a0c0ad)** _(Dec 10, 2026)_
@@ -348,7 +349,6 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Pushed to &#x60;fix/complete-artifact-acceptance-20261124&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [1f726b2...b6a17d3](https://github.com/sametcn99/repotruck/compare/1f726b22a39c5403dcacbf231c3273ea60b04cd2...b6a17d3ead72f69cbde7f37fb7a2353172c477fb)** _(Nov 24, 2026)_
 - **Pushed to &#x60;fix/complete-artifact-acceptance-20261124&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [3a497b0...a2b880d](https://github.com/sametcn99/repotruck/compare/3a497b0756450a3908ad4fccd54d867193386c34...a2b880d2c472c1ec1bb298c4a191788cb8eed7e8)** _(Nov 24, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/HTWind](https://github.com/sametcn99/HTWind): [ef98a73...c08ca71](https://github.com/sametcn99/HTWind/compare/ef98a73cb2368a45950491525c401e3db591c0ac...c08ca71bb66b96bb2147b4bc4793dba64d0a2b70)** _(Nov 23, 2026)_
-- **Pushed to &#x60;main&#x60; in [sametcn99/HTWind](https://github.com/sametcn99/HTWind): [d0c8ac2...39e95d8](https://github.com/sametcn99/HTWind/compare/d0c8ac2ba78c9c8ec4225ae9937797a215d68b1f...39e95d839f280e73e33c96ab22e4b11aa01e5e20)** _(Nov 23, 2026)_
 
 </details>
 
@@ -478,8 +478,8 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Discussion in [sametcn99/omarchy-bar-scroll](https://github.com/sametcn99/omarchy-bar-scroll)** _(Dec 6, 2026)_
 - **Created branch &#x60;ci/board-connectivity&#x60; in [sametcn99/tahta-kilit](https://github.com/sametcn99/tahta-kilit)** _(Dec 6, 2026)_
 - **Forked [k-eren-k/tahta-kilit](https://github.com/k-eren-k/tahta-kilit) to [sametcn99/tahta-kilit](https://github.com/sametcn99/tahta-kilit)** _(Dec 6, 2026)_
-- **Deleted branch &#x60;fix/cache-persistence-await-20261124&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Dec 5, 2026)_
 - **Deleted branch &#x60;fix/acceptance-async-boundaries-20261124&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Dec 5, 2026)_
+- **Deleted branch &#x60;fix/cache-persistence-await-20261124&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Dec 5, 2026)_
 - **Deleted branch &#x60;dependabot/github_actions/actions-871292981e&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Dec 5, 2026)_
 - **Created branch &#x60;search-field-clear&#x60; in [sametcn99/packageinstaller](https://github.com/sametcn99/packageinstaller)** _(Dec 3, 2026)_
 - **Deleted branch &#x60;dependabot/bun/website/dev-dependencies-0dc227c09d&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Dec 5, 2026)_
