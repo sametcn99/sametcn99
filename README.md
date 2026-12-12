@@ -164,17 +164,20 @@ Recent public activity across pull requests, discussions, releases, and other op
 
 ### Pushes
 
-| Activity                                                                                                                                                                                                           | Repository                                                                                      |     Date     |
-| :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :---------------------------------------------------------------------------------------------- | :----------: |
-| Pushed 1 commit to &#x60;main&#x60;: [Add the AI agent guide and redesign sponsorship pages](https://github.com/sametcn99/computer-science-resources/commit/2ef728ee0aa68cddffbd3e34a1996a887eb3deb3)              | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 11, 2026 |
-| Pushed 1 commit to &#x60;main&#x60;: [Add the sponsorship guide and adopt AGPLv3 for CSBuddy](https://github.com/sametcn99/computer-science-resources/commit/a24838a5961cdffa5cbf57b7a442c21b4624133d)             | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 11, 2026 |
-| Pushed 1 commit to &#x60;main&#x60;: [Expose the public catalog, RSS and project APIs through Scalar](https://github.com/sametcn99/computer-science-resources/commit/1ccfecd191c5c104f08d403da6e2c21c7e99ce59)     | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 11, 2026 |
-| Pushed 1 commit to &#x60;main&#x60;: [Load RSS batches by visible publisher groups](https://github.com/sametcn99/computer-science-resources/commit/4568cba9da054c95800081dce97f2c53a1462993)                       | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 11, 2026 |
-| Pushed 1 commit to &#x60;main&#x60;: [Rank resource listings by Tranco and animate popular pick progress](https://github.com/sametcn99/computer-science-resources/commit/7b90764790f3cb736a056ac94378cf69f1511279) | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 11, 2026 |
+| Activity                                                                                                                                                                                                                 | Repository                                                                                      |     Date     |
+| :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :---------------------------------------------------------------------------------------------- | :----------: |
+| Pushed 1 commit to &#x60;main&#x60;: [Animate the navbar suggestion button border and background on hover a...](https://github.com/sametcn99/computer-science-resources/commit/04f3463d0a89378b2b9e105d24f46ceceb82567f) | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 11, 2026 |
+| Pushed 1 commit to &#x60;main&#x60;: [Auto-submit the Omarchy lock screen password](https://github.com/sametcn99/dotfiles/commit/a1eedde27131acf66a62af3f0327912eaae0086b)                                               | [sametcn99/dotfiles](https://github.com/sametcn99/dotfiles)                                     | Dec 11, 2026 |
+| Pushed 1 commit to &#x60;main&#x60;: [Simplify stack previews, animate sidebar categories and refine naviga...](https://github.com/sametcn99/computer-science-resources/commit/2c2536926c89d884fb0fbefb9510b5076016e175) | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 11, 2026 |
+| Pushed 1 commit to &#x60;main&#x60;: [Add the AI agent guide and redesign sponsorship pages](https://github.com/sametcn99/computer-science-resources/commit/2ef728ee0aa68cddffbd3e34a1996a887eb3deb3)                    | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 11, 2026 |
+| Pushed 1 commit to &#x60;main&#x60;: [Add the sponsorship guide and adopt AGPLv3 for CSBuddy](https://github.com/sametcn99/computer-science-resources/commit/a24838a5961cdffa5cbf57b7a442c21b4624133d)                   | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 11, 2026 |
 
 <details>
-  <summary>Show 177 more pushes...</summary>
+  <summary>Show 178 more pushes...</summary>
 
+- **Pushed to &#x60;main&#x60; in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources): [e1780ea...1ccfecd](https://github.com/sametcn99/computer-science-resources/compare/e1780ea19afdbb93a373119a06f50bbbc070a098...1ccfecd191c5c104f08d403da6e2c21c7e99ce59)** _(Dec 11, 2026)_
+- **Pushed to &#x60;main&#x60; in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources): [abd258e...4568cba](https://github.com/sametcn99/computer-science-resources/compare/abd258e30e37a8ee0de72dc41872ae1fced8500b...4568cba9da054c95800081dce97f2c53a1462993)** _(Dec 11, 2026)_
+- **Pushed to &#x60;main&#x60; in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources): [ca0e6e4...7b90764](https://github.com/sametcn99/computer-science-resources/compare/ca0e6e415f165788c6b121e3bf9de28cc069b786...7b90764790f3cb736a056ac94378cf69f1511279)** _(Dec 11, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/dotfiles](https://github.com/sametcn99/dotfiles): [c451b97...b5027dd](https://github.com/sametcn99/dotfiles/compare/c451b976fc5a238fc9511c2a5a8e275b50ec92fc...b5027dd86af5ffd1afcd0a28ee992cf9ac8360e1)** _(Dec 11, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources): [a24838a...598a2b5](https://github.com/sametcn99/computer-science-resources/compare/a24838a5961cdffa5cbf57b7a442c21b4624133d...598a2b56b0b0bfb93d6453a54bf89f1b071320fe)** _(Dec 11, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources): [f1637bc...263c041](https://github.com/sametcn99/computer-science-resources/compare/f1637bc8e4a11c4a3b21b1e7b19c1343c9ecfd04...263c0417e671db71d5557ed1f07f95c6e0735ecb)** _(Dec 11, 2026)_
@@ -350,8 +353,6 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Pushed to &#x60;main&#x60; in [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile): [e71a093...a4df674](https://github.com/sametcn99/libredirect-mobile/compare/e71a09300193c4bea59bdc7ab03da6cc7a672a7e...a4df6741adbac1dd1b0a7c10b3db6dfd009a60d7)** _(Nov 25, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile): [20a0602...e71a093](https://github.com/sametcn99/libredirect-mobile/compare/20a0602dc1514d8288d3225652bca61b3df16e52...e71a09300193c4bea59bdc7ab03da6cc7a672a7e)** _(Nov 25, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile): [6f9c60a...5e77b16](https://github.com/sametcn99/libredirect-mobile/compare/6f9c60a80e1a1c042b77b6b70dd0fd868cda7f41...5e77b168138d14fbdb20ee5eddd61978bf58eebb)** _(Nov 24, 2026)_
-- **Pushed to &#x60;main&#x60; in [sametcn99/ArcDrop](https://github.com/sametcn99/ArcDrop): [bef5a6e...1127137](https://github.com/sametcn99/ArcDrop/compare/bef5a6e1e046c1cd4ec639c6456175b46762d56a...1127137f30bd425ef676338b2c5293bddc816b48)** _(Nov 24, 2026)_
-- **Pushed to &#x60;main&#x60; in [sametcn99/ArcDrop](https://github.com/sametcn99/ArcDrop): [10098b9...a0cc9dc](https://github.com/sametcn99/ArcDrop/compare/10098b9f4f8b5b352f825a4a374eb528855ba355...a0cc9dc091fb94fb7d6d940a2211d832fc639730)** _(Nov 24, 2026)_
 
 </details>
 
@@ -402,7 +403,7 @@ Recent public activity across pull requests, discussions, releases, and other op
 | [**RohitKaushal7/omarchy-ports**](https://github.com/RohitKaushal7/omarchy-ports) | Dec 11, 2026 |
 
 <details>
-  <summary>Show 58 more starred repositories...</summary>
+  <summary>Show 57 more starred repositories...</summary>
 
 - **Starred [dgraph-io/badger](https://github.com/dgraph-io/badger)** _(Dec 10, 2026)_
 - **Starred [Channel-Wise/outreach-wise](https://github.com/Channel-Wise/outreach-wise)** _(Dec 10, 2026)_
@@ -461,7 +462,6 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Starred [Extenshi-io/extenshi-io](https://github.com/Extenshi-io/extenshi-io)** _(Nov 25, 2026)_
 - **Starred [mobilenetworkltd/openapk](https://github.com/mobilenetworkltd/openapk)** _(Nov 25, 2026)_
 - **Starred [snap24/notification-vault](https://github.com/snap24/notification-vault)** _(Nov 25, 2026)_
-- **Starred [konstaui/konsta](https://github.com/konstaui/konsta)** _(Nov 25, 2026)_
 
 </details>
 
@@ -481,8 +481,8 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Discussion in [sametcn99/omarchy-bar-scroll](https://github.com/sametcn99/omarchy-bar-scroll)** _(Dec 6, 2026)_
 - **Created branch &#x60;ci/board-connectivity&#x60; in [sametcn99/tahta-kilit](https://github.com/sametcn99/tahta-kilit)** _(Dec 6, 2026)_
 - **Forked [k-eren-k/tahta-kilit](https://github.com/k-eren-k/tahta-kilit) to [sametcn99/tahta-kilit](https://github.com/sametcn99/tahta-kilit)** _(Dec 6, 2026)_
-- **Deleted branch &#x60;fix/acceptance-async-boundaries-20261124&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Dec 5, 2026)_
 - **Deleted branch &#x60;fix/cache-persistence-await-20261124&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Dec 5, 2026)_
+- **Deleted branch &#x60;fix/acceptance-async-boundaries-20261124&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Dec 5, 2026)_
 - **Deleted branch &#x60;dependabot/github_actions/actions-871292981e&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Dec 5, 2026)_
 - **Created branch &#x60;search-field-clear&#x60; in [sametcn99/packageinstaller](https://github.com/sametcn99/packageinstaller)** _(Dec 3, 2026)_
 - **Deleted branch &#x60;dependabot/bun/website/dev-dependencies-0dc227c09d&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Dec 5, 2026)_
