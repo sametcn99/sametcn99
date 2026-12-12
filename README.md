@@ -43,17 +43,18 @@
 
 I publish notes, guides, and project write-ups about software engineering, tooling, and things I learn while building.
 
-| Title                                                                                           | Summary                                                                                                                                                                                                                            |  Published   |
-| :---------------------------------------------------------------------------------------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :----------: |
-| [**th0ughts**](https://sametcc.me/project/th0ughts)                                             | A self-hosted microblog for one author. Publish Markdown posts on your own domain, host threaded discussions, and customize the timeline with a single HTML file.                                                                  | Dec 2, 2026  |
-| [**Hype-Driven Development in the Age of AI**](https://sametcc.me/blog/hype-driven-development) | Model launches increasingly feel the same, and the fatigue is measurable. What research actually says about homogenization, benchmark gaming and the psychology of hype, and a calmer way to build.                                | Nov 14, 2026 |
-| [**rcptx**](https://sametcc.me/project/rcptx)                                                   | A command-line tool that checks whether email addresses on a domain really exist — by asking the mail server directly, without sending a single email.                                                                             | Nov 10, 2026 |
-| [**Hiretea**](https://sametcc.me/project/hiretea)                                               | A transparent, evidence-driven technical hiring platform that runs applications, structured assessments, repository-based challenges, live interviews and auditable decisions in one workspace, deployable self-hosted or as SaaS. | Oct 31, 2026 |
-| [**repotruck**](https://sametcc.me/project/repotruck)                                           | One tool that mirrors your whole GitHub into a tidy local folder layout and keeps it in sync — with a built-in map for AI coding agents.                                                                                           | Oct 24, 2026 |
+| Title                                                                                                              | Summary                                                                                                                                                                                                                            |  Published   |
+| :----------------------------------------------------------------------------------------------------------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :----------: |
+| [**The Frontend Architecture I Use Every Day**](https://sametcc.me/blog/the-frontend-architecture-i-use-every-day) | How I organize React and TypeScript frontends, from a Next.js server-rendered inbox to a live Vite dashboard, with examples of component boundaries, forms, centralized theming, data fetching, outbound links, and testing.       | Dec 12, 2026 |
+| [**th0ughts**](https://sametcc.me/project/th0ughts)                                                                | A self-hosted microblog for one author. Publish Markdown posts on your own domain, host threaded discussions, and customize the timeline with a single HTML file.                                                                  | Dec 2, 2026  |
+| [**Hype-Driven Development in the Age of AI**](https://sametcc.me/blog/hype-driven-development)                    | Model launches increasingly feel the same, and the fatigue is measurable. What research actually says about homogenization, benchmark gaming and the psychology of hype, and a calmer way to build.                                | Nov 14, 2026 |
+| [**rcptx**](https://sametcc.me/project/rcptx)                                                                      | A command-line tool that checks whether email addresses on a domain really exist — by asking the mail server directly, without sending a single email.                                                                             | Nov 10, 2026 |
+| [**Hiretea**](https://sametcc.me/project/hiretea)                                                                  | A transparent, evidence-driven technical hiring platform that runs applications, structured assessments, repository-based challenges, live interviews and auditable decisions in one workspace, deployable self-hosted or as SaaS. | Oct 31, 2026 |
 
 <details>
-  <summary>Show 42 more posts...</summary>
+  <summary>Show 43 more posts...</summary>
 
+- [**repotruck**](https://sametcc.me/project/repotruck) _(published: Oct 24, 2026)_<br />One tool that mirrors your whole GitHub into a tidy local folder layout and keeps it in sync — with a built-in map for AI coding agents.
 - [**tcptui**](https://sametcc.me/project/tcptui) _(published: Oct 12, 2026)_<br />A terminal version of the classic Sysinternals TCPView for Windows — see every network connection on your system, live, with the process that owns it.
 - [**TG Bot Studio**](https://sametcc.me/project/tg-bot-studio) _(published: Oct 12, 2026)_<br />A self-hosted web dashboard for running and managing multiple Telegram bots and Mini Apps from one place — flows, broadcasts, AI replies, and a shop included.
 - [**Cloudflare Tunnel ile Local Ortamı Güvenle Paylaşmak**](https://sametcc.me/gist/cloudflare-tunnel-ile-local-ortami-paylasmak) _(published: Sep 13, 2026)_<br />Cloudflare Tunnel ve Access ile yerel geliştirme ortamını port açmadan; HTTPS, kimlik doğrulama ve tenant yönlendirmesiyle internete açmak.
@@ -116,7 +117,7 @@ I publish notes, guides, and project write-ups about software engineering, tooli
 | Metric                    | Value                                    |
 | :------------------------ | :--------------------------------------- |
 | **Total Stars Earned**    | 242                                      |
-| **Commits (7d)**          | 150+                                     |
+| **Commits (7d)**          | 160+                                     |
 | **Total Repositories**    | 95                                       |
 | **Active Repositories**   | 82                                       |
 | **Forked Repositories**   | 13                                       |
@@ -166,15 +167,20 @@ Recent public activity across pull requests, discussions, releases, and other op
 
 | Activity                                                                                                                                                                                                                 | Repository                                                                                      |     Date     |
 | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :---------------------------------------------------------------------------------------------- | :----------: |
-| Pushed 1 commit to &#x60;main&#x60;: [Isolate Hosted RSS credentials and add Private Connections with encry...](https://github.com/sametcn99/computer-science-resources/commit/9d3d81c294e5c1b79e20ad86323395964104b7eb) | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 12, 2026 |
-| Pushed 1 commit to &#x60;main&#x60;: [Organize English video learning collections and cap mobile dialog hei...](https://github.com/sametcn99/computer-science-resources/commit/16b6ca9a46adce9fac2de4ced020f53fb6bc1c24) | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 12, 2026 |
-| Pushed 1 commit to &#x60;main&#x60;: [Add approval-based web discovery skill for CSBuddy resources](https://github.com/sametcn99/computer-science-resources/commit/7fda708e8772d1971f85bbede092020f5bfcee3f)             | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 12, 2026 |
-| Pushed 1 commit to &#x60;main&#x60;: [Paginate complete source stacks and add an RSS sponsorship card](https://github.com/sametcn99/computer-science-resources/commit/abd258e30e37a8ee0de72dc41872ae1fced8500b)          | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 11, 2026 |
-| Pushed 1 commit to &#x60;main&#x60;: [Stabilize canonical archive pages, update catalog links and add SEO r...](https://github.com/sametcn99/computer-science-resources/commit/8d28fa7280f033213a0cb75ac135fe33ad52791e) | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 11, 2026 |
+| Pushed 1 commit to &#x60;main&#x60;: [Highlight the current documentation section on desktop and mobile](https://github.com/sametcn99/computer-science-resources/commit/b19019e8625e3256ae71482b29bca1b7ecff3878)        | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 12, 2026 |
+| Pushed 1 commit to &#x60;main&#x60;: [Refresh the project pages and serve a standalone Scalar API reference](https://github.com/sametcn99/computer-science-resources/commit/e1780ea19afdbb93a373119a06f50bbbc070a098)    | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 11, 2026 |
+| Pushed 1 commit to &#x60;main&#x60;: [Add account-free RSS connections, personalized feeds, interactive doc...](https://github.com/sametcn99/computer-science-resources/commit/73de4eb2d6aa58f7ff5977fd3ea4840562c95f24) | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 12, 2026 |
+| Pushed 1 commit to &#x60;main&#x60;: [Improve RSS sponsorship artwork and add WebMCP agent guides](https://github.com/sametcn99/computer-science-resources/commit/90e3ad3e9b934ccc44b6cffa5435665033e51f1b)              | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 11, 2026 |
+| Pushed 1 commit to &#x60;main&#x60;: [Publish versioned resource ranking from the background worker](https://github.com/sametcn99/computer-science-resources/commit/cd6e3b534fc67865a332695b63ab955fefe2acb5)            | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 11, 2026 |
 
 <details>
-  <summary>Show 183 more pushes...</summary>
+  <summary>Show 184 more pushes...</summary>
 
+- **Pushed to &#x60;main&#x60; in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources): [45adb97...9d3d81c](https://github.com/sametcn99/computer-science-resources/compare/45adb972cdc4764b6e488183833ea5fc9df7841a...9d3d81c294e5c1b79e20ad86323395964104b7eb)** _(Dec 12, 2026)_
+- **Pushed to &#x60;main&#x60; in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources): [7fda708...16b6ca9](https://github.com/sametcn99/computer-science-resources/compare/7fda708e8772d1971f85bbede092020f5bfcee3f...16b6ca9a46adce9fac2de4ced020f53fb6bc1c24)** _(Dec 12, 2026)_
+- **Pushed to &#x60;main&#x60; in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources): [0502941...7fda708](https://github.com/sametcn99/computer-science-resources/compare/050294185b8b405f0d74537430117ae880ced7d6...7fda708e8772d1971f85bbede092020f5bfcee3f)** _(Dec 12, 2026)_
+- **Pushed to &#x60;main&#x60; in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources): [7b90764...abd258e](https://github.com/sametcn99/computer-science-resources/compare/7b90764790f3cb736a056ac94378cf69f1511279...abd258e30e37a8ee0de72dc41872ae1fced8500b)** _(Dec 11, 2026)_
+- **Pushed to &#x60;main&#x60; in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources): [4270794...8d28fa7](https://github.com/sametcn99/computer-science-resources/compare/4270794bcbebb0df03d961a61e6debadb0abcda2...8d28fa7280f033213a0cb75ac135fe33ad52791e)** _(Dec 11, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources): [04f3463...4270794](https://github.com/sametcn99/computer-science-resources/compare/04f3463d0a89378b2b9e105d24f46ceceb82567f...4270794bcbebb0df03d961a61e6debadb0abcda2)** _(Dec 11, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources): [2c25369...5d4c57f](https://github.com/sametcn99/computer-science-resources/compare/2c2536926c89d884fb0fbefb9510b5076016e175...5d4c57f9333fc1174b24f21644c1f716772b7eba)** _(Dec 11, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources): [4973ed2...039a1b1](https://github.com/sametcn99/computer-science-resources/compare/4973ed23a4f2fdcf2a9a5f4ad20ff4f378ce3ef7...039a1b171306a60b621a6ebd1a0c421b9f927bfb)** _(Dec 11, 2026)_
@@ -354,10 +360,6 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Pushed to &#x60;feat/gist-support&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [236bf1f...aaf738b](https://github.com/sametcn99/repotruck/compare/236bf1f1878c50171ca636678eec8e884237fdc7...aaf738b31dafbdbc8911abca4ea003384ca9a4a3)** _(Nov 26, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile): [faa7635...2447e48](https://github.com/sametcn99/libredirect-mobile/compare/faa7635a3f6a6d8a6cb45aaad29bc75f36e18e3d...2447e48a9ee9e4e68a0034125683a43a04c8f154)** _(Nov 25, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/th0ughts](https://github.com/sametcn99/th0ughts): [cf6565e...c0cd7ba](https://github.com/sametcn99/th0ughts/compare/cf6565ecaeee6ece3d6cb681e41bb03d3648a8fd...c0cd7ba13031e05c193c24e96f0cf77de66e7d31)** _(Nov 26, 2026)_
-- **Pushed to &#x60;main&#x60; in [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile): [7fe45a5...6f9c60a](https://github.com/sametcn99/libredirect-mobile/compare/7fe45a54b12af9041fe117db36f79ba1d8d57755...6f9c60a80e1a1c042b77b6b70dd0fd868cda7f41)** _(Nov 24, 2026)_
-- **Pushed to &#x60;main&#x60; in [sametcn99/ArcDrop](https://github.com/sametcn99/ArcDrop): [f0bffd2...bef5a6e](https://github.com/sametcn99/ArcDrop/compare/f0bffd2520b09fe0e9536ea86927dbf4cb5b8b99...bef5a6e1e046c1cd4ec639c6456175b46762d56a)** _(Nov 24, 2026)_
-- **Pushed to &#x60;main&#x60; in [sametcn99/ArcDrop](https://github.com/sametcn99/ArcDrop): [7a46b08...f0bffd2](https://github.com/sametcn99/ArcDrop/compare/7a46b089ca35c9b0f946c83cc16d76bb0ac9cbf9...f0bffd2520b09fe0e9536ea86927dbf4cb5b8b99)** _(Nov 24, 2026)_
-- **Pushed to &#x60;main&#x60; in [sametcn99/ArcDrop](https://github.com/sametcn99/ArcDrop): [a0cc9dc...7a46b08](https://github.com/sametcn99/ArcDrop/compare/a0cc9dc091fb94fb7d6d940a2211d832fc639730...7a46b089ca35c9b0f946c83cc16d76bb0ac9cbf9)** _(Nov 24, 2026)_
 
 </details>
 
@@ -399,17 +401,19 @@ Recent public activity across pull requests, discussions, releases, and other op
 
 ### Starred Repositories
 
-| Repository                                                                        |   Starred    |
-| :-------------------------------------------------------------------------------- | :----------: |
-| [**goauthentik/authentik**](https://github.com/goauthentik/authentik)             | Dec 12, 2026 |
-| [**keycloak/keycloak**](https://github.com/keycloak/keycloak)                     | Dec 12, 2026 |
-| [**logto-io/logto**](https://github.com/logto-io/logto)                           | Dec 12, 2026 |
-| [**zitadel/zitadel**](https://github.com/zitadel/zitadel)                         | Dec 12, 2026 |
-| [**RohitKaushal7/omarchy-ports**](https://github.com/RohitKaushal7/omarchy-ports) | Dec 11, 2026 |
+| Repository                                                                    |   Starred    |
+| :---------------------------------------------------------------------------- | :----------: |
+| [**openai/math**](https://github.com/openai/math)                             | Dec 12, 2026 |
+| [**cheipstudio-cmyk/cheip-os**](https://github.com/cheipstudio-cmyk/cheip-os) | Dec 12, 2026 |
+| [**goauthentik/authentik**](https://github.com/goauthentik/authentik)         | Dec 12, 2026 |
+| [**keycloak/keycloak**](https://github.com/keycloak/keycloak)                 | Dec 12, 2026 |
+| [**logto-io/logto**](https://github.com/logto-io/logto)                       | Dec 12, 2026 |
 
 <details>
   <summary>Show 53 more starred repositories...</summary>
 
+- **Starred [zitadel/zitadel](https://github.com/zitadel/zitadel)** _(Dec 12, 2026)_
+- **Starred [RohitKaushal7/omarchy-ports](https://github.com/RohitKaushal7/omarchy-ports)** _(Dec 11, 2026)_
 - **Starred [dgraph-io/badger](https://github.com/dgraph-io/badger)** _(Dec 10, 2026)_
 - **Starred [Channel-Wise/outreach-wise](https://github.com/Channel-Wise/outreach-wise)** _(Dec 10, 2026)_
 - **Starred [noctalia-dev/luciole](https://github.com/noctalia-dev/luciole)** _(Dec 10, 2026)_
@@ -461,8 +465,6 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Starred [GoogleChrome/modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance)** _(Nov 29, 2026)_
 - **Starred [cberner/redb](https://github.com/cberner/redb)** _(Nov 26, 2026)_
 - **Starred [cmu-db/dbdb.io](https://github.com/cmu-db/dbdb.io)** _(Nov 26, 2026)_
-- **Starred [LMDB/lmdb](https://github.com/LMDB/lmdb)** _(Nov 26, 2026)_
-- **Starred [buckket/twtxt](https://github.com/buckket/twtxt)** _(Nov 26, 2026)_
 
 </details>
 
@@ -477,7 +479,7 @@ Recent public activity across pull requests, discussions, releases, and other op
 | Opened issue [#17237](https://github.com/omacom/omarchy-plugin-marketplace/issues/17237) | [omacom/omarchy-plugin-marketplace](https://github.com/omacom/omarchy-plugin-marketplace) | Dec 6, 2026 |
 
 <details>
-  <summary>Show 21 more other activity...</summary>
+  <summary>Show 20 more other activity...</summary>
 
 - **Discussion in [sametcn99/omarchy-bar-scroll](https://github.com/sametcn99/omarchy-bar-scroll)** _(Dec 6, 2026)_
 - **Created branch &#x60;ci/board-connectivity&#x60; in [sametcn99/tahta-kilit](https://github.com/sametcn99/tahta-kilit)** _(Dec 6, 2026)_
@@ -499,7 +501,6 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Created branch &#x60;fix/calendar-tag-hit-area&#x60; in [sametcn99/booking-calendar](https://github.com/sametcn99/booking-calendar)** _(Nov 26, 2026)_
 - **Created branch &#x60;feat/cross-platform&#x60; in [sametcn99/tcptui](https://github.com/sametcn99/tcptui)** _(Nov 26, 2026)_
 - **Closed issue [#6](https://github.com/sametcn99/booking-calendar/issues/6) in [sametcn99/booking-calendar](https://github.com/sametcn99/booking-calendar)** _(Nov 26, 2026)_
-- **Public in [sametcn99/th0ughts](https://github.com/sametcn99/th0ughts)** _(Nov 26, 2026)_
 
 </details>
 
