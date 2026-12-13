@@ -117,7 +117,7 @@ I publish notes, guides, and project write-ups about software engineering, tooli
 | Metric                    | Value                                    |
 | :------------------------ | :--------------------------------------- |
 | **Total Stars Earned**    | 242                                      |
-| **Commits (7d)**          | 130+                                     |
+| **Commits (7d)**          | 140+                                     |
 | **Total Repositories**    | 95                                       |
 | **Active Repositories**   | 82                                       |
 | **Forked Repositories**   | 13                                       |
@@ -165,17 +165,26 @@ Recent public activity across pull requests, discussions, releases, and other op
 
 ### Pushes
 
-| Activity                                                                                                                                                                                                                 | Repository                                                                                      |     Date     |
-| :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :---------------------------------------------------------------------------------------------- | :----------: |
-| Pushed 1 commit to &#x60;main&#x60;: [Add CSBuddy and NewResource tags, date and site buttons to bulk Teleg...](https://github.com/sametcn99/computer-science-resources/commit/6703ec15fa070a283e44518bc982924a96394281) | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 12, 2026 |
-| Pushed 1 commit to &#x60;main&#x60;: [Send one Telegram count for pending resource imports across queue pages](https://github.com/sametcn99/computer-science-resources/commit/9dcf20b7e17444d25e0f32c242c735fd393072c5)  | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 12, 2026 |
-| Pushed 1 commit to &#x60;main&#x60;: [Add 2,000 personal blogs, group the catalog and RSS views by subject,...](https://github.com/sametcn99/computer-science-resources/commit/2fbd861b41326abc06a84665ed89a0daf187b940) | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 12, 2026 |
-| Pushed 1 commit to &#x60;main&#x60;: [Expose grouped library topics and RSS filters with an alphabetical so...](https://github.com/sametcn99/computer-science-resources/commit/1c58718d91d659ad64a1e088179922f72ba4e612) | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 13, 2026 |
-| Pushed 1 commit to &#x60;main&#x60;: [Document Wiggle shake-to-find setup for Omarchy](https://github.com/sametcn99/dotfiles/commit/33f62a5d852014c065a54597fe28169454251555)                                            | [sametcn99/dotfiles](https://github.com/sametcn99/dotfiles)                                     | Dec 12, 2026 |
+| Activity                                                                                                                                                                                                              | Repository                                                                                      |     Date     |
+| :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :---------------------------------------------------------------------------------------------- | :----------: |
+| Pushed 1 commit to &#x60;main&#x60;: [Publish The Frontend Architecture I Use Every Day and trim Blazor nav...](https://github.com/sametcn99/personal-website-blazor/commit/18ddc0d85a84c8eea12e220690b3b332236e9922) | [sametcn99/personal-website-blazor](https://github.com/sametcn99/personal-website-blazor)       | Dec 12, 2026 |
+| Pushed 1 commit to &#x60;main&#x60;: [Group pending Telegram articles by publisher across the entire queue](https://github.com/sametcn99/computer-science-resources/commit/17e5416c8b9227df6b36bfc6615a5608e79c3d3e)  | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 13, 2026 |
+| Pushed 1 commit to &#x60;main&#x60;: [Wait for concurrent SQLite transactions in Compose smoke probes](https://github.com/sametcn99/computer-science-resources/commit/565f73246f9b37fc8e2f695ee647d43390cde395)       | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 12, 2026 |
+| Pushed 1 commit to &#x60;main&#x60;: [Restore top-edge scrolling when Omarchy Bar Autohide reveals the bar](https://github.com/sametcn99/dotfiles/commit/f217a3784af8f5034fcbfc783c2baba3e0738c0b)                    | [sametcn99/dotfiles](https://github.com/sametcn99/dotfiles)                                     | Dec 13, 2026 |
+| Pushed 1 commit to &#x60;main&#x60;: [Use a monochrome Scalar theme and move the footer sponsor link](https://github.com/sametcn99/computer-science-resources/commit/626d8d6583c457053b527e3827d423c1b5f671f6)        | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 11, 2026 |
 
 <details>
-  <summary>Show 194 more pushes...</summary>
+  <summary>Show 192 more pushes...</summary>
 
+- **Pushed to &#x60;main&#x60; in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources): [fba5231...1e0877d](https://github.com/sametcn99/computer-science-resources/compare/fba5231910f9d1c5941dba2dffe2ac1989260f37...1e0877dcd27776de24acf9fc3cac418826089f7f)** _(Dec 12, 2026)_
+- **Pushed to &#x60;main&#x60; in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources): [a7256f4...e9349b4](https://github.com/sametcn99/computer-science-resources/compare/a7256f4bb65fde159e60b23bffeb5c3ef83d3987...e9349b43de082779e85c6a97806712f88957de91)** _(Dec 13, 2026)_
+- **Pushed to &#x60;main&#x60; in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources): [939a737...c7e886e](https://github.com/sametcn99/computer-science-resources/compare/939a73774dae9345334a8e463ffe5cb45fc715f7...c7e886ebf7287de5ab5bf4c1273bdfe5d3e2e33e)** _(Dec 12, 2026)_
+- **Pushed to &#x60;main&#x60; in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources): [3e6601a...c295bde](https://github.com/sametcn99/computer-science-resources/compare/3e6601a826c66acf65446c975d8465f42482c085...c295bdedf7703c8843304ab77c5cd789b4be4e28)** _(Dec 12, 2026)_
+- **Pushed to &#x60;main&#x60; in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources): [9dcf20b...6703ec1](https://github.com/sametcn99/computer-science-resources/compare/9dcf20b7e17444d25e0f32c242c735fd393072c5...6703ec15fa070a283e44518bc982924a96394281)** _(Dec 12, 2026)_
+- **Pushed to &#x60;main&#x60; in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources): [53883ba...9dcf20b](https://github.com/sametcn99/computer-science-resources/compare/53883bab7c0c18b02740debccf63fa6a5e5710a8...9dcf20b7e17444d25e0f32c242c735fd393072c5)** _(Dec 12, 2026)_
+- **Pushed to &#x60;main&#x60; in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources): [ad8eceb...2fbd861](https://github.com/sametcn99/computer-science-resources/compare/ad8eceb0daa42ca8864a5f4927364a0f4bdcfc2d...2fbd861b41326abc06a84665ed89a0daf187b940)** _(Dec 12, 2026)_
+- **Pushed to &#x60;main&#x60; in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources): [6703ec1...1c58718](https://github.com/sametcn99/computer-science-resources/compare/6703ec15fa070a283e44518bc982924a96394281...1c58718d91d659ad64a1e088179922f72ba4e612)** _(Dec 13, 2026)_
+- **Pushed to &#x60;main&#x60; in [sametcn99/dotfiles](https://github.com/sametcn99/dotfiles): [a1eedde...33f62a5](https://github.com/sametcn99/dotfiles/compare/a1eedde27131acf66a62af3f0327912eaae0086b...33f62a5d852014c065a54597fe28169454251555)** _(Dec 12, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources): [503547f...d51f4ee](https://github.com/sametcn99/computer-science-resources/compare/503547fdea0ee78e90aeac4f0d18124dfb055b7c...d51f4ee1a657fa60492763657e5f30879735e7e8)** _(Dec 12, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources): [d51f4ee...fba5231](https://github.com/sametcn99/computer-science-resources/compare/d51f4ee1a657fa60492763657e5f30879735e7e8...fba5231910f9d1c5941dba2dffe2ac1989260f37)** _(Dec 12, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources): [07ba5ec...136e80f](https://github.com/sametcn99/computer-science-resources/compare/07ba5ec90d10fed32abe0bacee29637804f254cf...136e80f57fc781a2956089557d390386c445d049)** _(Dec 12, 2026)_
@@ -359,17 +368,6 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Pushed to &#x60;main&#x60; in [sametcn99/th0ughts](https://github.com/sametcn99/th0ughts): [e72f84f...8ce9d62](https://github.com/sametcn99/th0ughts/compare/e72f84f82befcaea09f40f94e3cd2887ac782591...8ce9d628e1bc64ecb86dd195880a223cea523311)** _(Nov 26, 2026)_
 - **Pushed to &#x60;feat/cross-platform&#x60; in [sametcn99/tcptui](https://github.com/sametcn99/tcptui): [ff00fb5...0b87ac9](https://github.com/sametcn99/tcptui/compare/ff00fb53a5d29233a4e01a87432ecfd74908fd0f...0b87ac95e258335632ae0a8cfe2c3e15aab9df58)** _(Nov 26, 2026)_
 - **Pushed to &#x60;master&#x60; in [sametcn99/golter](https://github.com/sametcn99/golter): [bbe39fb...33d2e2c](https://github.com/sametcn99/golter/compare/bbe39fba371e018ebcabbf8f98e590af1a07a39b...33d2e2ca31a0aa7c7d0ae7d2604783163913d07b)** _(Nov 26, 2026)_
-- **Pushed to &#x60;main&#x60; in [sametcn99/booking-calendar](https://github.com/sametcn99/booking-calendar): [ca164b2...dfc4fb9](https://github.com/sametcn99/booking-calendar/compare/ca164b24f48c4ef31668506d2fc5b312c8beb6e0...dfc4fb9f426ae0b0ab8d6a011e6bb8b9577594e8)** _(Nov 26, 2026)_
-- **Pushed to &#x60;main&#x60; in [sametcn99/th0ughts](https://github.com/sametcn99/th0ughts): [0965662...3240ba6](https://github.com/sametcn99/th0ughts/compare/096566258d274db26afc019da2b3e5dd97f9b9e6...3240ba6958266f31ca280aae8dcab02324c27af3)** _(Nov 26, 2026)_
-- **Pushed to &#x60;main&#x60; in [sametcn99/th0ughts](https://github.com/sametcn99/th0ughts): [860a313...9d87523](https://github.com/sametcn99/th0ughts/compare/860a3137baf2dd2a5b31c6a5ebf7badd28484269...9d87523d9d6eafa022a5f847d92b3ad0ee2a35fc)** _(Nov 26, 2026)_
-- **Pushed to &#x60;main&#x60; in [sametcn99/th0ughts](https://github.com/sametcn99/th0ughts): [82eb8a6...860a313](https://github.com/sametcn99/th0ughts/compare/82eb8a6a5511feaedf74d42f80e9a2c8ce83adf9...860a3137baf2dd2a5b31c6a5ebf7badd28484269)** _(Nov 26, 2026)_
-- **Pushed to &#x60;feat/standalone-distribution&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [7d5e781...ab6bb38](https://github.com/sametcn99/repotruck/compare/7d5e781a09dab3bde064dc54d11cfb27baec3406...ab6bb38bbaec8919188d98af2914be3ec2326e73)** _(Nov 27, 2026)_
-- **Pushed to &#x60;main&#x60; in [sametcn99/th0ughts](https://github.com/sametcn99/th0ughts): [31de824...9fed9cc](https://github.com/sametcn99/th0ughts/compare/31de82415a6c3ba63c4dc9a96a0d9f60d5645f51...9fed9cc1c5155e088d1e7961187aee88134beaa1)** _(Nov 26, 2026)_
-- **Pushed to &#x60;main&#x60; in [sametcn99/th0ughts](https://github.com/sametcn99/th0ughts): [b582b95...75503bb](https://github.com/sametcn99/th0ughts/compare/b582b95b16eb013c61678ac615357255d70cca0b...75503bbf1918ab8f41b16a4a1da45a95e6ed1867)** _(Nov 26, 2026)_
-- **Pushed to &#x60;main&#x60; in [sametcn99/th0ughts](https://github.com/sametcn99/th0ughts): [01c4c1b...79709bc](https://github.com/sametcn99/th0ughts/compare/01c4c1b4293d3d0f01a8f34d3f93699b0b7ce4dc...79709bc5fb1622b1d9143558a40fdb6d8f484642)** _(Nov 26, 2026)_
-- **Pushed to &#x60;main&#x60; in [sametcn99/th0ughts](https://github.com/sametcn99/th0ughts): [8ce9d62...cf6565e](https://github.com/sametcn99/th0ughts/compare/8ce9d628e1bc64ecb86dd195880a223cea523311...cf6565ecaeee6ece3d6cb681e41bb03d3648a8fd)** _(Nov 26, 2026)_
-- **Pushed to &#x60;main&#x60; in [sametcn99/th0ughts](https://github.com/sametcn99/th0ughts): [9fed9cc...82eb8a6](https://github.com/sametcn99/th0ughts/compare/9fed9cc1c5155e088d1e7961187aee88134beaa1...82eb8a6a5511feaedf74d42f80e9a2c8ce83adf9)** _(Nov 26, 2026)_
-- **Pushed to &#x60;main&#x60; in [sametcn99/th0ughts](https://github.com/sametcn99/th0ughts): [79709bc...31de824](https://github.com/sametcn99/th0ughts/compare/79709bc5fb1622b1d9143558a40fdb6d8f484642...31de82415a6c3ba63c4dc9a96a0d9f60d5645f51)** _(Nov 26, 2026)_
 
 </details>
 
@@ -405,15 +403,16 @@ Recent public activity across pull requests, discussions, releases, and other op
 
 | Repository                                                                    |   Starred    |
 | :---------------------------------------------------------------------------- | :----------: |
+| [**salihcantekin/rbs**](https://github.com/salihcantekin/rbs)                 | Dec 13, 2026 |
 | [**openai/math**](https://github.com/openai/math)                             | Dec 12, 2026 |
 | [**cheipstudio-cmyk/cheip-os**](https://github.com/cheipstudio-cmyk/cheip-os) | Dec 12, 2026 |
 | [**goauthentik/authentik**](https://github.com/goauthentik/authentik)         | Dec 12, 2026 |
 | [**keycloak/keycloak**](https://github.com/keycloak/keycloak)                 | Dec 12, 2026 |
-| [**logto-io/logto**](https://github.com/logto-io/logto)                       | Dec 12, 2026 |
 
 <details>
-  <summary>Show 51 more starred repositories...</summary>
+  <summary>Show 52 more starred repositories...</summary>
 
+- **Starred [logto-io/logto](https://github.com/logto-io/logto)** _(Dec 12, 2026)_
 - **Starred [zitadel/zitadel](https://github.com/zitadel/zitadel)** _(Dec 12, 2026)_
 - **Starred [RohitKaushal7/omarchy-ports](https://github.com/RohitKaushal7/omarchy-ports)** _(Dec 11, 2026)_
 - **Starred [dgraph-io/badger](https://github.com/dgraph-io/badger)** _(Dec 10, 2026)_
@@ -472,15 +471,16 @@ Recent public activity across pull requests, discussions, releases, and other op
 
 | Activity                                                             | Repository                                                                                      |     Date     |
 | :------------------------------------------------------------------- | :---------------------------------------------------------------------------------------------- | :----------: |
+| Discussion                                                           | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 13, 2026 |
 | Deleted branch &#x60;feature/connections-secure-runtimes&#x60;       | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 12, 2026 |
 | Created branch &#x60;feature/connections-secure-runtimes&#x60;       | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 12, 2026 |
 | Created branch &#x60;main&#x60;                                      | [sametcn99/desktop-inventory-skill](https://github.com/sametcn99/desktop-inventory-skill)       | Dec 9, 2026  |
 | Deleted branch &#x60;fix/complete-artifact-acceptance-20261124&#x60; | [sametcn99/repotruck](https://github.com/sametcn99/repotruck)                                   | Dec 5, 2026  |
-| Created branch &#x60;main&#x60;                                      | [sametcn99/repotruck-omarchy](https://github.com/sametcn99/repotruck-omarchy)                   | Dec 5, 2026  |
 
 <details>
-  <summary>Show 20 more other activity...</summary>
+  <summary>Show 21 more other activity...</summary>
 
+- **Created branch &#x60;main&#x60; in [sametcn99/repotruck-omarchy](https://github.com/sametcn99/repotruck-omarchy)** _(Dec 5, 2026)_
 - **Opened issue [#17238](https://github.com/omacom/omarchy-plugin-marketplace/issues/17238) in [omacom/omarchy-plugin-marketplace](https://github.com/omacom/omarchy-plugin-marketplace)** _(Dec 6, 2026)_
 - **Opened issue [#17237](https://github.com/omacom/omarchy-plugin-marketplace/issues/17237) in [omacom/omarchy-plugin-marketplace](https://github.com/omacom/omarchy-plugin-marketplace)** _(Dec 6, 2026)_
 - **Discussion in [sametcn99/omarchy-bar-scroll](https://github.com/sametcn99/omarchy-bar-scroll)** _(Dec 6, 2026)_
@@ -573,19 +573,20 @@ Issues, pull requests, and community discussions across my repositories.
 
 ### Discussions
 
-| Discussion                                                                                                                                          | Repository                                                                                      | Category       | Status | Comments | Last comment                                                                                                   | Discussion started |
-| :-------------------------------------------------------------------------------------------------------------------------------------------------- | :---------------------------------------------------------------------------------------------- | :------------- | :----- | -------: | :------------------------------------------------------------------------------------------------------------- | :----------------- |
-| [**Another picture or two needed on main page, to show the addon in-action**](https://github.com/sametcn99/linkedin-hide-viewed-jobs/discussions/7) | [linkedin-hide-viewed-jobs](https://github.com/sametcn99/linkedin-hide-viewed-jobs/discussions) | Ideas          | Open   |        1 | [Dec 3, 2026](https://github.com/sametcn99/linkedin-hide-viewed-jobs/discussions/7#discussioncomment-20114328) | Dec 3, 2026        |
-| [**Win11 Native Like Clock&amp;Weather**](https://github.com/sametcn99/HTWind/discussions/5)                                                        | [HTWind](https://github.com/sametcn99/HTWind/discussions)                                       | Widget Sharing | Open   |        1 | [Feb 27, 2026](https://github.com/sametcn99/HTWind/discussions/5#discussioncomment-15945910)                   | Feb 27, 2026       |
-| [**New Rainmeter-style widgets for HTWind (Clock, System Monitor, Network Tools)**](https://github.com/sametcn99/HTWind/discussions/4)              | [HTWind](https://github.com/sametcn99/HTWind/discussions)                                       | Widget Sharing | Open   |        1 | [Feb 27, 2026](https://github.com/sametcn99/HTWind/discussions/4#discussioncomment-15940769)                   | Feb 27, 2026       |
-| [**Need help building vsix**](https://github.com/sametcn99/env-protector/discussions/5)                                                             | [env-protector](https://github.com/sametcn99/env-protector/discussions)                         | Q&amp;A        | Closed |        1 | [Aug 15, 2025](https://github.com/sametcn99/env-protector/discussions/5#discussioncomment-14118259)            | Aug 14, 2025       |
-| [**Welcome to omarchy-bar-scroll Discussions!**](https://github.com/sametcn99/omarchy-bar-scroll/discussions/1)                                     | [omarchy-bar-scroll](https://github.com/sametcn99/omarchy-bar-scroll/discussions)               | Announcements  | Open   |        0 | —                                                                                                              | Dec 6, 2026        |
+| Discussion                                                                                                                                          | Repository                                                                                        | Category       | Status | Comments | Last comment                                                                                                   | Discussion started |
+| :-------------------------------------------------------------------------------------------------------------------------------------------------- | :------------------------------------------------------------------------------------------------ | :------------- | :----- | -------: | :------------------------------------------------------------------------------------------------------------- | :----------------- |
+| [**Another picture or two needed on main page, to show the addon in-action**](https://github.com/sametcn99/linkedin-hide-viewed-jobs/discussions/7) | [linkedin-hide-viewed-jobs](https://github.com/sametcn99/linkedin-hide-viewed-jobs/discussions)   | Ideas          | Open   |        1 | [Dec 3, 2026](https://github.com/sametcn99/linkedin-hide-viewed-jobs/discussions/7#discussioncomment-20114328) | Dec 3, 2026        |
+| [**Win11 Native Like Clock&amp;Weather**](https://github.com/sametcn99/HTWind/discussions/5)                                                        | [HTWind](https://github.com/sametcn99/HTWind/discussions)                                         | Widget Sharing | Open   |        1 | [Feb 27, 2026](https://github.com/sametcn99/HTWind/discussions/5#discussioncomment-15945910)                   | Feb 27, 2026       |
+| [**New Rainmeter-style widgets for HTWind (Clock, System Monitor, Network Tools)**](https://github.com/sametcn99/HTWind/discussions/4)              | [HTWind](https://github.com/sametcn99/HTWind/discussions)                                         | Widget Sharing | Open   |        1 | [Feb 27, 2026](https://github.com/sametcn99/HTWind/discussions/4#discussioncomment-15940769)                   | Feb 27, 2026       |
+| [**Need help building vsix**](https://github.com/sametcn99/env-protector/discussions/5)                                                             | [env-protector](https://github.com/sametcn99/env-protector/discussions)                           | Q&amp;A        | Closed |        1 | [Aug 15, 2025](https://github.com/sametcn99/env-protector/discussions/5#discussioncomment-14118259)            | Aug 14, 2025       |
+| [**Welcome to computer-science-resources Discussions!**](https://github.com/sametcn99/computer-science-resources/discussions/4)                     | [computer-science-resources](https://github.com/sametcn99/computer-science-resources/discussions) | Announcements  | Open   |        0 | —                                                                                                              | Dec 13, 2026       |
 
 <details>
-  <summary>Show 19 more discussions...</summary>
+  <summary>Show 20 more discussions...</summary>
 
 | Discussion                                                                                                                                 | Repository                                                                                      | Category         | Status | Comments | Last comment | Discussion started |
 | :----------------------------------------------------------------------------------------------------------------------------------------- | :---------------------------------------------------------------------------------------------- | :--------------- | :----- | -------: | :----------- | :----------------- |
+| [**Welcome to omarchy-bar-scroll Discussions!**](https://github.com/sametcn99/omarchy-bar-scroll/discussions/1)                            | [omarchy-bar-scroll](https://github.com/sametcn99/omarchy-bar-scroll/discussions)               | Announcements    | Open   |        0 | —            | Dec 6, 2026        |
 | [**Welcome to db-benchmarks Discussions!**](https://github.com/sametcn99/go-embedded-db-benchmarks/discussions/1)                          | [go-embedded-db-benchmarks](https://github.com/sametcn99/go-embedded-db-benchmarks/discussions) | Announcements    | Open   |        0 | —            | Dec 5, 2026        |
 | [**So, you&#x27;re no longer supporting a Userscript version**](https://github.com/sametcn99/linkedin-hide-viewed-jobs/discussions/6)      | [linkedin-hide-viewed-jobs](https://github.com/sametcn99/linkedin-hide-viewed-jobs/discussions) | General          | Open   |        0 | —            | Dec 3, 2026        |
 | [**Welcome to repotruck Discussions!**](https://github.com/sametcn99/repotruck/discussions/25)                                             | [repotruck](https://github.com/sametcn99/repotruck/discussions)                                 | Announcements    | Open   |        0 | —            | Nov 29, 2026       |
