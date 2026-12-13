@@ -117,7 +117,7 @@ I publish notes, guides, and project write-ups about software engineering, tooli
 | Metric                    | Value                                    |
 | :------------------------ | :--------------------------------------- |
 | **Total Stars Earned**    | 242                                      |
-| **Commits (7d)**          | 160+                                     |
+| **Commits (7d)**          | 130+                                     |
 | **Total Repositories**    | 95                                       |
 | **Active Repositories**   | 82                                       |
 | **Forked Repositories**   | 13                                       |
@@ -167,15 +167,16 @@ Recent public activity across pull requests, discussions, releases, and other op
 
 | Activity                                                                                                                                                                                                                 | Repository                                                                                      |     Date     |
 | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :---------------------------------------------------------------------------------------------- | :----------: |
+| Pushed 1 commit to &#x60;main&#x60;: [Document RSS connection internals and operations, and add Buy Me a Co...](https://github.com/sametcn99/computer-science-resources/commit/050294185b8b405f0d74537430117ae880ced7d6) | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 12, 2026 |
 | Pushed 1 commit to &#x60;main&#x60;: [Highlight the current documentation section on desktop and mobile](https://github.com/sametcn99/computer-science-resources/commit/b19019e8625e3256ae71482b29bca1b7ecff3878)        | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 12, 2026 |
 | Pushed 1 commit to &#x60;main&#x60;: [Refresh the project pages and serve a standalone Scalar API reference](https://github.com/sametcn99/computer-science-resources/commit/e1780ea19afdbb93a373119a06f50bbbc070a098)    | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 11, 2026 |
 | Pushed 1 commit to &#x60;main&#x60;: [Add account-free RSS connections, personalized feeds, interactive doc...](https://github.com/sametcn99/computer-science-resources/commit/73de4eb2d6aa58f7ff5977fd3ea4840562c95f24) | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 12, 2026 |
 | Pushed 1 commit to &#x60;main&#x60;: [Improve RSS sponsorship artwork and add WebMCP agent guides](https://github.com/sametcn99/computer-science-resources/commit/90e3ad3e9b934ccc44b6cffa5435665033e51f1b)              | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 11, 2026 |
-| Pushed 1 commit to &#x60;main&#x60;: [Publish versioned resource ranking from the background worker](https://github.com/sametcn99/computer-science-resources/commit/cd6e3b534fc67865a332695b63ab955fefe2acb5)            | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 11, 2026 |
 
 <details>
-  <summary>Show 184 more pushes...</summary>
+  <summary>Show 185 more pushes...</summary>
 
+- **Pushed to &#x60;main&#x60; in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources): [c0f0a52...cd6e3b5](https://github.com/sametcn99/computer-science-resources/compare/c0f0a52fb53a13e0780a2924839ceb77c453c8ae...cd6e3b534fc67865a332695b63ab955fefe2acb5)** _(Dec 11, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources): [45adb97...9d3d81c](https://github.com/sametcn99/computer-science-resources/compare/45adb972cdc4764b6e488183833ea5fc9df7841a...9d3d81c294e5c1b79e20ad86323395964104b7eb)** _(Dec 12, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources): [7fda708...16b6ca9](https://github.com/sametcn99/computer-science-resources/compare/7fda708e8772d1971f85bbede092020f5bfcee3f...16b6ca9a46adce9fac2de4ced020f53fb6bc1c24)** _(Dec 12, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources): [0502941...7fda708](https://github.com/sametcn99/computer-science-resources/compare/050294185b8b405f0d74537430117ae880ced7d6...7fda708e8772d1971f85bbede092020f5bfcee3f)** _(Dec 12, 2026)_
@@ -410,7 +411,7 @@ Recent public activity across pull requests, discussions, releases, and other op
 | [**logto-io/logto**](https://github.com/logto-io/logto)                       | Dec 12, 2026 |
 
 <details>
-  <summary>Show 53 more starred repositories...</summary>
+  <summary>Show 51 more starred repositories...</summary>
 
 - **Starred [zitadel/zitadel](https://github.com/zitadel/zitadel)** _(Dec 12, 2026)_
 - **Starred [RohitKaushal7/omarchy-ports](https://github.com/RohitKaushal7/omarchy-ports)** _(Dec 11, 2026)_
@@ -463,29 +464,28 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Starred [mscdex/busboy](https://github.com/mscdex/busboy)** _(Nov 30, 2026)_
 - **Starred [uBlockOrigin/uBOL-home](https://github.com/uBlockOrigin/uBOL-home)** _(Nov 29, 2026)_
 - **Starred [GoogleChrome/modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance)** _(Nov 29, 2026)_
-- **Starred [cberner/redb](https://github.com/cberner/redb)** _(Nov 26, 2026)_
-- **Starred [cmu-db/dbdb.io](https://github.com/cmu-db/dbdb.io)** _(Nov 26, 2026)_
 
 </details>
 
 ### Other Activity
 
-| Activity                                                                                 | Repository                                                                                |    Date     |
-| :--------------------------------------------------------------------------------------- | :---------------------------------------------------------------------------------------- | :---------: |
-| Created branch &#x60;main&#x60;                                                          | [sametcn99/desktop-inventory-skill](https://github.com/sametcn99/desktop-inventory-skill) | Dec 9, 2026 |
-| Deleted branch &#x60;fix/complete-artifact-acceptance-20261124&#x60;                     | [sametcn99/repotruck](https://github.com/sametcn99/repotruck)                             | Dec 5, 2026 |
-| Created branch &#x60;main&#x60;                                                          | [sametcn99/repotruck-omarchy](https://github.com/sametcn99/repotruck-omarchy)             | Dec 5, 2026 |
-| Opened issue [#17238](https://github.com/omacom/omarchy-plugin-marketplace/issues/17238) | [omacom/omarchy-plugin-marketplace](https://github.com/omacom/omarchy-plugin-marketplace) | Dec 6, 2026 |
-| Opened issue [#17237](https://github.com/omacom/omarchy-plugin-marketplace/issues/17237) | [omacom/omarchy-plugin-marketplace](https://github.com/omacom/omarchy-plugin-marketplace) | Dec 6, 2026 |
+| Activity                                                                                 | Repository                                                                                      |     Date     |
+| :--------------------------------------------------------------------------------------- | :---------------------------------------------------------------------------------------------- | :----------: |
+| Created branch &#x60;feature/connections-secure-runtimes&#x60;                           | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 12, 2026 |
+| Created branch &#x60;main&#x60;                                                          | [sametcn99/desktop-inventory-skill](https://github.com/sametcn99/desktop-inventory-skill)       | Dec 9, 2026  |
+| Deleted branch &#x60;fix/complete-artifact-acceptance-20261124&#x60;                     | [sametcn99/repotruck](https://github.com/sametcn99/repotruck)                                   | Dec 5, 2026  |
+| Created branch &#x60;main&#x60;                                                          | [sametcn99/repotruck-omarchy](https://github.com/sametcn99/repotruck-omarchy)                   | Dec 5, 2026  |
+| Opened issue [#17238](https://github.com/omacom/omarchy-plugin-marketplace/issues/17238) | [omacom/omarchy-plugin-marketplace](https://github.com/omacom/omarchy-plugin-marketplace)       | Dec 6, 2026  |
 
 <details>
-  <summary>Show 20 more other activity...</summary>
+  <summary>Show 21 more other activity...</summary>
 
+- **Opened issue [#17237](https://github.com/omacom/omarchy-plugin-marketplace/issues/17237) in [omacom/omarchy-plugin-marketplace](https://github.com/omacom/omarchy-plugin-marketplace)** _(Dec 6, 2026)_
 - **Discussion in [sametcn99/omarchy-bar-scroll](https://github.com/sametcn99/omarchy-bar-scroll)** _(Dec 6, 2026)_
 - **Created branch &#x60;ci/board-connectivity&#x60; in [sametcn99/tahta-kilit](https://github.com/sametcn99/tahta-kilit)** _(Dec 6, 2026)_
 - **Forked [k-eren-k/tahta-kilit](https://github.com/k-eren-k/tahta-kilit) to [sametcn99/tahta-kilit](https://github.com/sametcn99/tahta-kilit)** _(Dec 6, 2026)_
-- **Deleted branch &#x60;fix/acceptance-async-boundaries-20261124&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Dec 5, 2026)_
 - **Deleted branch &#x60;fix/cache-persistence-await-20261124&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Dec 5, 2026)_
+- **Deleted branch &#x60;fix/acceptance-async-boundaries-20261124&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Dec 5, 2026)_
 - **Deleted branch &#x60;dependabot/github_actions/actions-871292981e&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Dec 5, 2026)_
 - **Created branch &#x60;search-field-clear&#x60; in [sametcn99/packageinstaller](https://github.com/sametcn99/packageinstaller)** _(Dec 3, 2026)_
 - **Deleted branch &#x60;dependabot/bun/website/dev-dependencies-0dc227c09d&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Dec 5, 2026)_
