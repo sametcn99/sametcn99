@@ -31,7 +31,7 @@
 | [**mermaid-viewer**](https://github.com/sametcn99/mermaid-viewer)                         | A powerful, modern web application that transforms your ideas into stunning diagrams with live prev…   | TypeScript |  ★ 10 | Mar 30, 2026 | [Repo](https://github.com/sametcn99/mermaid-viewer) · [Demo](https://mermaid.sametcc.me/home)                                            |
 | [**instaloader-api**](https://github.com/sametcn99/instaloader-api)                       | A FastAPI-based wrapper around Instaloader that downloads Instagram profile content                    |   Python   |     — | Jun 18, 2026 | [Repo](https://github.com/sametcn99/instaloader-api)                                                                                     |
 | [**golter**](https://github.com/sametcn99/golter)                                         | TUI file converter built with Go                                                                       |     Go     |     — | Nov 26, 2026 | [Repo](https://github.com/sametcn99/golter) · [Demo](https://golter.vercel.app)                                                          |
-| [**catchapage**](https://github.com/sametcn99/catchapage)                                 | an automated page capture toolkit that crawls a curated list of URLs, renders each page in multiple…   | TypeScript |     — | Dec 2, 2026  | [Repo](https://github.com/sametcn99/catchapage)                                                                                          |
+| [**catchapage**](https://github.com/sametcn99/catchapage)                                 | an automated page capture toolkit that crawls a curated list of URLs, renders each page in multiple…   | TypeScript |     — | Dec 13, 2026 | [Repo](https://github.com/sametcn99/catchapage)                                                                                          |
 | [**libredirect-mobile**](https://github.com/sametcn99/libredirect-mobile)                 | LibRedirect Mobile is an Android URL routing app. It intercepts links to services such as YouTube,…    |   Kotlin   |   ★ 5 | Nov 25, 2026 | [Repo](https://github.com/sametcn99/libredirect-mobile)                                                                                  |
 | [**computer-science-resources**](https://github.com/sametcn99/computer-science-resources) | A community-curated computer science resource archive with coding challenges, open university cours…   | TypeScript |   ★ 2 | Dec 13, 2026 | [Repo](https://github.com/sametcn99/computer-science-resources) · [Demo](https://csbuddy.dev)                                            |
 | [**gotify-web-extension**](https://github.com/sametcn99/gotify-web-extension)             | A browser extension for monitoring a self-hosted Gotify server and receiving native desktop notific…   | TypeScript |   ★ 2 | Oct 26, 2026 | [Repo](https://github.com/sametcn99/gotify-web-extension)                                                                                |
@@ -117,7 +117,7 @@ I publish notes, guides, and project write-ups about software engineering, tooli
 | Metric                    | Value                                    |
 | :------------------------ | :--------------------------------------- |
 | **Total Stars Earned**    | 242                                      |
-| **Commits (7d)**          | 140+                                     |
+| **Commits (7d)**          | 130+                                     |
 | **Total Repositories**    | 95                                       |
 | **Active Repositories**   | 82                                       |
 | **Forked Repositories**   | 13                                       |
@@ -130,17 +130,18 @@ I publish notes, guides, and project write-ups about software engineering, tooli
 
 Recent releases across my repositories:
 
-| Release                                                                                                      | Repository                                                            |  Published  | Status |
-| :----------------------------------------------------------------------------------------------------------- | :-------------------------------------------------------------------- | :---------: | :----: |
-| [**v1.0.5**](https://github.com/sametcn99/omarchy-bar-scroll/releases/tag/v1.0.5) — Omarchy Bar Scroll 1.0.5 | [omarchy-bar-scroll](https://github.com/sametcn99/omarchy-bar-scroll) | Dec 9, 2026 | Stable |
-| [**v1.0.4**](https://github.com/sametcn99/omarchy-bar-scroll/releases/tag/v1.0.4) — Omarchy Bar Scroll 1.0.4 | [omarchy-bar-scroll](https://github.com/sametcn99/omarchy-bar-scroll) | Dec 6, 2026 | Stable |
-| [**v1.0.3**](https://github.com/sametcn99/omarchy-bar-scroll/releases/tag/v1.0.3) — Omarchy Bar Scroll 1.0.3 | [omarchy-bar-scroll](https://github.com/sametcn99/omarchy-bar-scroll) | Dec 6, 2026 | Stable |
-| [**v1.0.2**](https://github.com/sametcn99/omarchy-bar-scroll/releases/tag/v1.0.2) — Omarchy Bar Scroll 1.0.2 | [omarchy-bar-scroll](https://github.com/sametcn99/omarchy-bar-scroll) | Dec 6, 2026 | Stable |
-| [**v1.0.1**](https://github.com/sametcn99/omarchy-bar-scroll/releases/tag/v1.0.1) — Omarchy Bar Scroll 1.0.1 | [omarchy-bar-scroll](https://github.com/sametcn99/omarchy-bar-scroll) | Dec 6, 2026 | Stable |
+| Release                                                                                                      | Repository                                                            |  Published   | Status |
+| :----------------------------------------------------------------------------------------------------------- | :-------------------------------------------------------------------- | :----------: | :----: |
+| [**v1.0.4**](https://github.com/sametcn99/catchapage/releases/tag/v1.0.4) — Catchapage v1.0.4                | [catchapage](https://github.com/sametcn99/catchapage)                 | Dec 13, 2026 | Stable |
+| [**v1.0.5**](https://github.com/sametcn99/omarchy-bar-scroll/releases/tag/v1.0.5) — Omarchy Bar Scroll 1.0.5 | [omarchy-bar-scroll](https://github.com/sametcn99/omarchy-bar-scroll) | Dec 9, 2026  | Stable |
+| [**v1.0.4**](https://github.com/sametcn99/omarchy-bar-scroll/releases/tag/v1.0.4) — Omarchy Bar Scroll 1.0.4 | [omarchy-bar-scroll](https://github.com/sametcn99/omarchy-bar-scroll) | Dec 6, 2026  | Stable |
+| [**v1.0.3**](https://github.com/sametcn99/omarchy-bar-scroll/releases/tag/v1.0.3) — Omarchy Bar Scroll 1.0.3 | [omarchy-bar-scroll](https://github.com/sametcn99/omarchy-bar-scroll) | Dec 6, 2026  | Stable |
+| [**v1.0.2**](https://github.com/sametcn99/omarchy-bar-scroll/releases/tag/v1.0.2) — Omarchy Bar Scroll 1.0.2 | [omarchy-bar-scroll](https://github.com/sametcn99/omarchy-bar-scroll) | Dec 6, 2026  | Stable |
 
 <details>
   <summary>Show 15 more releases...</summary>
 
+- [**v1.0.1**](https://github.com/sametcn99/omarchy-bar-scroll/releases/tag/v1.0.1) — Omarchy Bar Scroll 1.0.1 in [omarchy-bar-scroll](https://github.com/sametcn99/omarchy-bar-scroll) _(Dec 6, 2026)_
 - [**v1.0.0**](https://github.com/sametcn99/omarchy-bar-scroll/releases/tag/v1.0.0) — Omarchy Bar Scroll 1.0.0 in [omarchy-bar-scroll](https://github.com/sametcn99/omarchy-bar-scroll) _(Dec 6, 2026)_
 - [**v1.0.12**](https://github.com/sametcn99/repotruck/releases/tag/v1.0.12) — v1.0.12 in [repotruck](https://github.com/sametcn99/repotruck) _(Dec 5, 2026)_
 - [**v1.0.11**](https://github.com/sametcn99/repotruck/releases/tag/v1.0.11) — v1.0.11 in [repotruck](https://github.com/sametcn99/repotruck) _(Dec 5, 2026)_
@@ -155,7 +156,6 @@ Recent releases across my repositories:
 - [**v1.0.3**](https://github.com/sametcn99/catchapage/releases/tag/v1.0.3) — Catchapage v1.0.3 in [catchapage](https://github.com/sametcn99/catchapage) _(Dec 2, 2026)_
 - [**v1.0.2**](https://github.com/sametcn99/catchapage/releases/tag/v1.0.2) — Catchapage v1.0.2 in [catchapage](https://github.com/sametcn99/catchapage) _(Dec 1, 2026)_
 - [**v1.0.1**](https://github.com/sametcn99/catchapage/releases/tag/v1.0.1) — Catchapage v1.0.1 in [catchapage](https://github.com/sametcn99/catchapage) _(Nov 29, 2026)_
-- [**v1.0.0**](https://github.com/sametcn99/catchapage/releases/tag/v1.0.0) — Catchapage v1.0.0 in [catchapage](https://github.com/sametcn99/catchapage) _(Nov 29, 2026)_
 
 </details>
 
@@ -165,17 +165,18 @@ Recent public activity across pull requests, discussions, releases, and other op
 
 ### Pushes
 
-| Activity                                                                                                                                                                                                              | Repository                                                                                      |     Date     |
-| :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :---------------------------------------------------------------------------------------------- | :----------: |
-| Pushed 1 commit to &#x60;main&#x60;: [Publish The Frontend Architecture I Use Every Day and trim Blazor nav...](https://github.com/sametcn99/personal-website-blazor/commit/18ddc0d85a84c8eea12e220690b3b332236e9922) | [sametcn99/personal-website-blazor](https://github.com/sametcn99/personal-website-blazor)       | Dec 12, 2026 |
-| Pushed 1 commit to &#x60;main&#x60;: [Group pending Telegram articles by publisher across the entire queue](https://github.com/sametcn99/computer-science-resources/commit/17e5416c8b9227df6b36bfc6615a5608e79c3d3e)  | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 13, 2026 |
-| Pushed 1 commit to &#x60;main&#x60;: [Wait for concurrent SQLite transactions in Compose smoke probes](https://github.com/sametcn99/computer-science-resources/commit/565f73246f9b37fc8e2f695ee647d43390cde395)       | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 12, 2026 |
-| Pushed 1 commit to &#x60;main&#x60;: [Restore top-edge scrolling when Omarchy Bar Autohide reveals the bar](https://github.com/sametcn99/dotfiles/commit/f217a3784af8f5034fcbfc783c2baba3e0738c0b)                    | [sametcn99/dotfiles](https://github.com/sametcn99/dotfiles)                                     | Dec 13, 2026 |
-| Pushed 1 commit to &#x60;main&#x60;: [Use a monochrome Scalar theme and move the footer sponsor link](https://github.com/sametcn99/computer-science-resources/commit/626d8d6583c457053b527e3827d423c1b5f671f6)        | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 11, 2026 |
+| Activity                                                                                                                                                                                                                 | Repository                                                                                      |     Date     |
+| :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :---------------------------------------------------------------------------------------------- | :----------: |
+| Pushed 1 commit to &#x60;main&#x60;: [Fix compact RSS stacks, align article actions and rotate copy in a gr...](https://github.com/sametcn99/computer-science-resources/commit/101207bbec385b578f991b8535b8599044ee43ee) | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 12, 2026 |
+| Pushed 1 commit to &#x60;main&#x60;: [Publish The Frontend Architecture I Use Every Day and trim Blazor nav...](https://github.com/sametcn99/personal-website-blazor/commit/18ddc0d85a84c8eea12e220690b3b332236e9922)    | [sametcn99/personal-website-blazor](https://github.com/sametcn99/personal-website-blazor)       | Dec 12, 2026 |
+| Pushed 1 commit to &#x60;main&#x60;: [Group pending Telegram articles by publisher across the entire queue](https://github.com/sametcn99/computer-science-resources/commit/17e5416c8b9227df6b36bfc6615a5608e79c3d3e)     | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 13, 2026 |
+| Pushed 1 commit to &#x60;main&#x60;: [Wait for concurrent SQLite transactions in Compose smoke probes](https://github.com/sametcn99/computer-science-resources/commit/565f73246f9b37fc8e2f695ee647d43390cde395)          | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 12, 2026 |
+| Pushed 1 commit to &#x60;main&#x60;: [Restore top-edge scrolling when Omarchy Bar Autohide reveals the bar](https://github.com/sametcn99/dotfiles/commit/f217a3784af8f5034fcbfc783c2baba3e0738c0b)                       | [sametcn99/dotfiles](https://github.com/sametcn99/dotfiles)                                     | Dec 13, 2026 |
 
 <details>
-  <summary>Show 192 more pushes...</summary>
+  <summary>Show 191 more pushes...</summary>
 
+- **Pushed to &#x60;main&#x60; in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources): [1ccfecd...626d8d6](https://github.com/sametcn99/computer-science-resources/compare/1ccfecd191c5c104f08d403da6e2c21c7e99ce59...626d8d6583c457053b527e3827d423c1b5f671f6)** _(Dec 11, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources): [fba5231...1e0877d](https://github.com/sametcn99/computer-science-resources/compare/fba5231910f9d1c5941dba2dffe2ac1989260f37...1e0877dcd27776de24acf9fc3cac418826089f7f)** _(Dec 12, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources): [a7256f4...e9349b4](https://github.com/sametcn99/computer-science-resources/compare/a7256f4bb65fde159e60b23bffeb5c3ef83d3987...e9349b43de082779e85c6a97806712f88957de91)** _(Dec 13, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources): [939a737...c7e886e](https://github.com/sametcn99/computer-science-resources/compare/939a73774dae9345334a8e463ffe5cb45fc715f7...c7e886ebf7287de5ab5bf4c1273bdfe5d3e2e33e)** _(Dec 12, 2026)_
@@ -366,8 +367,6 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Pushed to &#x60;main&#x60; in [sametcn99/th0ughts](https://github.com/sametcn99/th0ughts): [95e6f9d...0965662](https://github.com/sametcn99/th0ughts/compare/95e6f9d87ee760491af8e286b768b00a56834795...096566258d274db26afc019da2b3e5dd97f9b9e6)** _(Nov 26, 2026)_
 - **Pushed to &#x60;feat/cross-platform&#x60; in [sametcn99/tcptui](https://github.com/sametcn99/tcptui): [0b87ac9...dcd37f7](https://github.com/sametcn99/tcptui/compare/0b87ac95e258335632ae0a8cfe2c3e15aab9df58...dcd37f7ab7983d6ac3019ab6ae9ab5b7967f5a3a)** _(Nov 26, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/th0ughts](https://github.com/sametcn99/th0ughts): [e72f84f...8ce9d62](https://github.com/sametcn99/th0ughts/compare/e72f84f82befcaea09f40f94e3cd2887ac782591...8ce9d628e1bc64ecb86dd195880a223cea523311)** _(Nov 26, 2026)_
-- **Pushed to &#x60;feat/cross-platform&#x60; in [sametcn99/tcptui](https://github.com/sametcn99/tcptui): [ff00fb5...0b87ac9](https://github.com/sametcn99/tcptui/compare/ff00fb53a5d29233a4e01a87432ecfd74908fd0f...0b87ac95e258335632ae0a8cfe2c3e15aab9df58)** _(Nov 26, 2026)_
-- **Pushed to &#x60;master&#x60; in [sametcn99/golter](https://github.com/sametcn99/golter): [bbe39fb...33d2e2c](https://github.com/sametcn99/golter/compare/bbe39fba371e018ebcabbf8f98e590af1a07a39b...33d2e2ca31a0aa7c7d0ae7d2604783163913d07b)** _(Nov 26, 2026)_
 
 </details>
 
@@ -403,15 +402,16 @@ Recent public activity across pull requests, discussions, releases, and other op
 
 | Repository                                                                    |   Starred    |
 | :---------------------------------------------------------------------------- | :----------: |
+| [**labstack/echo**](https://github.com/labstack/echo)                         | Dec 13, 2026 |
 | [**salihcantekin/rbs**](https://github.com/salihcantekin/rbs)                 | Dec 13, 2026 |
 | [**openai/math**](https://github.com/openai/math)                             | Dec 12, 2026 |
 | [**cheipstudio-cmyk/cheip-os**](https://github.com/cheipstudio-cmyk/cheip-os) | Dec 12, 2026 |
 | [**goauthentik/authentik**](https://github.com/goauthentik/authentik)         | Dec 12, 2026 |
-| [**keycloak/keycloak**](https://github.com/keycloak/keycloak)                 | Dec 12, 2026 |
 
 <details>
-  <summary>Show 52 more starred repositories...</summary>
+  <summary>Show 53 more starred repositories...</summary>
 
+- **Starred [keycloak/keycloak](https://github.com/keycloak/keycloak)** _(Dec 12, 2026)_
 - **Starred [logto-io/logto](https://github.com/logto-io/logto)** _(Dec 12, 2026)_
 - **Starred [zitadel/zitadel](https://github.com/zitadel/zitadel)** _(Dec 12, 2026)_
 - **Starred [RohitKaushal7/omarchy-ports](https://github.com/RohitKaushal7/omarchy-ports)** _(Dec 11, 2026)_
@@ -510,10 +510,11 @@ Issues, pull requests, and community discussions across my repositories.
 
 ### Issues
 
-| Issue                                                                                                                                      | Repository                                                                      |       Updated        |
-| :----------------------------------------------------------------------------------------------------------------------------------------- | :------------------------------------------------------------------------------ | :------------------: |
-| [**Ability to redirect through &#x27;Open in App&#x27; with URL interception**](https://github.com/sametcn99/libredirect-mobile/issues/13) | [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile) | Updated Dec 11, 2026 |
-| [**bug: Widget position resets to (0,0) on Linux after drag/drop**](https://github.com/sametcn99/electron-widgets/issues/33)               | [sametcn99/electron-widgets](https://github.com/sametcn99/electron-widgets)     | Updated Oct 23, 2025 |
+| Issue                                                                                                                                      | Repository                                                                                      |       Updated        |
+| :----------------------------------------------------------------------------------------------------------------------------------------- | :---------------------------------------------------------------------------------------------- | :------------------: |
+| [**[Resource] Skills-based interviews: turn experience into evidence**](https://github.com/sametcn99/computer-science-resources/issues/5)  | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Updated Dec 13, 2026 |
+| [**Ability to redirect through &#x27;Open in App&#x27; with URL interception**](https://github.com/sametcn99/libredirect-mobile/issues/13) | [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile)                 | Updated Dec 11, 2026 |
+| [**bug: Widget position resets to (0,0) on Linux after drag/drop**](https://github.com/sametcn99/electron-widgets/issues/33)               | [sametcn99/electron-widgets](https://github.com/sametcn99/electron-widgets)                     | Updated Oct 23, 2025 |
 
 ### Pull Requests
 
