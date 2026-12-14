@@ -117,7 +117,7 @@ I publish notes, guides, and project write-ups about software engineering, tooli
 | Metric                    | Value                                    |
 | :------------------------ | :--------------------------------------- |
 | **Total Stars Earned**    | 242                                      |
-| **Commits (7d)**          | 130+                                     |
+| **Commits (7d)**          | 140+                                     |
 | **Total Repositories**    | 95                                       |
 | **Active Repositories**   | 82                                       |
 | **Forked Repositories**   | 13                                       |
@@ -132,15 +132,16 @@ Recent releases across my repositories:
 
 | Release                                                                                                      | Repository                                                            |  Published   | Status |
 | :----------------------------------------------------------------------------------------------------------- | :-------------------------------------------------------------------- | :----------: | :----: |
+| [**v0.1.3**](https://github.com/sametcn99/th0ughts/releases/tag/v0.1.3) — v0.1.3                             | [th0ughts](https://github.com/sametcn99/th0ughts)                     | Dec 14, 2026 | Stable |
 | [**v0.1.2**](https://github.com/sametcn99/th0ughts/releases/tag/v0.1.2) — v0.1.2                             | [th0ughts](https://github.com/sametcn99/th0ughts)                     | Dec 14, 2026 | Stable |
 | [**v1.0.4**](https://github.com/sametcn99/catchapage/releases/tag/v1.0.4) — Catchapage v1.0.4                | [catchapage](https://github.com/sametcn99/catchapage)                 | Dec 13, 2026 | Stable |
 | [**v1.0.5**](https://github.com/sametcn99/omarchy-bar-scroll/releases/tag/v1.0.5) — Omarchy Bar Scroll 1.0.5 | [omarchy-bar-scroll](https://github.com/sametcn99/omarchy-bar-scroll) | Dec 9, 2026  | Stable |
 | [**v1.0.4**](https://github.com/sametcn99/omarchy-bar-scroll/releases/tag/v1.0.4) — Omarchy Bar Scroll 1.0.4 | [omarchy-bar-scroll](https://github.com/sametcn99/omarchy-bar-scroll) | Dec 6, 2026  | Stable |
-| [**v1.0.3**](https://github.com/sametcn99/omarchy-bar-scroll/releases/tag/v1.0.3) — Omarchy Bar Scroll 1.0.3 | [omarchy-bar-scroll](https://github.com/sametcn99/omarchy-bar-scroll) | Dec 6, 2026  | Stable |
 
 <details>
   <summary>Show 15 more releases...</summary>
 
+- [**v1.0.3**](https://github.com/sametcn99/omarchy-bar-scroll/releases/tag/v1.0.3) — Omarchy Bar Scroll 1.0.3 in [omarchy-bar-scroll](https://github.com/sametcn99/omarchy-bar-scroll) _(Dec 6, 2026)_
 - [**v1.0.2**](https://github.com/sametcn99/omarchy-bar-scroll/releases/tag/v1.0.2) — Omarchy Bar Scroll 1.0.2 in [omarchy-bar-scroll](https://github.com/sametcn99/omarchy-bar-scroll) _(Dec 6, 2026)_
 - [**v1.0.1**](https://github.com/sametcn99/omarchy-bar-scroll/releases/tag/v1.0.1) — Omarchy Bar Scroll 1.0.1 in [omarchy-bar-scroll](https://github.com/sametcn99/omarchy-bar-scroll) _(Dec 6, 2026)_
 - [**v1.0.0**](https://github.com/sametcn99/omarchy-bar-scroll/releases/tag/v1.0.0) — Omarchy Bar Scroll 1.0.0 in [omarchy-bar-scroll](https://github.com/sametcn99/omarchy-bar-scroll) _(Dec 6, 2026)_
@@ -155,7 +156,6 @@ Recent releases across my repositories:
 - [**v1.0.10**](https://github.com/sametcn99/repotruck/releases/tag/v1.0.10) — v1.0.10 in [repotruck](https://github.com/sametcn99/repotruck) _(Dec 3, 2026)_
 - [**v1.0.9**](https://github.com/sametcn99/repotruck/releases/tag/v1.0.9) — v1.0.9 in [repotruck](https://github.com/sametcn99/repotruck) _(Dec 3, 2026)_
 - [**v1.0.3**](https://github.com/sametcn99/catchapage/releases/tag/v1.0.3) — Catchapage v1.0.3 in [catchapage](https://github.com/sametcn99/catchapage) _(Dec 2, 2026)_
-- [**v1.0.2**](https://github.com/sametcn99/catchapage/releases/tag/v1.0.2) — Catchapage v1.0.2 in [catchapage](https://github.com/sametcn99/catchapage) _(Dec 1, 2026)_
 
 </details>
 
@@ -167,15 +167,16 @@ Recent public activity across pull requests, discussions, releases, and other op
 
 | Activity                                                                                                                                                                                                                 | Repository                                                                                      |     Date     |
 | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :---------------------------------------------------------------------------------------------- | :----------: |
+| Pushed 1 commit to &#x60;main&#x60;: [Add CSBuddy Discord bot with per-channel filters, reports and interac...](https://github.com/sametcn99/computer-science-resources/commit/7aa0615bf55c12439737f60e0131b87256ed15b8) | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 13, 2026 |
 | Pushed 1 commit to &#x60;main&#x60;: [Benchmark CSBuddy end to end, optimize catalog and page loads, and fi...](https://github.com/sametcn99/computer-science-resources/commit/88e5fe89bb92b7352da43bb2fd7a24e5ff268893) | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 13, 2026 |
 | Pushed 1 commit to &#x60;main&#x60;: [Include catalog validation tests in the Docker build stage](https://github.com/sametcn99/computer-science-resources/commit/45adb972cdc4764b6e488183833ea5fc9df7841a)               | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 12, 2026 |
 | Pushed 1 commit to &#x60;main&#x60;: [Keep publisher and Telegram links together in the RSS header](https://github.com/sametcn99/computer-science-resources/commit/34c8c86c0f1d2914d7a0b3a8f2d66462871bd13c)             | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 13, 2026 |
 | Pushed 1 commit to &#x60;main&#x60;: [Expand the blog catalog, improve search visibility and add publisher...](https://github.com/sametcn99/computer-science-resources/commit/1b42694f94086062561461a09df8391139873fd9)  | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 13, 2026 |
-| Pushed 1 commit to &#x60;main&#x60;: [Preview sponsorships with live cards and show the site logo on CSBudd...](https://github.com/sametcn99/computer-science-resources/commit/ad8eceb0daa42ca8864a5f4927364a0f4bdcfc2d) | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 12, 2026 |
 
 <details>
   <summary>Show 191 more pushes...</summary>
 
+- **Pushed to &#x60;main&#x60; in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources): [3d4808d...ad8eceb](https://github.com/sametcn99/computer-science-resources/compare/3d4808d9f16db523acfa4dc761b7a32ac606e62e...ad8eceb0daa42ca8864a5f4927364a0f4bdcfc2d)** _(Dec 12, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources): [c7e886e...3d4808d](https://github.com/sametcn99/computer-science-resources/compare/c7e886ebf7287de5ab5bf4c1273bdfe5d3e2e33e...3d4808d9f16db523acfa4dc761b7a32ac606e62e)** _(Dec 12, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources): [101207b...60b2e17](https://github.com/sametcn99/computer-science-resources/compare/101207bbec385b578f991b8535b8599044ee43ee...60b2e17537e1a58306940762b2b8c0467c8a1135)** _(Dec 12, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources): [136e80f...101207b](https://github.com/sametcn99/computer-science-resources/compare/136e80f57fc781a2956089557d390386c445d049...101207bbec385b578f991b8535b8599044ee43ee)** _(Dec 12, 2026)_
@@ -366,7 +367,6 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Pushed to &#x60;main&#x60; in [sametcn99/tcptui](https://github.com/sametcn99/tcptui): [dcd37f7...1585871](https://github.com/sametcn99/tcptui/compare/dcd37f7ab7983d6ac3019ab6ae9ab5b7967f5a3a...15858713e5f5d262de30d0a230630ef66117b050)** _(Nov 26, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/sametcn99](https://github.com/sametcn99/sametcn99): [d57623f...573c216](https://github.com/sametcn99/sametcn99/compare/d57623f556dcf66b0bfde1cfbff73315f440bffa...573c21619485bef9b976babacfa8a12756e7a3ce)** _(Nov 26, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/sametcn99](https://github.com/sametcn99/sametcn99): [573c216...32ab406](https://github.com/sametcn99/sametcn99/compare/573c21619485bef9b976babacfa8a12756e7a3ce...32ab406a6caa1616d8b7fb42d34a492f77181336)** _(Nov 26, 2026)_
-- **Pushed to &#x60;main&#x60; in [sametcn99/tcptui](https://github.com/sametcn99/tcptui): [66d11ef...dcd37f7](https://github.com/sametcn99/tcptui/compare/66d11efd391c137c95a8889a84bc3eec1a7ea3d4...dcd37f7ab7983d6ac3019ab6ae9ab5b7967f5a3a)** _(Nov 26, 2026)_
 
 </details>
 
@@ -705,15 +705,16 @@ My latest activity on issues, pull requests, and discussions in other public rep
 
 ## Recent Stars and Forks
 
+- **[@halkynsesimedia](https://github.com/halkynsesimedia)** forked **[tg-bot-studio](https://github.com/sametcn99/tg-bot-studio)** _(Dec 14, 2026)_
 - **[@dxbx100](https://github.com/dxbx100)** starred **[libredirect-mobile](https://github.com/sametcn99/libredirect-mobile)** _(Dec 9, 2026)_
 - **[@PereyraPaula](https://github.com/PereyraPaula)** starred **[computer-science-resources](https://github.com/sametcn99/computer-science-resources)** _(Dec 7, 2026)_
 - **[@tgp520888-ship-it](https://github.com/tgp520888-ship-it)** starred **[tg-bot-studio](https://github.com/sametcn99/tg-bot-studio)** _(Dec 5, 2026)_
 - **[@maelchiotti](https://github.com/maelchiotti)** starred **[vitepress-mermaid-renderer](https://github.com/sametcn99/vitepress-mermaid-renderer)** _(Nov 26, 2026)_
-- **[@oldman20](https://github.com/oldman20)** starred **[libredirect-mobile](https://github.com/sametcn99/libredirect-mobile)** _(Nov 26, 2026)_
 
 <details>
   <summary>Show 15 more stars and forks...</summary>
 
+- **[@oldman20](https://github.com/oldman20)** starred **[libredirect-mobile](https://github.com/sametcn99/libredirect-mobile)** _(Nov 26, 2026)_
 - **[@Petr-Kozlov](https://github.com/Petr-Kozlov)** forked **[tg-bot-studio](https://github.com/sametcn99/tg-bot-studio)** _(Nov 20, 2026)_
 - **[@nmendozas](https://github.com/nmendozas)** forked **[booking-calendar](https://github.com/sametcn99/booking-calendar)** _(Nov 20, 2026)_
 - **[@ussrlongbow](https://github.com/ussrlongbow)** starred **[booking-calendar](https://github.com/sametcn99/booking-calendar)** _(Nov 18, 2026)_
@@ -728,7 +729,6 @@ My latest activity on issues, pull requests, and discussions in other public rep
 - **[@sametcn99](https://github.com/sametcn99)** starred **[rcptx](https://github.com/sametcn99/rcptx)** _(Nov 12, 2026)_
 - **[@sametcn99](https://github.com/sametcn99)** starred **[tcptui](https://github.com/sametcn99/tcptui)** _(Nov 12, 2026)_
 - **[@rezamahrm100-ops](https://github.com/rezamahrm100-ops)** forked **[tg-bot-studio](https://github.com/sametcn99/tg-bot-studio)** _(Nov 9, 2026)_
-- **[@PawelBalcerek](https://github.com/PawelBalcerek)** starred **[vitepress-mermaid-renderer](https://github.com/sametcn99/vitepress-mermaid-renderer)** _(Nov 6, 2026)_
 
 </details>
 
