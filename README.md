@@ -132,15 +132,16 @@ Recent releases across my repositories:
 
 | Release                                                                                                      | Repository                                                            |  Published   | Status |
 | :----------------------------------------------------------------------------------------------------------- | :-------------------------------------------------------------------- | :----------: | :----: |
+| [**v0.1.2**](https://github.com/sametcn99/th0ughts/releases/tag/v0.1.2) — v0.1.2                             | [th0ughts](https://github.com/sametcn99/th0ughts)                     | Dec 14, 2026 | Stable |
 | [**v1.0.4**](https://github.com/sametcn99/catchapage/releases/tag/v1.0.4) — Catchapage v1.0.4                | [catchapage](https://github.com/sametcn99/catchapage)                 | Dec 13, 2026 | Stable |
 | [**v1.0.5**](https://github.com/sametcn99/omarchy-bar-scroll/releases/tag/v1.0.5) — Omarchy Bar Scroll 1.0.5 | [omarchy-bar-scroll](https://github.com/sametcn99/omarchy-bar-scroll) | Dec 9, 2026  | Stable |
 | [**v1.0.4**](https://github.com/sametcn99/omarchy-bar-scroll/releases/tag/v1.0.4) — Omarchy Bar Scroll 1.0.4 | [omarchy-bar-scroll](https://github.com/sametcn99/omarchy-bar-scroll) | Dec 6, 2026  | Stable |
 | [**v1.0.3**](https://github.com/sametcn99/omarchy-bar-scroll/releases/tag/v1.0.3) — Omarchy Bar Scroll 1.0.3 | [omarchy-bar-scroll](https://github.com/sametcn99/omarchy-bar-scroll) | Dec 6, 2026  | Stable |
-| [**v1.0.2**](https://github.com/sametcn99/omarchy-bar-scroll/releases/tag/v1.0.2) — Omarchy Bar Scroll 1.0.2 | [omarchy-bar-scroll](https://github.com/sametcn99/omarchy-bar-scroll) | Dec 6, 2026  | Stable |
 
 <details>
   <summary>Show 15 more releases...</summary>
 
+- [**v1.0.2**](https://github.com/sametcn99/omarchy-bar-scroll/releases/tag/v1.0.2) — Omarchy Bar Scroll 1.0.2 in [omarchy-bar-scroll](https://github.com/sametcn99/omarchy-bar-scroll) _(Dec 6, 2026)_
 - [**v1.0.1**](https://github.com/sametcn99/omarchy-bar-scroll/releases/tag/v1.0.1) — Omarchy Bar Scroll 1.0.1 in [omarchy-bar-scroll](https://github.com/sametcn99/omarchy-bar-scroll) _(Dec 6, 2026)_
 - [**v1.0.0**](https://github.com/sametcn99/omarchy-bar-scroll/releases/tag/v1.0.0) — Omarchy Bar Scroll 1.0.0 in [omarchy-bar-scroll](https://github.com/sametcn99/omarchy-bar-scroll) _(Dec 6, 2026)_
 - [**v1.0.12**](https://github.com/sametcn99/repotruck/releases/tag/v1.0.12) — v1.0.12 in [repotruck](https://github.com/sametcn99/repotruck) _(Dec 5, 2026)_
@@ -155,7 +156,6 @@ Recent releases across my repositories:
 - [**v1.0.9**](https://github.com/sametcn99/repotruck/releases/tag/v1.0.9) — v1.0.9 in [repotruck](https://github.com/sametcn99/repotruck) _(Dec 3, 2026)_
 - [**v1.0.3**](https://github.com/sametcn99/catchapage/releases/tag/v1.0.3) — Catchapage v1.0.3 in [catchapage](https://github.com/sametcn99/catchapage) _(Dec 2, 2026)_
 - [**v1.0.2**](https://github.com/sametcn99/catchapage/releases/tag/v1.0.2) — Catchapage v1.0.2 in [catchapage](https://github.com/sametcn99/catchapage) _(Dec 1, 2026)_
-- [**v1.0.1**](https://github.com/sametcn99/catchapage/releases/tag/v1.0.1) — Catchapage v1.0.1 in [catchapage](https://github.com/sametcn99/catchapage) _(Nov 29, 2026)_
 
 </details>
 
@@ -167,15 +167,18 @@ Recent public activity across pull requests, discussions, releases, and other op
 
 | Activity                                                                                                                                                                                                                 | Repository                                                                                      |     Date     |
 | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :---------------------------------------------------------------------------------------------- | :----------: |
+| Pushed 1 commit to &#x60;main&#x60;: [Preview sponsorships with live cards and show the site logo on CSBudd...](https://github.com/sametcn99/computer-science-resources/commit/ad8eceb0daa42ca8864a5f4927364a0f4bdcfc2d) | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 12, 2026 |
+| Pushed 1 commit to &#x60;main&#x60;: [Count the RSS sponsor within the first grid row budget](https://github.com/sametcn99/computer-science-resources/commit/3d4808d9f16db523acfa4dc761b7a32ac606e62e)                   | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 12, 2026 |
+| Pushed 1 commit to &#x60;main&#x60;: [Centralize catalog and RSS rules, improve feed quality and document e...](https://github.com/sametcn99/computer-science-resources/commit/60b2e17537e1a58306940762b2b8c0467c8a1135) | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 12, 2026 |
 | Pushed 1 commit to &#x60;main&#x60;: [Fix compact RSS stacks, align article actions and rotate copy in a gr...](https://github.com/sametcn99/computer-science-resources/commit/101207bbec385b578f991b8535b8599044ee43ee) | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 12, 2026 |
 | Pushed 1 commit to &#x60;main&#x60;: [Publish The Frontend Architecture I Use Every Day and trim Blazor nav...](https://github.com/sametcn99/personal-website-blazor/commit/18ddc0d85a84c8eea12e220690b3b332236e9922)    | [sametcn99/personal-website-blazor](https://github.com/sametcn99/personal-website-blazor)       | Dec 12, 2026 |
-| Pushed 1 commit to &#x60;main&#x60;: [Group pending Telegram articles by publisher across the entire queue](https://github.com/sametcn99/computer-science-resources/commit/17e5416c8b9227df6b36bfc6615a5608e79c3d3e)     | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 13, 2026 |
-| Pushed 1 commit to &#x60;main&#x60;: [Wait for concurrent SQLite transactions in Compose smoke probes](https://github.com/sametcn99/computer-science-resources/commit/565f73246f9b37fc8e2f695ee647d43390cde395)          | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 12, 2026 |
-| Pushed 1 commit to &#x60;main&#x60;: [Restore top-edge scrolling when Omarchy Bar Autohide reveals the bar](https://github.com/sametcn99/dotfiles/commit/f217a3784af8f5034fcbfc783c2baba3e0738c0b)                       | [sametcn99/dotfiles](https://github.com/sametcn99/dotfiles)                                     | Dec 13, 2026 |
 
 <details>
   <summary>Show 191 more pushes...</summary>
 
+- **Pushed to &#x60;main&#x60; in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources): [1c58718...17e5416](https://github.com/sametcn99/computer-science-resources/compare/1c58718d91d659ad64a1e088179922f72ba4e612...17e5416c8b9227df6b36bfc6615a5608e79c3d3e)** _(Dec 13, 2026)_
+- **Pushed to &#x60;main&#x60; in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources): [c295bde...565f732](https://github.com/sametcn99/computer-science-resources/compare/c295bdedf7703c8843304ab77c5cd789b4be4e28...565f73246f9b37fc8e2f695ee647d43390cde395)** _(Dec 12, 2026)_
+- **Pushed to &#x60;main&#x60; in [sametcn99/dotfiles](https://github.com/sametcn99/dotfiles): [33f62a5...f217a37](https://github.com/sametcn99/dotfiles/compare/33f62a5d852014c065a54597fe28169454251555...f217a3784af8f5034fcbfc783c2baba3e0738c0b)** _(Dec 13, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources): [1ccfecd...626d8d6](https://github.com/sametcn99/computer-science-resources/compare/1ccfecd191c5c104f08d403da6e2c21c7e99ce59...626d8d6583c457053b527e3827d423c1b5f671f6)** _(Dec 11, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources): [fba5231...1e0877d](https://github.com/sametcn99/computer-science-resources/compare/fba5231910f9d1c5941dba2dffe2ac1989260f37...1e0877dcd27776de24acf9fc3cac418826089f7f)** _(Dec 12, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources): [a7256f4...e9349b4](https://github.com/sametcn99/computer-science-resources/compare/a7256f4bb65fde159e60b23bffeb5c3ef83d3987...e9349b43de082779e85c6a97806712f88957de91)** _(Dec 13, 2026)_
@@ -364,9 +367,6 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Pushed to &#x60;main&#x60; in [sametcn99/ArcDrop](https://github.com/sametcn99/ArcDrop): [94847e3...32a3d33](https://github.com/sametcn99/ArcDrop/compare/94847e3af5bf502c20cfd9d2bbadc01305ebeaa5...32a3d33a633d60156584615b2c767a414e14cc72)** _(Nov 26, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/ArcDrop](https://github.com/sametcn99/ArcDrop): [b472c3a...94847e3](https://github.com/sametcn99/ArcDrop/compare/b472c3a826e8c91fbe7c004d8a64d04ea54bf2d4...94847e3af5bf502c20cfd9d2bbadc01305ebeaa5)** _(Nov 26, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/th0ughts](https://github.com/sametcn99/th0ughts): [9956e8b...071d5ea](https://github.com/sametcn99/th0ughts/compare/9956e8b0ec1369220dd769f3e12f7e1bcfa6ebe4...071d5ea0dee34555e7bacd078cfae731e85352c5)** _(Nov 26, 2026)_
-- **Pushed to &#x60;main&#x60; in [sametcn99/th0ughts](https://github.com/sametcn99/th0ughts): [95e6f9d...0965662](https://github.com/sametcn99/th0ughts/compare/95e6f9d87ee760491af8e286b768b00a56834795...096566258d274db26afc019da2b3e5dd97f9b9e6)** _(Nov 26, 2026)_
-- **Pushed to &#x60;feat/cross-platform&#x60; in [sametcn99/tcptui](https://github.com/sametcn99/tcptui): [0b87ac9...dcd37f7](https://github.com/sametcn99/tcptui/compare/0b87ac95e258335632ae0a8cfe2c3e15aab9df58...dcd37f7ab7983d6ac3019ab6ae9ab5b7967f5a3a)** _(Nov 26, 2026)_
-- **Pushed to &#x60;main&#x60; in [sametcn99/th0ughts](https://github.com/sametcn99/th0ughts): [e72f84f...8ce9d62](https://github.com/sametcn99/th0ughts/compare/e72f84f82befcaea09f40f94e3cd2887ac782591...8ce9d628e1bc64ecb86dd195880a223cea523311)** _(Nov 26, 2026)_
 
 </details>
 
