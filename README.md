@@ -33,7 +33,7 @@
 | [**golter**](https://github.com/sametcn99/golter)                                         | TUI file converter built with Go                                                                       |     Go     |     — | Nov 26, 2026 | [Repo](https://github.com/sametcn99/golter) · [Demo](https://golter.vercel.app)                                                          |
 | [**catchapage**](https://github.com/sametcn99/catchapage)                                 | an automated page capture toolkit that crawls a curated list of URLs, renders each page in multiple…   | TypeScript |     — | Dec 13, 2026 | [Repo](https://github.com/sametcn99/catchapage)                                                                                          |
 | [**libredirect-mobile**](https://github.com/sametcn99/libredirect-mobile)                 | LibRedirect Mobile is an Android URL routing app. It intercepts links to services such as YouTube,…    |   Kotlin   |   ★ 5 | Nov 25, 2026 | [Repo](https://github.com/sametcn99/libredirect-mobile)                                                                                  |
-| [**computer-science-resources**](https://github.com/sametcn99/computer-science-resources) | A community-curated computer science resource archive with coding challenges, open university cours…   | TypeScript |   ★ 2 | Dec 13, 2026 | [Repo](https://github.com/sametcn99/computer-science-resources) · [Demo](https://csbuddy.dev)                                            |
+| [**computer-science-resources**](https://github.com/sametcn99/computer-science-resources) | A community-curated computer science resource archive with coding challenges, open university cours…   | TypeScript |   ★ 2 | Dec 14, 2026 | [Repo](https://github.com/sametcn99/computer-science-resources) · [Demo](https://csbuddy.dev)                                            |
 | [**gotify-web-extension**](https://github.com/sametcn99/gotify-web-extension)             | A browser extension for monitoring a self-hosted Gotify server and receiving native desktop notific…   | TypeScript |   ★ 2 | Oct 26, 2026 | [Repo](https://github.com/sametcn99/gotify-web-extension)                                                                                |
 | [**tg-bot-studio**](https://github.com/sametcn99/tg-bot-studio)                           | A self-hosted web application for managing multiple Telegram bots and Telegram Mini Apps (TMAs) fro…   | TypeScript |   ★ 4 | Dec 5, 2026  | [Repo](https://github.com/sametcn99/tg-bot-studio) · [Demo](https://sametcn99.github.io/tg-bot-studio/)                                  |
 | [**tcptui**](https://github.com/sametcn99/tcptui)                                         | Terminal TCP and UDP monitor for Windows, Linux, and macOS. Built in Rust with Ratatui, with a scri…   |    Rust    |   ★ 1 | Nov 26, 2026 | [Repo](https://github.com/sametcn99/tcptui) · [Demo](https://sametcn99.github.io/tcptui/)                                                |
@@ -117,7 +117,7 @@ I publish notes, guides, and project write-ups about software engineering, tooli
 | Metric                    | Value                                    |
 | :------------------------ | :--------------------------------------- |
 | **Total Stars Earned**    | 242                                      |
-| **Commits (7d)**          | 140+                                     |
+| **Commits (7d)**          | 130+                                     |
 | **Total Repositories**    | 95                                       |
 | **Active Repositories**   | 82                                       |
 | **Forked Repositories**   | 13                                       |
@@ -165,17 +165,19 @@ Recent public activity across pull requests, discussions, releases, and other op
 
 ### Pushes
 
-| Activity                                                                                                                                                                                                                 | Repository                                                                                      |     Date     |
-| :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :---------------------------------------------------------------------------------------------- | :----------: |
-| Pushed 1 commit to &#x60;main&#x60;: [Run mandatory S3 release checks against a pinned RustFS container](https://github.com/sametcn99/th0ughts/commit/81b8ee889f3d32954a9566d9c3dbf15100914574)                          | [sametcn99/th0ughts](https://github.com/sametcn99/th0ughts)                                     | Dec 14, 2026 |
-| Pushed 1 commit to &#x60;main&#x60;: [Prepare v0.1.2 with advanced search, social themes and optional outbo...](https://github.com/sametcn99/th0ughts/commit/4b4fed4cd01976e04cf72046b8d7c6e8ca7c5e58)                   | [sametcn99/th0ughts](https://github.com/sametcn99/th0ughts)                                     | Dec 14, 2026 |
-| Pushed 1 commit to &#x60;main&#x60;: [Control Discord invite buttons centrally for all channel subscriptions](https://github.com/sametcn99/computer-science-resources/commit/a7256f4bb65fde159e60b23bffeb5c3ef83d3987)   | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 13, 2026 |
-| Pushed 1 commit to &#x60;main&#x60;: [Add CSBuddy Discord bot with per-channel filters, reports and interac...](https://github.com/sametcn99/computer-science-resources/commit/7aa0615bf55c12439737f60e0131b87256ed15b8) | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 13, 2026 |
-| Pushed 1 commit to &#x60;main&#x60;: [Benchmark CSBuddy end to end, optimize catalog and page loads, and fi...](https://github.com/sametcn99/computer-science-resources/commit/88e5fe89bb92b7352da43bb2fd7a24e5ff268893) | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 13, 2026 |
+| Activity                                                                                                                                                                                                               | Repository                                                                                      |     Date     |
+| :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :---------------------------------------------------------------------------------------------- | :----------: |
+| Pushed 1 commit to &#x60;main&#x60;: [Show only available actions in Twitter Classic and X Dark themes](https://github.com/sametcn99/th0ughts/commit/138dda977429d6644f8704ac91624735637ce276)                         | [sametcn99/th0ughts](https://github.com/sametcn99/th0ughts)                                     | Dec 14, 2026 |
+| Pushed 1 commit to &#x60;main&#x60;: [Prepare Catchapage v1.0.4 with HTML previews, multi-list captures, de...](https://github.com/sametcn99/catchapage/commit/aad4ca619731a881cad60a14b0908c5c558d9f53)               | [sametcn99/catchapage](https://github.com/sametcn99/catchapage)                                 | Dec 13, 2026 |
+| Pushed 1 commit to &#x60;main&#x60;: [Run mandatory S3 release checks against a pinned RustFS container](https://github.com/sametcn99/th0ughts/commit/81b8ee889f3d32954a9566d9c3dbf15100914574)                        | [sametcn99/th0ughts](https://github.com/sametcn99/th0ughts)                                     | Dec 14, 2026 |
+| Pushed 1 commit to &#x60;main&#x60;: [Prepare v0.1.2 with advanced search, social themes and optional outbo...](https://github.com/sametcn99/th0ughts/commit/4b4fed4cd01976e04cf72046b8d7c6e8ca7c5e58)                 | [sametcn99/th0ughts](https://github.com/sametcn99/th0ughts)                                     | Dec 14, 2026 |
+| Pushed 1 commit to &#x60;main&#x60;: [Control Discord invite buttons centrally for all channel subscriptions](https://github.com/sametcn99/computer-science-resources/commit/a7256f4bb65fde159e60b23bffeb5c3ef83d3987) | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 13, 2026 |
 
 <details>
-  <summary>Show 190 more pushes...</summary>
+  <summary>Show 185 more pushes...</summary>
 
+- **Pushed to &#x60;main&#x60; in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources): [34c8c86...7aa0615](https://github.com/sametcn99/computer-science-resources/compare/34c8c86c0f1d2914d7a0b3a8f2d66462871bd13c...7aa0615bf55c12439737f60e0131b87256ed15b8)** _(Dec 13, 2026)_
+- **Pushed to &#x60;main&#x60; in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources): [e9349b4...88e5fe8](https://github.com/sametcn99/computer-science-resources/compare/e9349b43de082779e85c6a97806712f88957de91...88e5fe89bb92b7352da43bb2fd7a24e5ff268893)** _(Dec 13, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources): [16b6ca9...45adb97](https://github.com/sametcn99/computer-science-resources/compare/16b6ca9a46adce9fac2de4ced020f53fb6bc1c24...45adb972cdc4764b6e488183833ea5fc9df7841a)** _(Dec 12, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources): [b8cb65f...34c8c86](https://github.com/sametcn99/computer-science-resources/compare/b8cb65f1337c7324262546aab024241e1029a4a9...34c8c86c0f1d2914d7a0b3a8f2d66462871bd13c)** _(Dec 13, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources): [17e5416...1b42694](https://github.com/sametcn99/computer-science-resources/compare/17e5416c8b9227df6b36bfc6615a5608e79c3d3e...1b42694f94086062561461a09df8391139873fd9)** _(Dec 13, 2026)_
@@ -359,13 +361,6 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Pushed to &#x60;main&#x60; in [sametcn99/ArcDrop](https://github.com/sametcn99/ArcDrop): [1127137...b472c3a](https://github.com/sametcn99/ArcDrop/compare/1127137f30bd425ef676338b2c5293bddc816b48...b472c3a826e8c91fbe7c004d8a64d04ea54bf2d4)** _(Nov 26, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [97d610a...4fe02c0](https://github.com/sametcn99/repotruck/compare/97d610a57f70893cf7c03813c90f91a05e480316...4fe02c02dba1de018471244c1cfb1448ab5cc99c)** _(Nov 26, 2026)_
 - **Pushed to &#x60;master&#x60; in [sametcn99/golter](https://github.com/sametcn99/golter): [3d67f56...bbe39fb](https://github.com/sametcn99/golter/compare/3d67f562b03e4fb8d542537ec69b8b20e909fb51...bbe39fba371e018ebcabbf8f98e590af1a07a39b)** _(Nov 26, 2026)_
-- **Pushed to &#x60;feat/personal-tags&#x60; in [sametcn99/booking-calendar](https://github.com/sametcn99/booking-calendar): [674605d...db9fe18](https://github.com/sametcn99/booking-calendar/compare/674605dcb82df84a955ab0735c18aba009916966...db9fe18061a5969508029a88c5f1e5f5471cb211)** _(Nov 26, 2026)_
-- **Pushed to &#x60;main&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [6332ddb...97d610a](https://github.com/sametcn99/repotruck/compare/6332ddbd4f36cac76a97d80d8d166f776c8f696d...97d610a57f70893cf7c03813c90f91a05e480316)** _(Nov 26, 2026)_
-- **Pushed to &#x60;main&#x60; in [sametcn99/ArcDrop](https://github.com/sametcn99/ArcDrop): [071998c...9f6f690](https://github.com/sametcn99/ArcDrop/compare/071998c9011717e1a69d8afc1039acbc262ebfdd...9f6f6908fa359a91e99f31cb945711a07cb8951d)** _(Nov 26, 2026)_
-- **Pushed to &#x60;fix/calendar-tag-hit-area&#x60; in [sametcn99/booking-calendar](https://github.com/sametcn99/booking-calendar): [621c28d...0e712d0](https://github.com/sametcn99/booking-calendar/compare/621c28dba7a1518d57877fac75fa4f3157af9993...0e712d0a464e1140cf0df87ef361e8b6495070e7)** _(Nov 26, 2026)_
-- **Pushed to &#x60;master&#x60; in [sametcn99/golter](https://github.com/sametcn99/golter): [33d2e2c...be4a5fa](https://github.com/sametcn99/golter/compare/33d2e2ca31a0aa7c7d0ae7d2604783163913d07b...be4a5fa0ec4a04dcfddb8798f47363a5c57906cd)** _(Nov 26, 2026)_
-- **Pushed to &#x60;main&#x60; in [sametcn99/th0ughts](https://github.com/sametcn99/th0ughts): [071d5ea...95e6f9d](https://github.com/sametcn99/th0ughts/compare/071d5ea0dee34555e7bacd078cfae731e85352c5...95e6f9d87ee760491af8e286b768b00a56834795)** _(Nov 26, 2026)_
-- **Pushed to &#x60;main&#x60; in [sametcn99/th0ughts](https://github.com/sametcn99/th0ughts): [c0cd7ba...9956e8b](https://github.com/sametcn99/th0ughts/compare/c0cd7ba13031e05c193c24e96f0cf77de66e7d31...9956e8b0ec1369220dd769f3e12f7e1bcfa6ebe4)** _(Nov 26, 2026)_
 
 </details>
 
@@ -390,13 +385,20 @@ Recent public activity across pull requests, discussions, releases, and other op
 
 ### Comments
 
-| Activity                                                                                                                                                 | Repository                                                                                      |     Date     |
-| :------------------------------------------------------------------------------------------------------------------------------------------------------- | :---------------------------------------------------------------------------------------------- | :----------: |
-| Commented on issue [[Resource] Skills-based interviews: turn experience into evidence](https://github.com/sametcn99/computer-science-resources/issues/5) | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 14, 2026 |
-| Commented on issue [[Plugin]: repotruck](https://github.com/omacom/omarchy-plugin-marketplace/issues/17238)                                              | [omacom/omarchy-plugin-marketplace](https://github.com/omacom/omarchy-plugin-marketplace)       | Dec 6, 2026  |
-| Commented on issue [[Plugin]: Bar Scroll](https://github.com/omacom/omarchy-plugin-marketplace/issues/17237)                                             | [omacom/omarchy-plugin-marketplace](https://github.com/omacom/omarchy-plugin-marketplace)       | Dec 6, 2026  |
-| Commented on issue [Add native Arch Linux packaging for Traycer Desktop](https://github.com/traycerai/traycer/pull/4904)                                 | [traycerai/traycer](https://github.com/traycerai/traycer)                                       | Dec 5, 2026  |
-| Commented on issue [Add native Arch Linux packaging for Traycer Desktop](https://github.com/traycerai/traycer/pull/4904)                                 | [traycerai/traycer](https://github.com/traycerai/traycer)                                       | Dec 5, 2026  |
+| Activity                                                                                                                                                    | Repository                                                                                      |     Date     |
+| :---------------------------------------------------------------------------------------------------------------------------------------------------------- | :---------------------------------------------------------------------------------------------- | :----------: |
+| Commented on issue [[Resource] Cloudbrowser Blog — Chromium automation and browser state](https://github.com/sametcn99/computer-science-resources/issues/6) | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 14, 2026 |
+| Commented on issue [[Resource] Skills-based interviews: turn experience into evidence](https://github.com/sametcn99/computer-science-resources/issues/5)    | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 14, 2026 |
+| Commented on issue [[Plugin]: repotruck](https://github.com/omacom/omarchy-plugin-marketplace/issues/17238)                                                 | [omacom/omarchy-plugin-marketplace](https://github.com/omacom/omarchy-plugin-marketplace)       | Dec 6, 2026  |
+| Commented on issue [[Plugin]: Bar Scroll](https://github.com/omacom/omarchy-plugin-marketplace/issues/17237)                                                | [omacom/omarchy-plugin-marketplace](https://github.com/omacom/omarchy-plugin-marketplace)       | Dec 6, 2026  |
+| Commented on issue [Add native Arch Linux packaging for Traycer Desktop](https://github.com/traycerai/traycer/pull/4904)                                    | [traycerai/traycer](https://github.com/traycerai/traycer)                                       | Dec 5, 2026  |
+
+<details>
+  <summary>Show 1 more comments...</summary>
+
+- **Commented on issue [Add native Arch Linux packaging for Traycer Desktop](https://github.com/traycerai/traycer/pull/4904) in [traycerai/traycer](https://github.com/traycerai/traycer)** _(Dec 5, 2026)_
+
+</details>
 
 ### Starred Repositories
 
@@ -453,7 +455,7 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Starred [linuxmint/cinnamon](https://github.com/linuxmint/cinnamon)** _(Dec 3, 2026)_
 - **Starred [pop-os/cosmic-epoch](https://github.com/pop-os/cosmic-epoch)** _(Dec 3, 2026)_
 - **Starred [it-at-m/sonar](https://github.com/it-at-m/sonar)** _(Dec 2, 2026)_
-- **Starred [nightly-labs/openbot](https://github.com/nightly-labs/openbot)** _(Dec 2, 2026)_
+- **Starred [openbot-hub/openbot](https://github.com/openbot-hub/openbot)** _(Dec 2, 2026)_
 - **Starred [Mermaid-Chart/vscode-mermaid-preview](https://github.com/Mermaid-Chart/vscode-mermaid-preview)** _(Dec 1, 2026)_
 - **Starred [whatwg/spec-ai](https://github.com/whatwg/spec-ai)** _(Dec 1, 2026)_
 - **Starred [whatwg/dom](https://github.com/whatwg/dom)** _(Dec 1, 2026)_
@@ -470,17 +472,22 @@ Recent public activity across pull requests, discussions, releases, and other op
 
 ### Other Activity
 
-| Activity                                                             | Repository                                                                                      |     Date     |
-| :------------------------------------------------------------------- | :---------------------------------------------------------------------------------------------- | :----------: |
-| Discussion                                                           | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 13, 2026 |
-| Deleted branch &#x60;feature/connections-secure-runtimes&#x60;       | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 12, 2026 |
-| Created branch &#x60;feature/connections-secure-runtimes&#x60;       | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 12, 2026 |
-| Created branch &#x60;main&#x60;                                      | [sametcn99/desktop-inventory-skill](https://github.com/sametcn99/desktop-inventory-skill)       | Dec 9, 2026  |
-| Deleted branch &#x60;fix/complete-artifact-acceptance-20261124&#x60; | [sametcn99/repotruck](https://github.com/sametcn99/repotruck)                                   | Dec 5, 2026  |
+| Activity                                                                             | Repository                                                                                      |     Date     |
+| :----------------------------------------------------------------------------------- | :---------------------------------------------------------------------------------------------- | :----------: |
+| Labeled issue [#5](https://github.com/sametcn99/computer-science-resources/issues/5) | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 14, 2026 |
+| Labeled issue [#6](https://github.com/sametcn99/computer-science-resources/issues/6) | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 14, 2026 |
+| Labeled issue [#6](https://github.com/sametcn99/computer-science-resources/issues/6) | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 14, 2026 |
+| Labeled issue [#5](https://github.com/sametcn99/computer-science-resources/issues/5) | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 14, 2026 |
+| Labeled issue [#5](https://github.com/sametcn99/computer-science-resources/issues/5) | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 14, 2026 |
 
 <details>
-  <summary>Show 20 more other activity...</summary>
+  <summary>Show 24 more other activity...</summary>
 
+- **Discussion in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources)** _(Dec 13, 2026)_
+- **Deleted branch &#x60;feature/connections-secure-runtimes&#x60; in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources)** _(Dec 12, 2026)_
+- **Created branch &#x60;feature/connections-secure-runtimes&#x60; in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources)** _(Dec 12, 2026)_
+- **Created branch &#x60;main&#x60; in [sametcn99/desktop-inventory-skill](https://github.com/sametcn99/desktop-inventory-skill)** _(Dec 9, 2026)_
+- **Deleted branch &#x60;fix/complete-artifact-acceptance-20261124&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Dec 5, 2026)_
 - **Created branch &#x60;main&#x60; in [sametcn99/repotruck-omarchy](https://github.com/sametcn99/repotruck-omarchy)** _(Dec 5, 2026)_
 - **Opened issue [#17238](https://github.com/omacom/omarchy-plugin-marketplace/issues/17238) in [omacom/omarchy-plugin-marketplace](https://github.com/omacom/omarchy-plugin-marketplace)** _(Dec 6, 2026)_
 - **Opened issue [#17237](https://github.com/omacom/omarchy-plugin-marketplace/issues/17237) in [omacom/omarchy-plugin-marketplace](https://github.com/omacom/omarchy-plugin-marketplace)** _(Dec 6, 2026)_
@@ -500,7 +507,6 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Public in [sametcn99/linkedin-job-tracker-auto-scroll](https://github.com/sametcn99/linkedin-job-tracker-auto-scroll)** _(Nov 29, 2026)_
 - **Created branch &#x60;feat/standalone-distribution&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Nov 27, 2026)_
 - **Discussion in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Nov 29, 2026)_
-- **Created branch &#x60;feat/personal-tags&#x60; in [sametcn99/booking-calendar](https://github.com/sametcn99/booking-calendar)** _(Nov 26, 2026)_
 
 </details>
 
@@ -510,11 +516,12 @@ Issues, pull requests, and community discussions across my repositories.
 
 ### Issues
 
-| Issue                                                                                                                                      | Repository                                                                                      |       Updated        |
-| :----------------------------------------------------------------------------------------------------------------------------------------- | :---------------------------------------------------------------------------------------------- | :------------------: |
-| [**[Resource] Skills-based interviews: turn experience into evidence**](https://github.com/sametcn99/computer-science-resources/issues/5)  | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Updated Dec 14, 2026 |
-| [**Ability to redirect through &#x27;Open in App&#x27; with URL interception**](https://github.com/sametcn99/libredirect-mobile/issues/13) | [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile)                 | Updated Dec 11, 2026 |
-| [**bug: Widget position resets to (0,0) on Linux after drag/drop**](https://github.com/sametcn99/electron-widgets/issues/33)               | [sametcn99/electron-widgets](https://github.com/sametcn99/electron-widgets)                     | Updated Oct 23, 2025 |
+| Issue                                                                                                                                        | Repository                                                                                      |       Updated        |
+| :------------------------------------------------------------------------------------------------------------------------------------------- | :---------------------------------------------------------------------------------------------- | :------------------: |
+| [**[Resource] Skills-based interviews: turn experience into evidence**](https://github.com/sametcn99/computer-science-resources/issues/5)    | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Updated Dec 14, 2026 |
+| [**[Resource] Cloudbrowser Blog — Chromium automation and browser state**](https://github.com/sametcn99/computer-science-resources/issues/6) | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Updated Dec 14, 2026 |
+| [**Ability to redirect through &#x27;Open in App&#x27; with URL interception**](https://github.com/sametcn99/libredirect-mobile/issues/13)   | [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile)                 | Updated Dec 11, 2026 |
+| [**bug: Widget position resets to (0,0) on Linux after drag/drop**](https://github.com/sametcn99/electron-widgets/issues/33)                 | [sametcn99/electron-widgets](https://github.com/sametcn99/electron-widgets)                     | Updated Oct 23, 2025 |
 
 ### Pull Requests
 
