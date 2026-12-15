@@ -174,7 +174,7 @@ Recent public activity across pull requests, discussions, releases, and other op
 | Pushed 1 commit to &#x60;main&#x60;: [Control Discord invite buttons centrally for all channel subscriptions](https://github.com/sametcn99/computer-science-resources/commit/a7256f4bb65fde159e60b23bffeb5c3ef83d3987) | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 13, 2026 |
 
 <details>
-  <summary>Show 182 more pushes...</summary>
+  <summary>Show 181 more pushes...</summary>
 
 - **Pushed to &#x60;main&#x60; in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources): [34c8c86...7aa0615](https://github.com/sametcn99/computer-science-resources/compare/34c8c86c0f1d2914d7a0b3a8f2d66462871bd13c...7aa0615bf55c12439737f60e0131b87256ed15b8)** _(Dec 13, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources): [e9349b4...88e5fe8](https://github.com/sametcn99/computer-science-resources/compare/e9349b43de082779e85c6a97806712f88957de91...88e5fe89bb92b7352da43bb2fd7a24e5ff268893)** _(Dec 13, 2026)_
@@ -357,7 +357,6 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Pushed to &#x60;feat/standalone-distribution&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [92e9af7...7d5e781](https://github.com/sametcn99/repotruck/compare/92e9af7b22e29532f8e3423e50eec0f94d0a8caa...7d5e781a09dab3bde064dc54d11cfb27baec3406)** _(Nov 27, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [791923f...6231f1d](https://github.com/sametcn99/repotruck/compare/791923f858d57f4cabee2055287d9596860944a9...6231f1d1172ce86bcb112be37a32de3553512ed8)** _(Nov 27, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [4fe02c0...791923f](https://github.com/sametcn99/repotruck/compare/4fe02c02dba1de018471244c1cfb1448ab5cc99c...791923f858d57f4cabee2055287d9596860944a9)** _(Nov 27, 2026)_
-- **Pushed to &#x60;main&#x60; in [sametcn99/booking-calendar](https://github.com/sametcn99/booking-calendar): [c992a7e...ca164b2](https://github.com/sametcn99/booking-calendar/compare/c992a7e901defbcd79bd11cdc3f101e4d703901d...ca164b24f48c4ef31668506d2fc5b312c8beb6e0)** _(Nov 26, 2026)_
 
 </details>
 
@@ -402,15 +401,16 @@ Recent public activity across pull requests, discussions, releases, and other op
 
 | Repository                                                                            |   Starred    |
 | :------------------------------------------------------------------------------------ | :----------: |
+| [**pocket-id/pocket-id**](https://github.com/pocket-id/pocket-id)                     | Dec 15, 2026 |
 | [**basicmachines-co/basic-memory**](https://github.com/basicmachines-co/basic-memory) | Dec 15, 2026 |
 | [**blankdotdev/sidestep**](https://github.com/blankdotdev/sidestep)                   | Dec 14, 2026 |
 | [**labstack/echo**](https://github.com/labstack/echo)                                 | Dec 13, 2026 |
 | [**salihcantekin/rbs**](https://github.com/salihcantekin/rbs)                         | Dec 13, 2026 |
-| [**openai/math**](https://github.com/openai/math)                                     | Dec 12, 2026 |
 
 <details>
-  <summary>Show 55 more starred repositories...</summary>
+  <summary>Show 56 more starred repositories...</summary>
 
+- **Starred [openai/math](https://github.com/openai/math)** _(Dec 12, 2026)_
 - **Starred [cheipstudio-cmyk/cheip-os](https://github.com/cheipstudio-cmyk/cheip-os)** _(Dec 12, 2026)_
 - **Starred [goauthentik/authentik](https://github.com/goauthentik/authentik)** _(Dec 12, 2026)_
 - **Starred [keycloak/keycloak](https://github.com/keycloak/keycloak)** _(Dec 12, 2026)_
