@@ -117,9 +117,9 @@ I publish notes, guides, and project write-ups about software engineering, tooli
 | Metric                    | Value                                    |
 | :------------------------ | :--------------------------------------- |
 | **Total Stars Earned**    | 242                                      |
-| **Commits (7d)**          | 120+                                     |
-| **Total Repositories**    | 95                                       |
-| **Active Repositories**   | 82                                       |
+| **Commits (7d)**          | 130+                                     |
+| **Total Repositories**    | 96                                       |
+| **Active Repositories**   | 83                                       |
 | **Forked Repositories**   | 13                                       |
 | **Archived Repositories** | 0                                        |
 | **Total Gists**           | [56](https://gist.github.com/sametcn99)  |
@@ -165,17 +165,18 @@ Recent public activity across pull requests, discussions, releases, and other op
 
 ### Pushes
 
-| Activity                                                                                                                                                                                                        | Repository                                                                      |     Date     |
-| :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :------------------------------------------------------------------------------ | :----------: |
-| Pushed 1 commit to &#x60;main&#x60;: [Use dark yellow for text selection in Glassy Black](https://github.com/sametcn99/dotfiles/commit/1dfad4f1185a212ddce9bb093bb2815249479d31)                                | [sametcn99/dotfiles](https://github.com/sametcn99/dotfiles)                     | Dec 15, 2026 |
-| Pushed 1 commit to &#x60;main&#x60;: [feat: redesign the mobile browser and support opening selected links...](https://github.com/sametcn99/libredirect-mobile/commit/b97a0e503c00d35027e061e51cdf9a1757bda4c3) | [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile) | Dec 15, 2026 |
-| Pushed 1 commit to &#x60;main&#x60;: [test: use Espresso 3.7.0 for Android 17 input manager compatibility](https://github.com/sametcn99/libredirect-mobile/commit/677989768c6a3c2835f6b6f620300f1f0a9ce9b5)     | [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile) | Dec 15, 2026 |
-| Pushed 1 commit to &#x60;main&#x60;: [Release v0.1.4 with analytics integrations, five themes and accessibi...](https://github.com/sametcn99/th0ughts/commit/c19d0701ad992decd972a3008edf615650ae8da6)          | [sametcn99/th0ughts](https://github.com/sametcn99/th0ughts)                     | Dec 16, 2026 |
-| Pushed 1 commit to &#x60;main&#x60;: [Match VS Code selection highlights and minimap markers to Glassy Blac...](https://github.com/sametcn99/dotfiles/commit/55bf0babe7db05340566dfbb7c12797403074b45)          | [sametcn99/dotfiles](https://github.com/sametcn99/dotfiles)                     | Dec 15, 2026 |
+| Activity                                                                                                                                                                                                         | Repository                                                                                          |     Date     |
+| :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :-------------------------------------------------------------------------------------------------- | :----------: |
+| Pushed 1 commit to &#x60;main&#x60;: [Turn the caller name case study into a seven-step README guide](https://github.com/sametcn99/android-caller-name-mismatch/commit/447df4bdab18551eb92ea13f97e56f85362d3806) | [sametcn99/android-caller-name-mismatch](https://github.com/sametcn99/android-caller-name-mismatch) | Dec 16, 2026 |
+| Pushed 1 commit to &#x60;main&#x60;: [Use dark yellow for text selection in Glassy Black](https://github.com/sametcn99/dotfiles/commit/1dfad4f1185a212ddce9bb093bb2815249479d31)                                 | [sametcn99/dotfiles](https://github.com/sametcn99/dotfiles)                                         | Dec 15, 2026 |
+| Pushed 1 commit to &#x60;main&#x60;: [feat: redesign the mobile browser and support opening selected links...](https://github.com/sametcn99/libredirect-mobile/commit/b97a0e503c00d35027e061e51cdf9a1757bda4c3)  | [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile)                     | Dec 15, 2026 |
+| Pushed 1 commit to &#x60;main&#x60;: [test: use Espresso 3.7.0 for Android 17 input manager compatibility](https://github.com/sametcn99/libredirect-mobile/commit/677989768c6a3c2835f6b6f620300f1f0a9ce9b5)      | [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile)                     | Dec 15, 2026 |
+| Pushed 1 commit to &#x60;main&#x60;: [Release v0.1.4 with analytics integrations, five themes and accessibi...](https://github.com/sametcn99/th0ughts/commit/c19d0701ad992decd972a3008edf615650ae8da6)           | [sametcn99/th0ughts](https://github.com/sametcn99/th0ughts)                                         | Dec 16, 2026 |
 
 <details>
   <summary>Show 184 more pushes...</summary>
 
+- **Pushed to &#x60;main&#x60; in [sametcn99/dotfiles](https://github.com/sametcn99/dotfiles): [1dfad4f...55bf0ba](https://github.com/sametcn99/dotfiles/compare/1dfad4f1185a212ddce9bb093bb2815249479d31...55bf0babe7db05340566dfbb7c12797403074b45)** _(Dec 15, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/th0ughts](https://github.com/sametcn99/th0ughts): [a3a2b28...551fc88](https://github.com/sametcn99/th0ughts/compare/a3a2b2820c40ccfbad79a9776e1da842fc9309d9...551fc880bbac6898b0963393d89679c28260fbb7)** _(Dec 14, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/th0ughts](https://github.com/sametcn99/th0ughts): [138dda9...a3a2b28](https://github.com/sametcn99/th0ughts/compare/138dda977429d6644f8704ac91624735637ce276...a3a2b2820c40ccfbad79a9776e1da842fc9309d9)** _(Dec 14, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources): [88e5fe8...21972b1](https://github.com/sametcn99/computer-science-resources/compare/88e5fe89bb92b7352da43bb2fd7a24e5ff268893...21972b15940f2468627ebde4fb9bf76179f10236)** _(Dec 14, 2026)_
@@ -359,7 +360,6 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Pushed to &#x60;main&#x60; in [sametcn99/catchapage](https://github.com/sametcn99/catchapage): [24d3f91...b5278d6](https://github.com/sametcn99/catchapage/compare/24d3f9132a10987e3c88ce36a588e6093cc3958a...b5278d67b096a3868bd4202978440a4abd951cc8)** _(Dec 1, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/catchapage](https://github.com/sametcn99/catchapage): [7bf2fa1...20ebaf5](https://github.com/sametcn99/catchapage/compare/7bf2fa15964b053bc25a33b061979f7c2501b026...20ebaf5766a657f3f119992ecd654769f80e7961)** _(Nov 29, 2026)_
 - **Pushed to &#x60;master&#x60; in [sametcn99/linkedin-hide-viewed-jobs](https://github.com/sametcn99/linkedin-hide-viewed-jobs): [d174fe6...a447c81](https://github.com/sametcn99/linkedin-hide-viewed-jobs/compare/d174fe64c6ef0d02dba82853a66ae91aad08bf48...a447c81bb131bf93f1032d2e7b07ede86c8b6df0)** _(Nov 29, 2026)_
-- **Pushed to &#x60;master&#x60; in [sametcn99/orhan-elektronik](https://github.com/sametcn99/orhan-elektronik): [17730da...cf6c231](https://github.com/sametcn99/orhan-elektronik/compare/17730da71549dee3c58c3dc22b7155fa1e923740...cf6c231dc4c232bfcedc630f2b171456ff8b6d41)** _(Nov 29, 2026)_
 
 </details>
 
@@ -404,15 +404,16 @@ Recent public activity across pull requests, discussions, releases, and other op
 
 | Repository                                                                            |   Starred    |
 | :------------------------------------------------------------------------------------ | :----------: |
+| [**storytold/craft-launcher**](https://github.com/storytold/craft-launcher)           | Dec 16, 2026 |
 | [**Infatoshi/cs2.c**](https://github.com/Infatoshi/cs2.c)                             | Dec 16, 2026 |
 | [**rokartur/rscode**](https://github.com/rokartur/rscode)                             | Dec 15, 2026 |
 | [**pocket-id/pocket-id**](https://github.com/pocket-id/pocket-id)                     | Dec 15, 2026 |
 | [**basicmachines-co/basic-memory**](https://github.com/basicmachines-co/basic-memory) | Dec 15, 2026 |
-| [**blankdotdev/sidestep**](https://github.com/blankdotdev/sidestep)                   | Dec 14, 2026 |
 
 <details>
   <summary>Show 56 more starred repositories...</summary>
 
+- **Starred [blankdotdev/sidestep](https://github.com/blankdotdev/sidestep)** _(Dec 14, 2026)_
 - **Starred [labstack/echo](https://github.com/labstack/echo)** _(Dec 13, 2026)_
 - **Starred [salihcantekin/rbs](https://github.com/salihcantekin/rbs)** _(Dec 13, 2026)_
 - **Starred [openai/math](https://github.com/openai/math)** _(Dec 12, 2026)_
@@ -468,7 +469,6 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Starred [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything)** _(Nov 30, 2026)_
 - **Starred [tailscale/tailcat](https://github.com/tailscale/tailcat)** _(Nov 30, 2026)_
 - **Starred [remix-run/remix](https://github.com/remix-run/remix)** _(Nov 30, 2026)_
-- **Starred [mscdex/busboy](https://github.com/mscdex/busboy)** _(Nov 30, 2026)_
 
 </details>
 
@@ -497,8 +497,8 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Discussion in [sametcn99/omarchy-bar-scroll](https://github.com/sametcn99/omarchy-bar-scroll)** _(Dec 6, 2026)_
 - **Created branch &#x60;ci/board-connectivity&#x60; in [sametcn99/tahta-kilit](https://github.com/sametcn99/tahta-kilit)** _(Dec 6, 2026)_
 - **Forked [k-eren-k/tahta-kilit](https://github.com/k-eren-k/tahta-kilit) to [sametcn99/tahta-kilit](https://github.com/sametcn99/tahta-kilit)** _(Dec 6, 2026)_
-- **Deleted branch &#x60;fix/cache-persistence-await-20261124&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Dec 5, 2026)_
 - **Deleted branch &#x60;fix/acceptance-async-boundaries-20261124&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Dec 5, 2026)_
+- **Deleted branch &#x60;fix/cache-persistence-await-20261124&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Dec 5, 2026)_
 - **Deleted branch &#x60;dependabot/github_actions/actions-871292981e&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Dec 5, 2026)_
 - **Created branch &#x60;search-field-clear&#x60; in [sametcn99/packageinstaller](https://github.com/sametcn99/packageinstaller)** _(Dec 3, 2026)_
 - **Deleted branch &#x60;dependabot/bun/website/dev-dependencies-0dc227c09d&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Dec 5, 2026)_
