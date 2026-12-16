@@ -132,15 +132,16 @@ Recent releases across my repositories:
 
 | Release                                                                                                       | Repository                                                            |  Published   | Status |
 | :------------------------------------------------------------------------------------------------------------ | :-------------------------------------------------------------------- | :----------: | :----: |
+| [**v0.1.4**](https://github.com/sametcn99/th0ughts/releases/tag/v0.1.4) — v0.1.4                              | [th0ughts](https://github.com/sametcn99/th0ughts)                     | Dec 16, 2026 | Stable |
 | [**v1.4.0**](https://github.com/sametcn99/libredirect-mobile/releases/tag/v1.4.0) — LibRedirect Mobile v1.4.0 | [libredirect-mobile](https://github.com/sametcn99/libredirect-mobile) | Dec 15, 2026 | Stable |
 | [**v0.1.3**](https://github.com/sametcn99/th0ughts/releases/tag/v0.1.3) — v0.1.3                              | [th0ughts](https://github.com/sametcn99/th0ughts)                     | Dec 14, 2026 | Stable |
 | [**v0.1.2**](https://github.com/sametcn99/th0ughts/releases/tag/v0.1.2) — v0.1.2                              | [th0ughts](https://github.com/sametcn99/th0ughts)                     | Dec 14, 2026 | Stable |
 | [**v1.0.4**](https://github.com/sametcn99/catchapage/releases/tag/v1.0.4) — Catchapage v1.0.4                 | [catchapage](https://github.com/sametcn99/catchapage)                 | Dec 13, 2026 | Stable |
-| [**v1.0.5**](https://github.com/sametcn99/omarchy-bar-scroll/releases/tag/v1.0.5) — Omarchy Bar Scroll 1.0.5  | [omarchy-bar-scroll](https://github.com/sametcn99/omarchy-bar-scroll) | Dec 9, 2026  | Stable |
 
 <details>
   <summary>Show 15 more releases...</summary>
 
+- [**v1.0.5**](https://github.com/sametcn99/omarchy-bar-scroll/releases/tag/v1.0.5) — Omarchy Bar Scroll 1.0.5 in [omarchy-bar-scroll](https://github.com/sametcn99/omarchy-bar-scroll) _(Dec 9, 2026)_
 - [**v1.0.4**](https://github.com/sametcn99/omarchy-bar-scroll/releases/tag/v1.0.4) — Omarchy Bar Scroll 1.0.4 in [omarchy-bar-scroll](https://github.com/sametcn99/omarchy-bar-scroll) _(Dec 6, 2026)_
 - [**v1.0.3**](https://github.com/sametcn99/omarchy-bar-scroll/releases/tag/v1.0.3) — Omarchy Bar Scroll 1.0.3 in [omarchy-bar-scroll](https://github.com/sametcn99/omarchy-bar-scroll) _(Dec 6, 2026)_
 - [**v1.0.2**](https://github.com/sametcn99/omarchy-bar-scroll/releases/tag/v1.0.2) — Omarchy Bar Scroll 1.0.2 in [omarchy-bar-scroll](https://github.com/sametcn99/omarchy-bar-scroll) _(Dec 6, 2026)_
@@ -155,7 +156,6 @@ Recent releases across my repositories:
 - [**v1.0.1**](https://github.com/sametcn99/tg-bot-studio/releases/tag/v1.0.1) — v1.0.1 in [tg-bot-studio](https://github.com/sametcn99/tg-bot-studio) _(Dec 4, 2026)_
 - [**v1.0.0**](https://github.com/sametcn99/tg-bot-studio/releases/tag/v1.0.0) — v1.0.0 in [tg-bot-studio](https://github.com/sametcn99/tg-bot-studio) _(Dec 4, 2026)_
 - [**v1.0.10**](https://github.com/sametcn99/repotruck/releases/tag/v1.0.10) — v1.0.10 in [repotruck](https://github.com/sametcn99/repotruck) _(Dec 3, 2026)_
-- [**v1.0.9**](https://github.com/sametcn99/repotruck/releases/tag/v1.0.9) — v1.0.9 in [repotruck](https://github.com/sametcn99/repotruck) _(Dec 3, 2026)_
 
 </details>
 
@@ -167,15 +167,18 @@ Recent public activity across pull requests, discussions, releases, and other op
 
 | Activity                                                                                                                                                                                                                 | Repository                                                                                      |     Date     |
 | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :---------------------------------------------------------------------------------------------- | :----------: |
+| Pushed 1 commit to &#x60;main&#x60;: [Release v0.1.4 with analytics integrations, five themes and accessibi...](https://github.com/sametcn99/th0ughts/commit/c19d0701ad992decd972a3008edf615650ae8da6)                   | [sametcn99/th0ughts](https://github.com/sametcn99/th0ughts)                                     | Dec 16, 2026 |
+| Pushed 1 commit to &#x60;main&#x60;: [Match VS Code selection highlights and minimap markers to Glassy Blac...](https://github.com/sametcn99/dotfiles/commit/55bf0babe7db05340566dfbb7c12797403074b45)                   | [sametcn99/dotfiles](https://github.com/sametcn99/dotfiles)                                     | Dec 15, 2026 |
+| Pushed 1 commit to &#x60;main&#x60;: [Show the full Markdown benchmark report in GitHub Actions summaries](https://github.com/sametcn99/th0ughts/commit/551fc880bbac6898b0963393d89679c28260fbb7)                        | [sametcn99/th0ughts](https://github.com/sametcn99/th0ughts)                                     | Dec 14, 2026 |
 | Pushed 1 commit to &#x60;main&#x60;: [Release v0.1.3 with GeoCities themes and owner-controlled feed loading](https://github.com/sametcn99/th0ughts/commit/a3a2b2820c40ccfbad79a9776e1da842fc9309d9)                     | [sametcn99/th0ughts](https://github.com/sametcn99/th0ughts)                                     | Dec 14, 2026 |
 | Pushed 1 commit to &#x60;main&#x60;: [Add issue triage, contributor credits, product feed notes and Cloudbr...](https://github.com/sametcn99/computer-science-resources/commit/21972b15940f2468627ebde4fb9bf76179f10236) | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 14, 2026 |
-| Pushed 1 commit to &#x60;main&#x60;: [Replace static performance documentation with GitHub Actions release...](https://github.com/sametcn99/th0ughts/commit/f74d1ad6922bd3197b84dbe7b3276c43e883ddff)                    | [sametcn99/th0ughts](https://github.com/sametcn99/th0ughts)                                     | Dec 14, 2026 |
-| Pushed 1 commit to &#x60;main&#x60;: [Build with Go 1.27.5 and patched x/net and x/crypto dependencies](https://github.com/sametcn99/th0ughts/commit/694244d4d8679b6a8d7b1b030d71d5bc6539a2b2)                           | [sametcn99/th0ughts](https://github.com/sametcn99/th0ughts)                                     | Dec 14, 2026 |
-| Pushed 1 commit to &#x60;main&#x60;: [Flag publications covering their own products on resource pages](https://github.com/sametcn99/computer-science-resources/commit/94273ec220ab0ed7d4715d559a0c25ccda9270a9)          | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 14, 2026 |
 
 <details>
-  <summary>Show 182 more pushes...</summary>
+  <summary>Show 184 more pushes...</summary>
 
+- **Pushed to &#x60;main&#x60; in [sametcn99/th0ughts](https://github.com/sametcn99/th0ughts): [81b8ee8...f74d1ad](https://github.com/sametcn99/th0ughts/compare/81b8ee889f3d32954a9566d9c3dbf15100914574...f74d1ad6922bd3197b84dbe7b3276c43e883ddff)** _(Dec 14, 2026)_
+- **Pushed to &#x60;main&#x60; in [sametcn99/th0ughts](https://github.com/sametcn99/th0ughts): [4b4fed4...694244d](https://github.com/sametcn99/th0ughts/compare/4b4fed4cd01976e04cf72046b8d7c6e8ca7c5e58...694244d4d8679b6a8d7b1b030d71d5bc6539a2b2)** _(Dec 14, 2026)_
+- **Pushed to &#x60;main&#x60; in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources): [092edf1...94273ec](https://github.com/sametcn99/computer-science-resources/compare/092edf1b4eb996e126095fa0df04130637a4b6c8...94273ec220ab0ed7d4715d559a0c25ccda9270a9)** _(Dec 14, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/th0ughts](https://github.com/sametcn99/th0ughts): [f74d1ad...138dda9](https://github.com/sametcn99/th0ughts/compare/f74d1ad6922bd3197b84dbe7b3276c43e883ddff...138dda977429d6644f8704ac91624735637ce276)** _(Dec 14, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/catchapage](https://github.com/sametcn99/catchapage): [17ad8ac...aad4ca6](https://github.com/sametcn99/catchapage/compare/17ad8acfff97854f4d313232c0748b4e69a9f684...aad4ca619731a881cad60a14b0908c5c558d9f53)** _(Dec 13, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/th0ughts](https://github.com/sametcn99/th0ughts): [694244d...81b8ee8](https://github.com/sametcn99/th0ughts/compare/694244d4d8679b6a8d7b1b030d71d5bc6539a2b2...81b8ee889f3d32954a9566d9c3dbf15100914574)** _(Dec 14, 2026)_
@@ -357,7 +360,6 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Pushed to &#x60;main&#x60; in [sametcn99/catchapage](https://github.com/sametcn99/catchapage): [20ebaf5...2cde458](https://github.com/sametcn99/catchapage/compare/20ebaf5766a657f3f119992ecd654769f80e7961...2cde458709e965df7f4716f0a212155b66e008a0)** _(Nov 29, 2026)_
 - **Pushed to &#x60;feat/standalone-distribution&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [ea425c0...092d159](https://github.com/sametcn99/repotruck/compare/ea425c0953efb7822686242ae7217c23dd793045...092d159e0fbdaf050bea37d27d8f3bb8261724aa)** _(Nov 27, 2026)_
 - **Pushed to &#x60;feat/standalone-distribution&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [ab6bb38...ea425c0](https://github.com/sametcn99/repotruck/compare/ab6bb38bbaec8919188d98af2914be3ec2326e73...ea425c0953efb7822686242ae7217c23dd793045)** _(Nov 27, 2026)_
-- **Pushed to &#x60;feat/standalone-distribution&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [092d159...b71c20f](https://github.com/sametcn99/repotruck/compare/092d159e0fbdaf050bea37d27d8f3bb8261724aa...b71c20fe2a6d98bad0eda63241952667bb8e9655)** _(Nov 27, 2026)_
 
 </details>
 
@@ -409,7 +411,7 @@ Recent public activity across pull requests, discussions, releases, and other op
 | [**blankdotdev/sidestep**](https://github.com/blankdotdev/sidestep)                   | Dec 14, 2026 |
 
 <details>
-  <summary>Show 57 more starred repositories...</summary>
+  <summary>Show 56 more starred repositories...</summary>
 
 - **Starred [labstack/echo](https://github.com/labstack/echo)** _(Dec 13, 2026)_
 - **Starred [salihcantekin/rbs](https://github.com/salihcantekin/rbs)** _(Dec 13, 2026)_
@@ -467,7 +469,6 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Starred [tailscale/tailcat](https://github.com/tailscale/tailcat)** _(Nov 30, 2026)_
 - **Starred [remix-run/remix](https://github.com/remix-run/remix)** _(Nov 30, 2026)_
 - **Starred [mscdex/busboy](https://github.com/mscdex/busboy)** _(Nov 30, 2026)_
-- **Starred [uBlockOrigin/uBOL-home](https://github.com/uBlockOrigin/uBOL-home)** _(Nov 29, 2026)_
 
 </details>
 
@@ -482,7 +483,7 @@ Recent public activity across pull requests, discussions, releases, and other op
 | Labeled issue [#5](https://github.com/sametcn99/computer-science-resources/issues/5) | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 14, 2026 |
 
 <details>
-  <summary>Show 23 more other activity...</summary>
+  <summary>Show 22 more other activity...</summary>
 
 - **Labeled issue [#5](https://github.com/sametcn99/computer-science-resources/issues/5) in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources)** _(Dec 14, 2026)_
 - **Discussion in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources)** _(Dec 13, 2026)_
@@ -496,8 +497,8 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Discussion in [sametcn99/omarchy-bar-scroll](https://github.com/sametcn99/omarchy-bar-scroll)** _(Dec 6, 2026)_
 - **Created branch &#x60;ci/board-connectivity&#x60; in [sametcn99/tahta-kilit](https://github.com/sametcn99/tahta-kilit)** _(Dec 6, 2026)_
 - **Forked [k-eren-k/tahta-kilit](https://github.com/k-eren-k/tahta-kilit) to [sametcn99/tahta-kilit](https://github.com/sametcn99/tahta-kilit)** _(Dec 6, 2026)_
-- **Deleted branch &#x60;fix/acceptance-async-boundaries-20261124&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Dec 5, 2026)_
 - **Deleted branch &#x60;fix/cache-persistence-await-20261124&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Dec 5, 2026)_
+- **Deleted branch &#x60;fix/acceptance-async-boundaries-20261124&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Dec 5, 2026)_
 - **Deleted branch &#x60;dependabot/github_actions/actions-871292981e&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Dec 5, 2026)_
 - **Created branch &#x60;search-field-clear&#x60; in [sametcn99/packageinstaller](https://github.com/sametcn99/packageinstaller)** _(Dec 3, 2026)_
 - **Deleted branch &#x60;dependabot/bun/website/dev-dependencies-0dc227c09d&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Dec 5, 2026)_
@@ -506,7 +507,6 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Discussion in [sametcn99/go-embedded-db-benchmarks](https://github.com/sametcn99/go-embedded-db-benchmarks)** _(Dec 5, 2026)_
 - **Created branch &#x60;benchmark-history&#x60; in [sametcn99/go-embedded-db-benchmarks](https://github.com/sametcn99/go-embedded-db-benchmarks)** _(Dec 5, 2026)_
 - **Forked [CachyOS/packageinstaller](https://github.com/CachyOS/packageinstaller) to [sametcn99/packageinstaller](https://github.com/sametcn99/packageinstaller)** _(Dec 3, 2026)_
-- **Public in [sametcn99/linkedin-job-tracker-auto-scroll](https://github.com/sametcn99/linkedin-job-tracker-auto-scroll)** _(Nov 29, 2026)_
 
 </details>
 
