@@ -174,7 +174,7 @@ Recent public activity across pull requests, discussions, releases, and other op
 | Pushed 1 commit to &#x60;main&#x60;: [Flag publications covering their own products on resource pages](https://github.com/sametcn99/computer-science-resources/commit/94273ec220ab0ed7d4715d559a0c25ccda9270a9)          | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 14, 2026 |
 
 <details>
-  <summary>Show 183 more pushes...</summary>
+  <summary>Show 182 more pushes...</summary>
 
 - **Pushed to &#x60;main&#x60; in [sametcn99/th0ughts](https://github.com/sametcn99/th0ughts): [f74d1ad...138dda9](https://github.com/sametcn99/th0ughts/compare/f74d1ad6922bd3197b84dbe7b3276c43e883ddff...138dda977429d6644f8704ac91624735637ce276)** _(Dec 14, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/catchapage](https://github.com/sametcn99/catchapage): [17ad8ac...aad4ca6](https://github.com/sametcn99/catchapage/compare/17ad8acfff97854f4d313232c0748b4e69a9f684...aad4ca619731a881cad60a14b0908c5c558d9f53)** _(Dec 13, 2026)_
@@ -358,7 +358,6 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Pushed to &#x60;feat/standalone-distribution&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [ea425c0...092d159](https://github.com/sametcn99/repotruck/compare/ea425c0953efb7822686242ae7217c23dd793045...092d159e0fbdaf050bea37d27d8f3bb8261724aa)** _(Nov 27, 2026)_
 - **Pushed to &#x60;feat/standalone-distribution&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [ab6bb38...ea425c0](https://github.com/sametcn99/repotruck/compare/ab6bb38bbaec8919188d98af2914be3ec2326e73...ea425c0953efb7822686242ae7217c23dd793045)** _(Nov 27, 2026)_
 - **Pushed to &#x60;feat/standalone-distribution&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [092d159...b71c20f](https://github.com/sametcn99/repotruck/compare/092d159e0fbdaf050bea37d27d8f3bb8261724aa...b71c20fe2a6d98bad0eda63241952667bb8e9655)** _(Nov 27, 2026)_
-- **Pushed to &#x60;main&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [4633143...05ccf01](https://github.com/sametcn99/repotruck/compare/4633143df4e6823b9efef41f7d3482d8e6600a30...05ccf01895c8e132a64d3d88ca92beef2ace5da1)** _(Nov 27, 2026)_
 
 </details>
 
@@ -403,15 +402,16 @@ Recent public activity across pull requests, discussions, releases, and other op
 
 | Repository                                                                            |   Starred    |
 | :------------------------------------------------------------------------------------ | :----------: |
+| [**Infatoshi/cs2.c**](https://github.com/Infatoshi/cs2.c)                             | Dec 16, 2026 |
 | [**rokartur/rscode**](https://github.com/rokartur/rscode)                             | Dec 15, 2026 |
 | [**pocket-id/pocket-id**](https://github.com/pocket-id/pocket-id)                     | Dec 15, 2026 |
 | [**basicmachines-co/basic-memory**](https://github.com/basicmachines-co/basic-memory) | Dec 15, 2026 |
 | [**blankdotdev/sidestep**](https://github.com/blankdotdev/sidestep)                   | Dec 14, 2026 |
-| [**labstack/echo**](https://github.com/labstack/echo)                                 | Dec 13, 2026 |
 
 <details>
-  <summary>Show 56 more starred repositories...</summary>
+  <summary>Show 57 more starred repositories...</summary>
 
+- **Starred [labstack/echo](https://github.com/labstack/echo)** _(Dec 13, 2026)_
 - **Starred [salihcantekin/rbs](https://github.com/salihcantekin/rbs)** _(Dec 13, 2026)_
 - **Starred [openai/math](https://github.com/openai/math)** _(Dec 12, 2026)_
 - **Starred [cheipstudio-cmyk/cheip-os](https://github.com/cheipstudio-cmyk/cheip-os)** _(Dec 12, 2026)_
@@ -496,8 +496,8 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Discussion in [sametcn99/omarchy-bar-scroll](https://github.com/sametcn99/omarchy-bar-scroll)** _(Dec 6, 2026)_
 - **Created branch &#x60;ci/board-connectivity&#x60; in [sametcn99/tahta-kilit](https://github.com/sametcn99/tahta-kilit)** _(Dec 6, 2026)_
 - **Forked [k-eren-k/tahta-kilit](https://github.com/k-eren-k/tahta-kilit) to [sametcn99/tahta-kilit](https://github.com/sametcn99/tahta-kilit)** _(Dec 6, 2026)_
-- **Deleted branch &#x60;fix/cache-persistence-await-20261124&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Dec 5, 2026)_
 - **Deleted branch &#x60;fix/acceptance-async-boundaries-20261124&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Dec 5, 2026)_
+- **Deleted branch &#x60;fix/cache-persistence-await-20261124&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Dec 5, 2026)_
 - **Deleted branch &#x60;dependabot/github_actions/actions-871292981e&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Dec 5, 2026)_
 - **Created branch &#x60;search-field-clear&#x60; in [sametcn99/packageinstaller](https://github.com/sametcn99/packageinstaller)** _(Dec 3, 2026)_
 - **Deleted branch &#x60;dependabot/bun/website/dev-dependencies-0dc227c09d&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Dec 5, 2026)_
