@@ -117,7 +117,7 @@ I publish notes, guides, and project write-ups about software engineering, tooli
 | Metric                    | Value                                    |
 | :------------------------ | :--------------------------------------- |
 | **Total Stars Earned**    | 242                                      |
-| **Commits (7d)**          | 140+                                     |
+| **Commits (7d)**          | 120+                                     |
 | **Total Repositories**    | 95                                       |
 | **Active Repositories**   | 82                                       |
 | **Forked Repositories**   | 13                                       |
@@ -167,15 +167,16 @@ Recent public activity across pull requests, discussions, releases, and other op
 
 | Activity                                                                                                                                                                                                                 | Repository                                                                                      |     Date     |
 | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :---------------------------------------------------------------------------------------------- | :----------: |
+| Pushed 1 commit to &#x60;main&#x60;: [Release v0.1.3 with GeoCities themes and owner-controlled feed loading](https://github.com/sametcn99/th0ughts/commit/a3a2b2820c40ccfbad79a9776e1da842fc9309d9)                     | [sametcn99/th0ughts](https://github.com/sametcn99/th0ughts)                                     | Dec 14, 2026 |
 | Pushed 1 commit to &#x60;main&#x60;: [Add issue triage, contributor credits, product feed notes and Cloudbr...](https://github.com/sametcn99/computer-science-resources/commit/21972b15940f2468627ebde4fb9bf76179f10236) | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 14, 2026 |
 | Pushed 1 commit to &#x60;main&#x60;: [Replace static performance documentation with GitHub Actions release...](https://github.com/sametcn99/th0ughts/commit/f74d1ad6922bd3197b84dbe7b3276c43e883ddff)                    | [sametcn99/th0ughts](https://github.com/sametcn99/th0ughts)                                     | Dec 14, 2026 |
 | Pushed 1 commit to &#x60;main&#x60;: [Build with Go 1.27.5 and patched x/net and x/crypto dependencies](https://github.com/sametcn99/th0ughts/commit/694244d4d8679b6a8d7b1b030d71d5bc6539a2b2)                           | [sametcn99/th0ughts](https://github.com/sametcn99/th0ughts)                                     | Dec 14, 2026 |
 | Pushed 1 commit to &#x60;main&#x60;: [Flag publications covering their own products on resource pages](https://github.com/sametcn99/computer-science-resources/commit/94273ec220ab0ed7d4715d559a0c25ccda9270a9)          | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 14, 2026 |
-| Pushed 1 commit to &#x60;main&#x60;: [Show only available actions in Twitter Classic and X Dark themes](https://github.com/sametcn99/th0ughts/commit/138dda977429d6644f8704ac91624735637ce276)                           | [sametcn99/th0ughts](https://github.com/sametcn99/th0ughts)                                     | Dec 14, 2026 |
 
 <details>
-  <summary>Show 182 more pushes...</summary>
+  <summary>Show 183 more pushes...</summary>
 
+- **Pushed to &#x60;main&#x60; in [sametcn99/th0ughts](https://github.com/sametcn99/th0ughts): [f74d1ad...138dda9](https://github.com/sametcn99/th0ughts/compare/f74d1ad6922bd3197b84dbe7b3276c43e883ddff...138dda977429d6644f8704ac91624735637ce276)** _(Dec 14, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/catchapage](https://github.com/sametcn99/catchapage): [17ad8ac...aad4ca6](https://github.com/sametcn99/catchapage/compare/17ad8acfff97854f4d313232c0748b4e69a9f684...aad4ca619731a881cad60a14b0908c5c558d9f53)** _(Dec 13, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/th0ughts](https://github.com/sametcn99/th0ughts): [694244d...81b8ee8](https://github.com/sametcn99/th0ughts/compare/694244d4d8679b6a8d7b1b030d71d5bc6539a2b2...81b8ee889f3d32954a9566d9c3dbf15100914574)** _(Dec 14, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/th0ughts](https://github.com/sametcn99/th0ughts): [3240ba6...4b4fed4](https://github.com/sametcn99/th0ughts/compare/3240ba6958266f31ca280aae8dcab02324c27af3...4b4fed4cd01976e04cf72046b8d7c6e8ca7c5e58)** _(Dec 14, 2026)_
@@ -481,7 +482,7 @@ Recent public activity across pull requests, discussions, releases, and other op
 | Labeled issue [#5](https://github.com/sametcn99/computer-science-resources/issues/5) | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 14, 2026 |
 
 <details>
-  <summary>Show 24 more other activity...</summary>
+  <summary>Show 23 more other activity...</summary>
 
 - **Labeled issue [#5](https://github.com/sametcn99/computer-science-resources/issues/5) in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources)** _(Dec 14, 2026)_
 - **Discussion in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources)** _(Dec 13, 2026)_
@@ -496,7 +497,7 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Created branch &#x60;ci/board-connectivity&#x60; in [sametcn99/tahta-kilit](https://github.com/sametcn99/tahta-kilit)** _(Dec 6, 2026)_
 - **Forked [k-eren-k/tahta-kilit](https://github.com/k-eren-k/tahta-kilit) to [sametcn99/tahta-kilit](https://github.com/sametcn99/tahta-kilit)** _(Dec 6, 2026)_
 - **Deleted branch &#x60;fix/cache-persistence-await-20261124&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Dec 5, 2026)_
-- **Deleted branch &#x60;fix/cache-persistence-await-20261124&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Dec 5, 2026)_
+- **Deleted branch &#x60;fix/acceptance-async-boundaries-20261124&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Dec 5, 2026)_
 - **Deleted branch &#x60;dependabot/github_actions/actions-871292981e&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Dec 5, 2026)_
 - **Created branch &#x60;search-field-clear&#x60; in [sametcn99/packageinstaller](https://github.com/sametcn99/packageinstaller)** _(Dec 3, 2026)_
 - **Deleted branch &#x60;dependabot/bun/website/dev-dependencies-0dc227c09d&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Dec 5, 2026)_
@@ -506,7 +507,6 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Created branch &#x60;benchmark-history&#x60; in [sametcn99/go-embedded-db-benchmarks](https://github.com/sametcn99/go-embedded-db-benchmarks)** _(Dec 5, 2026)_
 - **Forked [CachyOS/packageinstaller](https://github.com/CachyOS/packageinstaller) to [sametcn99/packageinstaller](https://github.com/sametcn99/packageinstaller)** _(Dec 3, 2026)_
 - **Public in [sametcn99/linkedin-job-tracker-auto-scroll](https://github.com/sametcn99/linkedin-job-tracker-auto-scroll)** _(Nov 29, 2026)_
-- **Created branch &#x60;feat/standalone-distribution&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Nov 27, 2026)_
 
 </details>
 
