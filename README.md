@@ -165,17 +165,19 @@ Recent public activity across pull requests, discussions, releases, and other op
 
 ### Pushes
 
-| Activity                                                                                                                                                                                                                 | Repository                                                                                      |     Date     |
-| :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :---------------------------------------------------------------------------------------------- | :----------: |
-| Pushed 1 commit to &#x60;main&#x60;: [Release v0.1.4 with analytics integrations, five themes and accessibi...](https://github.com/sametcn99/th0ughts/commit/c19d0701ad992decd972a3008edf615650ae8da6)                   | [sametcn99/th0ughts](https://github.com/sametcn99/th0ughts)                                     | Dec 16, 2026 |
-| Pushed 1 commit to &#x60;main&#x60;: [Match VS Code selection highlights and minimap markers to Glassy Blac...](https://github.com/sametcn99/dotfiles/commit/55bf0babe7db05340566dfbb7c12797403074b45)                   | [sametcn99/dotfiles](https://github.com/sametcn99/dotfiles)                                     | Dec 15, 2026 |
-| Pushed 1 commit to &#x60;main&#x60;: [Show the full Markdown benchmark report in GitHub Actions summaries](https://github.com/sametcn99/th0ughts/commit/551fc880bbac6898b0963393d89679c28260fbb7)                        | [sametcn99/th0ughts](https://github.com/sametcn99/th0ughts)                                     | Dec 14, 2026 |
-| Pushed 1 commit to &#x60;main&#x60;: [Release v0.1.3 with GeoCities themes and owner-controlled feed loading](https://github.com/sametcn99/th0ughts/commit/a3a2b2820c40ccfbad79a9776e1da842fc9309d9)                     | [sametcn99/th0ughts](https://github.com/sametcn99/th0ughts)                                     | Dec 14, 2026 |
-| Pushed 1 commit to &#x60;main&#x60;: [Add issue triage, contributor credits, product feed notes and Cloudbr...](https://github.com/sametcn99/computer-science-resources/commit/21972b15940f2468627ebde4fb9bf76179f10236) | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 14, 2026 |
+| Activity                                                                                                                                                                                                        | Repository                                                                      |     Date     |
+| :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :------------------------------------------------------------------------------ | :----------: |
+| Pushed 1 commit to &#x60;main&#x60;: [feat: redesign the mobile browser and support opening selected links...](https://github.com/sametcn99/libredirect-mobile/commit/b97a0e503c00d35027e061e51cdf9a1757bda4c3) | [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile) | Dec 15, 2026 |
+| Pushed 1 commit to &#x60;main&#x60;: [test: use Espresso 3.7.0 for Android 17 input manager compatibility](https://github.com/sametcn99/libredirect-mobile/commit/677989768c6a3c2835f6b6f620300f1f0a9ce9b5)     | [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile) | Dec 15, 2026 |
+| Pushed 1 commit to &#x60;main&#x60;: [Release v0.1.4 with analytics integrations, five themes and accessibi...](https://github.com/sametcn99/th0ughts/commit/c19d0701ad992decd972a3008edf615650ae8da6)          | [sametcn99/th0ughts](https://github.com/sametcn99/th0ughts)                     | Dec 16, 2026 |
+| Pushed 1 commit to &#x60;main&#x60;: [Match VS Code selection highlights and minimap markers to Glassy Blac...](https://github.com/sametcn99/dotfiles/commit/55bf0babe7db05340566dfbb7c12797403074b45)          | [sametcn99/dotfiles](https://github.com/sametcn99/dotfiles)                     | Dec 15, 2026 |
+| Pushed 1 commit to &#x60;main&#x60;: [Show the full Markdown benchmark report in GitHub Actions summaries](https://github.com/sametcn99/th0ughts/commit/551fc880bbac6898b0963393d89679c28260fbb7)               | [sametcn99/th0ughts](https://github.com/sametcn99/th0ughts)                     | Dec 14, 2026 |
 
 <details>
   <summary>Show 184 more pushes...</summary>
 
+- **Pushed to &#x60;main&#x60; in [sametcn99/th0ughts](https://github.com/sametcn99/th0ughts): [138dda9...a3a2b28](https://github.com/sametcn99/th0ughts/compare/138dda977429d6644f8704ac91624735637ce276...a3a2b2820c40ccfbad79a9776e1da842fc9309d9)** _(Dec 14, 2026)_
+- **Pushed to &#x60;main&#x60; in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources): [88e5fe8...21972b1](https://github.com/sametcn99/computer-science-resources/compare/88e5fe89bb92b7352da43bb2fd7a24e5ff268893...21972b15940f2468627ebde4fb9bf76179f10236)** _(Dec 14, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/th0ughts](https://github.com/sametcn99/th0ughts): [81b8ee8...f74d1ad](https://github.com/sametcn99/th0ughts/compare/81b8ee889f3d32954a9566d9c3dbf15100914574...f74d1ad6922bd3197b84dbe7b3276c43e883ddff)** _(Dec 14, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/th0ughts](https://github.com/sametcn99/th0ughts): [4b4fed4...694244d](https://github.com/sametcn99/th0ughts/compare/4b4fed4cd01976e04cf72046b8d7c6e8ca7c5e58...694244d4d8679b6a8d7b1b030d71d5bc6539a2b2)** _(Dec 14, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources): [092edf1...94273ec](https://github.com/sametcn99/computer-science-resources/compare/092edf1b4eb996e126095fa0df04130637a4b6c8...94273ec220ab0ed7d4715d559a0c25ccda9270a9)** _(Dec 14, 2026)_
@@ -358,8 +360,6 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Pushed to &#x60;master&#x60; in [sametcn99/linkedin-hide-viewed-jobs](https://github.com/sametcn99/linkedin-hide-viewed-jobs): [d174fe6...a447c81](https://github.com/sametcn99/linkedin-hide-viewed-jobs/compare/d174fe64c6ef0d02dba82853a66ae91aad08bf48...a447c81bb131bf93f1032d2e7b07ede86c8b6df0)** _(Nov 29, 2026)_
 - **Pushed to &#x60;master&#x60; in [sametcn99/orhan-elektronik](https://github.com/sametcn99/orhan-elektronik): [17730da...cf6c231](https://github.com/sametcn99/orhan-elektronik/compare/17730da71549dee3c58c3dc22b7155fa1e923740...cf6c231dc4c232bfcedc630f2b171456ff8b6d41)** _(Nov 29, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/catchapage](https://github.com/sametcn99/catchapage): [20ebaf5...2cde458](https://github.com/sametcn99/catchapage/compare/20ebaf5766a657f3f119992ecd654769f80e7961...2cde458709e965df7f4716f0a212155b66e008a0)** _(Nov 29, 2026)_
-- **Pushed to &#x60;feat/standalone-distribution&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [ea425c0...092d159](https://github.com/sametcn99/repotruck/compare/ea425c0953efb7822686242ae7217c23dd793045...092d159e0fbdaf050bea37d27d8f3bb8261724aa)** _(Nov 27, 2026)_
-- **Pushed to &#x60;feat/standalone-distribution&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [ab6bb38...ea425c0](https://github.com/sametcn99/repotruck/compare/ab6bb38bbaec8919188d98af2914be3ec2326e73...ea425c0953efb7822686242ae7217c23dd793045)** _(Nov 27, 2026)_
 
 </details>
 
@@ -712,15 +712,16 @@ My latest activity on issues, pull requests, and discussions in other public rep
 
 ## Recent Stars and Forks
 
+- **[@amandapow](https://github.com/amandapow)** forked **[tg-bot-studio](https://github.com/sametcn99/tg-bot-studio)** _(Dec 16, 2026)_
 - **[@halkynsesimedia](https://github.com/halkynsesimedia)** forked **[tg-bot-studio](https://github.com/sametcn99/tg-bot-studio)** _(Dec 14, 2026)_
 - **[@dxbx100](https://github.com/dxbx100)** starred **[libredirect-mobile](https://github.com/sametcn99/libredirect-mobile)** _(Dec 9, 2026)_
 - **[@PereyraPaula](https://github.com/PereyraPaula)** starred **[computer-science-resources](https://github.com/sametcn99/computer-science-resources)** _(Dec 7, 2026)_
 - **[@tgp520888-ship-it](https://github.com/tgp520888-ship-it)** starred **[tg-bot-studio](https://github.com/sametcn99/tg-bot-studio)** _(Dec 5, 2026)_
-- **[@maelchiotti](https://github.com/maelchiotti)** starred **[vitepress-mermaid-renderer](https://github.com/sametcn99/vitepress-mermaid-renderer)** _(Nov 26, 2026)_
 
 <details>
   <summary>Show 15 more stars and forks...</summary>
 
+- **[@maelchiotti](https://github.com/maelchiotti)** starred **[vitepress-mermaid-renderer](https://github.com/sametcn99/vitepress-mermaid-renderer)** _(Nov 26, 2026)_
 - **[@oldman20](https://github.com/oldman20)** starred **[libredirect-mobile](https://github.com/sametcn99/libredirect-mobile)** _(Nov 26, 2026)_
 - **[@Petr-Kozlov](https://github.com/Petr-Kozlov)** forked **[tg-bot-studio](https://github.com/sametcn99/tg-bot-studio)** _(Nov 20, 2026)_
 - **[@nmendozas](https://github.com/nmendozas)** forked **[booking-calendar](https://github.com/sametcn99/booking-calendar)** _(Nov 20, 2026)_
@@ -735,7 +736,6 @@ My latest activity on issues, pull requests, and discussions in other public rep
 - **[@Mr-Dazmo](https://github.com/Mr-Dazmo)** starred **[repotruck](https://github.com/sametcn99/repotruck)** _(Nov 12, 2026)_
 - **[@sametcn99](https://github.com/sametcn99)** starred **[rcptx](https://github.com/sametcn99/rcptx)** _(Nov 12, 2026)_
 - **[@sametcn99](https://github.com/sametcn99)** starred **[tcptui](https://github.com/sametcn99/tcptui)** _(Nov 12, 2026)_
-- **[@rezamahrm100-ops](https://github.com/rezamahrm100-ops)** forked **[tg-bot-studio](https://github.com/sametcn99/tg-bot-studio)** _(Nov 9, 2026)_
 
 </details>
 
