@@ -167,15 +167,16 @@ Recent public activity across pull requests, discussions, releases, and other op
 
 | Activity                                                                                                                                                                                                                 | Repository                                                                                      |     Date     |
 | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :---------------------------------------------------------------------------------------------- | :----------: |
+| Pushed 1 commit to &#x60;main&#x60;: [Discover multiple RSS and Atom feeds with per-feed access checks](https://github.com/sametcn99/computer-science-resources/commit/a4696fe663a7da9ffeb2632b44b10cb79817340b)         | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 17, 2026 |
 | Pushed 1 commit to &#x60;main&#x60;: [Show matching sites and related resources directly in bot check results](https://github.com/sametcn99/computer-science-resources/commit/643d6ba4121b4c08c3d633e38abc7bda5ca26621)  | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 16, 2026 |
 | Pushed 1 commit to &#x60;main&#x60;: [Check catalog membership and CSBuddyBot path permissions before sugge...](https://github.com/sametcn99/computer-science-resources/commit/b779db7f0ef52825baef130b0f7f41e96e6f1b4a) | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 16, 2026 |
 | Pushed 1 commit to &#x60;main&#x60;: [feat(pages): replace repository cards with a responsive, resizable table](https://github.com/sametcn99/my-stars-atlas/commit/b1d25c50caf28f05ab1003fdabbbb86e1a296ec9)             | [sametcn99/my-stars-atlas](https://github.com/sametcn99/my-stars-atlas)                         | Dec 16, 2026 |
 | Pushed 1 commit to &#x60;main&#x60;: [Explain crawler access and feed history, and animate live activity co...](https://github.com/sametcn99/computer-science-resources/commit/15de62e62520416199cd69b8a873dd37d88d8a05) | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 16, 2026 |
-| Pushed 1 commit to &#x60;main&#x60;: [Simulate Telegram stack updates in the offline Compose smoke test](https://github.com/sametcn99/computer-science-resources/commit/0466549aaebab023f5a08389b1209e3e7bde1a9f)        | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 16, 2026 |
 
 <details>
-  <summary>Show 189 more pushes...</summary>
+  <summary>Show 190 more pushes...</summary>
 
+- **Pushed to &#x60;main&#x60; in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources): [1e5027a...0466549](https://github.com/sametcn99/computer-science-resources/compare/1e5027ac0b9aee2f167095a2366d98dc7703a048...0466549aaebab023f5a08389b1209e3e7bde1a9f)** _(Dec 16, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources): [5607651...1e5027a](https://github.com/sametcn99/computer-science-resources/compare/56076516786467a88e5d2fe5426949eaf6955d27...1e5027ac0b9aee2f167095a2366d98dc7703a048)** _(Dec 16, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/android-caller-name-mismatch](https://github.com/sametcn99/android-caller-name-mismatch): [a5ed597...447df4b](https://github.com/sametcn99/android-caller-name-mismatch/compare/a5ed597522b9bb8994e8b5bfa1cd00da70d1d94a...447df4bdab18551eb92ea13f97e56f85362d3806)** _(Dec 16, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/dotfiles](https://github.com/sametcn99/dotfiles): [f217a37...1dfad4f](https://github.com/sametcn99/dotfiles/compare/f217a3784af8f5034fcbfc783c2baba3e0738c0b...1dfad4f1185a212ddce9bb093bb2815249479d31)** _(Dec 15, 2026)_
@@ -416,7 +417,7 @@ Recent public activity across pull requests, discussions, releases, and other op
 | [**basicmachines-co/basic-memory**](https://github.com/basicmachines-co/basic-memory) | Dec 15, 2026 |
 
 <details>
-  <summary>Show 50 more starred repositories...</summary>
+  <summary>Show 49 more starred repositories...</summary>
 
 - **Starred [blankdotdev/sidestep](https://github.com/blankdotdev/sidestep)** _(Dec 14, 2026)_
 - **Starred [labstack/echo](https://github.com/labstack/echo)** _(Dec 13, 2026)_
@@ -467,7 +468,6 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Starred [it-at-m/sonar](https://github.com/it-at-m/sonar)** _(Dec 2, 2026)_
 - **Starred [openbot-hub/openbot](https://github.com/openbot-hub/openbot)** _(Dec 2, 2026)_
 - **Starred [Mermaid-Chart/vscode-mermaid-preview](https://github.com/Mermaid-Chart/vscode-mermaid-preview)** _(Dec 1, 2026)_
-- **Starred [whatwg/spec-ai](https://github.com/whatwg/spec-ai)** _(Dec 1, 2026)_
 
 </details>
 
@@ -497,8 +497,8 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Discussion in [sametcn99/omarchy-bar-scroll](https://github.com/sametcn99/omarchy-bar-scroll)** _(Dec 6, 2026)_
 - **Created branch &#x60;ci/board-connectivity&#x60; in [sametcn99/tahta-kilit](https://github.com/sametcn99/tahta-kilit)** _(Dec 6, 2026)_
 - **Forked [k-eren-k/tahta-kilit](https://github.com/k-eren-k/tahta-kilit) to [sametcn99/tahta-kilit](https://github.com/sametcn99/tahta-kilit)** _(Dec 6, 2026)_
-- **Deleted branch &#x60;fix/cache-persistence-await-20261124&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Dec 5, 2026)_
 - **Deleted branch &#x60;fix/acceptance-async-boundaries-20261124&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Dec 5, 2026)_
+- **Deleted branch &#x60;fix/cache-persistence-await-20261124&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Dec 5, 2026)_
 - **Deleted branch &#x60;dependabot/github_actions/actions-871292981e&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Dec 5, 2026)_
 - **Created branch &#x60;search-field-clear&#x60; in [sametcn99/packageinstaller](https://github.com/sametcn99/packageinstaller)** _(Dec 3, 2026)_
 - **Deleted branch &#x60;dependabot/bun/website/dev-dependencies-0dc227c09d&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Dec 5, 2026)_
