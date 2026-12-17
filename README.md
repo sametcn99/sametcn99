@@ -167,15 +167,16 @@ Recent public activity across pull requests, discussions, releases, and other op
 
 | Activity                                                                                                                                                                                                                 | Repository                                                                                          |     Date     |
 | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :-------------------------------------------------------------------------------------------------- | :----------: |
+| Pushed 1 commit to &#x60;main&#x60;: [feat(pages): replace repository cards with a responsive, resizable table](https://github.com/sametcn99/my-stars-atlas/commit/b1d25c50caf28f05ab1003fdabbbb86e1a296ec9)             | [sametcn99/my-stars-atlas](https://github.com/sametcn99/my-stars-atlas)                             | Dec 16, 2026 |
 | Pushed 1 commit to &#x60;main&#x60;: [Explain crawler access and feed history, and animate live activity co...](https://github.com/sametcn99/computer-science-resources/commit/15de62e62520416199cd69b8a873dd37d88d8a05) | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources)     | Dec 16, 2026 |
 | Pushed 1 commit to &#x60;main&#x60;: [Simulate Telegram stack updates in the offline Compose smoke test](https://github.com/sametcn99/computer-science-resources/commit/0466549aaebab023f5a08389b1209e3e7bde1a9f)        | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources)     | Dec 16, 2026 |
 | Pushed 1 commit to &#x60;main&#x60;: [Decouple webhook destination checks from the crawler and restore cont...](https://github.com/sametcn99/computer-science-resources/commit/1e5027ac0b9aee2f167095a2366d98dc7703a048) | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources)     | Dec 16, 2026 |
 | Pushed 1 commit to &#x60;main&#x60;: [Turn the caller name case study into a seven-step README guide](https://github.com/sametcn99/android-caller-name-mismatch/commit/447df4bdab18551eb92ea13f97e56f85362d3806)         | [sametcn99/android-caller-name-mismatch](https://github.com/sametcn99/android-caller-name-mismatch) | Dec 16, 2026 |
-| Pushed 1 commit to &#x60;main&#x60;: [Use dark yellow for text selection in Glassy Black](https://github.com/sametcn99/dotfiles/commit/1dfad4f1185a212ddce9bb093bb2815249479d31)                                         | [sametcn99/dotfiles](https://github.com/sametcn99/dotfiles)                                         | Dec 15, 2026 |
 
 <details>
-  <summary>Show 186 more pushes...</summary>
+  <summary>Show 187 more pushes...</summary>
 
+- **Pushed to &#x60;main&#x60; in [sametcn99/dotfiles](https://github.com/sametcn99/dotfiles): [f217a37...1dfad4f](https://github.com/sametcn99/dotfiles/compare/f217a3784af8f5034fcbfc783c2baba3e0738c0b...1dfad4f1185a212ddce9bb093bb2815249479d31)** _(Dec 15, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile): [4b4884f...b97a0e5](https://github.com/sametcn99/libredirect-mobile/compare/4b4884f013855f3de2462a6950fc866fbab0d09f...b97a0e503c00d35027e061e51cdf9a1757bda4c3)** _(Dec 15, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile): [b97a0e5...6779897](https://github.com/sametcn99/libredirect-mobile/compare/b97a0e503c00d35027e061e51cdf9a1757bda4c3...677989768c6a3c2835f6b6f620300f1f0a9ce9b5)** _(Dec 15, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/th0ughts](https://github.com/sametcn99/th0ughts): [abd43ea...c19d070](https://github.com/sametcn99/th0ughts/compare/abd43ea9d928c6dab0ccd9c8557feb36914d13c0...c19d0701ad992decd972a3008edf615650ae8da6)** _(Dec 16, 2026)_
@@ -413,7 +414,7 @@ Recent public activity across pull requests, discussions, releases, and other op
 | [**basicmachines-co/basic-memory**](https://github.com/basicmachines-co/basic-memory) | Dec 15, 2026 |
 
 <details>
-  <summary>Show 53 more starred repositories...</summary>
+  <summary>Show 52 more starred repositories...</summary>
 
 - **Starred [blankdotdev/sidestep](https://github.com/blankdotdev/sidestep)** _(Dec 14, 2026)_
 - **Starred [labstack/echo](https://github.com/labstack/echo)** _(Dec 13, 2026)_
@@ -467,7 +468,6 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Starred [whatwg/spec-ai](https://github.com/whatwg/spec-ai)** _(Dec 1, 2026)_
 - **Starred [whatwg/dom](https://github.com/whatwg/dom)** _(Dec 1, 2026)_
 - **Starred [whatwg/streams](https://github.com/whatwg/streams)** _(Dec 1, 2026)_
-- **Starred [whatwg/html](https://github.com/whatwg/html)** _(Dec 1, 2026)_
 
 </details>
 
