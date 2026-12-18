@@ -130,17 +130,18 @@ I publish notes, guides, and project write-ups about software engineering, tooli
 
 Recent releases across my repositories:
 
-| Release                                                                                                       | Repository                                                            |  Published   | Status |
-| :------------------------------------------------------------------------------------------------------------ | :-------------------------------------------------------------------- | :----------: | :----: |
-| [**v1.0.6**](https://github.com/sametcn99/omarchy-bar-scroll/releases/tag/v1.0.6) — Omarchy Bar Scroll 1.0.6  | [omarchy-bar-scroll](https://github.com/sametcn99/omarchy-bar-scroll) | Dec 17, 2026 | Stable |
-| [**v0.3.0**](https://github.com/sametcn99/website-feed-check/releases/tag/v0.3.0) — v0.3.0                    | [website-feed-check](https://github.com/sametcn99/website-feed-check) | Dec 17, 2026 | Stable |
-| [**v0.2.0**](https://github.com/sametcn99/website-feed-check/releases/tag/v0.2.0) — v0.2.0                    | [website-feed-check](https://github.com/sametcn99/website-feed-check) | Dec 17, 2026 | Stable |
-| [**v0.1.4**](https://github.com/sametcn99/th0ughts/releases/tag/v0.1.4) — v0.1.4                              | [th0ughts](https://github.com/sametcn99/th0ughts)                     | Dec 16, 2026 | Stable |
-| [**v1.4.0**](https://github.com/sametcn99/libredirect-mobile/releases/tag/v1.4.0) — LibRedirect Mobile v1.4.0 | [libredirect-mobile](https://github.com/sametcn99/libredirect-mobile) | Dec 15, 2026 | Stable |
+| Release                                                                                                      | Repository                                                            |  Published   | Status |
+| :----------------------------------------------------------------------------------------------------------- | :-------------------------------------------------------------------- | :----------: | :----: |
+| [**v0.1.5**](https://github.com/sametcn99/th0ughts/releases/tag/v0.1.5) — v0.1.5                             | [th0ughts](https://github.com/sametcn99/th0ughts)                     | Dec 18, 2026 | Stable |
+| [**v1.0.6**](https://github.com/sametcn99/omarchy-bar-scroll/releases/tag/v1.0.6) — Omarchy Bar Scroll 1.0.6 | [omarchy-bar-scroll](https://github.com/sametcn99/omarchy-bar-scroll) | Dec 17, 2026 | Stable |
+| [**v0.3.0**](https://github.com/sametcn99/website-feed-check/releases/tag/v0.3.0) — v0.3.0                   | [website-feed-check](https://github.com/sametcn99/website-feed-check) | Dec 17, 2026 | Stable |
+| [**v0.2.0**](https://github.com/sametcn99/website-feed-check/releases/tag/v0.2.0) — v0.2.0                   | [website-feed-check](https://github.com/sametcn99/website-feed-check) | Dec 17, 2026 | Stable |
+| [**v0.1.4**](https://github.com/sametcn99/th0ughts/releases/tag/v0.1.4) — v0.1.4                             | [th0ughts](https://github.com/sametcn99/th0ughts)                     | Dec 16, 2026 | Stable |
 
 <details>
   <summary>Show 15 more releases...</summary>
 
+- [**v1.4.0**](https://github.com/sametcn99/libredirect-mobile/releases/tag/v1.4.0) — LibRedirect Mobile v1.4.0 in [libredirect-mobile](https://github.com/sametcn99/libredirect-mobile) _(Dec 15, 2026)_
 - [**v0.1.3**](https://github.com/sametcn99/th0ughts/releases/tag/v0.1.3) — v0.1.3 in [th0ughts](https://github.com/sametcn99/th0ughts) _(Dec 14, 2026)_
 - [**v0.1.2**](https://github.com/sametcn99/th0ughts/releases/tag/v0.1.2) — v0.1.2 in [th0ughts](https://github.com/sametcn99/th0ughts) _(Dec 14, 2026)_
 - [**v1.0.4**](https://github.com/sametcn99/catchapage/releases/tag/v1.0.4) — Catchapage v1.0.4 in [catchapage](https://github.com/sametcn99/catchapage) _(Dec 13, 2026)_
@@ -155,7 +156,6 @@ Recent releases across my repositories:
 - [**v1.0.5**](https://github.com/sametcn99/tg-bot-studio/releases/tag/v1.0.5) — v1.0.5 in [tg-bot-studio](https://github.com/sametcn99/tg-bot-studio) _(Dec 4, 2026)_
 - [**v1.0.4**](https://github.com/sametcn99/tg-bot-studio/releases/tag/v1.0.4) — v1.0.4 in [tg-bot-studio](https://github.com/sametcn99/tg-bot-studio) _(Dec 4, 2026)_
 - [**v1.0.3**](https://github.com/sametcn99/tg-bot-studio/releases/tag/v1.0.3) — v1.0.3 in [tg-bot-studio](https://github.com/sametcn99/tg-bot-studio) _(Dec 4, 2026)_
-- [**v1.0.2**](https://github.com/sametcn99/tg-bot-studio/releases/tag/v1.0.2) — v1.0.2 in [tg-bot-studio](https://github.com/sametcn99/tg-bot-studio) _(Dec 4, 2026)_
 
 </details>
 
@@ -165,17 +165,22 @@ Recent public activity across pull requests, discussions, releases, and other op
 
 ### Pushes
 
-| Activity                                                                                                                                                                                                       | Repository                                                                                      |     Date     |
-| :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :---------------------------------------------------------------------------------------------- | :----------: |
-| Pushed 1 commit to &#x60;main&#x60;: [Animate the profile desk and unify responsive feature banners](https://github.com/sametcn99/computer-science-resources/commit/ae22668ea7738a6b36e2bc63078b87f872c7c45d)  | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 17, 2026 |
-| Pushed 1 commit to &#x60;main&#x60;: [fix(web): keep the horizon still and light the alpine sky as visitors...](https://github.com/sametcn99/HTWind/commit/c3cd3ee90522edc0fd651b67c7438ab33594b476)           | [sametcn99/HTWind](https://github.com/sametcn99/HTWind)                                         | Dec 18, 2026 |
-| Pushed 1 commit to &#x60;main&#x60;: [Dim the idle laptop panel to 1% and respect lower manual levels](https://github.com/sametcn99/dotfiles/commit/591cadb8a9855b9307d1f0585beadf3a3de3155a)                  | [sametcn99/dotfiles](https://github.com/sametcn99/dotfiles)                                     | Dec 18, 2026 |
-| Pushed 1 commit to &#x60;main&#x60;: [Align profile with the shared page width and test wide layouts](https://github.com/sametcn99/computer-science-resources/commit/308bef7f0033bb1d9881a7a419ca134b226fff55) | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 17, 2026 |
-| Pushed 1 commit to &#x60;main&#x60;: [feat(web): animate alpine panorama in scroll-driven segments across t...](https://github.com/sametcn99/HTWind/commit/7f62183443e4e32c996cb0c2159af868713ae512)           | [sametcn99/HTWind](https://github.com/sametcn99/HTWind)                                         | Dec 18, 2026 |
+| Activity                                                                                                                                                                                                           | Repository                                                                                      |     Date     |
+| :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :---------------------------------------------------------------------------------------------- | :----------: |
+| Pushed 1 commit to &#x60;main&#x60;: [Use Misty Valley Between Shadowed Spruce as the Glassy Black wallpaper](https://github.com/sametcn99/dotfiles/commit/a28c7d987efea4e356283e6a8c405e0b5b326289)               | [sametcn99/dotfiles](https://github.com/sametcn99/dotfiles)                                     | Dec 18, 2026 |
+| Pushed 1 commit to &#x60;main&#x60;: [Show feed details between posts and pin the Coding Horror RSS feed](https://github.com/sametcn99/computer-science-resources/commit/42decf209e6d809a489b36fa87f80bf645c60b5e) | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 17, 2026 |
+| Pushed 1 commit to &#x60;main&#x60;: [Add the shared wave background to the My profile banner](https://github.com/sametcn99/computer-science-resources/commit/70d3cc682105f7fd8b90d0a60328c5c9cd6947c5)            | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 17, 2026 |
+| Pushed 1 commit to &#x60;main&#x60;: [Make the Glassy Black backdrop more visible by lowering app opacity f...](https://github.com/sametcn99/dotfiles/commit/41aca980c4747950fcfcafb32e6e1826bd439ea5)             | [sametcn99/dotfiles](https://github.com/sametcn99/dotfiles)                                     | Dec 18, 2026 |
+| Pushed 1 commit to &#x60;main&#x60;: [Set per-app opacity for terminals, file managers, VS Code and ChatGPT...](https://github.com/sametcn99/dotfiles/commit/6cc5eb3a0a30d7c87317438114c87d939eb7a4fa)             | [sametcn99/dotfiles](https://github.com/sametcn99/dotfiles)                                     | Dec 18, 2026 |
 
 <details>
-  <summary>Show 188 more pushes...</summary>
+  <summary>Show 193 more pushes...</summary>
 
+- **Pushed to &#x60;main&#x60; in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources): [308bef7...ae22668](https://github.com/sametcn99/computer-science-resources/compare/308bef7f0033bb1d9881a7a419ca134b226fff55...ae22668ea7738a6b36e2bc63078b87f872c7c45d)** _(Dec 17, 2026)_
+- **Pushed to &#x60;main&#x60; in [sametcn99/HTWind](https://github.com/sametcn99/HTWind): [7f62183...c3cd3ee](https://github.com/sametcn99/HTWind/compare/7f62183443e4e32c996cb0c2159af868713ae512...c3cd3ee90522edc0fd651b67c7438ab33594b476)** _(Dec 18, 2026)_
+- **Pushed to &#x60;main&#x60; in [sametcn99/dotfiles](https://github.com/sametcn99/dotfiles): [3bf7b95...591cadb](https://github.com/sametcn99/dotfiles/compare/3bf7b95f4c3482fb87e369876510ff70a8ad014c...591cadb8a9855b9307d1f0585beadf3a3de3155a)** _(Dec 18, 2026)_
+- **Pushed to &#x60;main&#x60; in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources): [1d3418b...308bef7](https://github.com/sametcn99/computer-science-resources/compare/1d3418bb6af04c4f6c1413036756aa8a82993c64...308bef7f0033bb1d9881a7a419ca134b226fff55)** _(Dec 17, 2026)_
+- **Pushed to &#x60;main&#x60; in [sametcn99/HTWind](https://github.com/sametcn99/HTWind): [93e5119...7f62183](https://github.com/sametcn99/HTWind/compare/93e5119e6cf67bc5af75bf9c91da3f909c10beed...7f62183443e4e32c996cb0c2159af868713ae512)** _(Dec 18, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources): [42decf2...23aa714](https://github.com/sametcn99/computer-science-resources/compare/42decf209e6d809a489b36fa87f80bf645c60b5e...23aa714a257c7bd09e95977eebcbe88cdee19422)** _(Dec 17, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/omarchy-bar-scroll](https://github.com/sametcn99/omarchy-bar-scroll): [9169097...cdcf0ee](https://github.com/sametcn99/omarchy-bar-scroll/compare/9169097bf0f5bb427a81553cf8916e8a8a69991e...cdcf0eeeedb87dd3a44d6daa54bb9b97293a316f)** _(Dec 17, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources): [dea5fe3...5d7b20f](https://github.com/sametcn99/computer-science-resources/compare/dea5fe33c2f99edadc939409d3985183ed6ed9fe...5d7b20f92a9dcfffd08bf5fe4ec24c71762df45b)** _(Dec 17, 2026)_
@@ -406,17 +411,19 @@ Recent public activity across pull requests, discussions, releases, and other op
 
 ### Starred Repositories
 
-| Repository                                                                  |   Starred    |
-| :-------------------------------------------------------------------------- | :----------: |
-| [**IgnisDa/ryot**](https://github.com/IgnisDa/ryot)                         | Dec 17, 2026 |
-| [**sock1000kg/MediaTracker**](https://github.com/sock1000kg/MediaTracker)   | Dec 17, 2026 |
-| [**dannyvfilms/Floppy**](https://github.com/dannyvfilms/Floppy)             | Dec 17, 2026 |
-| [**gabehf/Koito**](https://github.com/gabehf/Koito)                         | Dec 17, 2026 |
-| [**storytold/craft-launcher**](https://github.com/storytold/craft-launcher) | Dec 16, 2026 |
+| Repository                                                                |   Starred    |
+| :------------------------------------------------------------------------ | :----------: |
+| [**bluesky-social/pds**](https://github.com/bluesky-social/pds)           | Dec 18, 2026 |
+| [**SurgeDM/Surge**](https://github.com/SurgeDM/Surge)                     | Dec 18, 2026 |
+| [**IgnisDa/ryot**](https://github.com/IgnisDa/ryot)                       | Dec 17, 2026 |
+| [**sock1000kg/MediaTracker**](https://github.com/sock1000kg/MediaTracker) | Dec 17, 2026 |
+| [**dannyvfilms/Floppy**](https://github.com/dannyvfilms/Floppy)           | Dec 17, 2026 |
 
 <details>
-  <summary>Show 49 more starred repositories...</summary>
+  <summary>Show 45 more starred repositories...</summary>
 
+- **Starred [gabehf/Koito](https://github.com/gabehf/Koito)** _(Dec 17, 2026)_
+- **Starred [storytold/craft-launcher](https://github.com/storytold/craft-launcher)** _(Dec 16, 2026)_
 - **Starred [Infatoshi/cs2.c](https://github.com/Infatoshi/cs2.c)** _(Dec 16, 2026)_
 - **Starred [rokartur/rscode](https://github.com/rokartur/rscode)** _(Dec 15, 2026)_
 - **Starred [pocket-id/pocket-id](https://github.com/pocket-id/pocket-id)** _(Dec 15, 2026)_
@@ -460,12 +467,6 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Starred [isaac-btw/AmericasLauncher](https://github.com/isaac-btw/AmericasLauncher)** _(Dec 4, 2026)_
 - **Starred [ublue-os/bazzite](https://github.com/ublue-os/bazzite)** _(Dec 4, 2026)_
 - **Starred [omacom/omarchy](https://github.com/omacom/omarchy)** _(Dec 3, 2026)_
-- **Starred [CachyOS/packageinstaller](https://github.com/CachyOS/packageinstaller)** _(Dec 3, 2026)_
-- **Starred [iced-rs/iced](https://github.com/iced-rs/iced)** _(Dec 3, 2026)_
-- **Starred [ersinkoc/phonebox](https://github.com/ersinkoc/phonebox)** _(Dec 3, 2026)_
-- **Starred [opencloud-eu/opencloud](https://github.com/opencloud-eu/opencloud)** _(Dec 3, 2026)_
-- **Starred [niri-wm/niri](https://github.com/niri-wm/niri)** _(Dec 3, 2026)_
-- **Starred [linuxmint/cinnamon](https://github.com/linuxmint/cinnamon)** _(Dec 3, 2026)_
 
 </details>
 
@@ -480,7 +481,7 @@ Recent public activity across pull requests, discussions, releases, and other op
 | Labeled issue [#6](https://github.com/sametcn99/computer-science-resources/issues/6) | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 14, 2026 |
 
 <details>
-  <summary>Show 24 more other activity...</summary>
+  <summary>Show 23 more other activity...</summary>
 
 - **Labeled issue [#6](https://github.com/sametcn99/computer-science-resources/issues/6) in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources)** _(Dec 14, 2026)_
 - **Labeled issue [#5](https://github.com/sametcn99/computer-science-resources/issues/5) in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources)** _(Dec 14, 2026)_
@@ -496,8 +497,8 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Discussion in [sametcn99/omarchy-bar-scroll](https://github.com/sametcn99/omarchy-bar-scroll)** _(Dec 6, 2026)_
 - **Created branch &#x60;ci/board-connectivity&#x60; in [sametcn99/tahta-kilit](https://github.com/sametcn99/tahta-kilit)** _(Dec 6, 2026)_
 - **Forked [k-eren-k/tahta-kilit](https://github.com/k-eren-k/tahta-kilit) to [sametcn99/tahta-kilit](https://github.com/sametcn99/tahta-kilit)** _(Dec 6, 2026)_
-- **Deleted branch &#x60;fix/acceptance-async-boundaries-20261124&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Dec 5, 2026)_
 - **Deleted branch &#x60;fix/cache-persistence-await-20261124&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Dec 5, 2026)_
+- **Deleted branch &#x60;fix/acceptance-async-boundaries-20261124&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Dec 5, 2026)_
 - **Deleted branch &#x60;dependabot/github_actions/actions-871292981e&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Dec 5, 2026)_
 - **Created branch &#x60;search-field-clear&#x60; in [sametcn99/packageinstaller](https://github.com/sametcn99/packageinstaller)** _(Dec 3, 2026)_
 - **Deleted branch &#x60;dependabot/bun/website/dev-dependencies-0dc227c09d&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Dec 5, 2026)_
@@ -505,7 +506,6 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Opened issue [#4881](https://github.com/traycerai/traycer/issues/4881) in [traycerai/traycer](https://github.com/traycerai/traycer)** _(Dec 5, 2026)_
 - **Discussion in [sametcn99/go-embedded-db-benchmarks](https://github.com/sametcn99/go-embedded-db-benchmarks)** _(Dec 5, 2026)_
 - **Created branch &#x60;benchmark-history&#x60; in [sametcn99/go-embedded-db-benchmarks](https://github.com/sametcn99/go-embedded-db-benchmarks)** _(Dec 5, 2026)_
-- **Forked [CachyOS/packageinstaller](https://github.com/CachyOS/packageinstaller) to [sametcn99/packageinstaller](https://github.com/sametcn99/packageinstaller)** _(Dec 3, 2026)_
 
 </details>
 
