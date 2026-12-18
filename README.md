@@ -20,24 +20,24 @@
 
 ## Highlight Repositories
 
-| Repository                                                                                | Description                                                                                            |  Language  | Stars |   Updated    | Links                                                                                                                                    |
-| :---------------------------------------------------------------------------------------- | :----------------------------------------------------------------------------------------------------- | :--------: | ----: | :----------: | :--------------------------------------------------------------------------------------------------------------------------------------- |
-| [**vitepress-mermaid-renderer**](https://github.com/sametcn99/vitepress-mermaid-renderer) | Transform your static Mermaid diagrams into interactive, dynamic visualizations in VitePress! This…    | TypeScript |  ★ 70 | Oct 24, 2026 | [Repo](https://github.com/sametcn99/vitepress-mermaid-renderer) · [Demo](https://vitepress-mermaid-renderer.vercel.app)                  |
-| [**env-protector**](https://github.com/sametcn99/env-protector)                           | Protect your secrets from being exposed                                                                | TypeScript |  ★ 17 | Nov 14, 2026 | [Repo](https://github.com/sametcn99/env-protector) · [Demo](https://marketplace.visualstudio.com/items?itemName=sametcn99.env-protector) |
-| [**my-stars-atlas**](https://github.com/sametcn99/my-stars-atlas)                         | A generated catalog of starred GitHub repositories, grouped into stable categories.                    | TypeScript |   ★ 6 | Dec 16, 2026 | [Repo](https://github.com/sametcn99/my-stars-atlas) · [Demo](https://sametcn99.github.io/my-stars-atlas/)                                |
-| [**booking-calendar**](https://github.com/sametcn99/booking-calendar)                     | Booking Calendar is a self-hosted PWA designed for single-admin appointment management. It runs on…    | TypeScript |  ★ 12 | Nov 26, 2026 | [Repo](https://github.com/sametcn99/booking-calendar) · [Demo](https://booking-calendar-docs.vercel.app)                                 |
-| [**HTWind**](https://github.com/sametcn99/HTWind)                                         | the missing html based widget manager created with .net                                                |     C#     |  ★ 11 | Nov 23, 2026 | [Repo](https://github.com/sametcn99/HTWind) · [Demo](https://htwind.vercel.app)                                                          |
-| [**repotruck**](https://github.com/sametcn99/repotruck)                                   | Clone and mirror your GitHub repositories into organized local directory layouts, with an AGENTS.md…   | TypeScript |   ★ 5 | Dec 14, 2026 | [Repo](https://github.com/sametcn99/repotruck) · [Demo](https://sametcn99.github.io/repotruck/)                                          |
-| [**mermaid-viewer**](https://github.com/sametcn99/mermaid-viewer)                         | A powerful, modern web application that transforms your ideas into stunning diagrams with live prev…   | TypeScript |  ★ 10 | Mar 30, 2026 | [Repo](https://github.com/sametcn99/mermaid-viewer) · [Demo](https://mermaid.sametcc.me/home)                                            |
-| [**instaloader-api**](https://github.com/sametcn99/instaloader-api)                       | A FastAPI-based wrapper around Instaloader that downloads Instagram profile content                    |   Python   |     — | Jun 18, 2026 | [Repo](https://github.com/sametcn99/instaloader-api)                                                                                     |
-| [**golter**](https://github.com/sametcn99/golter)                                         | TUI file converter built with Go                                                                       |     Go     |     — | Nov 26, 2026 | [Repo](https://github.com/sametcn99/golter) · [Demo](https://golter.vercel.app)                                                          |
-| [**catchapage**](https://github.com/sametcn99/catchapage)                                 | an automated page capture toolkit that crawls a curated list of URLs, renders each page in multiple…   | TypeScript |     — | Dec 13, 2026 | [Repo](https://github.com/sametcn99/catchapage)                                                                                          |
-| [**libredirect-mobile**](https://github.com/sametcn99/libredirect-mobile)                 | LibRedirect Mobile is an Android URL routing app. It intercepts links to services such as YouTube,…    |   Kotlin   |   ★ 5 | Dec 15, 2026 | [Repo](https://github.com/sametcn99/libredirect-mobile)                                                                                  |
-| [**computer-science-resources**](https://github.com/sametcn99/computer-science-resources) | A community-curated computer science resource archive with coding challenges, open university cours…   | TypeScript |   ★ 2 | Dec 17, 2026 | [Repo](https://github.com/sametcn99/computer-science-resources) · [Demo](https://csbuddy.dev)                                            |
-| [**gotify-web-extension**](https://github.com/sametcn99/gotify-web-extension)             | A browser extension for monitoring a self-hosted Gotify server and receiving native desktop notific…   | TypeScript |   ★ 2 | Oct 26, 2026 | [Repo](https://github.com/sametcn99/gotify-web-extension)                                                                                |
-| [**tg-bot-studio**](https://github.com/sametcn99/tg-bot-studio)                           | A self-hosted web application for managing multiple Telegram bots and Telegram Mini Apps (TMAs) fro…   | TypeScript |   ★ 4 | Dec 5, 2026  | [Repo](https://github.com/sametcn99/tg-bot-studio) · [Demo](https://sametcn99.github.io/tg-bot-studio/)                                  |
-| [**tcptui**](https://github.com/sametcn99/tcptui)                                         | Terminal TCP and UDP monitor for Windows, Linux, and macOS. Built in Rust with Ratatui, with a scri…   |    Rust    |   ★ 1 | Nov 26, 2026 | [Repo](https://github.com/sametcn99/tcptui) · [Demo](https://sametcn99.github.io/tcptui/)                                                |
-| [**rcptx**](https://github.com/sametcn99/rcptx)                                           | Smart, asynchronous SMTP reconnaissance &amp; deliverability probing — without sending a single email. |    Rust    |   ★ 1 | Nov 12, 2026 | [Repo](https://github.com/sametcn99/rcptx) · [Demo](https://sametcn99.github.io/rcptx/)                                                  |
+| Repository                                                                                | Description                                                                                          |  Language  | Stars |   Updated    | Links                                                                                                                                    |
+| :---------------------------------------------------------------------------------------- | :--------------------------------------------------------------------------------------------------- | :--------: | ----: | :----------: | :--------------------------------------------------------------------------------------------------------------------------------------- |
+| [**vitepress-mermaid-renderer**](https://github.com/sametcn99/vitepress-mermaid-renderer) | Render Mermaid diagrams in VitePress with zoom, pan, fullscreen viewing and light or dark themes. C… | TypeScript |  ★ 70 | Oct 24, 2026 | [Repo](https://github.com/sametcn99/vitepress-mermaid-renderer) · [Demo](https://vitepress-mermaid-renderer.vercel.app)                  |
+| [**env-protector**](https://github.com/sametcn99/env-protector)                           | Keep .env values out of screen shares and recordings in VS Code. Env Protector prompts before openi… | TypeScript |  ★ 17 | Nov 14, 2026 | [Repo](https://github.com/sametcn99/env-protector) · [Demo](https://marketplace.visualstudio.com/items?itemName=sametcn99.env-protector) |
+| [**my-stars-atlas**](https://github.com/sametcn99/my-stars-atlas)                         | Browse my starred GitHub repositories in a searchable React table with category and owner filters.…  | TypeScript |   ★ 6 | Dec 16, 2026 | [Repo](https://github.com/sametcn99/my-stars-atlas) · [Demo](https://sametcn99.github.io/my-stars-atlas/)                                |
+| [**booking-calendar**](https://github.com/sametcn99/booking-calendar)                     | Run your own appointment calendar with one admin and shareable booking links. The PWA checks for ov… | TypeScript |  ★ 12 | Nov 26, 2026 | [Repo](https://github.com/sametcn99/booking-calendar) · [Demo](https://booking-calendar-docs.vercel.app)                                 |
+| [**HTWind**](https://github.com/sametcn99/HTWind)                                         | Run HTML, CSS and JavaScript widgets on the Windows desktop with HTWind. Its WPF and WebView2 host…  |     C#     |  ★ 11 | Dec 17, 2026 | [Repo](https://github.com/sametcn99/HTWind) · [Demo](https://htwind.vercel.app)                                                          |
+| [**repotruck**](https://github.com/sametcn99/repotruck)                                   | Clone GitHub repositories into an organized local workspace and keep them current with fast-forward… | TypeScript |   ★ 5 | Dec 14, 2026 | [Repo](https://github.com/sametcn99/repotruck) · [Demo](https://sametcn99.github.io/repotruck/)                                          |
+| [**mermaid-viewer**](https://github.com/sametcn99/mermaid-viewer)                         | Write Mermaid syntax in Monaco and preview diagrams as you edit. Zoom and pan through complex diagr… | TypeScript |  ★ 10 | Mar 30, 2026 | [Repo](https://github.com/sametcn99/mermaid-viewer) · [Demo](https://mermaid.sametcc.me/home)                                            |
+| [**instaloader-api**](https://github.com/sametcn99/instaloader-api)                       | A FastAPI wrapper for Instaloader and Instagrapi. Fetch Instagram profile details and post metadata… |   Python   |     — | Jun 18, 2026 | [Repo](https://github.com/sametcn99/instaloader-api)                                                                                     |
+| [**golter**](https://github.com/sametcn99/golter)                                         | Batch-convert images, video, audio, documents and structured data from a keyboard-driven terminal i… |     Go     |     — | Nov 26, 2026 | [Repo](https://github.com/sametcn99/golter) · [Demo](https://golter.vercel.app)                                                          |
+| [**catchapage**](https://github.com/sametcn99/catchapage)                                 | Capture full-page PNGs, rendered HTML and optional offline MHTML archives for a list of URLs across… | TypeScript |     — | Dec 13, 2026 | [Repo](https://github.com/sametcn99/catchapage)                                                                                          |
+| [**libredirect-mobile**](https://github.com/sametcn99/libredirect-mobile)                 | Route Android links for YouTube, Reddit and X to privacy-friendly frontends such as Invidious and R… |   Kotlin   |   ★ 5 | Dec 15, 2026 | [Repo](https://github.com/sametcn99/libredirect-mobile)                                                                                  |
+| [**computer-science-resources**](https://github.com/sametcn99/computer-science-resources) | CSBuddy is a searchable computer science archive and RSS reader. Discover personal engineering blog… | TypeScript |   ★ 2 | Dec 17, 2026 | [Repo](https://github.com/sametcn99/computer-science-resources) · [Demo](https://csbuddy.dev)                                            |
+| [**gotify-web-extension**](https://github.com/sametcn99/gotify-web-extension)             | Read messages from a self-hosted Gotify server in Chrome, Edge or Firefox. Filter the inbox by appl… | TypeScript |   ★ 2 | Oct 26, 2026 | [Repo](https://github.com/sametcn99/gotify-web-extension)                                                                                |
+| [**tg-bot-studio**](https://github.com/sametcn99/tg-bot-studio)                           | Manage multiple Telegram bots and Mini Apps from a self-hosted dashboard. Configure bot replies, ru… | TypeScript |   ★ 4 | Dec 5, 2026  | [Repo](https://github.com/sametcn99/tg-bot-studio) · [Demo](https://sametcn99.github.io/tg-bot-studio/)                                  |
+| [**tcptui**](https://github.com/sametcn99/tcptui)                                         | Inspect live TCP and UDP endpoints, IPv4 and IPv6 addresses, connection states and owning processes… |    Rust    |   ★ 1 | Nov 26, 2026 | [Repo](https://github.com/sametcn99/tcptui) · [Demo](https://sametcn99.github.io/tcptui/)                                                |
+| [**rcptx**](https://github.com/sametcn99/rcptx)                                           | Inspect mail delivery behavior from a Rust CLI without sending message content. rcptx reports MX re… |    Rust    |   ★ 1 | Nov 12, 2026 | [Repo](https://github.com/sametcn99/rcptx) · [Demo](https://sametcn99.github.io/rcptx/)                                                  |
 
 ## Latest Writing
 
@@ -117,7 +117,7 @@ I publish notes, guides, and project write-ups about software engineering, tooli
 | Metric                    | Value                                    |
 | :------------------------ | :--------------------------------------- |
 | **Total Stars Earned**    | 242                                      |
-| **Commits (7d)**          | 120+                                     |
+| **Commits (7d)**          | 90+                                      |
 | **Total Repositories**    | 97                                       |
 | **Active Repositories**   | 84                                       |
 | **Forked Repositories**   | 13                                       |
@@ -132,15 +132,16 @@ Recent releases across my repositories:
 
 | Release                                                                                                       | Repository                                                            |  Published   | Status |
 | :------------------------------------------------------------------------------------------------------------ | :-------------------------------------------------------------------- | :----------: | :----: |
+| [**v1.0.6**](https://github.com/sametcn99/omarchy-bar-scroll/releases/tag/v1.0.6) — Omarchy Bar Scroll 1.0.6  | [omarchy-bar-scroll](https://github.com/sametcn99/omarchy-bar-scroll) | Dec 17, 2026 | Stable |
 | [**v0.3.0**](https://github.com/sametcn99/website-feed-check/releases/tag/v0.3.0) — v0.3.0                    | [website-feed-check](https://github.com/sametcn99/website-feed-check) | Dec 17, 2026 | Stable |
 | [**v0.2.0**](https://github.com/sametcn99/website-feed-check/releases/tag/v0.2.0) — v0.2.0                    | [website-feed-check](https://github.com/sametcn99/website-feed-check) | Dec 17, 2026 | Stable |
 | [**v0.1.4**](https://github.com/sametcn99/th0ughts/releases/tag/v0.1.4) — v0.1.4                              | [th0ughts](https://github.com/sametcn99/th0ughts)                     | Dec 16, 2026 | Stable |
 | [**v1.4.0**](https://github.com/sametcn99/libredirect-mobile/releases/tag/v1.4.0) — LibRedirect Mobile v1.4.0 | [libredirect-mobile](https://github.com/sametcn99/libredirect-mobile) | Dec 15, 2026 | Stable |
-| [**v0.1.3**](https://github.com/sametcn99/th0ughts/releases/tag/v0.1.3) — v0.1.3                              | [th0ughts](https://github.com/sametcn99/th0ughts)                     | Dec 14, 2026 | Stable |
 
 <details>
   <summary>Show 15 more releases...</summary>
 
+- [**v0.1.3**](https://github.com/sametcn99/th0ughts/releases/tag/v0.1.3) — v0.1.3 in [th0ughts](https://github.com/sametcn99/th0ughts) _(Dec 14, 2026)_
 - [**v0.1.2**](https://github.com/sametcn99/th0ughts/releases/tag/v0.1.2) — v0.1.2 in [th0ughts](https://github.com/sametcn99/th0ughts) _(Dec 14, 2026)_
 - [**v1.0.4**](https://github.com/sametcn99/catchapage/releases/tag/v1.0.4) — Catchapage v1.0.4 in [catchapage](https://github.com/sametcn99/catchapage) _(Dec 13, 2026)_
 - [**v1.0.5**](https://github.com/sametcn99/omarchy-bar-scroll/releases/tag/v1.0.5) — Omarchy Bar Scroll 1.0.5 in [omarchy-bar-scroll](https://github.com/sametcn99/omarchy-bar-scroll) _(Dec 9, 2026)_
@@ -155,7 +156,6 @@ Recent releases across my repositories:
 - [**v1.0.4**](https://github.com/sametcn99/tg-bot-studio/releases/tag/v1.0.4) — v1.0.4 in [tg-bot-studio](https://github.com/sametcn99/tg-bot-studio) _(Dec 4, 2026)_
 - [**v1.0.3**](https://github.com/sametcn99/tg-bot-studio/releases/tag/v1.0.3) — v1.0.3 in [tg-bot-studio](https://github.com/sametcn99/tg-bot-studio) _(Dec 4, 2026)_
 - [**v1.0.2**](https://github.com/sametcn99/tg-bot-studio/releases/tag/v1.0.2) — v1.0.2 in [tg-bot-studio](https://github.com/sametcn99/tg-bot-studio) _(Dec 4, 2026)_
-- [**v1.0.1**](https://github.com/sametcn99/tg-bot-studio/releases/tag/v1.0.1) — v1.0.1 in [tg-bot-studio](https://github.com/sametcn99/tg-bot-studio) _(Dec 4, 2026)_
 
 </details>
 
@@ -174,7 +174,7 @@ Recent public activity across pull requests, discussions, releases, and other op
 | Pushed 1 commit to &#x60;main&#x60;: [Explain crawler access and feed history, and animate live activity co...](https://github.com/sametcn99/computer-science-resources/commit/15de62e62520416199cd69b8a873dd37d88d8a05) | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 16, 2026 |
 
 <details>
-  <summary>Show 190 more pushes...</summary>
+  <summary>Show 187 more pushes...</summary>
 
 - **Pushed to &#x60;main&#x60; in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources): [1e5027a...0466549](https://github.com/sametcn99/computer-science-resources/compare/1e5027ac0b9aee2f167095a2366d98dc7703a048...0466549aaebab023f5a08389b1209e3e7bde1a9f)** _(Dec 16, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources): [5607651...1e5027a](https://github.com/sametcn99/computer-science-resources/compare/56076516786467a88e5d2fe5426949eaf6955d27...1e5027ac0b9aee2f167095a2366d98dc7703a048)** _(Dec 16, 2026)_
@@ -363,9 +363,6 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Pushed to &#x60;main&#x60; in [sametcn99/personal-website-blazor](https://github.com/sametcn99/personal-website-blazor): [8ea4057...e92252e](https://github.com/sametcn99/personal-website-blazor/compare/8ea4057b2ceb83e9b73cbbd047993b470e99a8f0...e92252e25fee46fda7493008917a4f536906945e)** _(Dec 1, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/personal-website-blazor](https://github.com/sametcn99/personal-website-blazor): [374afb2...c28cd4f](https://github.com/sametcn99/personal-website-blazor/compare/374afb2b5edad35bd7405f59e9cf7e13ac62ea35...c28cd4f580444e3e3704d87efef5ca9b541455ae)** _(Dec 2, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/personal-website-blazor](https://github.com/sametcn99/personal-website-blazor): [8f90b56...374afb2](https://github.com/sametcn99/personal-website-blazor/compare/8f90b5626496d807d8876fed3ada47a15673d0f2...374afb2b5edad35bd7405f59e9cf7e13ac62ea35)** _(Dec 2, 2026)_
-- **Pushed to &#x60;main&#x60; in [sametcn99/catchapage](https://github.com/sametcn99/catchapage): [b5278d6...115ce86](https://github.com/sametcn99/catchapage/compare/b5278d67b096a3868bd4202978440a4abd951cc8...115ce868c8da930d6efdb39c7c797071e015f380)** _(Dec 1, 2026)_
-- **Pushed to &#x60;main&#x60; in [sametcn99/catchapage](https://github.com/sametcn99/catchapage): [24d3f91...b5278d6](https://github.com/sametcn99/catchapage/compare/24d3f9132a10987e3c88ce36a588e6093cc3958a...b5278d67b096a3868bd4202978440a4abd951cc8)** _(Dec 1, 2026)_
-- **Pushed to &#x60;main&#x60; in [sametcn99/catchapage](https://github.com/sametcn99/catchapage): [7bf2fa1...20ebaf5](https://github.com/sametcn99/catchapage/compare/7bf2fa15964b053bc25a33b061979f7c2501b026...20ebaf5766a657f3f119992ecd654769f80e7961)** _(Nov 29, 2026)_
 
 </details>
 
@@ -408,17 +405,21 @@ Recent public activity across pull requests, discussions, releases, and other op
 
 ### Starred Repositories
 
-| Repository                                                                            |   Starred    |
-| :------------------------------------------------------------------------------------ | :----------: |
-| [**storytold/craft-launcher**](https://github.com/storytold/craft-launcher)           | Dec 16, 2026 |
-| [**Infatoshi/cs2.c**](https://github.com/Infatoshi/cs2.c)                             | Dec 16, 2026 |
-| [**rokartur/rscode**](https://github.com/rokartur/rscode)                             | Dec 15, 2026 |
-| [**pocket-id/pocket-id**](https://github.com/pocket-id/pocket-id)                     | Dec 15, 2026 |
-| [**basicmachines-co/basic-memory**](https://github.com/basicmachines-co/basic-memory) | Dec 15, 2026 |
+| Repository                                                                  |   Starred    |
+| :-------------------------------------------------------------------------- | :----------: |
+| [**IgnisDa/ryot**](https://github.com/IgnisDa/ryot)                         | Dec 17, 2026 |
+| [**sock1000kg/MediaTracker**](https://github.com/sock1000kg/MediaTracker)   | Dec 17, 2026 |
+| [**dannyvfilms/Floppy**](https://github.com/dannyvfilms/Floppy)             | Dec 17, 2026 |
+| [**gabehf/Koito**](https://github.com/gabehf/Koito)                         | Dec 17, 2026 |
+| [**storytold/craft-launcher**](https://github.com/storytold/craft-launcher) | Dec 16, 2026 |
 
 <details>
-  <summary>Show 49 more starred repositories...</summary>
+  <summary>Show 51 more starred repositories...</summary>
 
+- **Starred [Infatoshi/cs2.c](https://github.com/Infatoshi/cs2.c)** _(Dec 16, 2026)_
+- **Starred [rokartur/rscode](https://github.com/rokartur/rscode)** _(Dec 15, 2026)_
+- **Starred [pocket-id/pocket-id](https://github.com/pocket-id/pocket-id)** _(Dec 15, 2026)_
+- **Starred [basicmachines-co/basic-memory](https://github.com/basicmachines-co/basic-memory)** _(Dec 15, 2026)_
 - **Starred [blankdotdev/sidestep](https://github.com/blankdotdev/sidestep)** _(Dec 14, 2026)_
 - **Starred [labstack/echo](https://github.com/labstack/echo)** _(Dec 13, 2026)_
 - **Starred [salihcantekin/rbs](https://github.com/salihcantekin/rbs)** _(Dec 13, 2026)_
@@ -466,8 +467,6 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Starred [linuxmint/cinnamon](https://github.com/linuxmint/cinnamon)** _(Dec 3, 2026)_
 - **Starred [pop-os/cosmic-epoch](https://github.com/pop-os/cosmic-epoch)** _(Dec 3, 2026)_
 - **Starred [it-at-m/sonar](https://github.com/it-at-m/sonar)** _(Dec 2, 2026)_
-- **Starred [openbot-hub/openbot](https://github.com/openbot-hub/openbot)** _(Dec 2, 2026)_
-- **Starred [Mermaid-Chart/vscode-mermaid-preview](https://github.com/Mermaid-Chart/vscode-mermaid-preview)** _(Dec 1, 2026)_
 
 </details>
 
