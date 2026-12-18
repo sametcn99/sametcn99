@@ -167,15 +167,17 @@ Recent public activity across pull requests, discussions, releases, and other op
 
 | Activity                                                                                                                                                                                                                 | Repository                                                                                      |     Date     |
 | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :---------------------------------------------------------------------------------------------- | :----------: |
+| Pushed 1 commit to &#x60;main&#x60;: [Tie wheel input to the bar window lifetime in Bar Scroll 1.0.6](https://github.com/sametcn99/omarchy-bar-scroll/commit/cdcf0eeeedb87dd3a44d6daa54bb9b97293a316f)                   | [sametcn99/omarchy-bar-scroll](https://github.com/sametcn99/omarchy-bar-scroll)                 | Dec 17, 2026 |
+| Pushed 1 commit to &#x60;main&#x60;: [Add a local-first profile, versioned backups and verified catalog fil...](https://github.com/sametcn99/computer-science-resources/commit/5d7b20f92a9dcfffd08bf5fe4ec24c71762df45b) | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 17, 2026 |
 | Pushed 1 commit to &#x60;main&#x60;: [Release v0.3.0 with an authenticated Rust API and multi-arch Docker d...](https://github.com/sametcn99/website-feed-check/commit/b09969939d1c66d92ac1c2799319d9a661063beb)         | [sametcn99/website-feed-check](https://github.com/sametcn99/website-feed-check)                 | Dec 17, 2026 |
 | Pushed 1 commit to &#x60;main&#x60;: [Discover multiple RSS and Atom feeds with per-feed access checks](https://github.com/sametcn99/computer-science-resources/commit/a4696fe663a7da9ffeb2632b44b10cb79817340b)         | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 17, 2026 |
 | Pushed 1 commit to &#x60;main&#x60;: [Show matching sites and related resources directly in bot check results](https://github.com/sametcn99/computer-science-resources/commit/643d6ba4121b4c08c3d633e38abc7bda5ca26621)  | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 16, 2026 |
-| Pushed 1 commit to &#x60;main&#x60;: [Check catalog membership and CSBuddyBot path permissions before sugge...](https://github.com/sametcn99/computer-science-resources/commit/b779db7f0ef52825baef130b0f7f41e96e6f1b4a) | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 16, 2026 |
-| Pushed 1 commit to &#x60;main&#x60;: [feat(pages): replace repository cards with a responsive, resizable table](https://github.com/sametcn99/my-stars-atlas/commit/b1d25c50caf28f05ab1003fdabbbb86e1a296ec9)             | [sametcn99/my-stars-atlas](https://github.com/sametcn99/my-stars-atlas)                         | Dec 16, 2026 |
 
 <details>
-  <summary>Show 187 more pushes...</summary>
+  <summary>Show 188 more pushes...</summary>
 
+- **Pushed to &#x60;main&#x60; in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources): [fa07715...b779db7](https://github.com/sametcn99/computer-science-resources/compare/fa07715bf60e324b0bb162a27c26ea054b7932e8...b779db7f0ef52825baef130b0f7f41e96e6f1b4a)** _(Dec 16, 2026)_
+- **Pushed to &#x60;main&#x60; in [sametcn99/my-stars-atlas](https://github.com/sametcn99/my-stars-atlas): [89f49cf...b1d25c5](https://github.com/sametcn99/my-stars-atlas/compare/89f49cf68fa1e608f4cdcee5c8c9f23691a8c9d4...b1d25c50caf28f05ab1003fdabbbb86e1a296ec9)** _(Dec 16, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources): [643d6ba...15de62e](https://github.com/sametcn99/computer-science-resources/compare/643d6ba4121b4c08c3d633e38abc7bda5ca26621...15de62e62520416199cd69b8a873dd37d88d8a05)** _(Dec 16, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources): [1e5027a...0466549](https://github.com/sametcn99/computer-science-resources/compare/1e5027ac0b9aee2f167095a2366d98dc7703a048...0466549aaebab023f5a08389b1209e3e7bde1a9f)** _(Dec 16, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources): [5607651...1e5027a](https://github.com/sametcn99/computer-science-resources/compare/56076516786467a88e5d2fe5426949eaf6955d27...1e5027ac0b9aee2f167095a2366d98dc7703a048)** _(Dec 16, 2026)_
@@ -362,7 +364,6 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Pushed to &#x60;main&#x60; in [sametcn99/personal-website-blazor](https://github.com/sametcn99/personal-website-blazor): [1227722...e603033](https://github.com/sametcn99/personal-website-blazor/compare/12277220e95ca739a625899a773359a291ea1a4c...e603033fe360261f416f34aefaabff9596fcfebe)** _(Dec 2, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/personal-website-blazor](https://github.com/sametcn99/personal-website-blazor): [e92252e...cefea40](https://github.com/sametcn99/personal-website-blazor/compare/e92252e25fee46fda7493008917a4f536906945e...cefea408ad61b6e5b255739025e041bc7148a6c0)** _(Dec 1, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/personal-website-blazor](https://github.com/sametcn99/personal-website-blazor): [8ea4057...e92252e](https://github.com/sametcn99/personal-website-blazor/compare/8ea4057b2ceb83e9b73cbbd047993b470e99a8f0...e92252e25fee46fda7493008917a4f536906945e)** _(Dec 1, 2026)_
-- **Pushed to &#x60;main&#x60; in [sametcn99/personal-website-blazor](https://github.com/sametcn99/personal-website-blazor): [374afb2...c28cd4f](https://github.com/sametcn99/personal-website-blazor/compare/374afb2b5edad35bd7405f59e9cf7e13ac62ea35...c28cd4f580444e3e3704d87efef5ca9b541455ae)** _(Dec 2, 2026)_
 
 </details>
 
@@ -414,7 +415,7 @@ Recent public activity across pull requests, discussions, releases, and other op
 | [**storytold/craft-launcher**](https://github.com/storytold/craft-launcher) | Dec 16, 2026 |
 
 <details>
-  <summary>Show 51 more starred repositories...</summary>
+  <summary>Show 50 more starred repositories...</summary>
 
 - **Starred [Infatoshi/cs2.c](https://github.com/Infatoshi/cs2.c)** _(Dec 16, 2026)_
 - **Starred [rokartur/rscode](https://github.com/rokartur/rscode)** _(Dec 15, 2026)_
@@ -466,7 +467,6 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Starred [niri-wm/niri](https://github.com/niri-wm/niri)** _(Dec 3, 2026)_
 - **Starred [linuxmint/cinnamon](https://github.com/linuxmint/cinnamon)** _(Dec 3, 2026)_
 - **Starred [pop-os/cosmic-epoch](https://github.com/pop-os/cosmic-epoch)** _(Dec 3, 2026)_
-- **Starred [it-at-m/sonar](https://github.com/it-at-m/sonar)** _(Dec 2, 2026)_
 
 </details>
 
