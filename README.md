@@ -43,48 +43,54 @@
 
 I publish notes, guides, and project write-ups about software engineering, tooling, and things I learn while building.
 
-| Title                                                                                                              | Summary                                                                                                                                                                                                                            |  Published   |
-| :----------------------------------------------------------------------------------------------------------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :----------: |
-| [**The Frontend Architecture I Use Every Day**](https://sametcc.me/blog/the-frontend-architecture-i-use-every-day) | How I organize React and TypeScript frontends, from a Next.js server-rendered inbox to a live Vite dashboard, with examples of component boundaries, forms, centralized theming, data fetching, outbound links, and testing.       | Dec 12, 2026 |
-| [**th0ughts**](https://sametcc.me/project/th0ughts)                                                                | A self-hosted microblog for one author. Publish Markdown posts on your own domain, host threaded discussions, and customize the timeline with a single HTML file.                                                                  | Dec 2, 2026  |
-| [**Hype-Driven Development in the Age of AI**](https://sametcc.me/blog/hype-driven-development)                    | Model launches increasingly feel the same, and the fatigue is measurable. What research actually says about homogenization, benchmark gaming and the psychology of hype, and a calmer way to build.                                | Nov 14, 2026 |
-| [**rcptx**](https://sametcc.me/project/rcptx)                                                                      | A command-line tool that checks whether email addresses on a domain really exist — by asking the mail server directly, without sending a single email.                                                                             | Nov 10, 2026 |
-| [**Hiretea**](https://sametcc.me/project/hiretea)                                                                  | A transparent, evidence-driven technical hiring platform that runs applications, structured assessments, repository-based challenges, live interviews and auditable decisions in one workspace, deployable self-hosted or as SaaS. | Oct 31, 2026 |
+| Title                                                                                    | Summary                                                                                                                                               |               Published               |
+| :--------------------------------------------------------------------------------------- | :---------------------------------------------------------------------------------------------------------------------------------------------------- | :-----------------------------------: |
+| [**Reddit RSS API**](https://sametcc.me/project/reddit-rss-api)                          | A discontinued Deno service that combined subreddit feeds into JSON. The source, tests and OpenAPI contract are available for reference.              |             Dec 19, 2026              |
+| [**Catchapage**](https://sametcc.me/project/catchapage)                                  | Capture the same pages across device profiles, compare runs and schedule repeat captures from a local web app.                                        |             Dec 19, 2026              |
+| [**CSBuddy**](https://sametcc.me/project/csbuddy)                                        | A searchable computer science archive and RSS reader for discovering engineering blogs, following authors and taking subscriptions to another reader. |             Dec 19, 2026              |
+| [**Personal Website &amp; Technical Blog**](https://sametcc.me/project/personal-website) | How I rebuilt sametcc.me in Blazor, kept existing links working and gave GitHub data different cache lifetimes.                                       |             Dec 19, 2026              |
+| [**th0ughts**](https://sametcc.me/project/th0ughts)                                      | A single-author microblog with server-rendered reading, Markdown posts, threaded replies, HTML themes and a browser-local WebAssembly demo.           | Dec 2, 2026<br />Updated Dec 19, 2026 |
 
 <details>
-  <summary>Show 43 more posts...</summary>
+  <summary>Show 47 more posts...</summary>
 
-- [**repotruck**](https://sametcc.me/project/repotruck) _(published: Oct 24, 2026)_<br />One tool that mirrors your whole GitHub into a tidy local folder layout and keeps it in sync — with a built-in map for AI coding agents.
-- [**tcptui**](https://sametcc.me/project/tcptui) _(published: Oct 12, 2026)_<br />A terminal version of the classic Sysinternals TCPView for Windows — see every network connection on your system, live, with the process that owns it.
-- [**TG Bot Studio**](https://sametcc.me/project/tg-bot-studio) _(published: Oct 12, 2026)_<br />A self-hosted web dashboard for running and managing multiple Telegram bots and Mini Apps from one place — flows, broadcasts, AI replies, and a shop included.
+- [**rcptx**](https://sametcc.me/project/rcptx) _(published: Nov 10, 2026 • updated: Dec 19, 2026)_<br />A Rust CLI for inspecting mail routing, domain policies and SMTP replies. It separates temporary failures from permanent rejections and inconclusive responses.
+- [**Hiretea**](https://sametcc.me/project/hiretea) _(published: Oct 31, 2026 • updated: Dec 19, 2026)_<br />A technical hiring platform that connects each application to an assessment, a private Git repository, reviewer feedback and an auditable decision.
+- [**repotruck**](https://sametcc.me/project/repotruck) _(published: Oct 24, 2026 • updated: Dec 19, 2026)_<br />A terminal dashboard, CLI and MCP server for organizing local GitHub checkouts, inspecting changes and synchronizing repositories.
+- [**tcptui**](https://sametcc.me/project/tcptui) _(published: Oct 12, 2026 • updated: Dec 19, 2026)_<br />A Rust terminal monitor for TCP and UDP endpoints on Windows, Linux and macOS, with a companion CLI for repeatable snapshots.
+- [**Telegram Bot Studio**](https://sametcc.me/project/tg-bot-studio) _(published: Oct 12, 2026 • updated: Dec 19, 2026)_<br />A self-hosted dashboard for Telegram bots and Mini Apps with a per-bot polling lifecycle, broadcast experiments and recoverable configuration.
+- [**LibRedirect Mobile**](https://sametcc.me/project/libredirect-mobile) _(published: Aug 23, 2026 • updated: Dec 19, 2026)_<br />An Android link router with a Kotlin rules engine, per-service browser choices and a trace that explains where a URL will open.
+- [**LinkedIn Hide Viewed Jobs**](https://sametcc.me/project/linkedin-hide-viewed-jobs) _(published: Jul 22, 2026 • updated: Dec 19, 2026)_<br />A browser extension that hides or highlights viewed, applied, selected and keyword-matched LinkedIn job cards as results load.
+- [**My Stars Atlas**](https://sametcc.me/project/my-stars-atlas) _(published: Jul 20, 2026 • updated: Dec 19, 2026)_<br />A weekly GitHub Actions job classifies my starred repositories with Jev and publishes a searchable React table on GitHub Pages.
+- [**Application Tracker**](https://sametcc.me/project/application-tracker) _(published: May 15, 2026 • updated: Dec 19, 2026)_<br />A self-hosted job search workspace with recoverable drafts, company histories, follow-ups and a record of the documents sent with each application.
+- [**Booking Calendar (Self-Hosted)**](https://sametcc.me/project/booking-calendar) _(published: Apr 4, 2026 • updated: Dec 19, 2026)_<br />A self-hosted booking page that checks appointment overlaps, reads CalDAV availability and sends invitations, cancellations and signed webhooks.
+- [**DreamTUI**](https://sametcc.me/project/dreamtui) _(published: Mar 17, 2026 • updated: Dec 19, 2026)_<br />A terminal experiment that turns a short dream into ASCII art and a set of motion parameters, then animates it locally with TypeScript.
+- [**HTWind**](https://sametcc.me/project/htwind) _(published: Mar 15, 2026 • updated: Dec 19, 2026)_<br />A Windows widget host built with C#, WPF and WebView2. HTML widgets can read system metrics, visualize audio and control media playback.
+- [**ArcDrop**](https://sametcc.me/project/arcdrop) _(published: Mar 10, 2026 • updated: Dec 19, 2026)_<br />A self-hosted library for bookmarks and files with full-text search, shared collections and synchronized web, browser extension and desktop clients.
+- [**Golter**](https://sametcc.me/project/golter) _(published: Jan 17, 2026 • updated: Dec 19, 2026)_<br />A keyboard-driven Go application that finds compatible output formats for a batch and converts media, documents and structured data.
+- [**GitHub Profile Viewer**](https://sametcc.me/project/github-profile-viewer) _(published: Oct 15, 2025 • updated: Dec 19, 2026)_<br />I rebuilt a Next.js profile explorer in Blazor Server and cached GitHub data to reduce repeat requests across profiles, repositories and charts.
+- [**Mermaid Live Editor &amp; Viewer**](https://sametcc.me/project/mermaid-viewer) _(published: Apr 23, 2025 • updated: Dec 19, 2026)_<br />Write Mermaid in a browser, preview each edit, share a diagram by URL and synchronize saved diagrams, templates and settings across devices.
+- [**VitePress Mermaid Renderer**](https://sametcc.me/project/vitepress-mermaid-renderer) _(published: Mar 15, 2025 • updated: Dec 19, 2026)_<br />Render Mermaid blocks in VitePress with interactive navigation, export controls or a theme-aware static SVG mode.
+- [**Env Protector**](https://sametcc.me/project/env-protector) _(published: Sep 14, 2024 • updated: Dec 19, 2026)_<br />A VS Code extension for inspecting environment keys and reviewing Git changes with values masked during screen sharing.
+- [**Electron Widgets**](https://sametcc.me/project/electron-widgets) _(published: Mar 25, 2024 • updated: Dec 19, 2026)_<br />A cross-platform desktop widget manager built with Electron and Vue. I ended development to focus on HTWind, its Windows successor.
+- [**Resume Builder**](https://sametcc.me/project/resume-builder) _(published: Jan 12, 2023 • updated: Dec 19, 2026)_<br />A Windows Forms resume editor with SQL Server storage and PDF layouts, followed by an unfinished .NET MAUI and SQLite rewrite.
+- [**The Frontend Architecture I Use Every Day**](https://sametcc.me/blog/the-frontend-architecture-i-use-every-day) _(published: Dec 12, 2026)_<br />How I organize React and TypeScript frontends, from a Next.js server-rendered inbox to a live Vite dashboard, with examples of component boundaries, forms, centralized theming, data fetching, outbound links, and testing.
+- [**Hype-Driven Development in the Age of AI**](https://sametcc.me/blog/hype-driven-development) _(published: Nov 14, 2026)_<br />Model launches increasingly feel the same, and the fatigue is measurable. What research actually says about homogenization, benchmark gaming and the psychology of hype, and a calmer way to build.
 - [**Cloudflare Tunnel ile Local Ortamı Güvenle Paylaşmak**](https://sametcc.me/gist/cloudflare-tunnel-ile-local-ortami-paylasmak) _(published: Sep 13, 2026)_<br />Cloudflare Tunnel ve Access ile yerel geliştirme ortamını port açmadan; HTTPS, kimlik doğrulama ve tenant yönlendirmesiyle internete açmak.
-- [**LibRedirect Mobile**](https://sametcc.me/project/libredirect-mobile) _(published: Aug 23, 2026)_<br />An Android app that quietly rewrites links to YouTube, Reddit, X and other big services so they open in privacy-friendly alternative frontends instead.
 - [**Projeler İçin Ortak Developer ve AI Dokümantasyonu**](https://sametcc.me/blog/projeler-icin-ortak-developer-ve-ai-dokumantasyonu) _(published: Aug 16, 2026)_<br />AI coding agent&#x27;larının ihtiyaç duyduğu proje bağlamını insanlar ve makineler için ortak, sürdürülebilir bir dokümantasyon yapısıyla oluşturmak.
 - [**GitHub Account Notifications to Gotify with n8n**](https://sametcc.me/gist/github-account-notifications-to-gotify-with-n8n) _(published: Aug 7, 2026)_<br />A production-ready guide for delivering GitHub App events from every repository in an account to a Gotify phone notification channel.
 - [**Coolify Notifications to Gotify with n8n**](https://sametcc.me/gist/coolify-notifications-to-gotify-with-n8n) _(published: Aug 7, 2026)_<br />A production-ready guide for delivering Coolify deployment, backup, task, server, and container notifications to a Gotify phone notification channel.
-- [**LinkedIn Hide Viewed Jobs**](https://sametcc.me/project/linkedin-hide-viewed-jobs) _(published: Jul 22, 2026)_<br />A privacy-first browser tool that hides or highlights the job postings you have already viewed on LinkedIn, available as a userscript or a standalone browser extension for Chrome and Firefox.
-- [**My Stars Atlas**](https://sametcc.me/project/my-stars-atlas) _(published: Jul 20, 2026)_<br />A generated, searchable catalog of starred GitHub repositories grouped into stable categories, built with a deterministic classification engine and published as a static site on GitHub Pages.
-- [**Application Tracker**](https://sametcc.me/project/application-tracker) _(published: May 15, 2026)_<br />A self-hosted job search operating system that keeps applications, company notes, follow-ups, documents, and progress history together in a single private dashboard.
 - [**shadcn Theme Configuration for MUI**](https://sametcc.me/gist/shadcn-ui-for-mui) _(published: May 13, 2026)_<br />A complete MUI dark theme configuration styled to resemble shadcn&#x27;s default dark theme, mapping zinc color tokens to MUI palette, typography, and component overrides.
 - [**How to Synchronize Obsidian Vault Using Git (PC + Android)**](https://sametcc.me/gist/how-to-synchronize-obsidian-vault-using-git) _(published: May 5, 2026)_<br />A comprehensive, step-by-step guide on synchronizing your Obsidian vault across PC and Android devices using Git, covering setup, workflow, conflict resolution, and best practices.
 - [**Docker Usage Guide**](https://sametcc.me/gist/docker-commands) _(published: Aug 25, 2024 • updated: Apr 27, 2026)_<br />Comprehensive guide to Docker commands for containerization, image management, and container orchestration with practical examples and best practices.
-- [**Booking Calendar (Self-Hosted)**](https://sametcc.me/project/booking-calendar) _(published: Apr 4, 2026)_<br />A self-hosted PWA designed for single-admin appointment management, running on your own server with shareable booking links, smart notifications, and integrations for webhooks, CalDAV, and iCal.
-- [**DreamTUI**](https://sametcc.me/project/dreamtui) _(published: Mar 17, 2026)_<br />A terminal-based generative dream engine that transforms written dreams into full-screen, animated ASCII art experiences using a two-stage AI pipeline.
-- [**HTWind**](https://sametcc.me/project/htwind) _(published: Mar 15, 2026)_<br />A highly customizable, HTML-based widget manager for Windows built with .NET and WPF, bringing web tools and system helpers directly to your desktop with native PowerShell execution support.
-- [**ArcDrop**](https://sametcc.me/project/arcdrop) _(published: Mar 10, 2026)_<br />A self-host-first bookmarking platform with cross-platform desktop clients and AI-assisted organization, built as a .NET 10 monorepo with MAUI, Blazor, and ASP.NET Core.
 - [**GitHub Repo TUI Cloner (PowerShell)**](https://sametcc.me/gist/git-clone-repo-tui) _(published: Feb 19, 2026)_<br />An interactive PowerShell script to fetch and clone your owned GitHub repositories using a terminal UI (TUI).
 - [**TypeSpec for .NET and Next.js Teams**](https://sametcc.me/gist/typespec-for-dotnet-nextjs) _(published: Feb 19, 2026)_<br />Practical TypeSpec workflow for contract-first API design with ASP.NET Core and Next.js, including OpenAPI generation and typed client usage.
 - [**Rendering HTML Details/Summary in MDX with Custom Components**](https://sametcc.me/gist/mdx-details-custom-components) _(published: Jan 30, 2026)_<br />A comprehensive guide on how to transform HTML details and summary elements into custom React components in Next.js MDX projects
-- [**Golter**](https://sametcc.me/project/golter) _(published: Jan 17, 2026)_<br />A terminal-based file converter with a modern TUI, built with Go. Supports batch conversion of images, videos, audio, and documents.
 - [**Payload Docker Config: PostgreSQL + BunJS**](https://sametcc.me/gist/payload-docker-config-pgsql-bunjs) _(published: Dec 25, 2025)_<br />Docker configuration files to run PayloadCMS using the Bun runtime and PostgreSQL database.
 - [**Migrate from prettier-eslint to Biome**](https://sametcc.me/gist/migrate-from-prettier-eslint-to-biome) _(published: Dec 24, 2025)_<br />A fully automated Bash script to migrate from ESLint + Prettier to Biome. It initializes Biome, migrates ESLint and Prettier configurations, removes old config files, and updates package.json scripts. Designed for Bun environments with full Next.js ESLint compatibility.
 - [**Insta Public Archiver**](https://sametcc.me/gist/insta-public-archiver) _(published: Dec 23, 2025)_<br />A Python script to download all media from public Instagram profiles without login.
 - [**Tracing Edgar Allan Poe&#x27;s Ghost in the Fog of Silent Hill**](https://sametcc.me/blog/tracing-edgar-allan-poes-ghost-in-the-fog-of-silent-hill) _(published: Dec 17, 2025)_<br />An analysis of the deep, foundational connections that bind Edgar Allan Poe&#x27;s literary universe to the nightmarish town of Silent Hill.
 - [**Deploying Calibre-Web on Coolify with Docker Compose**](https://sametcc.me/gist/running-calibre-on-coolify) _(published: Oct 15, 2025)_<br />A comprehensive guide to deploying Calibre-Web on Coolify with Docker Compose and persistent storage
-- [**GitHub Profile Viewer**](https://sametcc.me/project/github-profile-viewer) _(published: Oct 15, 2025)_<br />A dynamic web platform that transforms how you explore GitHub profiles, built with Blazor and .NET. Dive deep into developers&#x27; open-source contributions with a sleek interface and robust performance.
-- [**Mermaid Live Editor &amp; Viewer**](https://sametcc.me/project/mermaid-viewer) _(published: Apr 23, 2025)_<br />A powerful web application built with Next.js, React, and TypeScript that allows users to create, edit, and share Mermaid diagrams in real-time with live preview and instant sharing capabilities.
-- [**VitePress Mermaid Renderer**](https://sametcc.me/project/vitepress-mermaid-renderer) _(published: Mar 15, 2025)_<br />A VitePress plugin that transforms static Mermaid diagrams into interactive, dynamic visualizations with zoom, pan, fullscreen, and more.
-- [**Env Protector**](https://sametcc.me/project/env-protector) _(published: Sep 14, 2024)_<br />A Visual Studio Code extension that enhances the security of environment files by masking sensitive data, providing confirmation prompts before opening, and allowing users to manage environment variables without exposing their contents.
 - [**Using JSON Schema in VS Code**](https://sametcc.me/gist/using-json-schema-in-vscode) _(published: Aug 25, 2024)_<br />Step-by-step guide to implementing JSON Schema validation in VS Code for automatic error detection and IntelliSense support.
 - [**TypeScript Types and Utility Types**](https://sametcc.me/gist/typescript-types) _(published: Aug 25, 2024)_<br />Complete guide to TypeScript&#x27;s built-in utility types, advanced type transformations, and custom type definitions for robust type safety.
 - [**Using Glob Patterns in TypeScript Projects**](https://sametcc.me/gist/typescript-glob-patterns) _(published: Aug 25, 2024)_<br />Comprehensive guide to glob patterns in TypeScript with detailed character explanations, examples, and practical applications for file matching.
@@ -95,8 +101,6 @@ I publish notes, guides, and project write-ups about software engineering, tooli
 - [**Script Gists**](https://sametcc.me/gist/scripts-gist) _(published: Aug 25, 2024)_<br />Collection of useful development scripts including Prettier setup, Git utilities, and automation tools for modern development workflows.
 - [**Running Scripts in Linux**](https://sametcc.me/gist/running-scripts-in-linux) _(published: Aug 25, 2024)_<br />Essential guide to running scripts in Linux including permissions, execution methods, and best practices for shell scripting.
 - [**PowerShell Scripting**](https://sametcc.me/gist/powershell-scripting) _(published: Aug 25, 2024)_<br />Complete PowerShell scripting guide covering automation, DevOps practices, Azure integration, and advanced techniques for cross-platform environments.
-- [**Electron Widgets**](https://sametcc.me/project/electron-widgets) _(published: Mar 25, 2024)_<br />A desktop application built with Electron.js and Node.js that allows users to create and manage customizable widgets on their desktops.
-- [**Resume Builder**](https://sametcc.me/project/resume-builder) _(published: Jan 12, 2023)_<br />A desktop application developed with C# and Windows Forms that allows users to create, manage, and export resumes using various templates, with features like automatic saving, import/export, and multi-language support.
 
 </details>
 
@@ -117,7 +121,7 @@ I publish notes, guides, and project write-ups about software engineering, tooli
 | Metric                    | Value                                    |
 | :------------------------ | :--------------------------------------- |
 | **Total Stars Earned**    | 242                                      |
-| **Commits (7d)**          | 110+                                     |
+| **Commits (7d)**          | 80+                                      |
 | **Total Repositories**    | 97                                       |
 | **Active Repositories**   | 84                                       |
 | **Forked Repositories**   | 13                                       |
@@ -167,15 +171,18 @@ Recent public activity across pull requests, discussions, releases, and other op
 
 | Activity                                                                                                                                                                                                           | Repository                                                                                      |     Date     |
 | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :---------------------------------------------------------------------------------------------- | :----------: |
+| Pushed 1 commit to &#x60;main&#x60;: [feat(web): layer the alpine landscape from moonset to dawn and redesi...](https://github.com/sametcn99/HTWind/commit/a2363be57161f5d441c9ed637d715ac03c3875d0)               | [sametcn99/HTWind](https://github.com/sametcn99/HTWind)                                         | Dec 18, 2026 |
+| Pushed 1 commit to &#x60;main&#x60;: [Share glass opacity and blur across Glassy Black windows and the menu...](https://github.com/sametcn99/dotfiles/commit/778b69fccdab3c5d3c387410f78ebec71f978328)             | [sametcn99/dotfiles](https://github.com/sametcn99/dotfiles)                                     | Dec 18, 2026 |
+| Pushed 1 commit to &#x60;main&#x60;: [Clamp fast brightness gestures to 1% and let individual bindings opt...](https://github.com/sametcn99/omarchy-bar-scroll/commit/a08e3cd08b2790efc21da78858ba0f3b63311a46)    | [sametcn99/omarchy-bar-scroll](https://github.com/sametcn99/omarchy-bar-scroll)                 | Dec 18, 2026 |
 | Pushed 1 commit to &#x60;main&#x60;: [Use Misty Valley Between Shadowed Spruce as the Glassy Black wallpaper](https://github.com/sametcn99/dotfiles/commit/a28c7d987efea4e356283e6a8c405e0b5b326289)               | [sametcn99/dotfiles](https://github.com/sametcn99/dotfiles)                                     | Dec 18, 2026 |
 | Pushed 1 commit to &#x60;main&#x60;: [Show feed details between posts and pin the Coding Horror RSS feed](https://github.com/sametcn99/computer-science-resources/commit/42decf209e6d809a489b36fa87f80bf645c60b5e) | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 17, 2026 |
-| Pushed 1 commit to &#x60;main&#x60;: [Add the shared wave background to the My profile banner](https://github.com/sametcn99/computer-science-resources/commit/70d3cc682105f7fd8b90d0a60328c5c9cd6947c5)            | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 17, 2026 |
-| Pushed 1 commit to &#x60;main&#x60;: [Make the Glassy Black backdrop more visible by lowering app opacity f...](https://github.com/sametcn99/dotfiles/commit/41aca980c4747950fcfcafb32e6e1826bd439ea5)             | [sametcn99/dotfiles](https://github.com/sametcn99/dotfiles)                                     | Dec 18, 2026 |
-| Pushed 1 commit to &#x60;main&#x60;: [Set per-app opacity for terminals, file managers, VS Code and ChatGPT...](https://github.com/sametcn99/dotfiles/commit/6cc5eb3a0a30d7c87317438114c87d939eb7a4fa)             | [sametcn99/dotfiles](https://github.com/sametcn99/dotfiles)                                     | Dec 18, 2026 |
 
 <details>
-  <summary>Show 193 more pushes...</summary>
+  <summary>Show 194 more pushes...</summary>
 
+- **Pushed to &#x60;main&#x60; in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources): [ae22668...70d3cc6](https://github.com/sametcn99/computer-science-resources/compare/ae22668ea7738a6b36e2bc63078b87f872c7c45d...70d3cc682105f7fd8b90d0a60328c5c9cd6947c5)** _(Dec 17, 2026)_
+- **Pushed to &#x60;main&#x60; in [sametcn99/dotfiles](https://github.com/sametcn99/dotfiles): [6cc5eb3...41aca98](https://github.com/sametcn99/dotfiles/compare/6cc5eb3a0a30d7c87317438114c87d939eb7a4fa...41aca980c4747950fcfcafb32e6e1826bd439ea5)** _(Dec 18, 2026)_
+- **Pushed to &#x60;main&#x60; in [sametcn99/dotfiles](https://github.com/sametcn99/dotfiles): [a28c7d9...6cc5eb3](https://github.com/sametcn99/dotfiles/compare/a28c7d987efea4e356283e6a8c405e0b5b326289...6cc5eb3a0a30d7c87317438114c87d939eb7a4fa)** _(Dec 18, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources): [308bef7...ae22668](https://github.com/sametcn99/computer-science-resources/compare/308bef7f0033bb1d9881a7a419ca134b226fff55...ae22668ea7738a6b36e2bc63078b87f872c7c45d)** _(Dec 17, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/HTWind](https://github.com/sametcn99/HTWind): [7f62183...c3cd3ee](https://github.com/sametcn99/HTWind/compare/7f62183443e4e32c996cb0c2159af868713ae512...c3cd3ee90522edc0fd651b67c7438ab33594b476)** _(Dec 18, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/dotfiles](https://github.com/sametcn99/dotfiles): [3bf7b95...591cadb](https://github.com/sametcn99/dotfiles/compare/3bf7b95f4c3482fb87e369876510ff70a8ad014c...591cadb8a9855b9307d1f0585beadf3a3de3155a)** _(Dec 18, 2026)_
@@ -367,8 +374,6 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Pushed to &#x60;master&#x60; in [sametcn99/linkedin-hide-viewed-jobs](https://github.com/sametcn99/linkedin-hide-viewed-jobs): [1dd17e2...88eb73a](https://github.com/sametcn99/linkedin-hide-viewed-jobs/compare/1dd17e2b03a91b966e47814910a7a85e89b52dcd...88eb73a3051597cdbe9ab534930e898ebf31d3b1)** _(Dec 3, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [e8cb80e...cb26dd7](https://github.com/sametcn99/repotruck/compare/e8cb80e4b09db3c5532f762f45c9293e1750bdef...cb26dd7aef5cde3e1ca4b96b9dc0d1cc0c9d7116)** _(Dec 2, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [3dbc17d...971df23](https://github.com/sametcn99/repotruck/compare/3dbc17d77de99af85beb8e553cb39b15e46507a3...971df23c02b945ee051483ae9f3574d18ee22526)** _(Dec 2, 2026)_
-- **Pushed to &#x60;main&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [015e1d8...5016a82](https://github.com/sametcn99/repotruck/compare/015e1d8a05e1cbbd257e8a5f9fd2b494d8591783...5016a829bc3d1c0aa98da4568c179b316efd93f3)** _(Dec 3, 2026)_
-- **Pushed to &#x60;main&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [971df23...e8cb80e](https://github.com/sametcn99/repotruck/compare/971df23c02b945ee051483ae9f3574d18ee22526...e8cb80e4b09db3c5532f762f45c9293e1750bdef)** _(Dec 2, 2026)_
 
 </details>
 
@@ -383,11 +388,10 @@ Recent public activity across pull requests, discussions, releases, and other op
 | Opened pull request [#4904: Add native Arch Linux packaging for Traycer Desktop](https://github.com/traycerai/traycer/pull/4904)                                   | [traycerai/traycer](https://github.com/traycerai/traycer)                                       | Dec 5, 2026  |
 
 <details>
-  <summary>Show 3 more pull requests...</summary>
+  <summary>Show 2 more pull requests...</summary>
 
 - **Merged pull request [#29: Support the repotruck Omarchy widget](https://github.com/sametcn99/repotruck/pull/29) in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Dec 5, 2026)_
 - **Opened pull request [#29: Support the repotruck Omarchy widget](https://github.com/sametcn99/repotruck/pull/29) in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Dec 5, 2026)_
-- **Opened pull request [#220: Add a clear button and Escape support to the search field](https://github.com/CachyOS/packageinstaller/pull/220) in [CachyOS/packageinstaller](https://github.com/CachyOS/packageinstaller)** _(Dec 3, 2026)_
 
 </details>
 
@@ -413,15 +417,16 @@ Recent public activity across pull requests, discussions, releases, and other op
 
 | Repository                                                                |   Starred    |
 | :------------------------------------------------------------------------ | :----------: |
+| [**anthropics/rattle**](https://github.com/anthropics/rattle)             | Dec 18, 2026 |
 | [**bluesky-social/pds**](https://github.com/bluesky-social/pds)           | Dec 18, 2026 |
 | [**SurgeDM/Surge**](https://github.com/SurgeDM/Surge)                     | Dec 18, 2026 |
 | [**IgnisDa/ryot**](https://github.com/IgnisDa/ryot)                       | Dec 17, 2026 |
 | [**sock1000kg/MediaTracker**](https://github.com/sock1000kg/MediaTracker) | Dec 17, 2026 |
-| [**dannyvfilms/Floppy**](https://github.com/dannyvfilms/Floppy)           | Dec 17, 2026 |
 
 <details>
   <summary>Show 45 more starred repositories...</summary>
 
+- **Starred [dannyvfilms/Floppy](https://github.com/dannyvfilms/Floppy)** _(Dec 17, 2026)_
 - **Starred [gabehf/Koito](https://github.com/gabehf/Koito)** _(Dec 17, 2026)_
 - **Starred [storytold/craft-launcher](https://github.com/storytold/craft-launcher)** _(Dec 16, 2026)_
 - **Starred [Infatoshi/cs2.c](https://github.com/Infatoshi/cs2.c)** _(Dec 16, 2026)_
@@ -466,7 +471,6 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Starred [ericvrp/omarchy-bar-autohide](https://github.com/ericvrp/omarchy-bar-autohide)** _(Dec 5, 2026)_
 - **Starred [isaac-btw/AmericasLauncher](https://github.com/isaac-btw/AmericasLauncher)** _(Dec 4, 2026)_
 - **Starred [ublue-os/bazzite](https://github.com/ublue-os/bazzite)** _(Dec 4, 2026)_
-- **Starred [omacom/omarchy](https://github.com/omacom/omarchy)** _(Dec 3, 2026)_
 
 </details>
 
@@ -497,8 +501,8 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Discussion in [sametcn99/omarchy-bar-scroll](https://github.com/sametcn99/omarchy-bar-scroll)** _(Dec 6, 2026)_
 - **Created branch &#x60;ci/board-connectivity&#x60; in [sametcn99/tahta-kilit](https://github.com/sametcn99/tahta-kilit)** _(Dec 6, 2026)_
 - **Forked [k-eren-k/tahta-kilit](https://github.com/k-eren-k/tahta-kilit) to [sametcn99/tahta-kilit](https://github.com/sametcn99/tahta-kilit)** _(Dec 6, 2026)_
-- **Deleted branch &#x60;fix/cache-persistence-await-20261124&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Dec 5, 2026)_
 - **Deleted branch &#x60;fix/acceptance-async-boundaries-20261124&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Dec 5, 2026)_
+- **Deleted branch &#x60;fix/cache-persistence-await-20261124&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Dec 5, 2026)_
 - **Deleted branch &#x60;dependabot/github_actions/actions-871292981e&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Dec 5, 2026)_
 - **Created branch &#x60;search-field-clear&#x60; in [sametcn99/packageinstaller](https://github.com/sametcn99/packageinstaller)** _(Dec 3, 2026)_
 - **Deleted branch &#x60;dependabot/bun/website/dev-dependencies-0dc227c09d&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Dec 5, 2026)_
