@@ -1,5 +1,10 @@
 [
 	{
+		"repoId": 1416239012,
+		"login": "pisze-programy",
+		"date": "2026-12-20T14:10:26Z"
+	},
+	{
 		"repoId": 1485105904,
 		"login": "m3ka3l",
 		"date": "2026-12-20T00:31:29Z"
@@ -93,10 +98,5 @@
 		"repoId": 949071805,
 		"login": "PawelBalcerek",
 		"date": "2026-11-06T09:28:46Z"
-	},
-	{
-		"repoId": 949071805,
-		"login": "nikescar",
-		"date": "2026-11-04T03:18:02Z"
 	}
 ]
