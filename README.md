@@ -35,7 +35,7 @@
 | [**libredirect-mobile**](https://github.com/sametcn99/libredirect-mobile)                 | Route Android links for YouTube, Reddit and X to privacy-friendly frontends such as Invidious and R… |   Kotlin   |   ★ 5 | Dec 15, 2026 | [Repo](https://github.com/sametcn99/libredirect-mobile)                                                                                  |
 | [**computer-science-resources**](https://github.com/sametcn99/computer-science-resources) | CSBuddy is a searchable computer science archive and RSS reader. Discover personal engineering blog… | TypeScript |   ★ 2 | Dec 19, 2026 | [Repo](https://github.com/sametcn99/computer-science-resources) · [Demo](https://csbuddy.dev)                                            |
 | [**gotify-web-extension**](https://github.com/sametcn99/gotify-web-extension)             | Read messages from a self-hosted Gotify server in Chrome, Edge or Firefox. Filter the inbox by appl… | TypeScript |   ★ 2 | Oct 26, 2026 | [Repo](https://github.com/sametcn99/gotify-web-extension)                                                                                |
-| [**tg-bot-studio**](https://github.com/sametcn99/tg-bot-studio)                           | Manage multiple Telegram bots and Mini Apps from a self-hosted dashboard. Configure bot replies, ru… | TypeScript |   ★ 4 | Dec 19, 2026 | [Repo](https://github.com/sametcn99/tg-bot-studio) · [Demo](https://sametcn99.github.io/tg-bot-studio/)                                  |
+| [**tg-bot-studio**](https://github.com/sametcn99/tg-bot-studio)                           | Manage multiple Telegram bots and Mini Apps from a self-hosted dashboard. Configure bot replies, ru… | TypeScript |   ★ 5 | Dec 19, 2026 | [Repo](https://github.com/sametcn99/tg-bot-studio) · [Demo](https://sametcn99.github.io/tg-bot-studio/)                                  |
 | [**tcptui**](https://github.com/sametcn99/tcptui)                                         | Inspect live TCP and UDP endpoints, IPv4 and IPv6 addresses, connection states and owning processes… |    Rust    |   ★ 1 | Nov 26, 2026 | [Repo](https://github.com/sametcn99/tcptui) · [Demo](https://sametcn99.github.io/tcptui/)                                                |
 | [**rcptx**](https://github.com/sametcn99/rcptx)                                           | Inspect mail delivery behavior from a Rust CLI without sending message content. rcptx reports MX re… |    Rust    |   ★ 1 | Nov 12, 2026 | [Repo](https://github.com/sametcn99/rcptx) · [Demo](https://sametcn99.github.io/rcptx/)                                                  |
 
@@ -120,10 +120,10 @@ I publish notes, guides, and project write-ups about software engineering, tooli
 
 | Metric                    | Value                                    |
 | :------------------------ | :--------------------------------------- |
-| **Total Stars Earned**    | 242                                      |
+| **Total Stars Earned**    | 243                                      |
 | **Commits (7d)**          | 80+                                      |
-| **Total Repositories**    | 97                                       |
-| **Active Repositories**   | 84                                       |
+| **Total Repositories**    | 98                                       |
+| **Active Repositories**   | 85                                       |
 | **Forked Repositories**   | 13                                       |
 | **Archived Repositories** | 0                                        |
 | **Total Gists**           | [56](https://gist.github.com/sametcn99)  |
@@ -169,17 +169,20 @@ Recent public activity across pull requests, discussions, releases, and other op
 
 ### Pushes
 
-| Activity                                                                                                                                                                                              | Repository                                                  |     Date     |
-| :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :---------------------------------------------------------- | :----------: |
-| Pushed 1 commit to &#x60;main&#x60;: [Dim the laptop panel after five minutes of external monitor use](https://github.com/sametcn99/dotfiles/commit/3bf7b95f4c3482fb87e369876510ff70a8ad014c)         | [sametcn99/dotfiles](https://github.com/sametcn99/dotfiles) | Dec 18, 2026 |
-| Pushed 1 commit to &#x60;main&#x60;: [Keep the Glassy Black wallpaper local and document the Unsplash link](https://github.com/sametcn99/dotfiles/commit/84ce076679d754928f2ab3e97a56955fef77c5be)    | [sametcn99/dotfiles](https://github.com/sametcn99/dotfiles) | Dec 18, 2026 |
-| Pushed 1 commit to &#x60;main&#x60;: [Use 70% glass, remove menu dimming and link Oleksii Piekhov’s forest...](https://github.com/sametcn99/dotfiles/commit/90232fe426a7cc925fbd1c37a97a6a39b6a6cdc7) | [sametcn99/dotfiles](https://github.com/sametcn99/dotfiles) | Dec 18, 2026 |
-| Pushed 1 commit to &#x60;main&#x60;: [feat(web): descend from peaks to lakeshore with an opaque demo and a...](https://github.com/sametcn99/HTWind/commit/364e1367f17339148af1a4d3ffc08cc33fa1004c)   | [sametcn99/HTWind](https://github.com/sametcn99/HTWind)     | Dec 18, 2026 |
-| Pushed 1 commit to &#x60;main&#x60;: [feat(web): redesign HTWind landing page with interactive desktop widgets](https://github.com/sametcn99/HTWind/commit/e5158d258a3b69f04dda108ee64fb5b301a206cf)  | [sametcn99/HTWind](https://github.com/sametcn99/HTWind)     | Dec 17, 2026 |
+| Activity                                                                                                                                                                                                             | Repository                                                                                |     Date     |
+| :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :---------------------------------------------------------------------------------------- | :----------: |
+| Pushed 1 commit to &#x60;main&#x60;: [Add four missing project SVG covers and check published cover responses](https://github.com/sametcn99/personal-website-blazor/commit/0ec3d1f20f4c4aaf298735ecc731f226016cf038) | [sametcn99/personal-website-blazor](https://github.com/sametcn99/personal-website-blazor) | Dec 18, 2026 |
+| Pushed 1 commit to &#x60;main&#x60;: [Keep the Omarchy bar background unchanged on double-click](https://github.com/sametcn99/dotfiles/commit/7de24e57e844546cf5f7cb9355d37ec7c5c531d9)                              | [sametcn99/dotfiles](https://github.com/sametcn99/dotfiles)                               | Dec 18, 2026 |
+| Pushed 1 commit to &#x60;main&#x60;: [Keep Google Chrome opaque and disable its backdrop blur in Glassy Black](https://github.com/sametcn99/dotfiles/commit/c785bedccb97c7293076b316e8e093cc16517d4f)                | [sametcn99/dotfiles](https://github.com/sametcn99/dotfiles)                               | Dec 18, 2026 |
+| Pushed 1 commit to &#x60;main&#x60;: [Dim the laptop panel after five minutes of external monitor use](https://github.com/sametcn99/dotfiles/commit/3bf7b95f4c3482fb87e369876510ff70a8ad014c)                        | [sametcn99/dotfiles](https://github.com/sametcn99/dotfiles)                               | Dec 18, 2026 |
+| Pushed 1 commit to &#x60;main&#x60;: [Keep the Glassy Black wallpaper local and document the Unsplash link](https://github.com/sametcn99/dotfiles/commit/84ce076679d754928f2ab3e97a56955fef77c5be)                   | [sametcn99/dotfiles](https://github.com/sametcn99/dotfiles)                               | Dec 18, 2026 |
 
 <details>
-  <summary>Show 189 more pushes...</summary>
+  <summary>Show 192 more pushes...</summary>
 
+- **Pushed to &#x60;main&#x60; in [sametcn99/dotfiles](https://github.com/sametcn99/dotfiles): [c785bed...90232fe](https://github.com/sametcn99/dotfiles/compare/c785bedccb97c7293076b316e8e093cc16517d4f...90232fe426a7cc925fbd1c37a97a6a39b6a6cdc7)** _(Dec 18, 2026)_
+- **Pushed to &#x60;main&#x60; in [sametcn99/HTWind](https://github.com/sametcn99/HTWind): [a2363be...364e136](https://github.com/sametcn99/HTWind/compare/a2363be57161f5d441c9ed637d715ac03c3875d0...364e1367f17339148af1a4d3ffc08cc33fa1004c)** _(Dec 18, 2026)_
+- **Pushed to &#x60;main&#x60; in [sametcn99/HTWind](https://github.com/sametcn99/HTWind): [39e95d8...e5158d2](https://github.com/sametcn99/HTWind/compare/39e95d839f280e73e33c96ab22e4b11aa01e5e20...e5158d258a3b69f04dda108ee64fb5b301a206cf)** _(Dec 17, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/HTWind](https://github.com/sametcn99/HTWind): [e5158d2...93e5119](https://github.com/sametcn99/HTWind/compare/e5158d258a3b69f04dda108ee64fb5b301a206cf...93e5119e6cf67bc5af75bf9c91da3f909c10beed)** _(Dec 17, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/dotfiles](https://github.com/sametcn99/dotfiles): [591cadb...825e034](https://github.com/sametcn99/dotfiles/compare/591cadb8a9855b9307d1f0585beadf3a3de3155a...825e034068b7cdad4e1a34da417fb9e171aa5cc5)** _(Dec 18, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/HTWind](https://github.com/sametcn99/HTWind): [c3cd3ee...a2363be](https://github.com/sametcn99/HTWind/compare/c3cd3ee90522edc0fd651b67c7438ab33594b476...a2363be57161f5d441c9ed637d715ac03c3875d0)** _(Dec 18, 2026)_
@@ -422,7 +425,7 @@ Recent public activity across pull requests, discussions, releases, and other op
 | [**topjohnwu/Magisk**](https://github.com/topjohnwu/Magisk)         | Dec 19, 2026 |
 
 <details>
-  <summary>Show 48 more starred repositories...</summary>
+  <summary>Show 45 more starred repositories...</summary>
 
 - **Starred [anthropics/rattle](https://github.com/anthropics/rattle)** _(Dec 18, 2026)_
 - **Starred [bluesky-social/pds](https://github.com/bluesky-social/pds)** _(Dec 18, 2026)_
@@ -469,9 +472,6 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Starred [tornikegomareli/omarchy-spaces](https://github.com/tornikegomareli/omarchy-spaces)** _(Dec 5, 2026)_
 - **Starred [jankeesvw/omarchy-notification-center](https://github.com/jankeesvw/omarchy-notification-center)** _(Dec 5, 2026)_
 - **Starred [crmne/omarchy-hyprmoncfg](https://github.com/crmne/omarchy-hyprmoncfg)** _(Dec 5, 2026)_
-- **Starred [jvdp11/omarchy-privacy](https://github.com/jvdp11/omarchy-privacy)** _(Dec 5, 2026)_
-- **Starred [flaviozantut/omarchy-close-confirm](https://github.com/flaviozantut/omarchy-close-confirm)** _(Dec 5, 2026)_
-- **Starred [ericvrp/omarchy-bar-autohide](https://github.com/ericvrp/omarchy-bar-autohide)** _(Dec 5, 2026)_
 
 </details>
 
@@ -503,8 +503,8 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Discussion in [sametcn99/omarchy-bar-scroll](https://github.com/sametcn99/omarchy-bar-scroll)** _(Dec 6, 2026)_
 - **Created branch &#x60;ci/board-connectivity&#x60; in [sametcn99/tahta-kilit](https://github.com/sametcn99/tahta-kilit)** _(Dec 6, 2026)_
 - **Forked [k-eren-k/tahta-kilit](https://github.com/k-eren-k/tahta-kilit) to [sametcn99/tahta-kilit](https://github.com/sametcn99/tahta-kilit)** _(Dec 6, 2026)_
-- **Deleted branch &#x60;fix/acceptance-async-boundaries-20261124&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Dec 5, 2026)_
 - **Deleted branch &#x60;fix/cache-persistence-await-20261124&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Dec 5, 2026)_
+- **Deleted branch &#x60;fix/acceptance-async-boundaries-20261124&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Dec 5, 2026)_
 - **Deleted branch &#x60;dependabot/github_actions/actions-871292981e&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Dec 5, 2026)_
 - **Created branch &#x60;search-field-clear&#x60; in [sametcn99/packageinstaller](https://github.com/sametcn99/packageinstaller)** _(Dec 3, 2026)_
 - **Deleted branch &#x60;dependabot/bun/website/dev-dependencies-0dc227c09d&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Dec 5, 2026)_
@@ -716,15 +716,16 @@ My latest activity on issues, pull requests, and discussions in other public rep
 
 ## Recent Stars and Forks
 
+- **[@mattewid](https://github.com/mattewid)** starred **[tg-bot-studio](https://github.com/sametcn99/tg-bot-studio)** _(Dec 19, 2026)_
 - **[@amandapow](https://github.com/amandapow)** forked **[tg-bot-studio](https://github.com/sametcn99/tg-bot-studio)** _(Dec 16, 2026)_
 - **[@halkynsesimedia](https://github.com/halkynsesimedia)** forked **[tg-bot-studio](https://github.com/sametcn99/tg-bot-studio)** _(Dec 14, 2026)_
 - **[@dxbx100](https://github.com/dxbx100)** starred **[libredirect-mobile](https://github.com/sametcn99/libredirect-mobile)** _(Dec 9, 2026)_
 - **[@PereyraPaula](https://github.com/PereyraPaula)** starred **[computer-science-resources](https://github.com/sametcn99/computer-science-resources)** _(Dec 7, 2026)_
-- **[@tgp520888-ship-it](https://github.com/tgp520888-ship-it)** starred **[tg-bot-studio](https://github.com/sametcn99/tg-bot-studio)** _(Dec 5, 2026)_
 
 <details>
   <summary>Show 15 more stars and forks...</summary>
 
+- **[@tgp520888-ship-it](https://github.com/tgp520888-ship-it)** starred **[tg-bot-studio](https://github.com/sametcn99/tg-bot-studio)** _(Dec 5, 2026)_
 - **[@maelchiotti](https://github.com/maelchiotti)** starred **[vitepress-mermaid-renderer](https://github.com/sametcn99/vitepress-mermaid-renderer)** _(Nov 26, 2026)_
 - **[@oldman20](https://github.com/oldman20)** starred **[libredirect-mobile](https://github.com/sametcn99/libredirect-mobile)** _(Nov 26, 2026)_
 - **[@Petr-Kozlov](https://github.com/Petr-Kozlov)** forked **[tg-bot-studio](https://github.com/sametcn99/tg-bot-studio)** _(Nov 20, 2026)_
@@ -739,7 +740,6 @@ My latest activity on issues, pull requests, and discussions in other public rep
 - **[@kiding](https://github.com/kiding)** starred **[reddit-rss-api](https://github.com/sametcn99/reddit-rss-api)** _(Nov 12, 2026)_
 - **[@Mr-Dazmo](https://github.com/Mr-Dazmo)** starred **[repotruck](https://github.com/sametcn99/repotruck)** _(Nov 12, 2026)_
 - **[@sametcn99](https://github.com/sametcn99)** starred **[rcptx](https://github.com/sametcn99/rcptx)** _(Nov 12, 2026)_
-- **[@sametcn99](https://github.com/sametcn99)** starred **[tcptui](https://github.com/sametcn99/tcptui)** _(Nov 12, 2026)_
 
 </details>
 
