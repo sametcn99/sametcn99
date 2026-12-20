@@ -169,17 +169,22 @@ Recent public activity across pull requests, discussions, releases, and other op
 
 ### Pushes
 
-| Activity                                                                                                                                                                                                              | Repository                                                                                |     Date     |
-| :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :---------------------------------------------------------------------------------------- | :----------: |
-| Pushed 1 commit to &#x60;main&#x60;: [Fade the built-in display to black after ten minutes at the dim level](https://github.com/sametcn99/dotfiles/commit/5d97ae9e769103ba430e7de9a22c9ef647b38f21)                   | [sametcn99/dotfiles](https://github.com/sametcn99/dotfiles)                               | Dec 19, 2026 |
-| Pushed 1 commit to &#x60;main&#x60;: [Refresh 21 project write-ups and add CSBuddy, Catchapage, personal si...](https://github.com/sametcn99/personal-website-blazor/commit/301480e4de4fd18b1848f30aee03b71ebc92a566) | [sametcn99/personal-website-blazor](https://github.com/sametcn99/personal-website-blazor) | Dec 18, 2026 |
-| Pushed 1 commit to &#x60;master&#x60;: [Release 1.0.6 with reliable deliveries and verified database upgrades](https://github.com/sametcn99/tg-bot-studio/commit/e37e27ed6feb6efad28f873c2723a1a96e6e3c47)            | [sametcn99/tg-bot-studio](https://github.com/sametcn99/tg-bot-studio)                     | Dec 19, 2026 |
-| Pushed 1 commit to &#x60;main&#x60;: [Link to repotruck on the Omarchy Plugin Marketplace](https://github.com/sametcn99/repotruck-omarchy/commit/aedebbd10d811a8e35858203a98f2e4b22254b61)                            | [sametcn99/repotruck-omarchy](https://github.com/sametcn99/repotruck-omarchy)             | Dec 18, 2026 |
-| Pushed 1 commit to &#x60;main&#x60;: [Add four missing project SVG covers and check published cover responses](https://github.com/sametcn99/personal-website-blazor/commit/0ec3d1f20f4c4aaf298735ecc731f226016cf038)  | [sametcn99/personal-website-blazor](https://github.com/sametcn99/personal-website-blazor) | Dec 18, 2026 |
+| Activity                                                                                                                                                                                             | Repository                                                  |     Date     |
+| :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :---------------------------------------------------------- | :----------: |
+| Pushed 1 commit to &#x60;main&#x60;: [Release v0.1.5: confirm before discarding unsaved settings](https://github.com/sametcn99/th0ughts/commit/1bf2eca7b79c7e5959f423b2bc18c4c0994c9571)             | [sametcn99/th0ughts](https://github.com/sametcn99/th0ughts) | Dec 18, 2026 |
+| Pushed 1 commit to &#x60;main&#x60;: [Disable Hyprland window borders to prevent drag trails at 160% scaling](https://github.com/sametcn99/dotfiles/commit/720b004a6e0e9af59156e7e23e90f55cb9d27a94) | [sametcn99/dotfiles](https://github.com/sametcn99/dotfiles) | Dec 18, 2026 |
+| Pushed 1 commit to &#x60;master&#x60;: [Preserve VFR timing and make ebook and PDF checks portable](https://github.com/sametcn99/golter/commit/4e7a5134ac3579b99fb5586fe0ec5baed1b43bb1)             | [sametcn99/golter](https://github.com/sametcn99/golter)     | Dec 19, 2026 |
+| Pushed 1 commit to &#x60;main&#x60;: [Update serde_json to 1.0.157 and refresh yanked dependency versions](https://github.com/sametcn99/tcptui/commit/b0c87dfdbeeb0f0861f8187719c037a2e6c097fb)      | [sametcn99/tcptui](https://github.com/sametcn99/tcptui)     | Dec 20, 2026 |
+| Pushed 1 commit to &#x60;main&#x60;: [Fade the laptop panel smoothly when dimming and restoring brightness](https://github.com/sametcn99/dotfiles/commit/18c11c0a0776169ce472fbff2f4eaaaad83f61e8)   | [sametcn99/dotfiles](https://github.com/sametcn99/dotfiles) | Dec 19, 2026 |
 
 <details>
-  <summary>Show 194 more pushes...</summary>
+  <summary>Show 197 more pushes...</summary>
 
+- **Pushed to &#x60;main&#x60; in [sametcn99/dotfiles](https://github.com/sametcn99/dotfiles): [18c11c0...5d97ae9](https://github.com/sametcn99/dotfiles/compare/18c11c0a0776169ce472fbff2f4eaaaad83f61e8...5d97ae9e769103ba430e7de9a22c9ef647b38f21)** _(Dec 19, 2026)_
+- **Pushed to &#x60;main&#x60; in [sametcn99/personal-website-blazor](https://github.com/sametcn99/personal-website-blazor): [690c500...301480e](https://github.com/sametcn99/personal-website-blazor/compare/690c500663366f347b6db02b0ec6554cb8bd43b0...301480e4de4fd18b1848f30aee03b71ebc92a566)** _(Dec 18, 2026)_
+- **Pushed to &#x60;master&#x60; in [sametcn99/tg-bot-studio](https://github.com/sametcn99/tg-bot-studio): [1f74ea5...e37e27e](https://github.com/sametcn99/tg-bot-studio/compare/1f74ea51263a0987b45138a4a1fd3f231a645056...e37e27ed6feb6efad28f873c2723a1a96e6e3c47)** _(Dec 19, 2026)_
+- **Pushed to &#x60;main&#x60; in [sametcn99/repotruck-omarchy](https://github.com/sametcn99/repotruck-omarchy): [14bfdc6...aedebbd](https://github.com/sametcn99/repotruck-omarchy/compare/14bfdc6f170d6b062bd21275c7512bc8238f6954...aedebbd10d811a8e35858203a98f2e4b22254b61)** _(Dec 18, 2026)_
+- **Pushed to &#x60;main&#x60; in [sametcn99/personal-website-blazor](https://github.com/sametcn99/personal-website-blazor): [301480e...0ec3d1f](https://github.com/sametcn99/personal-website-blazor/compare/301480e4de4fd18b1848f30aee03b71ebc92a566...0ec3d1f20f4c4aaf298735ecc731f226016cf038)** _(Dec 18, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/dotfiles](https://github.com/sametcn99/dotfiles): [720b004...7de24e5](https://github.com/sametcn99/dotfiles/compare/720b004a6e0e9af59156e7e23e90f55cb9d27a94...7de24e57e844546cf5f7cb9355d37ec7c5c531d9)** _(Dec 18, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/dotfiles](https://github.com/sametcn99/dotfiles): [778b69f...c785bed](https://github.com/sametcn99/dotfiles/compare/778b69fccdab3c5d3c387410f78ebec71f978328...c785bedccb97c7293076b316e8e093cc16517d4f)** _(Dec 18, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/dotfiles](https://github.com/sametcn99/dotfiles): [84ce076...3bf7b95](https://github.com/sametcn99/dotfiles/compare/84ce076679d754928f2ab3e97a56955fef77c5be...3bf7b95f4c3482fb87e369876510ff70a8ad014c)** _(Dec 18, 2026)_
@@ -372,8 +377,6 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Pushed to &#x60;main&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [e7b5de0...1dafe8c](https://github.com/sametcn99/repotruck/compare/e7b5de08b1993bcb8b4b6902fe2db83a0b3ff4de...1dafe8c41a3c4cae02317a6b49a3c5cc207b9c2e)** _(Dec 5, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/repotruck-omarchy](https://github.com/sametcn99/repotruck-omarchy): [2784355...48d6346](https://github.com/sametcn99/repotruck-omarchy/compare/2784355de326e674e95f73e9dc803e4ce6b1611d...48d63464043d055c30822fccbcb791f5f000b495)** _(Dec 5, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [6d2cee3...c2f2bd9](https://github.com/sametcn99/repotruck/compare/6d2cee381248f27ca81b563412eddec44d958c0c...c2f2bd93a2b396f6b10c40ffdbc2a3619697473b)** _(Dec 4, 2026)_
-- **Pushed to &#x60;master&#x60; in [sametcn99/tg-bot-studio](https://github.com/sametcn99/tg-bot-studio): [b04b47b...ec1e52d](https://github.com/sametcn99/tg-bot-studio/compare/b04b47b0def8df7df82849f89a4fa8505a7a1a00...ec1e52d57a15613c8d52f3830fd20e482a34799c)** _(Dec 5, 2026)_
-- **Pushed to &#x60;master&#x60; in [sametcn99/tg-bot-studio](https://github.com/sametcn99/tg-bot-studio): [47eb006...ced6493](https://github.com/sametcn99/tg-bot-studio/compare/47eb0065b7a867041da9c4c43ff549e30e5c455b...ced6493acee7eb0102679e58ab2ce34951ba7d01)** _(Dec 5, 2026)_
 
 </details>
 
@@ -419,17 +422,20 @@ Recent public activity across pull requests, discussions, releases, and other op
 
 ### Starred Repositories
 
-| Repository                                                          |   Starred    |
-| :------------------------------------------------------------------ | :----------: |
-| [**evanw/esbuild**](https://github.com/evanw/esbuild)               | Dec 20, 2026 |
-| [**mattpocock/skills**](https://github.com/mattpocock/skills)       | Dec 19, 2026 |
-| [**yuliskov/SmartTube**](https://github.com/yuliskov/SmartTube)     | Dec 19, 2026 |
-| [**ItosEO/Metric**](https://github.com/ItosEO/Metric)               | Dec 19, 2026 |
-| [**Droid-Deck/DroidDeck**](https://github.com/Droid-Deck/DroidDeck) | Dec 19, 2026 |
+| Repository                                                    |   Starred    |
+| :------------------------------------------------------------ | :----------: |
+| [**outline/tiley**](https://github.com/outline/tiley)         | Dec 20, 2026 |
+| [**outline/outline**](https://github.com/outline/outline)     | Dec 20, 2026 |
+| [**microsoft/Agensh**](https://github.com/microsoft/Agensh)   | Dec 20, 2026 |
+| [**evanw/esbuild**](https://github.com/evanw/esbuild)         | Dec 20, 2026 |
+| [**mattpocock/skills**](https://github.com/mattpocock/skills) | Dec 19, 2026 |
 
 <details>
-  <summary>Show 42 more starred repositories...</summary>
+  <summary>Show 40 more starred repositories...</summary>
 
+- **Starred [yuliskov/SmartTube](https://github.com/yuliskov/SmartTube)** _(Dec 19, 2026)_
+- **Starred [ItosEO/Metric](https://github.com/ItosEO/Metric)** _(Dec 19, 2026)_
+- **Starred [Droid-Deck/DroidDeck](https://github.com/Droid-Deck/DroidDeck)** _(Dec 19, 2026)_
 - **Starred [topjohnwu/Magisk](https://github.com/topjohnwu/Magisk)** _(Dec 19, 2026)_
 - **Starred [anthropics/rattle](https://github.com/anthropics/rattle)** _(Dec 18, 2026)_
 - **Starred [bluesky-social/pds](https://github.com/bluesky-social/pds)** _(Dec 18, 2026)_
@@ -467,11 +473,6 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Starred [TheLinuxITGuy/Toolbox](https://github.com/TheLinuxITGuy/Toolbox)** _(Dec 5, 2026)_
 - **Starred [apex-compute/ANR](https://github.com/apex-compute/ANR)** _(Dec 5, 2026)_
 - **Starred [GreyforgeLabs/reprieve](https://github.com/GreyforgeLabs/reprieve)** _(Dec 5, 2026)_
-- **Starred [danjonesio/coolwatch](https://github.com/danjonesio/coolwatch)** _(Dec 5, 2026)_
-- **Starred [jankeesvw/omarchy-github-build-monitor](https://github.com/jankeesvw/omarchy-github-build-monitor)** _(Dec 5, 2026)_
-- **Starred [robzolkos/omarchy-github](https://github.com/robzolkos/omarchy-github)** _(Dec 5, 2026)_
-- **Starred [ipkalid/omarchy-dev-ports](https://github.com/ipkalid/omarchy-dev-ports)** _(Dec 5, 2026)_
-- **Starred [uBruckhaus/omarchy-settings-manager](https://github.com/uBruckhaus/omarchy-settings-manager)** _(Dec 5, 2026)_
 
 </details>
 
@@ -486,7 +487,7 @@ Recent public activity across pull requests, discussions, releases, and other op
 | Labeled issue [#5](https://github.com/sametcn99/computer-science-resources/issues/5) | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 14, 2026 |
 
 <details>
-  <summary>Show 22 more other activity...</summary>
+  <summary>Show 21 more other activity...</summary>
 
 - **Labeled issue [#6](https://github.com/sametcn99/computer-science-resources/issues/6) in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources)** _(Dec 14, 2026)_
 - **Labeled issue [#6](https://github.com/sametcn99/computer-science-resources/issues/6) in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources)** _(Dec 14, 2026)_
@@ -509,7 +510,6 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Created branch &#x60;search-field-clear&#x60; in [sametcn99/packageinstaller](https://github.com/sametcn99/packageinstaller)** _(Dec 3, 2026)_
 - **Deleted branch &#x60;dependabot/bun/website/dev-dependencies-0dc227c09d&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Dec 5, 2026)_
 - **Forked [traycerai/traycer](https://github.com/traycerai/traycer) to [sametcn99/traycer](https://github.com/sametcn99/traycer)** _(Dec 5, 2026)_
-- **Opened issue [#4881](https://github.com/traycerai/traycer/issues/4881) in [traycerai/traycer](https://github.com/traycerai/traycer)** _(Dec 5, 2026)_
 
 </details>
 
