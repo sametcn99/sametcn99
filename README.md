@@ -169,17 +169,19 @@ Recent public activity across pull requests, discussions, releases, and other op
 
 ### Pushes
 
-| Activity                                                                                                                                                                                             | Repository                                                  |     Date     |
-| :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :---------------------------------------------------------- | :----------: |
-| Pushed 1 commit to &#x60;main&#x60;: [Release v0.1.5: confirm before discarding unsaved settings](https://github.com/sametcn99/th0ughts/commit/1bf2eca7b79c7e5959f423b2bc18c4c0994c9571)             | [sametcn99/th0ughts](https://github.com/sametcn99/th0ughts) | Dec 18, 2026 |
-| Pushed 1 commit to &#x60;main&#x60;: [Disable Hyprland window borders to prevent drag trails at 160% scaling](https://github.com/sametcn99/dotfiles/commit/720b004a6e0e9af59156e7e23e90f55cb9d27a94) | [sametcn99/dotfiles](https://github.com/sametcn99/dotfiles) | Dec 18, 2026 |
-| Pushed 1 commit to &#x60;master&#x60;: [Preserve VFR timing and make ebook and PDF checks portable](https://github.com/sametcn99/golter/commit/4e7a5134ac3579b99fb5586fe0ec5baed1b43bb1)             | [sametcn99/golter](https://github.com/sametcn99/golter)     | Dec 19, 2026 |
-| Pushed 1 commit to &#x60;main&#x60;: [Update serde_json to 1.0.157 and refresh yanked dependency versions](https://github.com/sametcn99/tcptui/commit/b0c87dfdbeeb0f0861f8187719c037a2e6c097fb)      | [sametcn99/tcptui](https://github.com/sametcn99/tcptui)     | Dec 20, 2026 |
-| Pushed 1 commit to &#x60;main&#x60;: [Fade the laptop panel smoothly when dimming and restoring brightness](https://github.com/sametcn99/dotfiles/commit/18c11c0a0776169ce472fbff2f4eaaaad83f61e8)   | [sametcn99/dotfiles](https://github.com/sametcn99/dotfiles) | Dec 19, 2026 |
+| Activity                                                                                                                                                                                                 | Repository                                                                                      |     Date     |
+| :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :---------------------------------------------------------------------------------------------- | :----------: |
+| Pushed 1 commit to &#x60;main&#x60;: [Improve catalog SEO, study paths and internal navigation](https://github.com/sametcn99/computer-science-resources/commit/47ee01e2e17aa5c961ac156e2171be1fb625aeb0) | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 19, 2026 |
+| Pushed 1 commit to &#x60;master&#x60;: [Validate conversion outputs and harden all 154 file conversion routes](https://github.com/sametcn99/golter/commit/87b256fe893f5b735866bc73e2d79f6515625c6b)      | [sametcn99/golter](https://github.com/sametcn99/golter)                                         | Dec 19, 2026 |
+| Pushed 1 commit to &#x60;main&#x60;: [Release v0.1.5: confirm before discarding unsaved settings](https://github.com/sametcn99/th0ughts/commit/1bf2eca7b79c7e5959f423b2bc18c4c0994c9571)                 | [sametcn99/th0ughts](https://github.com/sametcn99/th0ughts)                                     | Dec 18, 2026 |
+| Pushed 1 commit to &#x60;main&#x60;: [Disable Hyprland window borders to prevent drag trails at 160% scaling](https://github.com/sametcn99/dotfiles/commit/720b004a6e0e9af59156e7e23e90f55cb9d27a94)     | [sametcn99/dotfiles](https://github.com/sametcn99/dotfiles)                                     | Dec 18, 2026 |
+| Pushed 1 commit to &#x60;master&#x60;: [Preserve VFR timing and make ebook and PDF checks portable](https://github.com/sametcn99/golter/commit/4e7a5134ac3579b99fb5586fe0ec5baed1b43bb1)                 | [sametcn99/golter](https://github.com/sametcn99/golter)                                         | Dec 19, 2026 |
 
 <details>
-  <summary>Show 197 more pushes...</summary>
+  <summary>Show 199 more pushes...</summary>
 
+- **Pushed to &#x60;main&#x60; in [sametcn99/tcptui](https://github.com/sametcn99/tcptui): [d41e7d1...b0c87df](https://github.com/sametcn99/tcptui/compare/d41e7d1c58fe049f81336b7980aecdd86eb2a024...b0c87dfdbeeb0f0861f8187719c037a2e6c097fb)** _(Dec 20, 2026)_
+- **Pushed to &#x60;main&#x60; in [sametcn99/dotfiles](https://github.com/sametcn99/dotfiles): [7de24e5...18c11c0](https://github.com/sametcn99/dotfiles/compare/7de24e57e844546cf5f7cb9355d37ec7c5c531d9...18c11c0a0776169ce472fbff2f4eaaaad83f61e8)** _(Dec 19, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/dotfiles](https://github.com/sametcn99/dotfiles): [18c11c0...5d97ae9](https://github.com/sametcn99/dotfiles/compare/18c11c0a0776169ce472fbff2f4eaaaad83f61e8...5d97ae9e769103ba430e7de9a22c9ef647b38f21)** _(Dec 19, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/personal-website-blazor](https://github.com/sametcn99/personal-website-blazor): [690c500...301480e](https://github.com/sametcn99/personal-website-blazor/compare/690c500663366f347b6db02b0ec6554cb8bd43b0...301480e4de4fd18b1848f30aee03b71ebc92a566)** _(Dec 18, 2026)_
 - **Pushed to &#x60;master&#x60; in [sametcn99/tg-bot-studio](https://github.com/sametcn99/tg-bot-studio): [1f74ea5...e37e27e](https://github.com/sametcn99/tg-bot-studio/compare/1f74ea51263a0987b45138a4a1fd3f231a645056...e37e27ed6feb6efad28f873c2723a1a96e6e3c47)** _(Dec 19, 2026)_
@@ -389,14 +391,6 @@ Recent public activity across pull requests, discussions, releases, and other op
 | Merged pull request [#1: TahtaKilit bağlantı sorunlarının teşhisi, güvenilir kilit komutları,...](https://github.com/k-eren-k/tahta-kilit/pull/1)                  | [k-eren-k/tahta-kilit](https://github.com/k-eren-k/tahta-kilit)                                 | Dec 7, 2026  |
 | Opened pull request [#1: TahtaKilit bağlantı sorunlarının teşhisi, güvenilir kilit komutları,...](https://github.com/k-eren-k/tahta-kilit/pull/1)                  | [k-eren-k/tahta-kilit](https://github.com/k-eren-k/tahta-kilit)                                 | Dec 6, 2026  |
 | Opened pull request [#4904: Add native Arch Linux packaging for Traycer Desktop](https://github.com/traycerai/traycer/pull/4904)                                   | [traycerai/traycer](https://github.com/traycerai/traycer)                                       | Dec 5, 2026  |
-
-<details>
-  <summary>Show 2 more pull requests...</summary>
-
-- **Merged pull request [#29: Support the repotruck Omarchy widget](https://github.com/sametcn99/repotruck/pull/29) in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Dec 5, 2026)_
-- **Opened pull request [#29: Support the repotruck Omarchy widget](https://github.com/sametcn99/repotruck/pull/29) in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Dec 5, 2026)_
-
-</details>
 
 ### Comments
 
