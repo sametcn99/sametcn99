@@ -169,17 +169,19 @@ Recent public activity across pull requests, discussions, releases, and other op
 
 ### Pushes
 
-| Activity                                                                                                                                                                                                 | Repository                                                                                      |     Date     |
-| :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :---------------------------------------------------------------------------------------------- | :----------: |
-| Pushed 1 commit to &#x60;main&#x60;: [Improve catalog SEO, study paths and internal navigation](https://github.com/sametcn99/computer-science-resources/commit/47ee01e2e17aa5c961ac156e2171be1fb625aeb0) | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 19, 2026 |
-| Pushed 1 commit to &#x60;master&#x60;: [Validate conversion outputs and harden all 154 file conversion routes](https://github.com/sametcn99/golter/commit/87b256fe893f5b735866bc73e2d79f6515625c6b)      | [sametcn99/golter](https://github.com/sametcn99/golter)                                         | Dec 19, 2026 |
-| Pushed 1 commit to &#x60;main&#x60;: [Release v0.1.5: confirm before discarding unsaved settings](https://github.com/sametcn99/th0ughts/commit/1bf2eca7b79c7e5959f423b2bc18c4c0994c9571)                 | [sametcn99/th0ughts](https://github.com/sametcn99/th0ughts)                                     | Dec 18, 2026 |
-| Pushed 1 commit to &#x60;main&#x60;: [Disable Hyprland window borders to prevent drag trails at 160% scaling](https://github.com/sametcn99/dotfiles/commit/720b004a6e0e9af59156e7e23e90f55cb9d27a94)     | [sametcn99/dotfiles](https://github.com/sametcn99/dotfiles)                                     | Dec 18, 2026 |
-| Pushed 1 commit to &#x60;master&#x60;: [Preserve VFR timing and make ebook and PDF checks portable](https://github.com/sametcn99/golter/commit/4e7a5134ac3579b99fb5586fe0ec5baed1b43bb1)                 | [sametcn99/golter](https://github.com/sametcn99/golter)                                         | Dec 19, 2026 |
+| Activity                                                                                                                                                                                                        | Repository                                                                                      |     Date     |
+| :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :---------------------------------------------------------------------------------------------- | :----------: |
+| Pushed 1 commit to &#x60;main&#x60;: [Make Film Wrapped design each recap from scratch and default to English](https://github.com/sametcn99/film-wrapped-2026/commit/b319b5e64e1321dc2c5b5a0c14d7d7f296f17277)  | [sametcn99/film-wrapped-2026](https://github.com/sametcn99/film-wrapped-2026)                   | Dec 19, 2026 |
+| Pushed 1 commit to &#x60;main&#x60;: [Link to Bar Scroll on the Omarchy Plugin Marketplace from the README...](https://github.com/sametcn99/omarchy-bar-scroll/commit/1ca59fd3f00f4d6ab7f8ffe962566ae0006201eb) | [sametcn99/omarchy-bar-scroll](https://github.com/sametcn99/omarchy-bar-scroll)                 | Dec 18, 2026 |
+| Pushed 1 commit to &#x60;main&#x60;: [Improve catalog SEO, study paths and internal navigation](https://github.com/sametcn99/computer-science-resources/commit/47ee01e2e17aa5c961ac156e2171be1fb625aeb0)        | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 19, 2026 |
+| Pushed 1 commit to &#x60;master&#x60;: [Validate conversion outputs and harden all 154 file conversion routes](https://github.com/sametcn99/golter/commit/87b256fe893f5b735866bc73e2d79f6515625c6b)             | [sametcn99/golter](https://github.com/sametcn99/golter)                                         | Dec 19, 2026 |
+| Pushed 1 commit to &#x60;main&#x60;: [Release v0.1.5: confirm before discarding unsaved settings](https://github.com/sametcn99/th0ughts/commit/1bf2eca7b79c7e5959f423b2bc18c4c0994c9571)                        | [sametcn99/th0ughts](https://github.com/sametcn99/th0ughts)                                     | Dec 18, 2026 |
 
 <details>
-  <summary>Show 199 more pushes...</summary>
+  <summary>Show 201 more pushes...</summary>
 
+- **Pushed to &#x60;main&#x60; in [sametcn99/dotfiles](https://github.com/sametcn99/dotfiles): [825e034...720b004](https://github.com/sametcn99/dotfiles/compare/825e034068b7cdad4e1a34da417fb9e171aa5cc5...720b004a6e0e9af59156e7e23e90f55cb9d27a94)** _(Dec 18, 2026)_
+- **Pushed to &#x60;master&#x60; in [sametcn99/golter](https://github.com/sametcn99/golter): [87b256f...4e7a513](https://github.com/sametcn99/golter/compare/87b256fe893f5b735866bc73e2d79f6515625c6b...4e7a5134ac3579b99fb5586fe0ec5baed1b43bb1)** _(Dec 19, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/tcptui](https://github.com/sametcn99/tcptui): [d41e7d1...b0c87df](https://github.com/sametcn99/tcptui/compare/d41e7d1c58fe049f81336b7980aecdd86eb2a024...b0c87dfdbeeb0f0861f8187719c037a2e6c097fb)** _(Dec 20, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/dotfiles](https://github.com/sametcn99/dotfiles): [7de24e5...18c11c0](https://github.com/sametcn99/dotfiles/compare/7de24e57e844546cf5f7cb9355d37ec7c5c531d9...18c11c0a0776169ce472fbff2f4eaaaad83f61e8)** _(Dec 19, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/dotfiles](https://github.com/sametcn99/dotfiles): [18c11c0...5d97ae9](https://github.com/sametcn99/dotfiles/compare/18c11c0a0776169ce472fbff2f4eaaaad83f61e8...5d97ae9e769103ba430e7de9a22c9ef647b38f21)** _(Dec 19, 2026)_
@@ -390,7 +392,6 @@ Recent public activity across pull requests, discussions, releases, and other op
 | Opened pull request [#3: Isolate Hosted RSS secrets and add Private Connections with encrypted...](https://github.com/sametcn99/computer-science-resources/pull/3) | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 12, 2026 |
 | Merged pull request [#1: TahtaKilit bağlantı sorunlarının teşhisi, güvenilir kilit komutları,...](https://github.com/k-eren-k/tahta-kilit/pull/1)                  | [k-eren-k/tahta-kilit](https://github.com/k-eren-k/tahta-kilit)                                 | Dec 7, 2026  |
 | Opened pull request [#1: TahtaKilit bağlantı sorunlarının teşhisi, güvenilir kilit komutları,...](https://github.com/k-eren-k/tahta-kilit/pull/1)                  | [k-eren-k/tahta-kilit](https://github.com/k-eren-k/tahta-kilit)                                 | Dec 6, 2026  |
-| Opened pull request [#4904: Add native Arch Linux packaging for Traycer Desktop](https://github.com/traycerai/traycer/pull/4904)                                   | [traycerai/traycer](https://github.com/traycerai/traycer)                                       | Dec 5, 2026  |
 
 ### Comments
 
@@ -425,7 +426,7 @@ Recent public activity across pull requests, discussions, releases, and other op
 | [**mattpocock/skills**](https://github.com/mattpocock/skills) | Dec 19, 2026 |
 
 <details>
-  <summary>Show 40 more starred repositories...</summary>
+  <summary>Show 39 more starred repositories...</summary>
 
 - **Starred [yuliskov/SmartTube](https://github.com/yuliskov/SmartTube)** _(Dec 19, 2026)_
 - **Starred [ItosEO/Metric](https://github.com/ItosEO/Metric)** _(Dec 19, 2026)_
@@ -466,23 +467,23 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Starred [hugorolimf/omarchy-bar](https://github.com/hugorolimf/omarchy-bar)** _(Dec 6, 2026)_
 - **Starred [TheLinuxITGuy/Toolbox](https://github.com/TheLinuxITGuy/Toolbox)** _(Dec 5, 2026)_
 - **Starred [apex-compute/ANR](https://github.com/apex-compute/ANR)** _(Dec 5, 2026)_
-- **Starred [GreyforgeLabs/reprieve](https://github.com/GreyforgeLabs/reprieve)** _(Dec 5, 2026)_
 
 </details>
 
 ### Other Activity
 
-| Activity                                                                             | Repository                                                                                      |     Date     |
-| :----------------------------------------------------------------------------------- | :---------------------------------------------------------------------------------------------- | :----------: |
-| Opened issue [#37](https://github.com/snap24/notification-vault/issues/37)           | [snap24/notification-vault](https://github.com/snap24/notification-vault)                       | Dec 19, 2026 |
-| Deleted branch &#x60;fix/issue-9-launcher-widget-removal&#x60;                       | [sametcn99/HTWind](https://github.com/sametcn99/HTWind)                                         | Dec 18, 2026 |
-| Public                                                                               | [sametcn99/website-feed-check](https://github.com/sametcn99/website-feed-check)                 | Dec 17, 2026 |
-| Closed issue [#13](https://github.com/sametcn99/libredirect-mobile/issues/13)        | [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile)                 | Dec 15, 2026 |
-| Labeled issue [#5](https://github.com/sametcn99/computer-science-resources/issues/5) | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 14, 2026 |
+| Activity                                                                      | Repository                                                                      |     Date     |
+| :---------------------------------------------------------------------------- | :------------------------------------------------------------------------------ | :----------: |
+| Created branch &#x60;main&#x60;                                               | [sametcn99/film-wrapped-2026](https://github.com/sametcn99/film-wrapped-2026)   | Dec 19, 2026 |
+| Opened issue [#37](https://github.com/snap24/notification-vault/issues/37)    | [snap24/notification-vault](https://github.com/snap24/notification-vault)       | Dec 19, 2026 |
+| Deleted branch &#x60;fix/issue-9-launcher-widget-removal&#x60;                | [sametcn99/HTWind](https://github.com/sametcn99/HTWind)                         | Dec 18, 2026 |
+| Public                                                                        | [sametcn99/website-feed-check](https://github.com/sametcn99/website-feed-check) | Dec 17, 2026 |
+| Closed issue [#13](https://github.com/sametcn99/libredirect-mobile/issues/13) | [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile) | Dec 15, 2026 |
 
 <details>
   <summary>Show 21 more other activity...</summary>
 
+- **Labeled issue [#5](https://github.com/sametcn99/computer-science-resources/issues/5) in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources)** _(Dec 14, 2026)_
 - **Labeled issue [#6](https://github.com/sametcn99/computer-science-resources/issues/6) in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources)** _(Dec 14, 2026)_
 - **Labeled issue [#6](https://github.com/sametcn99/computer-science-resources/issues/6) in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources)** _(Dec 14, 2026)_
 - **Labeled issue [#5](https://github.com/sametcn99/computer-science-resources/issues/5) in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources)** _(Dec 14, 2026)_
@@ -498,12 +499,11 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Discussion in [sametcn99/omarchy-bar-scroll](https://github.com/sametcn99/omarchy-bar-scroll)** _(Dec 6, 2026)_
 - **Created branch &#x60;ci/board-connectivity&#x60; in [sametcn99/tahta-kilit](https://github.com/sametcn99/tahta-kilit)** _(Dec 6, 2026)_
 - **Forked [k-eren-k/tahta-kilit](https://github.com/k-eren-k/tahta-kilit) to [sametcn99/tahta-kilit](https://github.com/sametcn99/tahta-kilit)** _(Dec 6, 2026)_
-- **Deleted branch &#x60;fix/cache-persistence-await-20261124&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Dec 5, 2026)_
 - **Deleted branch &#x60;fix/acceptance-async-boundaries-20261124&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Dec 5, 2026)_
+- **Deleted branch &#x60;fix/cache-persistence-await-20261124&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Dec 5, 2026)_
 - **Deleted branch &#x60;dependabot/github_actions/actions-871292981e&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Dec 5, 2026)_
 - **Created branch &#x60;search-field-clear&#x60; in [sametcn99/packageinstaller](https://github.com/sametcn99/packageinstaller)** _(Dec 3, 2026)_
 - **Deleted branch &#x60;dependabot/bun/website/dev-dependencies-0dc227c09d&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Dec 5, 2026)_
-- **Forked [traycerai/traycer](https://github.com/traycerai/traycer) to [sametcn99/traycer](https://github.com/sametcn99/traycer)** _(Dec 5, 2026)_
 
 </details>
 
