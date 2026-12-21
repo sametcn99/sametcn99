@@ -169,17 +169,20 @@ Recent public activity across pull requests, discussions, releases, and other op
 
 ### Pushes
 
-| Activity                                                                                                                                                                                                        | Repository                                                                                      |     Date     |
-| :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :---------------------------------------------------------------------------------------------- | :----------: |
-| Pushed 1 commit to &#x60;main&#x60;: [Make Film Wrapped design each recap from scratch and default to English](https://github.com/sametcn99/film-wrapped-2026/commit/b319b5e64e1321dc2c5b5a0c14d7d7f296f17277)  | [sametcn99/film-wrapped-2026](https://github.com/sametcn99/film-wrapped-2026)                   | Dec 19, 2026 |
-| Pushed 1 commit to &#x60;main&#x60;: [Link to Bar Scroll on the Omarchy Plugin Marketplace from the README...](https://github.com/sametcn99/omarchy-bar-scroll/commit/1ca59fd3f00f4d6ab7f8ffe962566ae0006201eb) | [sametcn99/omarchy-bar-scroll](https://github.com/sametcn99/omarchy-bar-scroll)                 | Dec 18, 2026 |
-| Pushed 1 commit to &#x60;main&#x60;: [Improve catalog SEO, study paths and internal navigation](https://github.com/sametcn99/computer-science-resources/commit/47ee01e2e17aa5c961ac156e2171be1fb625aeb0)        | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 19, 2026 |
-| Pushed 1 commit to &#x60;master&#x60;: [Validate conversion outputs and harden all 154 file conversion routes](https://github.com/sametcn99/golter/commit/87b256fe893f5b735866bc73e2d79f6515625c6b)             | [sametcn99/golter](https://github.com/sametcn99/golter)                                         | Dec 19, 2026 |
-| Pushed 1 commit to &#x60;main&#x60;: [Release v0.1.5: confirm before discarding unsaved settings](https://github.com/sametcn99/th0ughts/commit/1bf2eca7b79c7e5959f423b2bc18c4c0994c9571)                        | [sametcn99/th0ughts](https://github.com/sametcn99/th0ughts)                                     | Dec 18, 2026 |
+| Activity                                                                                                                                                                                                              | Repository                                                                                |     Date     |
+| :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :---------------------------------------------------------------------------------------- | :----------: |
+| Pushed 1 commit to &#x60;main&#x60;: [feat: generate Open in app support for eligible services in v1.4.2](https://github.com/sametcn99/libredirect-mobile/commit/34ad3af455f5829bce6f160ae5e87ba50e2e952b)            | [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile)           | Dec 20, 2026 |
+| Pushed 1 commit to &#x60;main&#x60;: [Restore Blazor assets before Razor sources are copied and require the...](https://github.com/sametcn99/personal-website-blazor/commit/8fc6ef03dd63807be4d773bcf6868ce7441e9c67) | [sametcn99/personal-website-blazor](https://github.com/sametcn99/personal-website-blazor) | Dec 20, 2026 |
+| Pushed 1 commit to &#x60;master&#x60;: [Track incomplete scheduler deliveries and retry only outstanding mess...](https://github.com/sametcn99/tg-bot-studio/commit/9821ad581f5355816da8985200bcaa05811e7d9b)         | [sametcn99/tg-bot-studio](https://github.com/sametcn99/tg-bot-studio)                     | Dec 20, 2026 |
+| Pushed 1 commit to &#x60;main&#x60;: [Make Film Wrapped design each recap from scratch and default to English](https://github.com/sametcn99/film-wrapped-2026/commit/b319b5e64e1321dc2c5b5a0c14d7d7f296f17277)        | [sametcn99/film-wrapped-2026](https://github.com/sametcn99/film-wrapped-2026)             | Dec 19, 2026 |
+| Pushed 1 commit to &#x60;main&#x60;: [Link to Bar Scroll on the Omarchy Plugin Marketplace from the README...](https://github.com/sametcn99/omarchy-bar-scroll/commit/1ca59fd3f00f4d6ab7f8ffe962566ae0006201eb)       | [sametcn99/omarchy-bar-scroll](https://github.com/sametcn99/omarchy-bar-scroll)           | Dec 18, 2026 |
 
 <details>
-  <summary>Show 201 more pushes...</summary>
+  <summary>Show 203 more pushes...</summary>
 
+- **Pushed to &#x60;main&#x60; in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources): [f26c75d...47ee01e](https://github.com/sametcn99/computer-science-resources/compare/f26c75de3dc9bf2aaa30b8260f2528157eae2b5c...47ee01e2e17aa5c961ac156e2171be1fb625aeb0)** _(Dec 19, 2026)_
+- **Pushed to &#x60;master&#x60; in [sametcn99/golter](https://github.com/sametcn99/golter): [be4a5fa...87b256f](https://github.com/sametcn99/golter/compare/be4a5fa0ec4a04dcfddb8798f47363a5c57906cd...87b256fe893f5b735866bc73e2d79f6515625c6b)** _(Dec 19, 2026)_
+- **Pushed to &#x60;main&#x60; in [sametcn99/th0ughts](https://github.com/sametcn99/th0ughts): [028ed46...1bf2eca](https://github.com/sametcn99/th0ughts/compare/028ed4619f0dc1092937e2042df9053f3eeaad4a...1bf2eca7b79c7e5959f423b2bc18c4c0994c9571)** _(Dec 18, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/dotfiles](https://github.com/sametcn99/dotfiles): [825e034...720b004](https://github.com/sametcn99/dotfiles/compare/825e034068b7cdad4e1a34da417fb9e171aa5cc5...720b004a6e0e9af59156e7e23e90f55cb9d27a94)** _(Dec 18, 2026)_
 - **Pushed to &#x60;master&#x60; in [sametcn99/golter](https://github.com/sametcn99/golter): [87b256f...4e7a513](https://github.com/sametcn99/golter/compare/87b256fe893f5b735866bc73e2d79f6515625c6b...4e7a5134ac3579b99fb5586fe0ec5baed1b43bb1)** _(Dec 19, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/tcptui](https://github.com/sametcn99/tcptui): [d41e7d1...b0c87df](https://github.com/sametcn99/tcptui/compare/d41e7d1c58fe049f81336b7980aecdd86eb2a024...b0c87dfdbeeb0f0861f8187719c037a2e6c097fb)** _(Dec 20, 2026)_
@@ -380,7 +383,6 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Pushed to &#x60;main&#x60; in [sametcn99/repotruck-omarchy](https://github.com/sametcn99/repotruck-omarchy): [48d6346...a7dfc7b](https://github.com/sametcn99/repotruck-omarchy/compare/48d63464043d055c30822fccbcb791f5f000b495...a7dfc7b51430872c5f2c61cef03ef57e73bade65)** _(Dec 5, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [e7b5de0...1dafe8c](https://github.com/sametcn99/repotruck/compare/e7b5de08b1993bcb8b4b6902fe2db83a0b3ff4de...1dafe8c41a3c4cae02317a6b49a3c5cc207b9c2e)** _(Dec 5, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/repotruck-omarchy](https://github.com/sametcn99/repotruck-omarchy): [2784355...48d6346](https://github.com/sametcn99/repotruck-omarchy/compare/2784355de326e674e95f73e9dc803e4ce6b1611d...48d63464043d055c30822fccbcb791f5f000b495)** _(Dec 5, 2026)_
-- **Pushed to &#x60;main&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [6d2cee3...c2f2bd9](https://github.com/sametcn99/repotruck/compare/6d2cee381248f27ca81b563412eddec44d958c0c...c2f2bd93a2b396f6b10c40ffdbc2a3619697473b)** _(Dec 4, 2026)_
 
 </details>
 
@@ -426,7 +428,7 @@ Recent public activity across pull requests, discussions, releases, and other op
 | [**mattpocock/skills**](https://github.com/mattpocock/skills) | Dec 19, 2026 |
 
 <details>
-  <summary>Show 39 more starred repositories...</summary>
+  <summary>Show 37 more starred repositories...</summary>
 
 - **Starred [yuliskov/SmartTube](https://github.com/yuliskov/SmartTube)** _(Dec 19, 2026)_
 - **Starred [ItosEO/Metric](https://github.com/ItosEO/Metric)** _(Dec 19, 2026)_
@@ -465,8 +467,6 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Starred [OpenBMB/MiniCPM](https://github.com/OpenBMB/MiniCPM)** _(Dec 6, 2026)_
 - **Starred [peternaame-boop/ytm-player](https://github.com/peternaame-boop/ytm-player)** _(Dec 6, 2026)_
 - **Starred [hugorolimf/omarchy-bar](https://github.com/hugorolimf/omarchy-bar)** _(Dec 6, 2026)_
-- **Starred [TheLinuxITGuy/Toolbox](https://github.com/TheLinuxITGuy/Toolbox)** _(Dec 5, 2026)_
-- **Starred [apex-compute/ANR](https://github.com/apex-compute/ANR)** _(Dec 5, 2026)_
 
 </details>
 
