@@ -35,7 +35,7 @@
 | [**libredirect-mobile**](https://github.com/sametcn99/libredirect-mobile)                 | Route Android links for YouTube, Reddit and X to privacy-friendly frontends such as Invidious and R… |   Kotlin   |   ★ 5 | Dec 20, 2026 | [Repo](https://github.com/sametcn99/libredirect-mobile)                                                                                  |
 | [**computer-science-resources**](https://github.com/sametcn99/computer-science-resources) | CSBuddy is a searchable computer science archive and RSS reader. Discover personal engineering blog… | TypeScript |   ★ 2 | Dec 19, 2026 | [Repo](https://github.com/sametcn99/computer-science-resources) · [Demo](https://csbuddy.dev)                                            |
 | [**gotify-web-extension**](https://github.com/sametcn99/gotify-web-extension)             | Read messages from a self-hosted Gotify server in Chrome, Edge or Firefox. Filter the inbox by appl… | TypeScript |   ★ 2 | Oct 26, 2026 | [Repo](https://github.com/sametcn99/gotify-web-extension)                                                                                |
-| [**tg-bot-studio**](https://github.com/sametcn99/tg-bot-studio)                           | Manage multiple Telegram bots and Mini Apps from a self-hosted dashboard. Configure bot replies, ru… | TypeScript |   ★ 6 | Dec 20, 2026 | [Repo](https://github.com/sametcn99/tg-bot-studio) · [Demo](https://sametcn99.github.io/tg-bot-studio/)                                  |
+| [**tg-bot-studio**](https://github.com/sametcn99/tg-bot-studio)                           | Manage multiple Telegram bots and Mini Apps from a self-hosted dashboard. Configure bot replies, ru… | TypeScript |   ★ 6 | Dec 21, 2026 | [Repo](https://github.com/sametcn99/tg-bot-studio) · [Demo](https://sametcn99.github.io/tg-bot-studio/)                                  |
 | [**tcptui**](https://github.com/sametcn99/tcptui)                                         | Inspect live TCP and UDP endpoints, IPv4 and IPv6 addresses, connection states and owning processes… |    Rust    |   ★ 1 | Dec 20, 2026 | [Repo](https://github.com/sametcn99/tcptui) · [Demo](https://sametcn99.github.io/tcptui/)                                                |
 | [**rcptx**](https://github.com/sametcn99/rcptx)                                           | Inspect mail delivery behavior from a Rust CLI without sending message content. rcptx reports MX re… |    Rust    |   ★ 1 | Nov 12, 2026 | [Repo](https://github.com/sametcn99/rcptx) · [Demo](https://sametcn99.github.io/rcptx/)                                                  |
 
@@ -121,7 +121,7 @@ I publish notes, guides, and project write-ups about software engineering, tooli
 | Metric                    | Value                                    |
 | :------------------------ | :--------------------------------------- |
 | **Total Stars Earned**    | 245                                      |
-| **Commits (7d)**          | 90+                                      |
+| **Commits (7d)**          | 100+                                     |
 | **Total Repositories**    | 99                                       |
 | **Active Repositories**   | 86                                       |
 | **Forked Repositories**   | 13                                       |
@@ -134,17 +134,21 @@ I publish notes, guides, and project write-ups about software engineering, tooli
 
 Recent releases across my repositories:
 
-| Release                                                                                                                    | Repository                                                            |  Published   | Status |
-| :------------------------------------------------------------------------------------------------------------------------- | :-------------------------------------------------------------------- | :----------: | :----: |
-| [**v1.0.8**](https://github.com/sametcn99/tg-bot-studio/releases/tag/v1.0.8) — v1.0.8                                      | [tg-bot-studio](https://github.com/sametcn99/tg-bot-studio)           | Dec 20, 2026 | Stable |
-| [**v0.2.0**](https://github.com/sametcn99/th0ughts/releases/tag/v0.2.0) — v0.2.0                                           | [th0ughts](https://github.com/sametcn99/th0ughts)                     | Dec 20, 2026 | Stable |
-| [**v2026.12.20.020906**](https://github.com/sametcn99/golter/releases/tag/v2026.12.20.020906) — Release v2026.12.20.020906 | [golter](https://github.com/sametcn99/golter)                         | Dec 20, 2026 | Stable |
-| [**v1.5.0**](https://github.com/sametcn99/tcptui/releases/tag/v1.5.0) — v1.5.0                                             | [tcptui](https://github.com/sametcn99/tcptui)                         | Dec 20, 2026 | Stable |
-| [**v1.4.2**](https://github.com/sametcn99/libredirect-mobile/releases/tag/v1.4.2) — LibRedirect Mobile v1.4.2              | [libredirect-mobile](https://github.com/sametcn99/libredirect-mobile) | Dec 20, 2026 | Stable |
+| Release                                                                                  | Repository                                                  |  Published   | Status |
+| :--------------------------------------------------------------------------------------- | :---------------------------------------------------------- | :----------: | :----: |
+| [**v1.0.12**](https://github.com/sametcn99/tg-bot-studio/releases/tag/v1.0.12) — v1.0.12 | [tg-bot-studio](https://github.com/sametcn99/tg-bot-studio) | Dec 21, 2026 | Stable |
+| [**v1.0.11**](https://github.com/sametcn99/tg-bot-studio/releases/tag/v1.0.11) — v1.0.11 | [tg-bot-studio](https://github.com/sametcn99/tg-bot-studio) | Dec 21, 2026 | Stable |
+| [**v1.0.10**](https://github.com/sametcn99/tg-bot-studio/releases/tag/v1.0.10) — v1.0.10 | [tg-bot-studio](https://github.com/sametcn99/tg-bot-studio) | Dec 21, 2026 | Stable |
+| [**v1.0.9**](https://github.com/sametcn99/tg-bot-studio/releases/tag/v1.0.9) — v1.0.9    | [tg-bot-studio](https://github.com/sametcn99/tg-bot-studio) | Dec 21, 2026 | Stable |
+| [**v1.0.8**](https://github.com/sametcn99/tg-bot-studio/releases/tag/v1.0.8) — v1.0.8    | [tg-bot-studio](https://github.com/sametcn99/tg-bot-studio) | Dec 20, 2026 | Stable |
 
 <details>
   <summary>Show 15 more releases...</summary>
 
+- [**v0.2.0**](https://github.com/sametcn99/th0ughts/releases/tag/v0.2.0) — v0.2.0 in [th0ughts](https://github.com/sametcn99/th0ughts) _(Dec 20, 2026)_
+- [**v2026.12.20.020906**](https://github.com/sametcn99/golter/releases/tag/v2026.12.20.020906) — Release v2026.12.20.020906 in [golter](https://github.com/sametcn99/golter) _(Dec 20, 2026)_
+- [**v1.5.0**](https://github.com/sametcn99/tcptui/releases/tag/v1.5.0) — v1.5.0 in [tcptui](https://github.com/sametcn99/tcptui) _(Dec 20, 2026)_
+- [**v1.4.2**](https://github.com/sametcn99/libredirect-mobile/releases/tag/v1.4.2) — LibRedirect Mobile v1.4.2 in [libredirect-mobile](https://github.com/sametcn99/libredirect-mobile) _(Dec 20, 2026)_
 - [**v1.1.0**](https://github.com/sametcn99/repotruck/releases/tag/v1.1.0) — v1.1.0 in [repotruck](https://github.com/sametcn99/repotruck) _(Dec 20, 2026)_
 - [**v1.4.1**](https://github.com/sametcn99/libredirect-mobile/releases/tag/v1.4.1) — LibRedirect Mobile v1.4.1 in [libredirect-mobile](https://github.com/sametcn99/libredirect-mobile) _(Dec 20, 2026)_
 - [**v1.0.7**](https://github.com/sametcn99/tg-bot-studio/releases/tag/v1.0.7) — v1.0.7 in [tg-bot-studio](https://github.com/sametcn99/tg-bot-studio) _(Dec 20, 2026)_
@@ -156,10 +160,6 @@ Recent releases across my repositories:
 - [**v0.3.0**](https://github.com/sametcn99/website-feed-check/releases/tag/v0.3.0) — v0.3.0 in [website-feed-check](https://github.com/sametcn99/website-feed-check) _(Dec 17, 2026)_
 - [**v0.2.0**](https://github.com/sametcn99/website-feed-check/releases/tag/v0.2.0) — v0.2.0 in [website-feed-check](https://github.com/sametcn99/website-feed-check) _(Dec 17, 2026)_
 - [**v0.1.4**](https://github.com/sametcn99/th0ughts/releases/tag/v0.1.4) — v0.1.4 in [th0ughts](https://github.com/sametcn99/th0ughts) _(Dec 16, 2026)_
-- [**v1.4.0**](https://github.com/sametcn99/libredirect-mobile/releases/tag/v1.4.0) — LibRedirect Mobile v1.4.0 in [libredirect-mobile](https://github.com/sametcn99/libredirect-mobile) _(Dec 15, 2026)_
-- [**v0.1.3**](https://github.com/sametcn99/th0ughts/releases/tag/v0.1.3) — v0.1.3 in [th0ughts](https://github.com/sametcn99/th0ughts) _(Dec 14, 2026)_
-- [**v0.1.2**](https://github.com/sametcn99/th0ughts/releases/tag/v0.1.2) — v0.1.2 in [th0ughts](https://github.com/sametcn99/th0ughts) _(Dec 14, 2026)_
-- [**v1.0.4**](https://github.com/sametcn99/catchapage/releases/tag/v1.0.4) — Catchapage v1.0.4 in [catchapage](https://github.com/sametcn99/catchapage) _(Dec 13, 2026)_
 
 </details>
 
@@ -178,7 +178,7 @@ Recent public activity across pull requests, discussions, releases, and other op
 | Pushed 1 commit to &#x60;master&#x60;: [Track incomplete scheduler deliveries and retry only outstanding mess...](https://github.com/sametcn99/tg-bot-studio/commit/9821ad581f5355816da8985200bcaa05811e7d9b)         | [sametcn99/tg-bot-studio](https://github.com/sametcn99/tg-bot-studio)                     | Dec 20, 2026 |
 
 <details>
-  <summary>Show 204 more pushes...</summary>
+  <summary>Show 203 more pushes...</summary>
 
 - **Pushed to &#x60;main&#x60; in [sametcn99/film-wrapped-2026](https://github.com/sametcn99/film-wrapped-2026): [e5841ee...b319b5e](https://github.com/sametcn99/film-wrapped-2026/compare/e5841ee9a5efaaa66a4db7a65f353cc8006b9d11...b319b5e64e1321dc2c5b5a0c14d7d7f296f17277)** _(Dec 19, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/omarchy-bar-scroll](https://github.com/sametcn99/omarchy-bar-scroll): [a08e3cd...1ca59fd](https://github.com/sametcn99/omarchy-bar-scroll/compare/a08e3cd08b2790efc21da78858ba0f3b63311a46...1ca59fd3f00f4d6ab7f8ffe962566ae0006201eb)** _(Dec 18, 2026)_
@@ -383,7 +383,6 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Pushed to &#x60;feat/arch-linux-package&#x60; in [sametcn99/traycer](https://github.com/sametcn99/traycer): [4478102...8f00c0c](https://github.com/sametcn99/traycer/compare/447810231fa9fd6b5677d23eec0f0feb56494335...8f00c0cfc315ba93bbcdf9b96111c6a1a38b2972)** _(Dec 5, 2026)_
 - **Pushed to &#x60;feat/arch-linux-package&#x60; in [sametcn99/traycer](https://github.com/sametcn99/traycer): [c537829...4478102](https://github.com/sametcn99/traycer/compare/c53782929e271c23c7d3b79e4ce12ca7fc42ad37...447810231fa9fd6b5677d23eec0f0feb56494335)** _(Dec 5, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/repotruck-omarchy](https://github.com/sametcn99/repotruck-omarchy): [48d6346...a7dfc7b](https://github.com/sametcn99/repotruck-omarchy/compare/48d63464043d055c30822fccbcb791f5f000b495...a7dfc7b51430872c5f2c61cef03ef57e73bade65)** _(Dec 5, 2026)_
-- **Pushed to &#x60;main&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [e7b5de0...1dafe8c](https://github.com/sametcn99/repotruck/compare/e7b5de08b1993bcb8b4b6902fe2db83a0b3ff4de...1dafe8c41a3c4cae02317a6b49a3c5cc207b9c2e)** _(Dec 5, 2026)_
 
 </details>
 
@@ -391,10 +390,18 @@ Recent public activity across pull requests, discussions, releases, and other op
 
 | Activity                                                                                                                                                           | Repository                                                                                      |     Date     |
 | :----------------------------------------------------------------------------------------------------------------------------------------------------------------- | :---------------------------------------------------------------------------------------------- | :----------: |
+| Merged pull request [#7: Fix group moderation and support channel scheduling in the post edito...](https://github.com/sametcn99/tg-bot-studio/pull/7)              | [sametcn99/tg-bot-studio](https://github.com/sametcn99/tg-bot-studio)                           | Dec 21, 2026 |
+| Opened pull request [#7: Fix group moderation and support channel scheduling in the post edito...](https://github.com/sametcn99/tg-bot-studio/pull/7)              | [sametcn99/tg-bot-studio](https://github.com/sametcn99/tg-bot-studio)                           | Dec 21, 2026 |
 | Merged pull request [#3: Isolate Hosted RSS secrets and add Private Connections with encrypted...](https://github.com/sametcn99/computer-science-resources/pull/3) | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 12, 2026 |
 | Opened pull request [#3: Isolate Hosted RSS secrets and add Private Connections with encrypted...](https://github.com/sametcn99/computer-science-resources/pull/3) | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 12, 2026 |
 | Merged pull request [#1: TahtaKilit bağlantı sorunlarının teşhisi, güvenilir kilit komutları,...](https://github.com/k-eren-k/tahta-kilit/pull/1)                  | [k-eren-k/tahta-kilit](https://github.com/k-eren-k/tahta-kilit)                                 | Dec 7, 2026  |
-| Opened pull request [#1: TahtaKilit bağlantı sorunlarının teşhisi, güvenilir kilit komutları,...](https://github.com/k-eren-k/tahta-kilit/pull/1)                  | [k-eren-k/tahta-kilit](https://github.com/k-eren-k/tahta-kilit)                                 | Dec 6, 2026  |
+
+<details>
+  <summary>Show 1 more pull requests...</summary>
+
+- **Opened pull request [#1: TahtaKilit bağlantı sorunlarının teşhisi, güvenilir kilit komutları,...](https://github.com/k-eren-k/tahta-kilit/pull/1) in [k-eren-k/tahta-kilit](https://github.com/k-eren-k/tahta-kilit)** _(Dec 6, 2026)_
+
+</details>
 
 ### Comments
 
@@ -481,7 +488,7 @@ Recent public activity across pull requests, discussions, releases, and other op
 | Closed issue [#13](https://github.com/sametcn99/libredirect-mobile/issues/13) | [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile) | Dec 15, 2026 |
 
 <details>
-  <summary>Show 21 more other activity...</summary>
+  <summary>Show 20 more other activity...</summary>
 
 - **Labeled issue [#5](https://github.com/sametcn99/computer-science-resources/issues/5) in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources)** _(Dec 14, 2026)_
 - **Labeled issue [#6](https://github.com/sametcn99/computer-science-resources/issues/6) in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources)** _(Dec 14, 2026)_
@@ -503,7 +510,6 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Deleted branch &#x60;fix/cache-persistence-await-20261124&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Dec 5, 2026)_
 - **Deleted branch &#x60;dependabot/github_actions/actions-871292981e&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Dec 5, 2026)_
 - **Created branch &#x60;search-field-clear&#x60; in [sametcn99/packageinstaller](https://github.com/sametcn99/packageinstaller)** _(Dec 3, 2026)_
-- **Deleted branch &#x60;dependabot/bun/website/dev-dependencies-0dc227c09d&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Dec 5, 2026)_
 
 </details>
 
@@ -525,15 +531,16 @@ Issues, pull requests, and community discussions across my repositories.
 
 | Pull Request                                                                                                                                     | Repository                                                                                      | Status |       Updated        |
 | :----------------------------------------------------------------------------------------------------------------------------------------------- | :---------------------------------------------------------------------------------------------- | :----: | :------------------: |
+| [**Fix group moderation and support channel scheduling in the post editor (1.0.9)**](https://github.com/sametcn99/tg-bot-studio/pull/7)          | [sametcn99/tg-bot-studio](https://github.com/sametcn99/tg-bot-studio)                           | merged | Updated Dec 21, 2026 |
 | [**Isolate Hosted RSS secrets and add Private Connections with encrypted sync**](https://github.com/sametcn99/computer-science-resources/pull/3) | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | merged | Updated Dec 12, 2026 |
 | [**Support the repotruck Omarchy widget**](https://github.com/sametcn99/repotruck/pull/29)                                                       | [sametcn99/repotruck](https://github.com/sametcn99/repotruck)                                   | merged | Updated Dec 5, 2026  |
 | [**Ship standalone installers and release archives**](https://github.com/sametcn99/repotruck/pull/24)                                            | [sametcn99/repotruck](https://github.com/sametcn99/repotruck)                                   | merged | Updated Dec 5, 2026  |
 | [**Add GitHub Gist management for v1.0.6**](https://github.com/sametcn99/repotruck/pull/23)                                                      | [sametcn99/repotruck](https://github.com/sametcn99/repotruck)                                   | merged | Updated Dec 5, 2026  |
-| [**test(cache): wait for the completed atomic cache replacement**](https://github.com/sametcn99/repotruck/pull/22)                               | [sametcn99/repotruck](https://github.com/sametcn99/repotruck)                                   | merged | Updated Dec 5, 2026  |
 
 <details>
-  <summary>Show 40 more pull requests...</summary>
+  <summary>Show 41 more pull requests...</summary>
 
+- [**test(cache): wait for the completed atomic cache replacement**](https://github.com/sametcn99/repotruck/pull/22) in [sametcn99/repotruck](https://github.com/sametcn99/repotruck) _(merged, Updated Dec 5, 2026)_
 - [**test(tui): await page writes before cleaning acceptance fixtures**](https://github.com/sametcn99/repotruck/pull/21) in [sametcn99/repotruck](https://github.com/sametcn99/repotruck) _(merged, Updated Dec 5, 2026)_
 - [**Harden workspace workflows and deepen CLI/TUI acceptance coverage**](https://github.com/sametcn99/repotruck/pull/19) in [sametcn99/repotruck](https://github.com/sametcn99/repotruck) _(merged, Updated Dec 5, 2026)_
 - [**Keep tags tappable on short calendar events**](https://github.com/sametcn99/booking-calendar/pull/13) in [sametcn99/booking-calendar](https://github.com/sametcn99/booking-calendar) _(merged, Updated Nov 26, 2026)_
