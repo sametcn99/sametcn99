@@ -121,7 +121,7 @@ I publish notes, guides, and project write-ups about software engineering, tooli
 | Metric                    | Value                                    |
 | :------------------------ | :--------------------------------------- |
 | **Total Stars Earned**    | 245                                      |
-| **Commits (7d)**          | 100+                                     |
+| **Commits (7d)**          | 110+                                     |
 | **Total Repositories**    | 99                                       |
 | **Active Repositories**   | 86                                       |
 | **Forked Repositories**   | 13                                       |
@@ -171,15 +171,20 @@ Recent public activity across pull requests, discussions, releases, and other op
 
 | Activity                                                                                                                                                                                                              | Repository                                                                                |     Date     |
 | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :---------------------------------------------------------------------------------------- | :----------: |
-| Pushed 1 commit to &#x60;main&#x60;: [feat: support Open in app for Instagram links in v1.4.1](https://github.com/sametcn99/libredirect-mobile/commit/9fc91f4c3dc0cf6eb37a76f3e6a6189dc5a150c1)                       | [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile)           | Dec 20, 2026 |
-| Pushed 1 commit to &#x60;main&#x60;: [Recover concurrent post edits with bilingual comparisons and private...](https://github.com/sametcn99/th0ughts/commit/18c31a781795b71edcedc245ff904de42de7918f)                 | [sametcn99/th0ughts](https://github.com/sametcn99/th0ughts)                               | Dec 20, 2026 |
-| Pushed 1 commit to &#x60;master&#x60;: [Retry failed conversions and review numbered alternatives from cumula...](https://github.com/sametcn99/golter/commit/8e230912bc9a47bb4a0fb6cb27dfceee6a5c556d)                | [sametcn99/golter](https://github.com/sametcn99/golter)                                   | Dec 20, 2026 |
-| Pushed 1 commit to &#x60;main&#x60;: [feat: generate Open in app support for eligible services in v1.4.2](https://github.com/sametcn99/libredirect-mobile/commit/34ad3af455f5829bce6f160ae5e87ba50e2e952b)            | [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile)           | Dec 20, 2026 |
-| Pushed 1 commit to &#x60;main&#x60;: [Restore Blazor assets before Razor sources are copied and require the...](https://github.com/sametcn99/personal-website-blazor/commit/8fc6ef03dd63807be4d773bcf6868ce7441e9c67) | [sametcn99/personal-website-blazor](https://github.com/sametcn99/personal-website-blazor) | Dec 20, 2026 |
+| Pushed 1 commit to &#x60;master&#x60;: [Show tiny photo previews and defer offscreen hero, catalog and galler...](https://github.com/sametcn99/orhan-elektronik/commit/4ee340e587246ee5e75b657e76f85d0c1045eb70)      | [sametcn99/orhan-elektronik](https://github.com/sametcn99/orhan-elektronik)               | Dec 20, 2026 |
+| Pushed 1 commit to &#x60;main&#x60;: [Record one-minute application sessions and compare saved peer histories](https://github.com/sametcn99/tcptui/commit/d41e7d1c58fe049f81336b7980aecdd86eb2a024)                   | [sametcn99/tcptui](https://github.com/sametcn99/tcptui)                                   | Dec 20, 2026 |
+| Pushed 1 commit to &#x60;main&#x60;: [Resume local work across branches, stashes and checkouts and fail inv...](https://github.com/sametcn99/repotruck/commit/d3faae06ddea80931f344991b3fc9c6bd02e2bdf)               | [sametcn99/repotruck](https://github.com/sametcn99/repotruck)                             | Dec 20, 2026 |
+| Pushed 1 commit to &#x60;main&#x60;: [Stabilize Blazor hydration, index published content and harden public...](https://github.com/sametcn99/personal-website-blazor/commit/67126ee49863543ba95208f2be35aa4df643d5c9) | [sametcn99/personal-website-blazor](https://github.com/sametcn99/personal-website-blazor) | Dec 20, 2026 |
+| Pushed 1 commit to &#x60;master&#x60;: [Refresh Orhan Elektrik site, optimize navigation and media, and align...](https://github.com/sametcn99/orhan-elektronik/commit/da25931080601530a20c37cc7cc2848aa6c77bd8)      | [sametcn99/orhan-elektronik](https://github.com/sametcn99/orhan-elektronik)               | Dec 20, 2026 |
 
 <details>
-  <summary>Show 203 more pushes...</summary>
+  <summary>Show 201 more pushes...</summary>
 
+- **Pushed to &#x60;main&#x60; in [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile): [6779897...9fc91f4](https://github.com/sametcn99/libredirect-mobile/compare/677989768c6a3c2835f6b6f620300f1f0a9ce9b5...9fc91f4c3dc0cf6eb37a76f3e6a6189dc5a150c1)** _(Dec 20, 2026)_
+- **Pushed to &#x60;main&#x60; in [sametcn99/th0ughts](https://github.com/sametcn99/th0ughts): [1bf2eca...18c31a7](https://github.com/sametcn99/th0ughts/compare/1bf2eca7b79c7e5959f423b2bc18c4c0994c9571...18c31a781795b71edcedc245ff904de42de7918f)** _(Dec 20, 2026)_
+- **Pushed to &#x60;master&#x60; in [sametcn99/golter](https://github.com/sametcn99/golter): [5c6c22b...8e23091](https://github.com/sametcn99/golter/compare/5c6c22bdfa691eb8d1603acbbc6982f8e48fd287...8e230912bc9a47bb4a0fb6cb27dfceee6a5c556d)** _(Dec 20, 2026)_
+- **Pushed to &#x60;main&#x60; in [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile): [9fc91f4...34ad3af](https://github.com/sametcn99/libredirect-mobile/compare/9fc91f4c3dc0cf6eb37a76f3e6a6189dc5a150c1...34ad3af455f5829bce6f160ae5e87ba50e2e952b)** _(Dec 20, 2026)_
+- **Pushed to &#x60;main&#x60; in [sametcn99/personal-website-blazor](https://github.com/sametcn99/personal-website-blazor): [67126ee...8fc6ef0](https://github.com/sametcn99/personal-website-blazor/compare/67126ee49863543ba95208f2be35aa4df643d5c9...8fc6ef03dd63807be4d773bcf6868ce7441e9c67)** _(Dec 20, 2026)_
 - **Pushed to &#x60;master&#x60; in [sametcn99/tg-bot-studio](https://github.com/sametcn99/tg-bot-studio): [e37e27e...9821ad5](https://github.com/sametcn99/tg-bot-studio/compare/e37e27ed6feb6efad28f873c2723a1a96e6e3c47...9821ad581f5355816da8985200bcaa05811e7d9b)** _(Dec 20, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/film-wrapped-2026](https://github.com/sametcn99/film-wrapped-2026): [e5841ee...b319b5e](https://github.com/sametcn99/film-wrapped-2026/compare/e5841ee9a5efaaa66a4db7a65f353cc8006b9d11...b319b5e64e1321dc2c5b5a0c14d7d7f296f17277)** _(Dec 19, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/omarchy-bar-scroll](https://github.com/sametcn99/omarchy-bar-scroll): [a08e3cd...1ca59fd](https://github.com/sametcn99/omarchy-bar-scroll/compare/a08e3cd08b2790efc21da78858ba0f3b63311a46...1ca59fd3f00f4d6ab7f8ffe962566ae0006201eb)** _(Dec 18, 2026)_
@@ -376,13 +381,6 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Pushed to &#x60;main&#x60; in [sametcn99/bulk-data-pipeline](https://github.com/sametcn99/bulk-data-pipeline): [29f10c5...e49ae8a](https://github.com/sametcn99/bulk-data-pipeline/compare/29f10c5388e6770cff8cb05c394236c3ea0462e2...e49ae8aae8aef0e4a5f93cfc049498489e44502d)** _(Dec 6, 2026)_
 - **Pushed to &#x60;master&#x60; in [sametcn99/tg-bot-studio](https://github.com/sametcn99/tg-bot-studio): [378a9c9...488f351](https://github.com/sametcn99/tg-bot-studio/compare/378a9c9e0432d9fd9eeb5cbc6a9d00c5ef36252e...488f351bb8faab28f2b541f5fa0d4fc232e39cbc)** _(Dec 4, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/repotruck-omarchy](https://github.com/sametcn99/repotruck-omarchy): [64dff33...2954db5](https://github.com/sametcn99/repotruck-omarchy/compare/64dff33e90da55b762fdf4a26d2cfbdc90728938...2954db59c7c8834ed92b6bb1eb421144831fcebf)** _(Dec 5, 2026)_
-- **Pushed to &#x60;main&#x60; in [sametcn99/repotruck-omarchy](https://github.com/sametcn99/repotruck-omarchy): [a7dfc7b...d13336d](https://github.com/sametcn99/repotruck-omarchy/compare/a7dfc7b51430872c5f2c61cef03ef57e73bade65...d13336d9a1a098a675eb766370f2a3253973915f)** _(Dec 5, 2026)_
-- **Pushed to &#x60;master&#x60; in [sametcn99/tg-bot-studio](https://github.com/sametcn99/tg-bot-studio): [4f81e7c...b4d7c62](https://github.com/sametcn99/tg-bot-studio/compare/4f81e7c8bdbec2ece69471a6d3601e5cbd107818...b4d7c6236c07d043a7111c7b9dfa59d07e0e94d8)** _(Dec 4, 2026)_
-- **Pushed to &#x60;master&#x60; in [sametcn99/tg-bot-studio](https://github.com/sametcn99/tg-bot-studio): [aadeb56...1214af1](https://github.com/sametcn99/tg-bot-studio/compare/aadeb562a1e047b271ceab144b6b220343ed2837...1214af145ff6025210ae902a0d5d343a83edb95f)** _(Dec 4, 2026)_
-- **Pushed to &#x60;main&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [1f65980...6f62994](https://github.com/sametcn99/repotruck/compare/1f65980f1f01babf2cc40d78f027a72c4781ef8c...6f6299404ea067832ed732740bf47b12715ee6b9)** _(Dec 3, 2026)_
-- **Pushed to &#x60;feat/arch-linux-package&#x60; in [sametcn99/traycer](https://github.com/sametcn99/traycer): [8f00c0c...e8b495c](https://github.com/sametcn99/traycer/compare/8f00c0cfc315ba93bbcdf9b96111c6a1a38b2972...e8b495c513a604171d5c8e8fda2af1e41b879bba)** _(Dec 5, 2026)_
-- **Pushed to &#x60;feat/arch-linux-package&#x60; in [sametcn99/traycer](https://github.com/sametcn99/traycer): [4478102...8f00c0c](https://github.com/sametcn99/traycer/compare/447810231fa9fd6b5677d23eec0f0feb56494335...8f00c0cfc315ba93bbcdf9b96111c6a1a38b2972)** _(Dec 5, 2026)_
-- **Pushed to &#x60;feat/arch-linux-package&#x60; in [sametcn99/traycer](https://github.com/sametcn99/traycer): [c537829...4478102](https://github.com/sametcn99/traycer/compare/c53782929e271c23c7d3b79e4ce12ca7fc42ad37...447810231fa9fd6b5677d23eec0f0feb56494335)** _(Dec 5, 2026)_
 
 </details>
 
@@ -405,17 +403,18 @@ Recent public activity across pull requests, discussions, releases, and other op
 
 ### Comments
 
-| Activity                                                                                                                                                           | Repository                                                                      |     Date     |
-| :----------------------------------------------------------------------------------------------------------------------------------------------------------------- | :------------------------------------------------------------------------------ | :----------: |
-| Commented on issue [Add support for handling Instagram Link for &#x27;Open in app&#x27; feature](https://github.com/sametcn99/libredirect-mobile/issues/14)        | [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile) | Dec 20, 2026 |
-| Commented on issue [[Bug] Unable to update from v3.0.0 to v3.1.1 or perform a fresh install on Android 16](https://github.com/snap24/notification-vault/issues/37) | [snap24/notification-vault](https://github.com/snap24/notification-vault)       | Dec 19, 2026 |
-| Commented on issue [[Bug] Unable to update from v3.0.0 to v3.1.1 or perform a fresh install on Android 16](https://github.com/snap24/notification-vault/issues/37) | [snap24/notification-vault](https://github.com/snap24/notification-vault)       | Dec 19, 2026 |
-| Commented on issue [[Bug] Unable to update from v3.0.0 to v3.1.1 or perform a fresh install on Android 16](https://github.com/snap24/notification-vault/issues/37) | [snap24/notification-vault](https://github.com/snap24/notification-vault)       | Dec 19, 2026 |
-| Commented on issue [Ability to redirect through &#x27;Open in App&#x27; with URL interception](https://github.com/sametcn99/libredirect-mobile/issues/13)          | [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile) | Dec 15, 2026 |
+| Activity                                                                                                                                                                 | Repository                                                                                      |     Date     |
+| :----------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :---------------------------------------------------------------------------------------------- | :----------: |
+| Commented on issue [[Resource] Where should I put my Wi-Fi router? A free interactive placement guide](https://github.com/sametcn99/computer-science-resources/issues/7) | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 21, 2026 |
+| Commented on issue [Add support for handling Instagram Link for &#x27;Open in app&#x27; feature](https://github.com/sametcn99/libredirect-mobile/issues/14)              | [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile)                 | Dec 20, 2026 |
+| Commented on issue [[Bug] Unable to update from v3.0.0 to v3.1.1 or perform a fresh install on Android 16](https://github.com/snap24/notification-vault/issues/37)       | [snap24/notification-vault](https://github.com/snap24/notification-vault)                       | Dec 19, 2026 |
+| Commented on issue [[Bug] Unable to update from v3.0.0 to v3.1.1 or perform a fresh install on Android 16](https://github.com/snap24/notification-vault/issues/37)       | [snap24/notification-vault](https://github.com/snap24/notification-vault)                       | Dec 19, 2026 |
+| Commented on issue [[Bug] Unable to update from v3.0.0 to v3.1.1 or perform a fresh install on Android 16](https://github.com/snap24/notification-vault/issues/37)       | [snap24/notification-vault](https://github.com/snap24/notification-vault)                       | Dec 19, 2026 |
 
 <details>
-  <summary>Show 4 more comments...</summary>
+  <summary>Show 5 more comments...</summary>
 
+- **Commented on issue [Ability to redirect through &#x27;Open in App&#x27; with URL interception](https://github.com/sametcn99/libredirect-mobile/issues/13) in [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile)** _(Dec 15, 2026)_
 - **Commented on issue [[Resource] Cloudbrowser Blog — Chromium automation and browser state](https://github.com/sametcn99/computer-science-resources/issues/6) in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources)** _(Dec 14, 2026)_
 - **Commented on issue [[Resource] Skills-based interviews: turn experience into evidence](https://github.com/sametcn99/computer-science-resources/issues/5) in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources)** _(Dec 14, 2026)_
 - **Commented on issue [[Plugin]: repotruck](https://github.com/omacom/omarchy-plugin-marketplace/issues/17238) in [omacom/omarchy-plugin-marketplace](https://github.com/omacom/omarchy-plugin-marketplace)** _(Dec 6, 2026)_
@@ -479,17 +478,22 @@ Recent public activity across pull requests, discussions, releases, and other op
 
 ### Other Activity
 
-| Activity                                                                      | Repository                                                                      |     Date     |
-| :---------------------------------------------------------------------------- | :------------------------------------------------------------------------------ | :----------: |
-| Created branch &#x60;main&#x60;                                               | [sametcn99/film-wrapped-2026](https://github.com/sametcn99/film-wrapped-2026)   | Dec 19, 2026 |
-| Opened issue [#37](https://github.com/snap24/notification-vault/issues/37)    | [snap24/notification-vault](https://github.com/snap24/notification-vault)       | Dec 19, 2026 |
-| Deleted branch &#x60;fix/issue-9-launcher-widget-removal&#x60;                | [sametcn99/HTWind](https://github.com/sametcn99/HTWind)                         | Dec 18, 2026 |
-| Public                                                                        | [sametcn99/website-feed-check](https://github.com/sametcn99/website-feed-check) | Dec 17, 2026 |
-| Closed issue [#13](https://github.com/sametcn99/libredirect-mobile/issues/13) | [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile) | Dec 15, 2026 |
+| Activity                                                                             | Repository                                                                                      |     Date     |
+| :----------------------------------------------------------------------------------- | :---------------------------------------------------------------------------------------------- | :----------: |
+| Created branch &#x60;main&#x60;                                                      | [sametcn99/error_pages](https://github.com/sametcn99/error_pages)                               | Dec 20, 2026 |
+| Labeled issue [#7](https://github.com/sametcn99/computer-science-resources/issues/7) | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 21, 2026 |
+| Labeled issue [#7](https://github.com/sametcn99/computer-science-resources/issues/7) | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 21, 2026 |
+| Labeled issue [#7](https://github.com/sametcn99/computer-science-resources/issues/7) | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 21, 2026 |
+| Deleted branch &#x60;release/1.0.9&#x60;                                             | [sametcn99/tg-bot-studio](https://github.com/sametcn99/tg-bot-studio)                           | Dec 21, 2026 |
 
 <details>
-  <summary>Show 20 more other activity...</summary>
+  <summary>Show 21 more other activity...</summary>
 
+- **Created branch &#x60;main&#x60; in [sametcn99/film-wrapped-2026](https://github.com/sametcn99/film-wrapped-2026)** _(Dec 19, 2026)_
+- **Opened issue [#37](https://github.com/snap24/notification-vault/issues/37) in [snap24/notification-vault](https://github.com/snap24/notification-vault)** _(Dec 19, 2026)_
+- **Deleted branch &#x60;fix/issue-9-launcher-widget-removal&#x60; in [sametcn99/HTWind](https://github.com/sametcn99/HTWind)** _(Dec 18, 2026)_
+- **Public in [sametcn99/website-feed-check](https://github.com/sametcn99/website-feed-check)** _(Dec 17, 2026)_
+- **Closed issue [#13](https://github.com/sametcn99/libredirect-mobile/issues/13) in [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile)** _(Dec 15, 2026)_
 - **Labeled issue [#5](https://github.com/sametcn99/computer-science-resources/issues/5) in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources)** _(Dec 14, 2026)_
 - **Labeled issue [#6](https://github.com/sametcn99/computer-science-resources/issues/6) in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources)** _(Dec 14, 2026)_
 - **Labeled issue [#6](https://github.com/sametcn99/computer-science-resources/issues/6) in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources)** _(Dec 14, 2026)_
@@ -506,10 +510,6 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Discussion in [sametcn99/omarchy-bar-scroll](https://github.com/sametcn99/omarchy-bar-scroll)** _(Dec 6, 2026)_
 - **Created branch &#x60;ci/board-connectivity&#x60; in [sametcn99/tahta-kilit](https://github.com/sametcn99/tahta-kilit)** _(Dec 6, 2026)_
 - **Forked [k-eren-k/tahta-kilit](https://github.com/k-eren-k/tahta-kilit) to [sametcn99/tahta-kilit](https://github.com/sametcn99/tahta-kilit)** _(Dec 6, 2026)_
-- **Deleted branch &#x60;fix/acceptance-async-boundaries-20261124&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Dec 5, 2026)_
-- **Deleted branch &#x60;fix/cache-persistence-await-20261124&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Dec 5, 2026)_
-- **Deleted branch &#x60;dependabot/github_actions/actions-871292981e&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Dec 5, 2026)_
-- **Created branch &#x60;search-field-clear&#x60; in [sametcn99/packageinstaller](https://github.com/sametcn99/packageinstaller)** _(Dec 3, 2026)_
 
 </details>
 
@@ -521,7 +521,7 @@ Issues, pull requests, and community discussions across my repositories.
 
 | Issue                                                                                                                                                     | Repository                                                                                      |       Updated        |
 | :-------------------------------------------------------------------------------------------------------------------------------------------------------- | :---------------------------------------------------------------------------------------------- | :------------------: |
-| [**[Resource] Where should I put my Wi-Fi router? A free interactive placement guide**](https://github.com/sametcn99/computer-science-resources/issues/7) | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Updated Dec 20, 2026 |
+| [**[Resource] Where should I put my Wi-Fi router? A free interactive placement guide**](https://github.com/sametcn99/computer-science-resources/issues/7) | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Updated Dec 21, 2026 |
 | [**Add support for handling Instagram Link for &#x27;Open in app&#x27; feature**](https://github.com/sametcn99/libredirect-mobile/issues/14)              | [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile)                 | Updated Dec 20, 2026 |
 | [**[Resource] Skills-based interviews: turn experience into evidence**](https://github.com/sametcn99/computer-science-resources/issues/5)                 | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Updated Dec 14, 2026 |
 | [**[Resource] Cloudbrowser Blog — Chromium automation and browser state**](https://github.com/sametcn99/computer-science-resources/issues/6)              | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Updated Dec 14, 2026 |
