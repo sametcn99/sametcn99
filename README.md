@@ -169,17 +169,21 @@ Recent public activity across pull requests, discussions, releases, and other op
 
 ### Pushes
 
-| Activity                                                                                                                                                                                                            | Repository                                                                                |     Date     |
-| :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | :---------------------------------------------------------------------------------------- | :----------: |
-| Pushed 1 commit to &#x60;main&#x60;: [Render Sloppy Bird on a compact high-DPI layer and reduce idle redraws](https://github.com/sametcn99/personal-website-blazor/commit/66c9a5163d23c889f613f75a3679552ba9952ecb) | [sametcn99/personal-website-blazor](https://github.com/sametcn99/personal-website-blazor) | Dec 20, 2026 |
-| Pushed 1 commit to &#x60;master&#x60;: [Keep mobile hero gestures off the page until a continuous final exit...](https://github.com/sametcn99/orhan-elektronik/commit/dc6e83fe90c1da7d471c36e67d398a301d1ca7c5)     | [sametcn99/orhan-elektronik](https://github.com/sametcn99/orhan-elektronik)               | Dec 20, 2026 |
-| Pushed 1 commit to &#x60;master&#x60;: [Release 1.0.13 with grouped post management, selective retries and sh...](https://github.com/sametcn99/tg-bot-studio/commit/4b99fd0f8230888c65aded5c5f06df44da5a6680)       | [sametcn99/tg-bot-studio](https://github.com/sametcn99/tg-bot-studio)                     | Dec 21, 2026 |
-| Pushed 1 commit to &#x60;master&#x60;: [Show tiny photo previews and defer offscreen hero, catalog and galler...](https://github.com/sametcn99/orhan-elektronik/commit/4ee340e587246ee5e75b657e76f85d0c1045eb70)    | [sametcn99/orhan-elektronik](https://github.com/sametcn99/orhan-elektronik)               | Dec 20, 2026 |
-| Pushed 1 commit to &#x60;main&#x60;: [Record one-minute application sessions and compare saved peer histories](https://github.com/sametcn99/tcptui/commit/d41e7d1c58fe049f81336b7980aecdd86eb2a024)                 | [sametcn99/tcptui](https://github.com/sametcn99/tcptui)                                   | Dec 20, 2026 |
+| Activity                                                                                                                                                                                                                 | Repository                                                                                      |     Date     |
+| :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :---------------------------------------------------------------------------------------------- | :----------: |
+| Pushed 1 commit to &#x60;main&#x60;: [Publish the analytics page in the sitemap with canonical and social m...](https://github.com/sametcn99/computer-science-resources/commit/9f655efccad5bf58bd86c2f4a4f6962e17b70280) | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 21, 2026 |
+| Pushed 1 commit to &#x60;master&#x60;: [Share the staggered menu animation with the desktop service dropdown](https://github.com/sametcn99/orhan-elektronik/commit/1d7053a4b8ff0517c9507a1c0fabdea5bc5ad312)             | [sametcn99/orhan-elektronik](https://github.com/sametcn99/orhan-elektronik)                     | Dec 21, 2026 |
+| Pushed 1 commit to &#x60;master&#x60;: [Stagger full-screen menu links and reverse their motion on close](https://github.com/sametcn99/orhan-elektronik/commit/53187620a38830b88995effdfeb635c68ced0cc5)                 | [sametcn99/orhan-elektronik](https://github.com/sametcn99/orhan-elektronik)                     | Dec 21, 2026 |
+| Pushed 1 commit to &#x60;master&#x60;: [Keep mobile service swipes in sync with vertical page scrolling](https://github.com/sametcn99/orhan-elektronik/commit/3dc0d5bda4e1b96203e563071bfefa619566698c)                  | [sametcn99/orhan-elektronik](https://github.com/sametcn99/orhan-elektronik)                     | Dec 21, 2026 |
+| Pushed 1 commit to &#x60;main&#x60;: [Render Sloppy Bird on a compact high-DPI layer and reduce idle redraws](https://github.com/sametcn99/personal-website-blazor/commit/66c9a5163d23c889f613f75a3679552ba9952ecb)      | [sametcn99/personal-website-blazor](https://github.com/sametcn99/personal-website-blazor)       | Dec 20, 2026 |
 
 <details>
-  <summary>Show 199 more pushes...</summary>
+  <summary>Show 201 more pushes...</summary>
 
+- **Pushed to &#x60;master&#x60; in [sametcn99/orhan-elektronik](https://github.com/sametcn99/orhan-elektronik): [9645acf...dc6e83f](https://github.com/sametcn99/orhan-elektronik/compare/9645acf9f762ab6308487988a7bfdd39517a5b4e...dc6e83fe90c1da7d471c36e67d398a301d1ca7c5)** _(Dec 20, 2026)_
+- **Pushed to &#x60;master&#x60; in [sametcn99/tg-bot-studio](https://github.com/sametcn99/tg-bot-studio): [7cfecf3...4b99fd0](https://github.com/sametcn99/tg-bot-studio/compare/7cfecf32dc44181ad4596780b3b56df8de441922...4b99fd0f8230888c65aded5c5f06df44da5a6680)** _(Dec 21, 2026)_
+- **Pushed to &#x60;master&#x60; in [sametcn99/orhan-elektronik](https://github.com/sametcn99/orhan-elektronik): [dc6e83f...4ee340e](https://github.com/sametcn99/orhan-elektronik/compare/dc6e83fe90c1da7d471c36e67d398a301d1ca7c5...4ee340e587246ee5e75b657e76f85d0c1045eb70)** _(Dec 20, 2026)_
+- **Pushed to &#x60;main&#x60; in [sametcn99/tcptui](https://github.com/sametcn99/tcptui): [1585871...d41e7d1](https://github.com/sametcn99/tcptui/compare/15858713e5f5d262de30d0a230630ef66117b050...d41e7d1c58fe049f81336b7980aecdd86eb2a024)** _(Dec 20, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [9e44a96...d3faae0](https://github.com/sametcn99/repotruck/compare/9e44a9658e9fece983b1d4d88b2c0b538301c2f6...d3faae06ddea80931f344991b3fc9c6bd02e2bdf)** _(Dec 20, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/personal-website-blazor](https://github.com/sametcn99/personal-website-blazor): [0ec3d1f...67126ee](https://github.com/sametcn99/personal-website-blazor/compare/0ec3d1f20f4c4aaf298735ecc731f226016cf038...67126ee49863543ba95208f2be35aa4df643d5c9)** _(Dec 20, 2026)_
 - **Pushed to &#x60;master&#x60; in [sametcn99/orhan-elektronik](https://github.com/sametcn99/orhan-elektronik): [cf6c231...da25931](https://github.com/sametcn99/orhan-elektronik/compare/cf6c231dc4c232bfcedc630f2b171456ff8b6d41...da25931080601530a20c37cc7cc2848aa6c77bd8)** _(Dec 20, 2026)_
@@ -377,8 +381,6 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Pushed to &#x60;master&#x60; in [sametcn99/tg-bot-studio](https://github.com/sametcn99/tg-bot-studio): [1214af1...06dbac1](https://github.com/sametcn99/tg-bot-studio/compare/1214af145ff6025210ae902a0d5d343a83edb95f...06dbac16b541e75a60597baddbbd197fa3447416)** _(Dec 4, 2026)_
 - **Pushed to &#x60;ci/board-connectivity&#x60; in [sametcn99/tahta-kilit](https://github.com/sametcn99/tahta-kilit): [0b5e363...99ccadb](https://github.com/sametcn99/tahta-kilit/compare/0b5e363bca1ba73007a0ecebb2f2594997d42546...99ccadb8d966e4ba4c1daf7d844438505b52c981)** _(Dec 6, 2026)_
 - **Pushed to &#x60;ci/board-connectivity&#x60; in [sametcn99/tahta-kilit](https://github.com/sametcn99/tahta-kilit): [56f151f...570bcd7](https://github.com/sametcn99/tahta-kilit/compare/56f151f8f06569a39acb64ce04c6d74be8971cc1...570bcd7346b6114dc9c14ef22382669c03432d23)** _(Dec 6, 2026)_
-- **Pushed to &#x60;main&#x60; in [sametcn99/omarchy-bar-scroll](https://github.com/sametcn99/omarchy-bar-scroll): [140b567...979d683](https://github.com/sametcn99/omarchy-bar-scroll/compare/140b56759b660a47b5e8d643fdb2251c35632247...979d6836c7b651c1120332634bd92a2b9780fb7a)** _(Dec 6, 2026)_
-- **Pushed to &#x60;master&#x60; in [sametcn99/tg-bot-studio](https://github.com/sametcn99/tg-bot-studio): [7138fb8...751e895](https://github.com/sametcn99/tg-bot-studio/compare/7138fb8d839b1e217cb8bc752aeeb37a1466a2d9...751e89579c64d48398e0a018700064dd980137b5)** _(Dec 5, 2026)_
 
 </details>
 
@@ -487,7 +489,7 @@ Recent public activity across pull requests, discussions, releases, and other op
 | Labeled issue [#7](https://github.com/sametcn99/computer-science-resources/issues/7)   | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 21, 2026 |
 
 <details>
-  <summary>Show 22 more other activity...</summary>
+  <summary>Show 21 more other activity...</summary>
 
 - **Deleted branch &#x60;release/1.0.9&#x60; in [sametcn99/tg-bot-studio](https://github.com/sametcn99/tg-bot-studio)** _(Dec 21, 2026)_
 - **Created branch &#x60;main&#x60; in [sametcn99/film-wrapped-2026](https://github.com/sametcn99/film-wrapped-2026)** _(Dec 19, 2026)_
@@ -510,7 +512,6 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Opened issue [#17237](https://github.com/omacom/omarchy-plugin-marketplace/issues/17237) in [omacom/omarchy-plugin-marketplace](https://github.com/omacom/omarchy-plugin-marketplace)** _(Dec 6, 2026)_
 - **Discussion in [sametcn99/omarchy-bar-scroll](https://github.com/sametcn99/omarchy-bar-scroll)** _(Dec 6, 2026)_
 - **Created branch &#x60;ci/board-connectivity&#x60; in [sametcn99/tahta-kilit](https://github.com/sametcn99/tahta-kilit)** _(Dec 6, 2026)_
-- **Forked [k-eren-k/tahta-kilit](https://github.com/k-eren-k/tahta-kilit) to [sametcn99/tahta-kilit](https://github.com/sametcn99/tahta-kilit)** _(Dec 6, 2026)_
 
 </details>
 
