@@ -449,7 +449,7 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Starred [anthropics/rattle](https://github.com/anthropics/rattle)** _(Dec 18, 2026)_
 - **Starred [bluesky-social/pds](https://github.com/bluesky-social/pds)** _(Dec 18, 2026)_
 - **Starred [SurgeDM/Surge](https://github.com/SurgeDM/Surge)** _(Dec 18, 2026)_
-- **Starred [IgnisDa/ryot](https://github.com/IgnisDa/ryot)** _(Dec 17, 2026)_
+- **Starred [ignisda/ryot](https://github.com/ignisda/ryot)** _(Dec 17, 2026)_
 - **Starred [sock1000kg/MediaTracker](https://github.com/sock1000kg/MediaTracker)** _(Dec 17, 2026)_
 - **Starred [dannyvfilms/Floppy](https://github.com/dannyvfilms/Floppy)** _(Dec 17, 2026)_
 - **Starred [gabehf/Koito](https://github.com/gabehf/Koito)** _(Dec 17, 2026)_
