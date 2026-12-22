@@ -171,15 +171,17 @@ Recent public activity across pull requests, discussions, releases, and other op
 
 | Activity                                                                                                                                                                                                                 | Repository                                                                                      |     Date     |
 | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :---------------------------------------------------------------------------------------------- | :----------: |
+| Pushed 1 commit to &#x60;master&#x60;: [Stabilize mobile hero zoom and scrolling across browser toolbar changes](https://github.com/sametcn99/orhan-elektronik/commit/9645acf9f762ab6308487988a7bfdd39517a5b4e)          | [sametcn99/orhan-elektronik](https://github.com/sametcn99/orhan-elektronik)                     | Dec 20, 2026 |
+| Pushed 1 commit to &#x60;master&#x60;: [Fade mobile service cards only at edges with more content](https://github.com/sametcn99/orhan-elektronik/commit/62770cd96e5494aefd3f6a49e68ba18703c08a8c)                        | [sametcn99/orhan-elektronik](https://github.com/sametcn99/orhan-elektronik)                     | Dec 20, 2026 |
 | Pushed 1 commit to &#x60;main&#x60;: [Publish the analytics page in the sitemap with canonical and social m...](https://github.com/sametcn99/computer-science-resources/commit/9f655efccad5bf58bd86c2f4a4f6962e17b70280) | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 21, 2026 |
 | Pushed 1 commit to &#x60;master&#x60;: [Share the staggered menu animation with the desktop service dropdown](https://github.com/sametcn99/orhan-elektronik/commit/1d7053a4b8ff0517c9507a1c0fabdea5bc5ad312)             | [sametcn99/orhan-elektronik](https://github.com/sametcn99/orhan-elektronik)                     | Dec 21, 2026 |
 | Pushed 1 commit to &#x60;master&#x60;: [Stagger full-screen menu links and reverse their motion on close](https://github.com/sametcn99/orhan-elektronik/commit/53187620a38830b88995effdfeb635c68ced0cc5)                 | [sametcn99/orhan-elektronik](https://github.com/sametcn99/orhan-elektronik)                     | Dec 21, 2026 |
-| Pushed 1 commit to &#x60;master&#x60;: [Keep mobile service swipes in sync with vertical page scrolling](https://github.com/sametcn99/orhan-elektronik/commit/3dc0d5bda4e1b96203e563071bfefa619566698c)                  | [sametcn99/orhan-elektronik](https://github.com/sametcn99/orhan-elektronik)                     | Dec 21, 2026 |
-| Pushed 1 commit to &#x60;main&#x60;: [Render Sloppy Bird on a compact high-DPI layer and reduce idle redraws](https://github.com/sametcn99/personal-website-blazor/commit/66c9a5163d23c889f613f75a3679552ba9952ecb)      | [sametcn99/personal-website-blazor](https://github.com/sametcn99/personal-website-blazor)       | Dec 20, 2026 |
 
 <details>
-  <summary>Show 201 more pushes...</summary>
+  <summary>Show 203 more pushes...</summary>
 
+- **Pushed to &#x60;master&#x60; in [sametcn99/orhan-elektronik](https://github.com/sametcn99/orhan-elektronik): [62770cd...3dc0d5b](https://github.com/sametcn99/orhan-elektronik/compare/62770cd96e5494aefd3f6a49e68ba18703c08a8c...3dc0d5bda4e1b96203e563071bfefa619566698c)** _(Dec 21, 2026)_
+- **Pushed to &#x60;main&#x60; in [sametcn99/personal-website-blazor](https://github.com/sametcn99/personal-website-blazor): [8fc6ef0...66c9a51](https://github.com/sametcn99/personal-website-blazor/compare/8fc6ef03dd63807be4d773bcf6868ce7441e9c67...66c9a5163d23c889f613f75a3679552ba9952ecb)** _(Dec 20, 2026)_
 - **Pushed to &#x60;master&#x60; in [sametcn99/orhan-elektronik](https://github.com/sametcn99/orhan-elektronik): [9645acf...dc6e83f](https://github.com/sametcn99/orhan-elektronik/compare/9645acf9f762ab6308487988a7bfdd39517a5b4e...dc6e83fe90c1da7d471c36e67d398a301d1ca7c5)** _(Dec 20, 2026)_
 - **Pushed to &#x60;master&#x60; in [sametcn99/tg-bot-studio](https://github.com/sametcn99/tg-bot-studio): [7cfecf3...4b99fd0](https://github.com/sametcn99/tg-bot-studio/compare/7cfecf32dc44181ad4596780b3b56df8de441922...4b99fd0f8230888c65aded5c5f06df44da5a6680)** _(Dec 21, 2026)_
 - **Pushed to &#x60;master&#x60; in [sametcn99/orhan-elektronik](https://github.com/sametcn99/orhan-elektronik): [dc6e83f...4ee340e](https://github.com/sametcn99/orhan-elektronik/compare/dc6e83fe90c1da7d471c36e67d398a301d1ca7c5...4ee340e587246ee5e75b657e76f85d0c1045eb70)** _(Dec 20, 2026)_
@@ -489,7 +491,7 @@ Recent public activity across pull requests, discussions, releases, and other op
 | Labeled issue [#7](https://github.com/sametcn99/computer-science-resources/issues/7)   | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 21, 2026 |
 
 <details>
-  <summary>Show 21 more other activity...</summary>
+  <summary>Show 20 more other activity...</summary>
 
 - **Deleted branch &#x60;release/1.0.9&#x60; in [sametcn99/tg-bot-studio](https://github.com/sametcn99/tg-bot-studio)** _(Dec 21, 2026)_
 - **Created branch &#x60;main&#x60; in [sametcn99/film-wrapped-2026](https://github.com/sametcn99/film-wrapped-2026)** _(Dec 19, 2026)_
@@ -511,7 +513,6 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Opened issue [#17238](https://github.com/omacom/omarchy-plugin-marketplace/issues/17238) in [omacom/omarchy-plugin-marketplace](https://github.com/omacom/omarchy-plugin-marketplace)** _(Dec 6, 2026)_
 - **Opened issue [#17237](https://github.com/omacom/omarchy-plugin-marketplace/issues/17237) in [omacom/omarchy-plugin-marketplace](https://github.com/omacom/omarchy-plugin-marketplace)** _(Dec 6, 2026)_
 - **Discussion in [sametcn99/omarchy-bar-scroll](https://github.com/sametcn99/omarchy-bar-scroll)** _(Dec 6, 2026)_
-- **Created branch &#x60;ci/board-connectivity&#x60; in [sametcn99/tahta-kilit](https://github.com/sametcn99/tahta-kilit)** _(Dec 6, 2026)_
 
 </details>
 
