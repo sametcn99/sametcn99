@@ -22,7 +22,7 @@
 
 | Repository                                                                                | Description                                                                                          |  Language  | Stars |   Updated    | Links                                                                                                                                    |
 | :---------------------------------------------------------------------------------------- | :--------------------------------------------------------------------------------------------------- | :--------: | ----: | :----------: | :--------------------------------------------------------------------------------------------------------------------------------------- |
-| [**vitepress-mermaid-renderer**](https://github.com/sametcn99/vitepress-mermaid-renderer) | Render Mermaid diagrams in VitePress with zoom, pan, fullscreen viewing and light or dark themes. C… | TypeScript |  ★ 70 | Oct 24, 2026 | [Repo](https://github.com/sametcn99/vitepress-mermaid-renderer) · [Demo](https://vitepress-mermaid-renderer.vercel.app)                  |
+| [**vitepress-mermaid-renderer**](https://github.com/sametcn99/vitepress-mermaid-renderer) | Render Mermaid diagrams in VitePress with zoom, pan, fullscreen viewing and light or dark themes. C… | TypeScript |  ★ 70 | Dec 23, 2026 | [Repo](https://github.com/sametcn99/vitepress-mermaid-renderer) · [Demo](https://vitepress-mermaid-renderer.vercel.app)                  |
 | [**env-protector**](https://github.com/sametcn99/env-protector)                           | Keep .env values out of screen shares and recordings in VS Code. Env Protector prompts before openi… | TypeScript |  ★ 17 | Nov 14, 2026 | [Repo](https://github.com/sametcn99/env-protector) · [Demo](https://marketplace.visualstudio.com/items?itemName=sametcn99.env-protector) |
 | [**my-stars-atlas**](https://github.com/sametcn99/my-stars-atlas)                         | Browse my starred GitHub repositories in a searchable React table with category and owner filters.…  | TypeScript |   ★ 6 | Dec 16, 2026 | [Repo](https://github.com/sametcn99/my-stars-atlas) · [Demo](https://sametcn99.github.io/my-stars-atlas/)                                |
 | [**booking-calendar**](https://github.com/sametcn99/booking-calendar)                     | Run your own appointment calendar with one admin and shareable booking links. The PWA checks for ov… | TypeScript |  ★ 12 | Nov 26, 2026 | [Repo](https://github.com/sametcn99/booking-calendar) · [Demo](https://booking-calendar-docs.vercel.app)                                 |
@@ -121,7 +121,7 @@ I publish notes, guides, and project write-ups about software engineering, tooli
 | Metric                    | Value                                    |
 | :------------------------ | :--------------------------------------- |
 | **Total Stars Earned**    | 245                                      |
-| **Commits (7d)**          | 100+                                     |
+| **Commits (7d)**          | 110+                                     |
 | **Total Repositories**    | 99                                       |
 | **Active Repositories**   | 86                                       |
 | **Forked Repositories**   | 13                                       |
@@ -134,17 +134,18 @@ I publish notes, guides, and project write-ups about software engineering, tooli
 
 Recent releases across my repositories:
 
-| Release                                                                                  | Repository                                                  |  Published   | Status |
-| :--------------------------------------------------------------------------------------- | :---------------------------------------------------------- | :----------: | :----: |
-| [**v1.0.15**](https://github.com/sametcn99/tg-bot-studio/releases/tag/v1.0.15) — v1.0.15 | [tg-bot-studio](https://github.com/sametcn99/tg-bot-studio) | Dec 22, 2026 | Stable |
-| [**v1.0.14**](https://github.com/sametcn99/tg-bot-studio/releases/tag/v1.0.14) — v1.0.14 | [tg-bot-studio](https://github.com/sametcn99/tg-bot-studio) | Dec 22, 2026 | Stable |
-| [**v1.0.13**](https://github.com/sametcn99/tg-bot-studio/releases/tag/v1.0.13) — v1.0.13 | [tg-bot-studio](https://github.com/sametcn99/tg-bot-studio) | Dec 21, 2026 | Stable |
-| [**v1.0.12**](https://github.com/sametcn99/tg-bot-studio/releases/tag/v1.0.12) — v1.0.12 | [tg-bot-studio](https://github.com/sametcn99/tg-bot-studio) | Dec 21, 2026 | Stable |
-| [**v1.0.11**](https://github.com/sametcn99/tg-bot-studio/releases/tag/v1.0.11) — v1.0.11 | [tg-bot-studio](https://github.com/sametcn99/tg-bot-studio) | Dec 21, 2026 | Stable |
+| Release                                                                                            | Repository                                                                            |  Published   | Status |
+| :------------------------------------------------------------------------------------------------- | :------------------------------------------------------------------------------------ | :----------: | :----: |
+| [**v1.3.0**](https://github.com/sametcn99/vitepress-mermaid-renderer/releases/tag/v1.3.0) — v1.3.0 | [vitepress-mermaid-renderer](https://github.com/sametcn99/vitepress-mermaid-renderer) | Dec 23, 2026 | Stable |
+| [**v1.0.15**](https://github.com/sametcn99/tg-bot-studio/releases/tag/v1.0.15) — v1.0.15           | [tg-bot-studio](https://github.com/sametcn99/tg-bot-studio)                           | Dec 22, 2026 | Stable |
+| [**v1.0.14**](https://github.com/sametcn99/tg-bot-studio/releases/tag/v1.0.14) — v1.0.14           | [tg-bot-studio](https://github.com/sametcn99/tg-bot-studio)                           | Dec 22, 2026 | Stable |
+| [**v1.0.13**](https://github.com/sametcn99/tg-bot-studio/releases/tag/v1.0.13) — v1.0.13           | [tg-bot-studio](https://github.com/sametcn99/tg-bot-studio)                           | Dec 21, 2026 | Stable |
+| [**v1.0.12**](https://github.com/sametcn99/tg-bot-studio/releases/tag/v1.0.12) — v1.0.12           | [tg-bot-studio](https://github.com/sametcn99/tg-bot-studio)                           | Dec 21, 2026 | Stable |
 
 <details>
   <summary>Show 15 more releases...</summary>
 
+- [**v1.0.11**](https://github.com/sametcn99/tg-bot-studio/releases/tag/v1.0.11) — v1.0.11 in [tg-bot-studio](https://github.com/sametcn99/tg-bot-studio) _(Dec 21, 2026)_
 - [**v1.0.10**](https://github.com/sametcn99/tg-bot-studio/releases/tag/v1.0.10) — v1.0.10 in [tg-bot-studio](https://github.com/sametcn99/tg-bot-studio) _(Dec 21, 2026)_
 - [**v1.0.9**](https://github.com/sametcn99/tg-bot-studio/releases/tag/v1.0.9) — v1.0.9 in [tg-bot-studio](https://github.com/sametcn99/tg-bot-studio) _(Dec 21, 2026)_
 - [**v1.0.8**](https://github.com/sametcn99/tg-bot-studio/releases/tag/v1.0.8) — v1.0.8 in [tg-bot-studio](https://github.com/sametcn99/tg-bot-studio) _(Dec 20, 2026)_
@@ -159,7 +160,6 @@ Recent releases across my repositories:
 - [**v2026.12.19.150659**](https://github.com/sametcn99/golter/releases/tag/v2026.12.19.150659) — Release v2026.12.19.150659 in [golter](https://github.com/sametcn99/golter) _(Dec 19, 2026)_
 - [**v1.0.6**](https://github.com/sametcn99/tg-bot-studio/releases/tag/v1.0.6) — v1.0.6 in [tg-bot-studio](https://github.com/sametcn99/tg-bot-studio) _(Dec 19, 2026)_
 - [**v0.1.5**](https://github.com/sametcn99/th0ughts/releases/tag/v0.1.5) — v0.1.5 in [th0ughts](https://github.com/sametcn99/th0ughts) _(Dec 18, 2026)_
-- [**v1.0.6**](https://github.com/sametcn99/omarchy-bar-scroll/releases/tag/v1.0.6) — Omarchy Bar Scroll 1.0.6 in [omarchy-bar-scroll](https://github.com/sametcn99/omarchy-bar-scroll) _(Dec 17, 2026)_
 
 </details>
 
