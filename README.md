@@ -35,7 +35,7 @@
 | [**libredirect-mobile**](https://github.com/sametcn99/libredirect-mobile)                 | Route Android links for YouTube, Reddit and X to privacy-friendly frontends such as Invidious and R… |   Kotlin   |   ★ 5 | Dec 20, 2026 | [Repo](https://github.com/sametcn99/libredirect-mobile)                                                                                  |
 | [**computer-science-resources**](https://github.com/sametcn99/computer-science-resources) | CSBuddy is a searchable computer science archive and RSS reader. Discover personal engineering blog… | TypeScript |   ★ 2 | Dec 22, 2026 | [Repo](https://github.com/sametcn99/computer-science-resources) · [Demo](https://csbuddy.dev)                                            |
 | [**gotify-web-extension**](https://github.com/sametcn99/gotify-web-extension)             | Read messages from a self-hosted Gotify server in Chrome, Edge or Firefox. Filter the inbox by appl… | TypeScript |   ★ 2 | Oct 26, 2026 | [Repo](https://github.com/sametcn99/gotify-web-extension)                                                                                |
-| [**tg-bot-studio**](https://github.com/sametcn99/tg-bot-studio)                           | Manage multiple Telegram bots and Mini Apps from a self-hosted dashboard. Configure bot replies, ru… | TypeScript |   ★ 6 | Dec 21, 2026 | [Repo](https://github.com/sametcn99/tg-bot-studio) · [Demo](https://sametcn99.github.io/tg-bot-studio/)                                  |
+| [**tg-bot-studio**](https://github.com/sametcn99/tg-bot-studio)                           | Manage multiple Telegram bots and Mini Apps from a self-hosted dashboard. Configure bot replies, ru… | TypeScript |   ★ 6 | Dec 22, 2026 | [Repo](https://github.com/sametcn99/tg-bot-studio) · [Demo](https://sametcn99.github.io/tg-bot-studio/)                                  |
 | [**tcptui**](https://github.com/sametcn99/tcptui)                                         | Inspect live TCP and UDP endpoints, IPv4 and IPv6 addresses, connection states and owning processes… |    Rust    |   ★ 1 | Dec 20, 2026 | [Repo](https://github.com/sametcn99/tcptui) · [Demo](https://sametcn99.github.io/tcptui/)                                                |
 | [**rcptx**](https://github.com/sametcn99/rcptx)                                           | Inspect mail delivery behavior from a Rust CLI without sending message content. rcptx reports MX re… |    Rust    |   ★ 1 | Nov 12, 2026 | [Repo](https://github.com/sametcn99/rcptx) · [Demo](https://sametcn99.github.io/rcptx/)                                                  |
 
@@ -121,7 +121,7 @@ I publish notes, guides, and project write-ups about software engineering, tooli
 | Metric                    | Value                                    |
 | :------------------------ | :--------------------------------------- |
 | **Total Stars Earned**    | 245                                      |
-| **Commits (7d)**          | 110+                                     |
+| **Commits (7d)**          | 90+                                      |
 | **Total Repositories**    | 99                                       |
 | **Active Repositories**   | 86                                       |
 | **Forked Repositories**   | 13                                       |
@@ -136,15 +136,17 @@ Recent releases across my repositories:
 
 | Release                                                                                  | Repository                                                  |  Published   | Status |
 | :--------------------------------------------------------------------------------------- | :---------------------------------------------------------- | :----------: | :----: |
+| [**v1.0.15**](https://github.com/sametcn99/tg-bot-studio/releases/tag/v1.0.15) — v1.0.15 | [tg-bot-studio](https://github.com/sametcn99/tg-bot-studio) | Dec 22, 2026 | Stable |
+| [**v1.0.14**](https://github.com/sametcn99/tg-bot-studio/releases/tag/v1.0.14) — v1.0.14 | [tg-bot-studio](https://github.com/sametcn99/tg-bot-studio) | Dec 22, 2026 | Stable |
 | [**v1.0.13**](https://github.com/sametcn99/tg-bot-studio/releases/tag/v1.0.13) — v1.0.13 | [tg-bot-studio](https://github.com/sametcn99/tg-bot-studio) | Dec 21, 2026 | Stable |
 | [**v1.0.12**](https://github.com/sametcn99/tg-bot-studio/releases/tag/v1.0.12) — v1.0.12 | [tg-bot-studio](https://github.com/sametcn99/tg-bot-studio) | Dec 21, 2026 | Stable |
 | [**v1.0.11**](https://github.com/sametcn99/tg-bot-studio/releases/tag/v1.0.11) — v1.0.11 | [tg-bot-studio](https://github.com/sametcn99/tg-bot-studio) | Dec 21, 2026 | Stable |
-| [**v1.0.10**](https://github.com/sametcn99/tg-bot-studio/releases/tag/v1.0.10) — v1.0.10 | [tg-bot-studio](https://github.com/sametcn99/tg-bot-studio) | Dec 21, 2026 | Stable |
-| [**v1.0.9**](https://github.com/sametcn99/tg-bot-studio/releases/tag/v1.0.9) — v1.0.9    | [tg-bot-studio](https://github.com/sametcn99/tg-bot-studio) | Dec 21, 2026 | Stable |
 
 <details>
   <summary>Show 15 more releases...</summary>
 
+- [**v1.0.10**](https://github.com/sametcn99/tg-bot-studio/releases/tag/v1.0.10) — v1.0.10 in [tg-bot-studio](https://github.com/sametcn99/tg-bot-studio) _(Dec 21, 2026)_
+- [**v1.0.9**](https://github.com/sametcn99/tg-bot-studio/releases/tag/v1.0.9) — v1.0.9 in [tg-bot-studio](https://github.com/sametcn99/tg-bot-studio) _(Dec 21, 2026)_
 - [**v1.0.8**](https://github.com/sametcn99/tg-bot-studio/releases/tag/v1.0.8) — v1.0.8 in [tg-bot-studio](https://github.com/sametcn99/tg-bot-studio) _(Dec 20, 2026)_
 - [**v0.2.0**](https://github.com/sametcn99/th0ughts/releases/tag/v0.2.0) — v0.2.0 in [th0ughts](https://github.com/sametcn99/th0ughts) _(Dec 20, 2026)_
 - [**v2026.12.20.020906**](https://github.com/sametcn99/golter/releases/tag/v2026.12.20.020906) — Release v2026.12.20.020906 in [golter](https://github.com/sametcn99/golter) _(Dec 20, 2026)_
@@ -158,8 +160,6 @@ Recent releases across my repositories:
 - [**v1.0.6**](https://github.com/sametcn99/tg-bot-studio/releases/tag/v1.0.6) — v1.0.6 in [tg-bot-studio](https://github.com/sametcn99/tg-bot-studio) _(Dec 19, 2026)_
 - [**v0.1.5**](https://github.com/sametcn99/th0ughts/releases/tag/v0.1.5) — v0.1.5 in [th0ughts](https://github.com/sametcn99/th0ughts) _(Dec 18, 2026)_
 - [**v1.0.6**](https://github.com/sametcn99/omarchy-bar-scroll/releases/tag/v1.0.6) — Omarchy Bar Scroll 1.0.6 in [omarchy-bar-scroll](https://github.com/sametcn99/omarchy-bar-scroll) _(Dec 17, 2026)_
-- [**v0.3.0**](https://github.com/sametcn99/website-feed-check/releases/tag/v0.3.0) — v0.3.0 in [website-feed-check](https://github.com/sametcn99/website-feed-check) _(Dec 17, 2026)_
-- [**v0.2.0**](https://github.com/sametcn99/website-feed-check/releases/tag/v0.2.0) — v0.2.0 in [website-feed-check](https://github.com/sametcn99/website-feed-check) _(Dec 17, 2026)_
 
 </details>
 
@@ -171,15 +171,16 @@ Recent public activity across pull requests, discussions, releases, and other op
 
 | Activity                                                                                                                                                                                                                 | Repository                                                                                      |     Date     |
 | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :---------------------------------------------------------------------------------------------- | :----------: |
+| Pushed 1 commit to &#x60;main&#x60;: [Add Future Lab to Network Labs &amp; Simulation](https://github.com/sametcn99/computer-science-resources/commit/7e3abf000e6befa100946e4749cf50e63905c343)                          | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 22, 2026 |
 | Pushed 1 commit to &#x60;master&#x60;: [Loop gallery covers in two slow, swipeable rows on narrow screens](https://github.com/sametcn99/orhan-elektronik/commit/a4eb8b427e0cfcb2b5c7fa90278de8b9f18365d4)                | [sametcn99/orhan-elektronik](https://github.com/sametcn99/orhan-elektronik)                     | Dec 20, 2026 |
 | Pushed 1 commit to &#x60;master&#x60;: [Stabilize mobile hero zoom and scrolling across browser toolbar changes](https://github.com/sametcn99/orhan-elektronik/commit/9645acf9f762ab6308487988a7bfdd39517a5b4e)          | [sametcn99/orhan-elektronik](https://github.com/sametcn99/orhan-elektronik)                     | Dec 20, 2026 |
 | Pushed 1 commit to &#x60;master&#x60;: [Fade mobile service cards only at edges with more content](https://github.com/sametcn99/orhan-elektronik/commit/62770cd96e5494aefd3f6a49e68ba18703c08a8c)                        | [sametcn99/orhan-elektronik](https://github.com/sametcn99/orhan-elektronik)                     | Dec 20, 2026 |
 | Pushed 1 commit to &#x60;main&#x60;: [Publish the analytics page in the sitemap with canonical and social m...](https://github.com/sametcn99/computer-science-resources/commit/9f655efccad5bf58bd86c2f4a4f6962e17b70280) | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 21, 2026 |
-| Pushed 1 commit to &#x60;master&#x60;: [Share the staggered menu animation with the desktop service dropdown](https://github.com/sametcn99/orhan-elektronik/commit/1d7053a4b8ff0517c9507a1c0fabdea5bc5ad312)             | [sametcn99/orhan-elektronik](https://github.com/sametcn99/orhan-elektronik)                     | Dec 21, 2026 |
 
 <details>
-  <summary>Show 204 more pushes...</summary>
+  <summary>Show 205 more pushes...</summary>
 
+- **Pushed to &#x60;master&#x60; in [sametcn99/orhan-elektronik](https://github.com/sametcn99/orhan-elektronik): [5318762...1d7053a](https://github.com/sametcn99/orhan-elektronik/compare/53187620a38830b88995effdfeb635c68ced0cc5...1d7053a4b8ff0517c9507a1c0fabdea5bc5ad312)** _(Dec 21, 2026)_
 - **Pushed to &#x60;master&#x60; in [sametcn99/orhan-elektronik](https://github.com/sametcn99/orhan-elektronik): [2de9f95...5318762](https://github.com/sametcn99/orhan-elektronik/compare/2de9f9517520026a700b41ab8f616ba68baf0962...53187620a38830b88995effdfeb635c68ced0cc5)** _(Dec 21, 2026)_
 - **Pushed to &#x60;master&#x60; in [sametcn99/orhan-elektronik](https://github.com/sametcn99/orhan-elektronik): [62770cd...3dc0d5b](https://github.com/sametcn99/orhan-elektronik/compare/62770cd96e5494aefd3f6a49e68ba18703c08a8c...3dc0d5bda4e1b96203e563071bfefa619566698c)** _(Dec 21, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/personal-website-blazor](https://github.com/sametcn99/personal-website-blazor): [8fc6ef0...66c9a51](https://github.com/sametcn99/personal-website-blazor/compare/8fc6ef03dd63807be4d773bcf6868ce7441e9c67...66c9a5163d23c889f613f75a3679552ba9952ecb)** _(Dec 20, 2026)_
@@ -432,15 +433,16 @@ Recent public activity across pull requests, discussions, releases, and other op
 
 | Repository                                                                                      |   Starred    |
 | :---------------------------------------------------------------------------------------------- | :----------: |
+| [**kalil0321/reverse-api-engineer**](https://github.com/kalil0321/reverse-api-engineer)         | Dec 22, 2026 |
 | [**FortoGraphy/prism-download-manager**](https://github.com/FortoGraphy/prism-download-manager) | Dec 21, 2026 |
 | [**outline/tiley**](https://github.com/outline/tiley)                                           | Dec 20, 2026 |
 | [**outline/outline**](https://github.com/outline/outline)                                       | Dec 20, 2026 |
 | [**microsoft/Agensh**](https://github.com/microsoft/Agensh)                                     | Dec 20, 2026 |
-| [**evanw/esbuild**](https://github.com/evanw/esbuild)                                           | Dec 20, 2026 |
 
 <details>
-  <summary>Show 37 more starred repositories...</summary>
+  <summary>Show 38 more starred repositories...</summary>
 
+- **Starred [evanw/esbuild](https://github.com/evanw/esbuild)** _(Dec 20, 2026)_
 - **Starred [mattpocock/skills](https://github.com/mattpocock/skills)** _(Dec 19, 2026)_
 - **Starred [yuliskov/SmartTube](https://github.com/yuliskov/SmartTube)** _(Dec 19, 2026)_
 - **Starred [ItosEO/Metric](https://github.com/ItosEO/Metric)** _(Dec 19, 2026)_
