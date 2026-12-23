@@ -171,15 +171,16 @@ Recent public activity across pull requests, discussions, releases, and other op
 
 | Activity                                                                                                                                                                                                        | Repository                                                                                      |     Date     |
 | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :---------------------------------------------------------------------------------------------- | :----------: |
+| Pushed 1 commit to &#x60;main&#x60;: [Keep the footer wordmark text-only](https://github.com/sametcn99/personal-website-blazor/commit/0f077d0c299e83a30b2d245f93f12ad3267b71c2)                                 | [sametcn99/personal-website-blazor](https://github.com/sametcn99/personal-website-blazor)       | Dec 23, 2026 |
 | Pushed 1 commit to &#x60;master&#x60;: [Release 1.0.14 with dashboard notifications, shared media and Telegra...](https://github.com/sametcn99/tg-bot-studio/commit/8f6f8232c3a2ff17f294b23ed85ad39af70aafbe)   | [sametcn99/tg-bot-studio](https://github.com/sametcn99/tg-bot-studio)                           | Dec 22, 2026 |
 | Pushed 1 commit to &#x60;main&#x60;: [Add Future Lab to Network Labs &amp; Simulation](https://github.com/sametcn99/computer-science-resources/commit/7e3abf000e6befa100946e4749cf50e63905c343)                 | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 22, 2026 |
 | Pushed 1 commit to &#x60;master&#x60;: [Loop gallery covers in two slow, swipeable rows on narrow screens](https://github.com/sametcn99/orhan-elektronik/commit/a4eb8b427e0cfcb2b5c7fa90278de8b9f18365d4)       | [sametcn99/orhan-elektronik](https://github.com/sametcn99/orhan-elektronik)                     | Dec 20, 2026 |
 | Pushed 1 commit to &#x60;master&#x60;: [Stabilize mobile hero zoom and scrolling across browser toolbar changes](https://github.com/sametcn99/orhan-elektronik/commit/9645acf9f762ab6308487988a7bfdd39517a5b4e) | [sametcn99/orhan-elektronik](https://github.com/sametcn99/orhan-elektronik)                     | Dec 20, 2026 |
-| Pushed 1 commit to &#x60;master&#x60;: [Fade mobile service cards only at edges with more content](https://github.com/sametcn99/orhan-elektronik/commit/62770cd96e5494aefd3f6a49e68ba18703c08a8c)               | [sametcn99/orhan-elektronik](https://github.com/sametcn99/orhan-elektronik)                     | Dec 20, 2026 |
 
 <details>
-  <summary>Show 205 more pushes...</summary>
+  <summary>Show 206 more pushes...</summary>
 
+- **Pushed to &#x60;master&#x60; in [sametcn99/orhan-elektronik](https://github.com/sametcn99/orhan-elektronik): [c6ae48c...62770cd](https://github.com/sametcn99/orhan-elektronik/compare/c6ae48cc9213ac897821b1e8694cb168e0fd807a...62770cd96e5494aefd3f6a49e68ba18703c08a8c)** _(Dec 20, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources): [30956f7...9f655ef](https://github.com/sametcn99/computer-science-resources/compare/30956f7c0911b010fbef79f2d273f453a3f1a4e5...9f655efccad5bf58bd86c2f4a4f6962e17b70280)** _(Dec 21, 2026)_
 - **Pushed to &#x60;master&#x60; in [sametcn99/orhan-elektronik](https://github.com/sametcn99/orhan-elektronik): [5318762...1d7053a](https://github.com/sametcn99/orhan-elektronik/compare/53187620a38830b88995effdfeb635c68ced0cc5...1d7053a4b8ff0517c9507a1c0fabdea5bc5ad312)** _(Dec 21, 2026)_
 - **Pushed to &#x60;master&#x60; in [sametcn99/orhan-elektronik](https://github.com/sametcn99/orhan-elektronik): [2de9f95...5318762](https://github.com/sametcn99/orhan-elektronik/compare/2de9f9517520026a700b41ab8f616ba68baf0962...53187620a38830b88995effdfeb635c68ced0cc5)** _(Dec 21, 2026)_
@@ -494,7 +495,7 @@ Recent public activity across pull requests, discussions, releases, and other op
 | Labeled issue [#7](https://github.com/sametcn99/computer-science-resources/issues/7)   | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 21, 2026 |
 
 <details>
-  <summary>Show 20 more other activity...</summary>
+  <summary>Show 19 more other activity...</summary>
 
 - **Deleted branch &#x60;release/1.0.9&#x60; in [sametcn99/tg-bot-studio](https://github.com/sametcn99/tg-bot-studio)** _(Dec 21, 2026)_
 - **Created branch &#x60;main&#x60; in [sametcn99/film-wrapped-2026](https://github.com/sametcn99/film-wrapped-2026)** _(Dec 19, 2026)_
@@ -515,7 +516,6 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Created branch &#x60;main&#x60; in [sametcn99/repotruck-omarchy](https://github.com/sametcn99/repotruck-omarchy)** _(Dec 5, 2026)_
 - **Opened issue [#17238](https://github.com/omacom/omarchy-plugin-marketplace/issues/17238) in [omacom/omarchy-plugin-marketplace](https://github.com/omacom/omarchy-plugin-marketplace)** _(Dec 6, 2026)_
 - **Opened issue [#17237](https://github.com/omacom/omarchy-plugin-marketplace/issues/17237) in [omacom/omarchy-plugin-marketplace](https://github.com/omacom/omarchy-plugin-marketplace)** _(Dec 6, 2026)_
-- **Discussion in [sametcn99/omarchy-bar-scroll](https://github.com/sametcn99/omarchy-bar-scroll)** _(Dec 6, 2026)_
 
 </details>
 
