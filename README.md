@@ -121,7 +121,7 @@ I publish notes, guides, and project write-ups about software engineering, tooli
 | Metric                    | Value                                    |
 | :------------------------ | :--------------------------------------- |
 | **Total Stars Earned**    | 245                                      |
-| **Commits (7d)**          | 90+                                      |
+| **Commits (7d)**          | 100+                                     |
 | **Total Repositories**    | 99                                       |
 | **Active Repositories**   | 86                                       |
 | **Forked Repositories**   | 13                                       |
@@ -169,17 +169,18 @@ Recent public activity across pull requests, discussions, releases, and other op
 
 ### Pushes
 
-| Activity                                                                                                                                                                                                                 | Repository                                                                                      |     Date     |
-| :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :---------------------------------------------------------------------------------------------- | :----------: |
-| Pushed 1 commit to &#x60;main&#x60;: [Add Future Lab to Network Labs &amp; Simulation](https://github.com/sametcn99/computer-science-resources/commit/7e3abf000e6befa100946e4749cf50e63905c343)                          | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 22, 2026 |
-| Pushed 1 commit to &#x60;master&#x60;: [Loop gallery covers in two slow, swipeable rows on narrow screens](https://github.com/sametcn99/orhan-elektronik/commit/a4eb8b427e0cfcb2b5c7fa90278de8b9f18365d4)                | [sametcn99/orhan-elektronik](https://github.com/sametcn99/orhan-elektronik)                     | Dec 20, 2026 |
-| Pushed 1 commit to &#x60;master&#x60;: [Stabilize mobile hero zoom and scrolling across browser toolbar changes](https://github.com/sametcn99/orhan-elektronik/commit/9645acf9f762ab6308487988a7bfdd39517a5b4e)          | [sametcn99/orhan-elektronik](https://github.com/sametcn99/orhan-elektronik)                     | Dec 20, 2026 |
-| Pushed 1 commit to &#x60;master&#x60;: [Fade mobile service cards only at edges with more content](https://github.com/sametcn99/orhan-elektronik/commit/62770cd96e5494aefd3f6a49e68ba18703c08a8c)                        | [sametcn99/orhan-elektronik](https://github.com/sametcn99/orhan-elektronik)                     | Dec 20, 2026 |
-| Pushed 1 commit to &#x60;main&#x60;: [Publish the analytics page in the sitemap with canonical and social m...](https://github.com/sametcn99/computer-science-resources/commit/9f655efccad5bf58bd86c2f4a4f6962e17b70280) | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 21, 2026 |
+| Activity                                                                                                                                                                                                        | Repository                                                                                      |     Date     |
+| :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :---------------------------------------------------------------------------------------------- | :----------: |
+| Pushed 1 commit to &#x60;master&#x60;: [Release 1.0.14 with dashboard notifications, shared media and Telegra...](https://github.com/sametcn99/tg-bot-studio/commit/8f6f8232c3a2ff17f294b23ed85ad39af70aafbe)   | [sametcn99/tg-bot-studio](https://github.com/sametcn99/tg-bot-studio)                           | Dec 22, 2026 |
+| Pushed 1 commit to &#x60;main&#x60;: [Add Future Lab to Network Labs &amp; Simulation](https://github.com/sametcn99/computer-science-resources/commit/7e3abf000e6befa100946e4749cf50e63905c343)                 | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 22, 2026 |
+| Pushed 1 commit to &#x60;master&#x60;: [Loop gallery covers in two slow, swipeable rows on narrow screens](https://github.com/sametcn99/orhan-elektronik/commit/a4eb8b427e0cfcb2b5c7fa90278de8b9f18365d4)       | [sametcn99/orhan-elektronik](https://github.com/sametcn99/orhan-elektronik)                     | Dec 20, 2026 |
+| Pushed 1 commit to &#x60;master&#x60;: [Stabilize mobile hero zoom and scrolling across browser toolbar changes](https://github.com/sametcn99/orhan-elektronik/commit/9645acf9f762ab6308487988a7bfdd39517a5b4e) | [sametcn99/orhan-elektronik](https://github.com/sametcn99/orhan-elektronik)                     | Dec 20, 2026 |
+| Pushed 1 commit to &#x60;master&#x60;: [Fade mobile service cards only at edges with more content](https://github.com/sametcn99/orhan-elektronik/commit/62770cd96e5494aefd3f6a49e68ba18703c08a8c)               | [sametcn99/orhan-elektronik](https://github.com/sametcn99/orhan-elektronik)                     | Dec 20, 2026 |
 
 <details>
   <summary>Show 205 more pushes...</summary>
 
+- **Pushed to &#x60;main&#x60; in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources): [30956f7...9f655ef](https://github.com/sametcn99/computer-science-resources/compare/30956f7c0911b010fbef79f2d273f453a3f1a4e5...9f655efccad5bf58bd86c2f4a4f6962e17b70280)** _(Dec 21, 2026)_
 - **Pushed to &#x60;master&#x60; in [sametcn99/orhan-elektronik](https://github.com/sametcn99/orhan-elektronik): [5318762...1d7053a](https://github.com/sametcn99/orhan-elektronik/compare/53187620a38830b88995effdfeb635c68ced0cc5...1d7053a4b8ff0517c9507a1c0fabdea5bc5ad312)** _(Dec 21, 2026)_
 - **Pushed to &#x60;master&#x60; in [sametcn99/orhan-elektronik](https://github.com/sametcn99/orhan-elektronik): [2de9f95...5318762](https://github.com/sametcn99/orhan-elektronik/compare/2de9f9517520026a700b41ab8f616ba68baf0962...53187620a38830b88995effdfeb635c68ced0cc5)** _(Dec 21, 2026)_
 - **Pushed to &#x60;master&#x60; in [sametcn99/orhan-elektronik](https://github.com/sametcn99/orhan-elektronik): [62770cd...3dc0d5b](https://github.com/sametcn99/orhan-elektronik/compare/62770cd96e5494aefd3f6a49e68ba18703c08a8c...3dc0d5bda4e1b96203e563071bfefa619566698c)** _(Dec 21, 2026)_
@@ -384,7 +385,6 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Pushed to &#x60;main&#x60; in [sametcn99/omarchy-bar-scroll](https://github.com/sametcn99/omarchy-bar-scroll): [572f9c1...c0ba890](https://github.com/sametcn99/omarchy-bar-scroll/compare/572f9c1b1aa8242204c4d92c33d33477dafbcb6c...c0ba8900085dedcaac5eb8dae9ff4bd899253bc4)** _(Dec 6, 2026)_
 - **Pushed to &#x60;master&#x60; in [sametcn99/tg-bot-studio](https://github.com/sametcn99/tg-bot-studio): [1214af1...06dbac1](https://github.com/sametcn99/tg-bot-studio/compare/1214af145ff6025210ae902a0d5d343a83edb95f...06dbac16b541e75a60597baddbbd197fa3447416)** _(Dec 4, 2026)_
 - **Pushed to &#x60;ci/board-connectivity&#x60; in [sametcn99/tahta-kilit](https://github.com/sametcn99/tahta-kilit): [0b5e363...99ccadb](https://github.com/sametcn99/tahta-kilit/compare/0b5e363bca1ba73007a0ecebb2f2594997d42546...99ccadb8d966e4ba4c1daf7d844438505b52c981)** _(Dec 6, 2026)_
-- **Pushed to &#x60;ci/board-connectivity&#x60; in [sametcn99/tahta-kilit](https://github.com/sametcn99/tahta-kilit): [56f151f...570bcd7](https://github.com/sametcn99/tahta-kilit/compare/56f151f8f06569a39acb64ce04c6d74be8971cc1...570bcd7346b6114dc9c14ef22382669c03432d23)** _(Dec 6, 2026)_
 
 </details>
 
