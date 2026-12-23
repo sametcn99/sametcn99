@@ -169,17 +169,18 @@ Recent public activity across pull requests, discussions, releases, and other op
 
 ### Pushes
 
-| Activity                                                                                                                                                                                                        | Repository                                                                                      |     Date     |
-| :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :---------------------------------------------------------------------------------------------- | :----------: |
-| Pushed 1 commit to &#x60;main&#x60;: [Keep the footer wordmark text-only](https://github.com/sametcn99/personal-website-blazor/commit/0f077d0c299e83a30b2d245f93f12ad3267b71c2)                                 | [sametcn99/personal-website-blazor](https://github.com/sametcn99/personal-website-blazor)       | Dec 23, 2026 |
-| Pushed 1 commit to &#x60;master&#x60;: [Release 1.0.14 with dashboard notifications, shared media and Telegra...](https://github.com/sametcn99/tg-bot-studio/commit/8f6f8232c3a2ff17f294b23ed85ad39af70aafbe)   | [sametcn99/tg-bot-studio](https://github.com/sametcn99/tg-bot-studio)                           | Dec 22, 2026 |
-| Pushed 1 commit to &#x60;main&#x60;: [Add Future Lab to Network Labs &amp; Simulation](https://github.com/sametcn99/computer-science-resources/commit/7e3abf000e6befa100946e4749cf50e63905c343)                 | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 22, 2026 |
-| Pushed 1 commit to &#x60;master&#x60;: [Loop gallery covers in two slow, swipeable rows on narrow screens](https://github.com/sametcn99/orhan-elektronik/commit/a4eb8b427e0cfcb2b5c7fa90278de8b9f18365d4)       | [sametcn99/orhan-elektronik](https://github.com/sametcn99/orhan-elektronik)                     | Dec 20, 2026 |
-| Pushed 1 commit to &#x60;master&#x60;: [Stabilize mobile hero zoom and scrolling across browser toolbar changes](https://github.com/sametcn99/orhan-elektronik/commit/9645acf9f762ab6308487988a7bfdd39517a5b4e) | [sametcn99/orhan-elektronik](https://github.com/sametcn99/orhan-elektronik)                     | Dec 20, 2026 |
+| Activity                                                                                                                                                                                                      | Repository                                                                                      |     Date     |
+| :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | :---------------------------------------------------------------------------------------------- | :----------: |
+| Pushed 1 commit to &#x60;master&#x60;: [Release 1.0.15 with full group welcome and goodbye composers](https://github.com/sametcn99/tg-bot-studio/commit/9713d5773b93c6beee358fac006423f35c9e4a00)             | [sametcn99/tg-bot-studio](https://github.com/sametcn99/tg-bot-studio)                           | Dec 22, 2026 |
+| Pushed 1 commit to &#x60;main&#x60;: [Keep the footer wordmark text-only](https://github.com/sametcn99/personal-website-blazor/commit/0f077d0c299e83a30b2d245f93f12ad3267b71c2)                               | [sametcn99/personal-website-blazor](https://github.com/sametcn99/personal-website-blazor)       | Dec 23, 2026 |
+| Pushed 1 commit to &#x60;master&#x60;: [Release 1.0.14 with dashboard notifications, shared media and Telegra...](https://github.com/sametcn99/tg-bot-studio/commit/8f6f8232c3a2ff17f294b23ed85ad39af70aafbe) | [sametcn99/tg-bot-studio](https://github.com/sametcn99/tg-bot-studio)                           | Dec 22, 2026 |
+| Pushed 1 commit to &#x60;main&#x60;: [Add Future Lab to Network Labs &amp; Simulation](https://github.com/sametcn99/computer-science-resources/commit/7e3abf000e6befa100946e4749cf50e63905c343)               | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 22, 2026 |
+| Pushed 1 commit to &#x60;master&#x60;: [Loop gallery covers in two slow, swipeable rows on narrow screens](https://github.com/sametcn99/orhan-elektronik/commit/a4eb8b427e0cfcb2b5c7fa90278de8b9f18365d4)     | [sametcn99/orhan-elektronik](https://github.com/sametcn99/orhan-elektronik)                     | Dec 20, 2026 |
 
 <details>
-  <summary>Show 206 more pushes...</summary>
+  <summary>Show 207 more pushes...</summary>
 
+- **Pushed to &#x60;master&#x60; in [sametcn99/orhan-elektronik](https://github.com/sametcn99/orhan-elektronik): [da25931...9645acf](https://github.com/sametcn99/orhan-elektronik/compare/da25931080601530a20c37cc7cc2848aa6c77bd8...9645acf9f762ab6308487988a7bfdd39517a5b4e)** _(Dec 20, 2026)_
 - **Pushed to &#x60;master&#x60; in [sametcn99/orhan-elektronik](https://github.com/sametcn99/orhan-elektronik): [c6ae48c...62770cd](https://github.com/sametcn99/orhan-elektronik/compare/c6ae48cc9213ac897821b1e8694cb168e0fd807a...62770cd96e5494aefd3f6a49e68ba18703c08a8c)** _(Dec 20, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources): [30956f7...9f655ef](https://github.com/sametcn99/computer-science-resources/compare/30956f7c0911b010fbef79f2d273f453a3f1a4e5...9f655efccad5bf58bd86c2f4a4f6962e17b70280)** _(Dec 21, 2026)_
 - **Pushed to &#x60;master&#x60; in [sametcn99/orhan-elektronik](https://github.com/sametcn99/orhan-elektronik): [5318762...1d7053a](https://github.com/sametcn99/orhan-elektronik/compare/53187620a38830b88995effdfeb635c68ced0cc5...1d7053a4b8ff0517c9507a1c0fabdea5bc5ad312)** _(Dec 21, 2026)_
@@ -398,13 +399,6 @@ Recent public activity across pull requests, discussions, releases, and other op
 | Merged pull request [#3: Isolate Hosted RSS secrets and add Private Connections with encrypted...](https://github.com/sametcn99/computer-science-resources/pull/3) | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 12, 2026 |
 | Opened pull request [#3: Isolate Hosted RSS secrets and add Private Connections with encrypted...](https://github.com/sametcn99/computer-science-resources/pull/3) | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 12, 2026 |
 | Merged pull request [#1: TahtaKilit bağlantı sorunlarının teşhisi, güvenilir kilit komutları,...](https://github.com/k-eren-k/tahta-kilit/pull/1)                  | [k-eren-k/tahta-kilit](https://github.com/k-eren-k/tahta-kilit)                                 | Dec 7, 2026  |
-
-<details>
-  <summary>Show 1 more pull requests...</summary>
-
-- **Opened pull request [#1: TahtaKilit bağlantı sorunlarının teşhisi, güvenilir kilit komutları,...](https://github.com/k-eren-k/tahta-kilit/pull/1) in [k-eren-k/tahta-kilit](https://github.com/k-eren-k/tahta-kilit)** _(Dec 6, 2026)_
-
-</details>
 
 ### Comments
 
