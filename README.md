@@ -169,17 +169,20 @@ Recent public activity across pull requests, discussions, releases, and other op
 
 ### Pushes
 
-| Activity                                                                                                                                                                                                      | Repository                                                                                      |     Date     |
-| :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | :---------------------------------------------------------------------------------------------- | :----------: |
-| Pushed 1 commit to &#x60;main&#x60;: [Match profile link hover and keyboard focus to Write Me](https://github.com/sametcn99/personal-website-blazor/commit/0f71487889ae5adf51987c0873d4c95e4e884957)          | [sametcn99/personal-website-blazor](https://github.com/sametcn99/personal-website-blazor)       | Dec 23, 2026 |
-| Pushed 1 commit to &#x60;master&#x60;: [Release 1.0.15 with full group welcome and goodbye composers](https://github.com/sametcn99/tg-bot-studio/commit/9713d5773b93c6beee358fac006423f35c9e4a00)             | [sametcn99/tg-bot-studio](https://github.com/sametcn99/tg-bot-studio)                           | Dec 22, 2026 |
-| Pushed 1 commit to &#x60;main&#x60;: [Keep the footer wordmark text-only](https://github.com/sametcn99/personal-website-blazor/commit/0f077d0c299e83a30b2d245f93f12ad3267b71c2)                               | [sametcn99/personal-website-blazor](https://github.com/sametcn99/personal-website-blazor)       | Dec 23, 2026 |
-| Pushed 1 commit to &#x60;master&#x60;: [Release 1.0.14 with dashboard notifications, shared media and Telegra...](https://github.com/sametcn99/tg-bot-studio/commit/8f6f8232c3a2ff17f294b23ed85ad39af70aafbe) | [sametcn99/tg-bot-studio](https://github.com/sametcn99/tg-bot-studio)                           | Dec 22, 2026 |
-| Pushed 1 commit to &#x60;main&#x60;: [Add Future Lab to Network Labs &amp; Simulation](https://github.com/sametcn99/computer-science-resources/commit/7e3abf000e6befa100946e4749cf50e63905c343)               | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 22, 2026 |
+| Activity                                                                                                                                                                                                     | Repository                                                                                |     Date     |
+| :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :---------------------------------------------------------------------------------------- | :----------: |
+| Pushed 1 commit to &#x60;main&#x60;: [Route tags to the full archive and simplify site navigation](https://github.com/sametcn99/personal-website-blazor/commit/da770b412df3772ba30e57d8c033fb5af3f9ab67)     | [sametcn99/personal-website-blazor](https://github.com/sametcn99/personal-website-blazor) | Dec 23, 2026 |
+| Pushed 1 commit to &#x60;main&#x60;: [Refresh the graphite site, content covers and profile directory](https://github.com/sametcn99/personal-website-blazor/commit/ddb1c3eb2214f5e9fdb80fa5d984a57c50a7d0c3) | [sametcn99/personal-website-blazor](https://github.com/sametcn99/personal-website-blazor) | Dec 23, 2026 |
+| Pushed 1 commit to &#x60;main&#x60;: [Serve scoped CSS at the stable path with a versioned cache key](https://github.com/sametcn99/personal-website-blazor/commit/ac8eac7909cab4a47120b83e691f0bc821e8561e)  | [sametcn99/personal-website-blazor](https://github.com/sametcn99/personal-website-blazor) | Dec 23, 2026 |
+| Pushed 1 commit to &#x60;main&#x60;: [Match profile link hover and keyboard focus to Write Me](https://github.com/sametcn99/personal-website-blazor/commit/0f71487889ae5adf51987c0873d4c95e4e884957)         | [sametcn99/personal-website-blazor](https://github.com/sametcn99/personal-website-blazor) | Dec 23, 2026 |
+| Pushed 1 commit to &#x60;master&#x60;: [Release 1.0.15 with full group welcome and goodbye composers](https://github.com/sametcn99/tg-bot-studio/commit/9713d5773b93c6beee358fac006423f35c9e4a00)            | [sametcn99/tg-bot-studio](https://github.com/sametcn99/tg-bot-studio)                     | Dec 22, 2026 |
 
 <details>
-  <summary>Show 208 more pushes...</summary>
+  <summary>Show 210 more pushes...</summary>
 
+- **Pushed to &#x60;main&#x60; in [sametcn99/personal-website-blazor](https://github.com/sametcn99/personal-website-blazor): [da770b4...0f077d0](https://github.com/sametcn99/personal-website-blazor/compare/da770b412df3772ba30e57d8c033fb5af3f9ab67...0f077d0c299e83a30b2d245f93f12ad3267b71c2)** _(Dec 23, 2026)_
+- **Pushed to &#x60;master&#x60; in [sametcn99/tg-bot-studio](https://github.com/sametcn99/tg-bot-studio): [f69acd9...8f6f823](https://github.com/sametcn99/tg-bot-studio/compare/f69acd954608e59b9532c01d84c9ec531f073e5a...8f6f8232c3a2ff17f294b23ed85ad39af70aafbe)** _(Dec 22, 2026)_
+- **Pushed to &#x60;main&#x60; in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources): [56c4c8f...7e3abf0](https://github.com/sametcn99/computer-science-resources/compare/56c4c8f770aaed75401def6cce30ab4b2dc49346...7e3abf000e6befa100946e4749cf50e63905c343)** _(Dec 22, 2026)_
 - **Pushed to &#x60;master&#x60; in [sametcn99/orhan-elektronik](https://github.com/sametcn99/orhan-elektronik): [4ee340e...a4eb8b4](https://github.com/sametcn99/orhan-elektronik/compare/4ee340e587246ee5e75b657e76f85d0c1045eb70...a4eb8b427e0cfcb2b5c7fa90278de8b9f18365d4)** _(Dec 20, 2026)_
 - **Pushed to &#x60;master&#x60; in [sametcn99/orhan-elektronik](https://github.com/sametcn99/orhan-elektronik): [da25931...9645acf](https://github.com/sametcn99/orhan-elektronik/compare/da25931080601530a20c37cc7cc2848aa6c77bd8...9645acf9f762ab6308487988a7bfdd39517a5b4e)** _(Dec 20, 2026)_
 - **Pushed to &#x60;master&#x60; in [sametcn99/orhan-elektronik](https://github.com/sametcn99/orhan-elektronik): [c6ae48c...62770cd](https://github.com/sametcn99/orhan-elektronik/compare/c6ae48cc9213ac897821b1e8694cb168e0fd807a...62770cd96e5494aefd3f6a49e68ba18703c08a8c)** _(Dec 20, 2026)_
@@ -387,7 +390,6 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Pushed to &#x60;main&#x60; in [sametcn99/omarchy-bar-scroll](https://github.com/sametcn99/omarchy-bar-scroll): [a896dca...94bba0d](https://github.com/sametcn99/omarchy-bar-scroll/compare/a896dcaf6f8fd7a93fa5713068799c4cf2b1d489...94bba0d46e9f9ea1f8441f143b5072c10aa9527b)** _(Dec 6, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/omarchy-bar-scroll](https://github.com/sametcn99/omarchy-bar-scroll): [572f9c1...c0ba890](https://github.com/sametcn99/omarchy-bar-scroll/compare/572f9c1b1aa8242204c4d92c33d33477dafbcb6c...c0ba8900085dedcaac5eb8dae9ff4bd899253bc4)** _(Dec 6, 2026)_
 - **Pushed to &#x60;master&#x60; in [sametcn99/tg-bot-studio](https://github.com/sametcn99/tg-bot-studio): [1214af1...06dbac1](https://github.com/sametcn99/tg-bot-studio/compare/1214af145ff6025210ae902a0d5d343a83edb95f...06dbac16b541e75a60597baddbbd197fa3447416)** _(Dec 4, 2026)_
-- **Pushed to &#x60;ci/board-connectivity&#x60; in [sametcn99/tahta-kilit](https://github.com/sametcn99/tahta-kilit): [0b5e363...99ccadb](https://github.com/sametcn99/tahta-kilit/compare/0b5e363bca1ba73007a0ecebb2f2594997d42546...99ccadb8d966e4ba4c1daf7d844438505b52c981)** _(Dec 6, 2026)_
 
 </details>
 
@@ -436,7 +438,7 @@ Recent public activity across pull requests, discussions, releases, and other op
 | [**microsoft/Agensh**](https://github.com/microsoft/Agensh)                                     | Dec 20, 2026 |
 
 <details>
-  <summary>Show 38 more starred repositories...</summary>
+  <summary>Show 37 more starred repositories...</summary>
 
 - **Starred [evanw/esbuild](https://github.com/evanw/esbuild)** _(Dec 20, 2026)_
 - **Starred [mattpocock/skills](https://github.com/mattpocock/skills)** _(Dec 19, 2026)_
@@ -475,7 +477,6 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Starred [programmersd21/the_quickshell_book](https://github.com/programmersd21/the_quickshell_book)** _(Dec 8, 2026)_
 - **Starred [alibaba/open-code-review](https://github.com/alibaba/open-code-review)** _(Dec 7, 2026)_
 - **Starred [OpenBMB/MiniCPM](https://github.com/OpenBMB/MiniCPM)** _(Dec 6, 2026)_
-- **Starred [peternaame-boop/ytm-player](https://github.com/peternaame-boop/ytm-player)** _(Dec 6, 2026)_
 
 </details>
 
@@ -490,7 +491,7 @@ Recent public activity across pull requests, discussions, releases, and other op
 | Labeled issue [#7](https://github.com/sametcn99/computer-science-resources/issues/7)   | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 21, 2026 |
 
 <details>
-  <summary>Show 18 more other activity...</summary>
+  <summary>Show 17 more other activity...</summary>
 
 - **Deleted branch &#x60;release/1.0.9&#x60; in [sametcn99/tg-bot-studio](https://github.com/sametcn99/tg-bot-studio)** _(Dec 21, 2026)_
 - **Created branch &#x60;main&#x60; in [sametcn99/film-wrapped-2026](https://github.com/sametcn99/film-wrapped-2026)** _(Dec 19, 2026)_
@@ -509,7 +510,6 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Created branch &#x60;main&#x60; in [sametcn99/desktop-inventory-skill](https://github.com/sametcn99/desktop-inventory-skill)** _(Dec 9, 2026)_
 - **Deleted branch &#x60;fix/complete-artifact-acceptance-20261124&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Dec 5, 2026)_
 - **Created branch &#x60;main&#x60; in [sametcn99/repotruck-omarchy](https://github.com/sametcn99/repotruck-omarchy)** _(Dec 5, 2026)_
-- **Opened issue [#17238](https://github.com/omacom/omarchy-plugin-marketplace/issues/17238) in [omacom/omarchy-plugin-marketplace](https://github.com/omacom/omarchy-plugin-marketplace)** _(Dec 6, 2026)_
 
 </details>
 
