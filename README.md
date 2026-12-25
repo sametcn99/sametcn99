@@ -522,11 +522,18 @@ Issues, pull requests, and community discussions across my repositories.
 
 | Issue                                                                                                                                                     | Repository                                                                                      |       Updated        |
 | :-------------------------------------------------------------------------------------------------------------------------------------------------------- | :---------------------------------------------------------------------------------------------- | :------------------: |
+| [**[Resource] CodingReady — developer interview practice collection**](https://github.com/sametcn99/computer-science-resources/issues/8)                  | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Updated Dec 25, 2026 |
 | [**[Resource] Where should I put my Wi-Fi router? A free interactive placement guide**](https://github.com/sametcn99/computer-science-resources/issues/7) | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Updated Dec 22, 2026 |
 | [**Add support for handling Instagram Link for &#x27;Open in app&#x27; feature**](https://github.com/sametcn99/libredirect-mobile/issues/14)              | [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile)                 | Updated Dec 20, 2026 |
 | [**[Resource] Skills-based interviews: turn experience into evidence**](https://github.com/sametcn99/computer-science-resources/issues/5)                 | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Updated Dec 14, 2026 |
 | [**[Resource] Cloudbrowser Blog — Chromium automation and browser state**](https://github.com/sametcn99/computer-science-resources/issues/6)              | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Updated Dec 14, 2026 |
-| [**bug: Widget position resets to (0,0) on Linux after drag/drop**](https://github.com/sametcn99/electron-widgets/issues/33)                              | [sametcn99/electron-widgets](https://github.com/sametcn99/electron-widgets)                     | Updated Oct 23, 2025 |
+
+<details>
+  <summary>Show 1 more issues...</summary>
+
+- [**bug: Widget position resets to (0,0) on Linux after drag/drop**](https://github.com/sametcn99/electron-widgets/issues/33) in [sametcn99/electron-widgets](https://github.com/sametcn99/electron-widgets) _(Updated Oct 23, 2025)_
+
+</details>
 
 ### Pull Requests
 
