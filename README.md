@@ -121,7 +121,7 @@ I publish notes, guides, and project write-ups about software engineering, tooli
 | Metric                    | Value                                    |
 | :------------------------ | :--------------------------------------- |
 | **Total Stars Earned**    | 245                                      |
-| **Commits (7d)**          | 90+                                      |
+| **Commits (7d)**          | 70+                                      |
 | **Total Repositories**    | 99                                       |
 | **Active Repositories**   | 86                                       |
 | **Forked Repositories**   | 13                                       |
@@ -136,15 +136,16 @@ Recent releases across my repositories:
 
 | Release                                                                                            | Repository                                                                            |  Published   | Status |
 | :------------------------------------------------------------------------------------------------- | :------------------------------------------------------------------------------------ | :----------: | :----: |
+| [**v1.0.16**](https://github.com/sametcn99/tg-bot-studio/releases/tag/v1.0.16) — v1.0.16           | [tg-bot-studio](https://github.com/sametcn99/tg-bot-studio)                           | Dec 24, 2026 | Stable |
 | [**v1.3.0**](https://github.com/sametcn99/vitepress-mermaid-renderer/releases/tag/v1.3.0) — v1.3.0 | [vitepress-mermaid-renderer](https://github.com/sametcn99/vitepress-mermaid-renderer) | Dec 23, 2026 | Stable |
 | [**v1.0.15**](https://github.com/sametcn99/tg-bot-studio/releases/tag/v1.0.15) — v1.0.15           | [tg-bot-studio](https://github.com/sametcn99/tg-bot-studio)                           | Dec 22, 2026 | Stable |
 | [**v1.0.14**](https://github.com/sametcn99/tg-bot-studio/releases/tag/v1.0.14) — v1.0.14           | [tg-bot-studio](https://github.com/sametcn99/tg-bot-studio)                           | Dec 22, 2026 | Stable |
 | [**v1.0.13**](https://github.com/sametcn99/tg-bot-studio/releases/tag/v1.0.13) — v1.0.13           | [tg-bot-studio](https://github.com/sametcn99/tg-bot-studio)                           | Dec 21, 2026 | Stable |
-| [**v1.0.12**](https://github.com/sametcn99/tg-bot-studio/releases/tag/v1.0.12) — v1.0.12           | [tg-bot-studio](https://github.com/sametcn99/tg-bot-studio)                           | Dec 21, 2026 | Stable |
 
 <details>
   <summary>Show 15 more releases...</summary>
 
+- [**v1.0.12**](https://github.com/sametcn99/tg-bot-studio/releases/tag/v1.0.12) — v1.0.12 in [tg-bot-studio](https://github.com/sametcn99/tg-bot-studio) _(Dec 21, 2026)_
 - [**v1.0.11**](https://github.com/sametcn99/tg-bot-studio/releases/tag/v1.0.11) — v1.0.11 in [tg-bot-studio](https://github.com/sametcn99/tg-bot-studio) _(Dec 21, 2026)_
 - [**v1.0.10**](https://github.com/sametcn99/tg-bot-studio/releases/tag/v1.0.10) — v1.0.10 in [tg-bot-studio](https://github.com/sametcn99/tg-bot-studio) _(Dec 21, 2026)_
 - [**v1.0.9**](https://github.com/sametcn99/tg-bot-studio/releases/tag/v1.0.9) — v1.0.9 in [tg-bot-studio](https://github.com/sametcn99/tg-bot-studio) _(Dec 21, 2026)_
@@ -159,7 +160,6 @@ Recent releases across my repositories:
 - [**v2026.12.19.152641**](https://github.com/sametcn99/golter/releases/tag/v2026.12.19.152641) — Release v2026.12.19.152641 in [golter](https://github.com/sametcn99/golter) _(Dec 19, 2026)_
 - [**v2026.12.19.150659**](https://github.com/sametcn99/golter/releases/tag/v2026.12.19.150659) — Release v2026.12.19.150659 in [golter](https://github.com/sametcn99/golter) _(Dec 19, 2026)_
 - [**v1.0.6**](https://github.com/sametcn99/tg-bot-studio/releases/tag/v1.0.6) — v1.0.6 in [tg-bot-studio](https://github.com/sametcn99/tg-bot-studio) _(Dec 19, 2026)_
-- [**v0.1.5**](https://github.com/sametcn99/th0ughts/releases/tag/v0.1.5) — v0.1.5 in [th0ughts](https://github.com/sametcn99/th0ughts) _(Dec 18, 2026)_
 
 </details>
 
@@ -169,17 +169,20 @@ Recent public activity across pull requests, discussions, releases, and other op
 
 ### Pushes
 
-| Activity                                                                                                                                                                                                     | Repository                                                                                |     Date     |
-| :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :---------------------------------------------------------------------------------------- | :----------: |
-| Pushed 1 commit to &#x60;main&#x60;: [Route tags to the full archive and simplify site navigation](https://github.com/sametcn99/personal-website-blazor/commit/da770b412df3772ba30e57d8c033fb5af3f9ab67)     | [sametcn99/personal-website-blazor](https://github.com/sametcn99/personal-website-blazor) | Dec 23, 2026 |
-| Pushed 1 commit to &#x60;main&#x60;: [Refresh the graphite site, content covers and profile directory](https://github.com/sametcn99/personal-website-blazor/commit/ddb1c3eb2214f5e9fdb80fa5d984a57c50a7d0c3) | [sametcn99/personal-website-blazor](https://github.com/sametcn99/personal-website-blazor) | Dec 23, 2026 |
-| Pushed 1 commit to &#x60;main&#x60;: [Serve scoped CSS at the stable path with a versioned cache key](https://github.com/sametcn99/personal-website-blazor/commit/ac8eac7909cab4a47120b83e691f0bc821e8561e)  | [sametcn99/personal-website-blazor](https://github.com/sametcn99/personal-website-blazor) | Dec 23, 2026 |
-| Pushed 1 commit to &#x60;main&#x60;: [Match profile link hover and keyboard focus to Write Me](https://github.com/sametcn99/personal-website-blazor/commit/0f71487889ae5adf51987c0873d4c95e4e884957)         | [sametcn99/personal-website-blazor](https://github.com/sametcn99/personal-website-blazor) | Dec 23, 2026 |
-| Pushed 1 commit to &#x60;master&#x60;: [Release 1.0.15 with full group welcome and goodbye composers](https://github.com/sametcn99/tg-bot-studio/commit/9713d5773b93c6beee358fac006423f35c9e4a00)            | [sametcn99/tg-bot-studio](https://github.com/sametcn99/tg-bot-studio)                     | Dec 22, 2026 |
+| Activity                                                                                                                                                                                                                 | Repository                                                                                      |     Date     |
+| :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :---------------------------------------------------------------------------------------------- | :----------: |
+| Pushed 1 commit to &#x60;main&#x60;: [.](https://github.com/sametcn99/personal-website-blazor/commit/3a0fcdc54c261c22331e4726e838ebcf69479f32)                                                                           | [sametcn99/personal-website-blazor](https://github.com/sametcn99/personal-website-blazor)       | Dec 24, 2026 |
+| Pushed 1 commit to &#x60;main&#x60;: [ci: retry connection resets while the docs container starts](https://github.com/sametcn99/vitepress-mermaid-renderer/commit/b191874bede04a49109df7d3f7874eb3c53903ad)              | [sametcn99/vitepress-mermaid-renderer](https://github.com/sametcn99/vitepress-mermaid-renderer) | Dec 23, 2026 |
+| Pushed 1 commit to &#x60;main&#x60;: [fix(a11y): name unlabelled Mermaid SVG images and check packed consumers](https://github.com/sametcn99/vitepress-mermaid-renderer/commit/cf51b12dbb8d74946569fca5e4e91fe6b62f7b2f) | [sametcn99/vitepress-mermaid-renderer](https://github.com/sametcn99/vitepress-mermaid-renderer) | Dec 23, 2026 |
+| Pushed 1 commit to &#x60;main&#x60;: [Route tags to the full archive and simplify site navigation](https://github.com/sametcn99/personal-website-blazor/commit/da770b412df3772ba30e57d8c033fb5af3f9ab67)                 | [sametcn99/personal-website-blazor](https://github.com/sametcn99/personal-website-blazor)       | Dec 23, 2026 |
+| Pushed 1 commit to &#x60;main&#x60;: [Refresh the graphite site, content covers and profile directory](https://github.com/sametcn99/personal-website-blazor/commit/ddb1c3eb2214f5e9fdb80fa5d984a57c50a7d0c3)             | [sametcn99/personal-website-blazor](https://github.com/sametcn99/personal-website-blazor)       | Dec 23, 2026 |
 
 <details>
-  <summary>Show 210 more pushes...</summary>
+  <summary>Show 211 more pushes...</summary>
 
+- **Pushed to &#x60;main&#x60; in [sametcn99/personal-website-blazor](https://github.com/sametcn99/personal-website-blazor): [0f077d0...ac8eac7](https://github.com/sametcn99/personal-website-blazor/compare/0f077d0c299e83a30b2d245f93f12ad3267b71c2...ac8eac7909cab4a47120b83e691f0bc821e8561e)** _(Dec 23, 2026)_
+- **Pushed to &#x60;main&#x60; in [sametcn99/personal-website-blazor](https://github.com/sametcn99/personal-website-blazor): [ac8eac7...0f71487](https://github.com/sametcn99/personal-website-blazor/compare/ac8eac7909cab4a47120b83e691f0bc821e8561e...0f71487889ae5adf51987c0873d4c95e4e884957)** _(Dec 23, 2026)_
+- **Pushed to &#x60;master&#x60; in [sametcn99/tg-bot-studio](https://github.com/sametcn99/tg-bot-studio): [8f6f823...9713d57](https://github.com/sametcn99/tg-bot-studio/compare/8f6f8232c3a2ff17f294b23ed85ad39af70aafbe...9713d5773b93c6beee358fac006423f35c9e4a00)** _(Dec 22, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/personal-website-blazor](https://github.com/sametcn99/personal-website-blazor): [da770b4...0f077d0](https://github.com/sametcn99/personal-website-blazor/compare/da770b412df3772ba30e57d8c033fb5af3f9ab67...0f077d0c299e83a30b2d245f93f12ad3267b71c2)** _(Dec 23, 2026)_
 - **Pushed to &#x60;master&#x60; in [sametcn99/tg-bot-studio](https://github.com/sametcn99/tg-bot-studio): [f69acd9...8f6f823](https://github.com/sametcn99/tg-bot-studio/compare/f69acd954608e59b9532c01d84c9ec531f073e5a...8f6f8232c3a2ff17f294b23ed85ad39af70aafbe)** _(Dec 22, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources): [56c4c8f...7e3abf0](https://github.com/sametcn99/computer-science-resources/compare/56c4c8f770aaed75401def6cce30ab4b2dc49346...7e3abf000e6befa100946e4749cf50e63905c343)** _(Dec 22, 2026)_
@@ -388,8 +391,6 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Pushed to &#x60;master&#x60; in [sametcn99/tg-bot-studio](https://github.com/sametcn99/tg-bot-studio): [9af8165...f27d602](https://github.com/sametcn99/tg-bot-studio/compare/9af8165c6937699994e1cf84aa0d03b4f7619679...f27d6023111c58c68931c6849d0ea3392ef60051)** _(Dec 4, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/omarchy-bar-scroll](https://github.com/sametcn99/omarchy-bar-scroll): [94bba0d...572f9c1](https://github.com/sametcn99/omarchy-bar-scroll/compare/94bba0d46e9f9ea1f8441f143b5072c10aa9527b...572f9c1b1aa8242204c4d92c33d33477dafbcb6c)** _(Dec 6, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/omarchy-bar-scroll](https://github.com/sametcn99/omarchy-bar-scroll): [a896dca...94bba0d](https://github.com/sametcn99/omarchy-bar-scroll/compare/a896dcaf6f8fd7a93fa5713068799c4cf2b1d489...94bba0d46e9f9ea1f8441f143b5072c10aa9527b)** _(Dec 6, 2026)_
-- **Pushed to &#x60;main&#x60; in [sametcn99/omarchy-bar-scroll](https://github.com/sametcn99/omarchy-bar-scroll): [572f9c1...c0ba890](https://github.com/sametcn99/omarchy-bar-scroll/compare/572f9c1b1aa8242204c4d92c33d33477dafbcb6c...c0ba8900085dedcaac5eb8dae9ff4bd899253bc4)** _(Dec 6, 2026)_
-- **Pushed to &#x60;master&#x60; in [sametcn99/tg-bot-studio](https://github.com/sametcn99/tg-bot-studio): [1214af1...06dbac1](https://github.com/sametcn99/tg-bot-studio/compare/1214af145ff6025210ae902a0d5d343a83edb95f...06dbac16b541e75a60597baddbbd197fa3447416)** _(Dec 4, 2026)_
 
 </details>
 
@@ -438,7 +439,7 @@ Recent public activity across pull requests, discussions, releases, and other op
 | [**microsoft/Agensh**](https://github.com/microsoft/Agensh)                                     | Dec 20, 2026 |
 
 <details>
-  <summary>Show 37 more starred repositories...</summary>
+  <summary>Show 36 more starred repositories...</summary>
 
 - **Starred [evanw/esbuild](https://github.com/evanw/esbuild)** _(Dec 20, 2026)_
 - **Starred [mattpocock/skills](https://github.com/mattpocock/skills)** _(Dec 19, 2026)_
@@ -476,7 +477,6 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Starred [jrmmhm/omarchy-pocket](https://github.com/jrmmhm/omarchy-pocket)** _(Dec 9, 2026)_
 - **Starred [programmersd21/the_quickshell_book](https://github.com/programmersd21/the_quickshell_book)** _(Dec 8, 2026)_
 - **Starred [alibaba/open-code-review](https://github.com/alibaba/open-code-review)** _(Dec 7, 2026)_
-- **Starred [OpenBMB/MiniCPM](https://github.com/OpenBMB/MiniCPM)** _(Dec 6, 2026)_
 
 </details>
 
