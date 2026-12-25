@@ -35,7 +35,7 @@
 | [**libredirect-mobile**](https://github.com/sametcn99/libredirect-mobile)                 | Route Android links for YouTube, Reddit and X to privacy-friendly frontends such as Invidious and R… |   Kotlin   |   ★ 5 | Dec 20, 2026 | [Repo](https://github.com/sametcn99/libredirect-mobile)                                                                                  |
 | [**computer-science-resources**](https://github.com/sametcn99/computer-science-resources) | CSBuddy is a searchable computer science archive and RSS reader. Discover personal engineering blog… | TypeScript |   ★ 2 | Dec 22, 2026 | [Repo](https://github.com/sametcn99/computer-science-resources) · [Demo](https://csbuddy.dev)                                            |
 | [**gotify-web-extension**](https://github.com/sametcn99/gotify-web-extension)             | Read messages from a self-hosted Gotify server in Chrome, Edge or Firefox. Filter the inbox by appl… | TypeScript |   ★ 2 | Oct 26, 2026 | [Repo](https://github.com/sametcn99/gotify-web-extension)                                                                                |
-| [**tg-bot-studio**](https://github.com/sametcn99/tg-bot-studio)                           | Manage multiple Telegram bots and Mini Apps from a self-hosted dashboard. Configure bot replies, ru… | TypeScript |   ★ 6 | Dec 24, 2026 | [Repo](https://github.com/sametcn99/tg-bot-studio) · [Demo](https://sametcn99.github.io/tg-bot-studio/)                                  |
+| [**tg-bot-studio**](https://github.com/sametcn99/tg-bot-studio)                           | Manage multiple Telegram bots and Mini Apps from a self-hosted dashboard. Configure bot replies, ru… | TypeScript |   ★ 6 | Dec 25, 2026 | [Repo](https://github.com/sametcn99/tg-bot-studio) · [Demo](https://sametcn99.github.io/tg-bot-studio/)                                  |
 | [**tcptui**](https://github.com/sametcn99/tcptui)                                         | Inspect live TCP and UDP endpoints, IPv4 and IPv6 addresses, connection states and owning processes… |    Rust    |   ★ 1 | Dec 20, 2026 | [Repo](https://github.com/sametcn99/tcptui) · [Demo](https://sametcn99.github.io/tcptui/)                                                |
 | [**rcptx**](https://github.com/sametcn99/rcptx)                                           | Inspect mail delivery behavior from a Rust CLI without sending message content. rcptx reports MX re… |    Rust    |   ★ 1 | Nov 12, 2026 | [Repo](https://github.com/sametcn99/rcptx) · [Demo](https://sametcn99.github.io/rcptx/)                                                  |
 
@@ -136,15 +136,16 @@ Recent releases across my repositories:
 
 | Release                                                                                            | Repository                                                                            |  Published   | Status |
 | :------------------------------------------------------------------------------------------------- | :------------------------------------------------------------------------------------ | :----------: | :----: |
+| [**v1.0.17**](https://github.com/sametcn99/tg-bot-studio/releases/tag/v1.0.17) — v1.0.17           | [tg-bot-studio](https://github.com/sametcn99/tg-bot-studio)                           | Dec 25, 2026 | Stable |
 | [**v1.0.16**](https://github.com/sametcn99/tg-bot-studio/releases/tag/v1.0.16) — v1.0.16           | [tg-bot-studio](https://github.com/sametcn99/tg-bot-studio)                           | Dec 24, 2026 | Stable |
 | [**v1.3.0**](https://github.com/sametcn99/vitepress-mermaid-renderer/releases/tag/v1.3.0) — v1.3.0 | [vitepress-mermaid-renderer](https://github.com/sametcn99/vitepress-mermaid-renderer) | Dec 23, 2026 | Stable |
 | [**v1.0.15**](https://github.com/sametcn99/tg-bot-studio/releases/tag/v1.0.15) — v1.0.15           | [tg-bot-studio](https://github.com/sametcn99/tg-bot-studio)                           | Dec 22, 2026 | Stable |
 | [**v1.0.14**](https://github.com/sametcn99/tg-bot-studio/releases/tag/v1.0.14) — v1.0.14           | [tg-bot-studio](https://github.com/sametcn99/tg-bot-studio)                           | Dec 22, 2026 | Stable |
-| [**v1.0.13**](https://github.com/sametcn99/tg-bot-studio/releases/tag/v1.0.13) — v1.0.13           | [tg-bot-studio](https://github.com/sametcn99/tg-bot-studio)                           | Dec 21, 2026 | Stable |
 
 <details>
   <summary>Show 15 more releases...</summary>
 
+- [**v1.0.13**](https://github.com/sametcn99/tg-bot-studio/releases/tag/v1.0.13) — v1.0.13 in [tg-bot-studio](https://github.com/sametcn99/tg-bot-studio) _(Dec 21, 2026)_
 - [**v1.0.12**](https://github.com/sametcn99/tg-bot-studio/releases/tag/v1.0.12) — v1.0.12 in [tg-bot-studio](https://github.com/sametcn99/tg-bot-studio) _(Dec 21, 2026)_
 - [**v1.0.11**](https://github.com/sametcn99/tg-bot-studio/releases/tag/v1.0.11) — v1.0.11 in [tg-bot-studio](https://github.com/sametcn99/tg-bot-studio) _(Dec 21, 2026)_
 - [**v1.0.10**](https://github.com/sametcn99/tg-bot-studio/releases/tag/v1.0.10) — v1.0.10 in [tg-bot-studio](https://github.com/sametcn99/tg-bot-studio) _(Dec 21, 2026)_
@@ -159,7 +160,6 @@ Recent releases across my repositories:
 - [**v1.0.7**](https://github.com/sametcn99/tg-bot-studio/releases/tag/v1.0.7) — v1.0.7 in [tg-bot-studio](https://github.com/sametcn99/tg-bot-studio) _(Dec 20, 2026)_
 - [**v2026.12.19.152641**](https://github.com/sametcn99/golter/releases/tag/v2026.12.19.152641) — Release v2026.12.19.152641 in [golter](https://github.com/sametcn99/golter) _(Dec 19, 2026)_
 - [**v2026.12.19.150659**](https://github.com/sametcn99/golter/releases/tag/v2026.12.19.150659) — Release v2026.12.19.150659 in [golter](https://github.com/sametcn99/golter) _(Dec 19, 2026)_
-- [**v1.0.6**](https://github.com/sametcn99/tg-bot-studio/releases/tag/v1.0.6) — v1.0.6 in [tg-bot-studio](https://github.com/sametcn99/tg-bot-studio) _(Dec 19, 2026)_
 
 </details>
 
@@ -171,15 +171,17 @@ Recent public activity across pull requests, discussions, releases, and other op
 
 | Activity                                                                                                                                                                                                                 | Repository                                                                                      |     Date     |
 | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :---------------------------------------------------------------------------------------------- | :----------: |
+| Pushed 1 commit to &#x60;master&#x60;: [Release 1.0.17 with Web Push, private Telegram destinations and notif...](https://github.com/sametcn99/tg-bot-studio/commit/9ab334307fe01e3c09dcd68e4121b23cd537aeaa)            | [sametcn99/tg-bot-studio](https://github.com/sametcn99/tg-bot-studio)                           | Dec 25, 2026 |
+| Pushed 1 commit to &#x60;main&#x60;: [Add the same English note under Media in both profile page languages](https://github.com/sametcn99/personal-website-blazor/commit/d366debdb1e523deb493576b6d8439a66f1013b2)        | [sametcn99/personal-website-blazor](https://github.com/sametcn99/personal-website-blazor)       | Dec 24, 2026 |
 | Pushed 1 commit to &#x60;main&#x60;: [.](https://github.com/sametcn99/personal-website-blazor/commit/3a0fcdc54c261c22331e4726e838ebcf69479f32)                                                                           | [sametcn99/personal-website-blazor](https://github.com/sametcn99/personal-website-blazor)       | Dec 24, 2026 |
 | Pushed 1 commit to &#x60;main&#x60;: [ci: retry connection resets while the docs container starts](https://github.com/sametcn99/vitepress-mermaid-renderer/commit/b191874bede04a49109df7d3f7874eb3c53903ad)              | [sametcn99/vitepress-mermaid-renderer](https://github.com/sametcn99/vitepress-mermaid-renderer) | Dec 23, 2026 |
 | Pushed 1 commit to &#x60;main&#x60;: [fix(a11y): name unlabelled Mermaid SVG images and check packed consumers](https://github.com/sametcn99/vitepress-mermaid-renderer/commit/cf51b12dbb8d74946569fca5e4e91fe6b62f7b2f) | [sametcn99/vitepress-mermaid-renderer](https://github.com/sametcn99/vitepress-mermaid-renderer) | Dec 23, 2026 |
-| Pushed 1 commit to &#x60;main&#x60;: [Route tags to the full archive and simplify site navigation](https://github.com/sametcn99/personal-website-blazor/commit/da770b412df3772ba30e57d8c033fb5af3f9ab67)                 | [sametcn99/personal-website-blazor](https://github.com/sametcn99/personal-website-blazor)       | Dec 23, 2026 |
-| Pushed 1 commit to &#x60;main&#x60;: [Refresh the graphite site, content covers and profile directory](https://github.com/sametcn99/personal-website-blazor/commit/ddb1c3eb2214f5e9fdb80fa5d984a57c50a7d0c3)             | [sametcn99/personal-website-blazor](https://github.com/sametcn99/personal-website-blazor)       | Dec 23, 2026 |
 
 <details>
-  <summary>Show 211 more pushes...</summary>
+  <summary>Show 213 more pushes...</summary>
 
+- **Pushed to &#x60;main&#x60; in [sametcn99/personal-website-blazor](https://github.com/sametcn99/personal-website-blazor): [ddb1c3e...da770b4](https://github.com/sametcn99/personal-website-blazor/compare/ddb1c3eb2214f5e9fdb80fa5d984a57c50a7d0c3...da770b412df3772ba30e57d8c033fb5af3f9ab67)** _(Dec 23, 2026)_
+- **Pushed to &#x60;main&#x60; in [sametcn99/personal-website-blazor](https://github.com/sametcn99/personal-website-blazor): [66c9a51...ddb1c3e](https://github.com/sametcn99/personal-website-blazor/compare/66c9a5163d23c889f613f75a3679552ba9952ecb...ddb1c3eb2214f5e9fdb80fa5d984a57c50a7d0c3)** _(Dec 23, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/personal-website-blazor](https://github.com/sametcn99/personal-website-blazor): [0f077d0...ac8eac7](https://github.com/sametcn99/personal-website-blazor/compare/0f077d0c299e83a30b2d245f93f12ad3267b71c2...ac8eac7909cab4a47120b83e691f0bc821e8561e)** _(Dec 23, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/personal-website-blazor](https://github.com/sametcn99/personal-website-blazor): [ac8eac7...0f71487](https://github.com/sametcn99/personal-website-blazor/compare/ac8eac7909cab4a47120b83e691f0bc821e8561e...0f71487889ae5adf51987c0873d4c95e4e884957)** _(Dec 23, 2026)_
 - **Pushed to &#x60;master&#x60; in [sametcn99/tg-bot-studio](https://github.com/sametcn99/tg-bot-studio): [8f6f823...9713d57](https://github.com/sametcn99/tg-bot-studio/compare/8f6f8232c3a2ff17f294b23ed85ad39af70aafbe...9713d5773b93c6beee358fac006423f35c9e4a00)** _(Dec 22, 2026)_
@@ -415,7 +417,7 @@ Recent public activity across pull requests, discussions, releases, and other op
 | Commented on issue [Add support for handling Instagram Link for &#x27;Open in app&#x27; feature](https://github.com/sametcn99/libredirect-mobile/issues/14)              | [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile)                 | Dec 20, 2026 |
 
 <details>
-  <summary>Show 8 more comments...</summary>
+  <summary>Show 7 more comments...</summary>
 
 - **Commented on issue [[Bug] Unable to update from v3.0.0 to v3.1.1 or perform a fresh install on Android 16](https://github.com/snap24/notification-vault/issues/37) in [snap24/notification-vault](https://github.com/snap24/notification-vault)** _(Dec 19, 2026)_
 - **Commented on issue [[Bug] Unable to update from v3.0.0 to v3.1.1 or perform a fresh install on Android 16](https://github.com/snap24/notification-vault/issues/37) in [snap24/notification-vault](https://github.com/snap24/notification-vault)** _(Dec 19, 2026)_
@@ -424,7 +426,6 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Commented on issue [[Resource] Cloudbrowser Blog — Chromium automation and browser state](https://github.com/sametcn99/computer-science-resources/issues/6) in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources)** _(Dec 14, 2026)_
 - **Commented on issue [[Resource] Skills-based interviews: turn experience into evidence](https://github.com/sametcn99/computer-science-resources/issues/5) in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources)** _(Dec 14, 2026)_
 - **Commented on issue [[Plugin]: repotruck](https://github.com/omacom/omarchy-plugin-marketplace/issues/17238) in [omacom/omarchy-plugin-marketplace](https://github.com/omacom/omarchy-plugin-marketplace)** _(Dec 6, 2026)_
-- **Commented on issue [[Plugin]: Bar Scroll](https://github.com/omacom/omarchy-plugin-marketplace/issues/17237) in [omacom/omarchy-plugin-marketplace](https://github.com/omacom/omarchy-plugin-marketplace)** _(Dec 6, 2026)_
 
 </details>
 
