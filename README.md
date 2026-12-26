@@ -178,7 +178,7 @@ Recent public activity across pull requests, discussions, releases, and other op
 | Pushed 1 commit to &#x60;main&#x60;: [ci: retry connection resets while the docs container starts](https://github.com/sametcn99/vitepress-mermaid-renderer/commit/b191874bede04a49109df7d3f7874eb3c53903ad)       | [sametcn99/vitepress-mermaid-renderer](https://github.com/sametcn99/vitepress-mermaid-renderer) | Dec 23, 2026 |
 
 <details>
-  <summary>Show 214 more pushes...</summary>
+  <summary>Show 213 more pushes...</summary>
 
 - **Pushed to &#x60;main&#x60; in [sametcn99/vitepress-mermaid-renderer](https://github.com/sametcn99/vitepress-mermaid-renderer): [128048c...cf51b12](https://github.com/sametcn99/vitepress-mermaid-renderer/compare/128048c06e3cabf0a1b3129243a3547b2f1bbdab...cf51b12dbb8d74946569fca5e4e91fe6b62f7b2f)** _(Dec 23, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/personal-website-blazor](https://github.com/sametcn99/personal-website-blazor): [ddb1c3e...da770b4](https://github.com/sametcn99/personal-website-blazor/compare/ddb1c3eb2214f5e9fdb80fa5d984a57c50a7d0c3...da770b412df3772ba30e57d8c033fb5af3f9ab67)** _(Dec 23, 2026)_
@@ -393,7 +393,6 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Pushed to &#x60;main&#x60; in [sametcn99/omarchy-bar-scroll](https://github.com/sametcn99/omarchy-bar-scroll): [a8ead6c...5e6ff15](https://github.com/sametcn99/omarchy-bar-scroll/compare/a8ead6c90d82d161431253294e533886f7b8f18b...5e6ff15233d244634d4afb15cf1e5e2c3ac191f1)** _(Dec 6, 2026)_
 - **Pushed to &#x60;master&#x60; in [sametcn99/tg-bot-studio](https://github.com/sametcn99/tg-bot-studio): [9af8165...f27d602](https://github.com/sametcn99/tg-bot-studio/compare/9af8165c6937699994e1cf84aa0d03b4f7619679...f27d6023111c58c68931c6849d0ea3392ef60051)** _(Dec 4, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/omarchy-bar-scroll](https://github.com/sametcn99/omarchy-bar-scroll): [94bba0d...572f9c1](https://github.com/sametcn99/omarchy-bar-scroll/compare/94bba0d46e9f9ea1f8441f143b5072c10aa9527b...572f9c1b1aa8242204c4d92c33d33477dafbcb6c)** _(Dec 6, 2026)_
-- **Pushed to &#x60;main&#x60; in [sametcn99/omarchy-bar-scroll](https://github.com/sametcn99/omarchy-bar-scroll): [a896dca...94bba0d](https://github.com/sametcn99/omarchy-bar-scroll/compare/a896dcaf6f8fd7a93fa5713068799c4cf2b1d489...94bba0d46e9f9ea1f8441f143b5072c10aa9527b)** _(Dec 6, 2026)_
 
 </details>
 
@@ -433,15 +432,16 @@ Recent public activity across pull requests, discussions, releases, and other op
 
 | Repository                                                                                      |   Starred    |
 | :---------------------------------------------------------------------------------------------- | :----------: |
+| [**end-4/dots-hyprland**](https://github.com/end-4/dots-hyprland)                               | Dec 26, 2026 |
 | [**kalil0321/reverse-api-engineer**](https://github.com/kalil0321/reverse-api-engineer)         | Dec 22, 2026 |
 | [**FortoGraphy/prism-download-manager**](https://github.com/FortoGraphy/prism-download-manager) | Dec 21, 2026 |
 | [**outline/tiley**](https://github.com/outline/tiley)                                           | Dec 20, 2026 |
 | [**outline/outline**](https://github.com/outline/outline)                                       | Dec 20, 2026 |
-| [**microsoft/Agensh**](https://github.com/microsoft/Agensh)                                     | Dec 20, 2026 |
 
 <details>
-  <summary>Show 36 more starred repositories...</summary>
+  <summary>Show 37 more starred repositories...</summary>
 
+- **Starred [microsoft/Agensh](https://github.com/microsoft/Agensh)** _(Dec 20, 2026)_
 - **Starred [evanw/esbuild](https://github.com/evanw/esbuild)** _(Dec 20, 2026)_
 - **Starred [mattpocock/skills](https://github.com/mattpocock/skills)** _(Dec 19, 2026)_
 - **Starred [yuliskov/SmartTube](https://github.com/yuliskov/SmartTube)** _(Dec 19, 2026)_
