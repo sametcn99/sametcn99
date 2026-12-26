@@ -32,7 +32,7 @@
 | [**instaloader-api**](https://github.com/sametcn99/instaloader-api)                       | A FastAPI wrapper for Instaloader and Instagrapi. Fetch Instagram profile details and post metadata… |   Python   |     — | Jun 18, 2026 | [Repo](https://github.com/sametcn99/instaloader-api)                                                                                     |
 | [**golter**](https://github.com/sametcn99/golter)                                         | Batch-convert images, video, audio, documents and structured data from a keyboard-driven terminal i… |     Go     |     — | Dec 20, 2026 | [Repo](https://github.com/sametcn99/golter) · [Demo](https://golter.vercel.app)                                                          |
 | [**catchapage**](https://github.com/sametcn99/catchapage)                                 | Capture full-page PNGs, rendered HTML and optional offline MHTML archives for a list of URLs across… | TypeScript |     — | Dec 13, 2026 | [Repo](https://github.com/sametcn99/catchapage)                                                                                          |
-| [**libredirect-mobile**](https://github.com/sametcn99/libredirect-mobile)                 | Route Android links for YouTube, Reddit and X to privacy-friendly frontends such as Invidious and R… |   Kotlin   |   ★ 5 | Dec 20, 2026 | [Repo](https://github.com/sametcn99/libredirect-mobile)                                                                                  |
+| [**libredirect-mobile**](https://github.com/sametcn99/libredirect-mobile)                 | Route Android links for YouTube, Reddit and X to privacy-friendly frontends such as Invidious and R… |   Kotlin   |   ★ 5 | Dec 26, 2026 | [Repo](https://github.com/sametcn99/libredirect-mobile)                                                                                  |
 | [**computer-science-resources**](https://github.com/sametcn99/computer-science-resources) | CSBuddy is a searchable computer science archive and RSS reader. Discover personal engineering blog… | TypeScript |   ★ 2 | Dec 22, 2026 | [Repo](https://github.com/sametcn99/computer-science-resources) · [Demo](https://csbuddy.dev)                                            |
 | [**gotify-web-extension**](https://github.com/sametcn99/gotify-web-extension)             | Read messages from a self-hosted Gotify server in Chrome, Edge or Firefox. Filter the inbox by appl… | TypeScript |   ★ 2 | Oct 26, 2026 | [Repo](https://github.com/sametcn99/gotify-web-extension)                                                                                |
 | [**tg-bot-studio**](https://github.com/sametcn99/tg-bot-studio)                           | Manage multiple Telegram bots and Mini Apps from a self-hosted dashboard. Configure bot replies, ru… | TypeScript |   ★ 6 | Dec 25, 2026 | [Repo](https://github.com/sametcn99/tg-bot-studio) · [Demo](https://sametcn99.github.io/tg-bot-studio/)                                  |
@@ -134,17 +134,18 @@ I publish notes, guides, and project write-ups about software engineering, tooli
 
 Recent releases across my repositories:
 
-| Release                                                                                            | Repository                                                                            |  Published   | Status |
-| :------------------------------------------------------------------------------------------------- | :------------------------------------------------------------------------------------ | :----------: | :----: |
-| [**v1.0.17**](https://github.com/sametcn99/tg-bot-studio/releases/tag/v1.0.17) — v1.0.17           | [tg-bot-studio](https://github.com/sametcn99/tg-bot-studio)                           | Dec 25, 2026 | Stable |
-| [**v1.0.16**](https://github.com/sametcn99/tg-bot-studio/releases/tag/v1.0.16) — v1.0.16           | [tg-bot-studio](https://github.com/sametcn99/tg-bot-studio)                           | Dec 24, 2026 | Stable |
-| [**v1.3.0**](https://github.com/sametcn99/vitepress-mermaid-renderer/releases/tag/v1.3.0) — v1.3.0 | [vitepress-mermaid-renderer](https://github.com/sametcn99/vitepress-mermaid-renderer) | Dec 23, 2026 | Stable |
-| [**v1.0.15**](https://github.com/sametcn99/tg-bot-studio/releases/tag/v1.0.15) — v1.0.15           | [tg-bot-studio](https://github.com/sametcn99/tg-bot-studio)                           | Dec 22, 2026 | Stable |
-| [**v1.0.14**](https://github.com/sametcn99/tg-bot-studio/releases/tag/v1.0.14) — v1.0.14           | [tg-bot-studio](https://github.com/sametcn99/tg-bot-studio)                           | Dec 22, 2026 | Stable |
+| Release                                                                                                       | Repository                                                                            |  Published   | Status |
+| :------------------------------------------------------------------------------------------------------------ | :------------------------------------------------------------------------------------ | :----------: | :----: |
+| [**v1.4.3**](https://github.com/sametcn99/libredirect-mobile/releases/tag/v1.4.3) — LibRedirect Mobile v1.4.3 | [libredirect-mobile](https://github.com/sametcn99/libredirect-mobile)                 | Dec 26, 2026 | Stable |
+| [**v1.0.17**](https://github.com/sametcn99/tg-bot-studio/releases/tag/v1.0.17) — v1.0.17                      | [tg-bot-studio](https://github.com/sametcn99/tg-bot-studio)                           | Dec 25, 2026 | Stable |
+| [**v1.0.16**](https://github.com/sametcn99/tg-bot-studio/releases/tag/v1.0.16) — v1.0.16                      | [tg-bot-studio](https://github.com/sametcn99/tg-bot-studio)                           | Dec 24, 2026 | Stable |
+| [**v1.3.0**](https://github.com/sametcn99/vitepress-mermaid-renderer/releases/tag/v1.3.0) — v1.3.0            | [vitepress-mermaid-renderer](https://github.com/sametcn99/vitepress-mermaid-renderer) | Dec 23, 2026 | Stable |
+| [**v1.0.15**](https://github.com/sametcn99/tg-bot-studio/releases/tag/v1.0.15) — v1.0.15                      | [tg-bot-studio](https://github.com/sametcn99/tg-bot-studio)                           | Dec 22, 2026 | Stable |
 
 <details>
   <summary>Show 15 more releases...</summary>
 
+- [**v1.0.14**](https://github.com/sametcn99/tg-bot-studio/releases/tag/v1.0.14) — v1.0.14 in [tg-bot-studio](https://github.com/sametcn99/tg-bot-studio) _(Dec 22, 2026)_
 - [**v1.0.13**](https://github.com/sametcn99/tg-bot-studio/releases/tag/v1.0.13) — v1.0.13 in [tg-bot-studio](https://github.com/sametcn99/tg-bot-studio) _(Dec 21, 2026)_
 - [**v1.0.12**](https://github.com/sametcn99/tg-bot-studio/releases/tag/v1.0.12) — v1.0.12 in [tg-bot-studio](https://github.com/sametcn99/tg-bot-studio) _(Dec 21, 2026)_
 - [**v1.0.11**](https://github.com/sametcn99/tg-bot-studio/releases/tag/v1.0.11) — v1.0.11 in [tg-bot-studio](https://github.com/sametcn99/tg-bot-studio) _(Dec 21, 2026)_
@@ -159,7 +160,6 @@ Recent releases across my repositories:
 - [**v1.4.1**](https://github.com/sametcn99/libredirect-mobile/releases/tag/v1.4.1) — LibRedirect Mobile v1.4.1 in [libredirect-mobile](https://github.com/sametcn99/libredirect-mobile) _(Dec 20, 2026)_
 - [**v1.0.7**](https://github.com/sametcn99/tg-bot-studio/releases/tag/v1.0.7) — v1.0.7 in [tg-bot-studio](https://github.com/sametcn99/tg-bot-studio) _(Dec 20, 2026)_
 - [**v2026.12.19.152641**](https://github.com/sametcn99/golter/releases/tag/v2026.12.19.152641) — Release v2026.12.19.152641 in [golter](https://github.com/sametcn99/golter) _(Dec 19, 2026)_
-- [**v2026.12.19.150659**](https://github.com/sametcn99/golter/releases/tag/v2026.12.19.150659) — Release v2026.12.19.150659 in [golter](https://github.com/sametcn99/golter) _(Dec 19, 2026)_
 
 </details>
 
@@ -178,7 +178,7 @@ Recent public activity across pull requests, discussions, releases, and other op
 | Pushed 1 commit to &#x60;main&#x60;: [ci: retry connection resets while the docs container starts](https://github.com/sametcn99/vitepress-mermaid-renderer/commit/b191874bede04a49109df7d3f7874eb3c53903ad)       | [sametcn99/vitepress-mermaid-renderer](https://github.com/sametcn99/vitepress-mermaid-renderer) | Dec 23, 2026 |
 
 <details>
-  <summary>Show 213 more pushes...</summary>
+  <summary>Show 211 more pushes...</summary>
 
 - **Pushed to &#x60;main&#x60; in [sametcn99/vitepress-mermaid-renderer](https://github.com/sametcn99/vitepress-mermaid-renderer): [128048c...cf51b12](https://github.com/sametcn99/vitepress-mermaid-renderer/compare/128048c06e3cabf0a1b3129243a3547b2f1bbdab...cf51b12dbb8d74946569fca5e4e91fe6b62f7b2f)** _(Dec 23, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/personal-website-blazor](https://github.com/sametcn99/personal-website-blazor): [ddb1c3e...da770b4](https://github.com/sametcn99/personal-website-blazor/compare/ddb1c3eb2214f5e9fdb80fa5d984a57c50a7d0c3...da770b412df3772ba30e57d8c033fb5af3f9ab67)** _(Dec 23, 2026)_
@@ -391,8 +391,6 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Pushed to &#x60;main&#x60; in [sametcn99/omarchy-bar-scroll](https://github.com/sametcn99/omarchy-bar-scroll): [c0ba890...af1a3c8](https://github.com/sametcn99/omarchy-bar-scroll/compare/c0ba8900085dedcaac5eb8dae9ff4bd899253bc4...af1a3c8ea44cad227b615ed437ffbbafec3c4eb0)** _(Dec 6, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/omarchy-bar-scroll](https://github.com/sametcn99/omarchy-bar-scroll): [af1a3c8...e5d86e5](https://github.com/sametcn99/omarchy-bar-scroll/compare/af1a3c8ea44cad227b615ed437ffbbafec3c4eb0...e5d86e556d3d72d2875b28cf7da9690866b8bf81)** _(Dec 6, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/omarchy-bar-scroll](https://github.com/sametcn99/omarchy-bar-scroll): [a8ead6c...5e6ff15](https://github.com/sametcn99/omarchy-bar-scroll/compare/a8ead6c90d82d161431253294e533886f7b8f18b...5e6ff15233d244634d4afb15cf1e5e2c3ac191f1)** _(Dec 6, 2026)_
-- **Pushed to &#x60;master&#x60; in [sametcn99/tg-bot-studio](https://github.com/sametcn99/tg-bot-studio): [9af8165...f27d602](https://github.com/sametcn99/tg-bot-studio/compare/9af8165c6937699994e1cf84aa0d03b4f7619679...f27d6023111c58c68931c6849d0ea3392ef60051)** _(Dec 4, 2026)_
-- **Pushed to &#x60;main&#x60; in [sametcn99/omarchy-bar-scroll](https://github.com/sametcn99/omarchy-bar-scroll): [94bba0d...572f9c1](https://github.com/sametcn99/omarchy-bar-scroll/compare/94bba0d46e9f9ea1f8441f143b5072c10aa9527b...572f9c1b1aa8242204c4d92c33d33477dafbcb6c)** _(Dec 6, 2026)_
 
 </details>
 
@@ -432,15 +430,17 @@ Recent public activity across pull requests, discussions, releases, and other op
 
 | Repository                                                                                      |   Starred    |
 | :---------------------------------------------------------------------------------------------- | :----------: |
+| [**sindresorhus/is**](https://github.com/sindresorhus/is)                                       | Dec 26, 2026 |
+| [**sindresorhus/ts-extras**](https://github.com/sindresorhus/ts-extras)                         | Dec 26, 2026 |
 | [**end-4/dots-hyprland**](https://github.com/end-4/dots-hyprland)                               | Dec 26, 2026 |
 | [**kalil0321/reverse-api-engineer**](https://github.com/kalil0321/reverse-api-engineer)         | Dec 22, 2026 |
 | [**FortoGraphy/prism-download-manager**](https://github.com/FortoGraphy/prism-download-manager) | Dec 21, 2026 |
-| [**outline/tiley**](https://github.com/outline/tiley)                                           | Dec 20, 2026 |
-| [**outline/outline**](https://github.com/outline/outline)                                       | Dec 20, 2026 |
 
 <details>
-  <summary>Show 37 more starred repositories...</summary>
+  <summary>Show 39 more starred repositories...</summary>
 
+- **Starred [outline/tiley](https://github.com/outline/tiley)** _(Dec 20, 2026)_
+- **Starred [outline/outline](https://github.com/outline/outline)** _(Dec 20, 2026)_
 - **Starred [microsoft/Agensh](https://github.com/microsoft/Agensh)** _(Dec 20, 2026)_
 - **Starred [evanw/esbuild](https://github.com/evanw/esbuild)** _(Dec 20, 2026)_
 - **Starred [mattpocock/skills](https://github.com/mattpocock/skills)** _(Dec 19, 2026)_
