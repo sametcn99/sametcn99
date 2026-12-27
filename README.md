@@ -43,17 +43,18 @@
 
 I publish notes, guides, and project write-ups about software engineering, tooling, and things I learn while building.
 
-| Title                                                                             | Summary                                                                                                                                               | Published |
-| :-------------------------------------------------------------------------------- | :---------------------------------------------------------------------------------------------------------------------------------------------------- | :-------: |
-| [**Application Tracker**](https://sametcc.me/project/application-tracker)         | A self-hosted job search workspace with recoverable drafts, company histories, follow-ups and a record of the documents sent with each application.   |     —     |
-| [**ArcDrop**](https://sametcc.me/project/arcdrop)                                 | A self-hosted library for bookmarks and files with full-text search, shared collections and synchronized web, browser extension and desktop clients.  |     —     |
-| [**Booking Calendar (Self-Hosted)**](https://sametcc.me/project/booking-calendar) | A self-hosted booking page that checks appointment overlaps, reads CalDAV availability and sends invitations, cancellations and signed webhooks.      |     —     |
-| [**Catchapage**](https://sametcc.me/project/catchapage)                           | Capture the same pages across device profiles, compare runs and schedule repeat captures from a local web app.                                        |     —     |
-| [**CSBuddy**](https://sametcc.me/project/csbuddy)                                 | A searchable computer science archive and RSS reader for discovering engineering blogs, following authors and taking subscriptions to another reader. |     —     |
+| Title                                                                                               | Summary                                                                                                                                               | Published |
+| :-------------------------------------------------------------------------------------------------- | :---------------------------------------------------------------------------------------------------------------------------------------------------- | :-------: |
+| [**Why Leave It in Your Chat History?**](https://sametcc.me/blog/why-leave-it-in-your-chat-history) | You spent hours figuring something out with AI. What if someone else gets it right on the first try because you took a few minutes to write about it? |     —     |
+| [**Application Tracker**](https://sametcc.me/project/application-tracker)                           | A self-hosted job search workspace with recoverable drafts, company histories, follow-ups and a record of the documents sent with each application.   |     —     |
+| [**ArcDrop**](https://sametcc.me/project/arcdrop)                                                   | A self-hosted library for bookmarks and files with full-text search, shared collections and synchronized web, browser extension and desktop clients.  |     —     |
+| [**Booking Calendar (Self-Hosted)**](https://sametcc.me/project/booking-calendar)                   | A self-hosted booking page that checks appointment overlaps, reads CalDAV availability and sends invitations, cancellations and signed webhooks.      |     —     |
+| [**Catchapage**](https://sametcc.me/project/catchapage)                                             | Capture the same pages across device profiles, compare runs and schedule repeat captures from a local web app.                                        |     —     |
 
 <details>
-  <summary>Show 47 more posts...</summary>
+  <summary>Show 48 more posts...</summary>
 
+- [**CSBuddy**](https://sametcc.me/project/csbuddy)<br />A searchable computer science archive and RSS reader for discovering engineering blogs, following authors and taking subscriptions to another reader.
 - [**DreamTUI**](https://sametcc.me/project/dreamtui)<br />A terminal experiment that turns a short dream into ASCII art and a set of motion parameters, then animates it locally with TypeScript.
 - [**Electron Widgets**](https://sametcc.me/project/electron-widgets)<br />A cross-platform desktop widget manager built with Electron and Vue. I ended development to focus on HTWind, its Windows successor.
 - [**Env Protector**](https://sametcc.me/project/env-protector)<br />A VS Code extension for inspecting environment keys and reviewing Git changes with values masked during screen sharing.
@@ -169,17 +170,18 @@ Recent public activity across pull requests, discussions, releases, and other op
 
 ### Pushes
 
-| Activity                                                                                                                                                                                                          | Repository                                                                                      |     Date     |
-| :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :---------------------------------------------------------------------------------------------- | :----------: |
-| Pushed 1 commit to &#x60;main&#x60;: [.](https://github.com/sametcn99/personal-website-blazor/commit/f44fb830f18c126dd8c584e172b3f5cb21a6280e)                                                                    | [sametcn99/personal-website-blazor](https://github.com/sametcn99/personal-website-blazor)       | Dec 24, 2026 |
-| Pushed 1 commit to &#x60;master&#x60;: [Release 1.0.17 with Web Push, private Telegram destinations and notif...](https://github.com/sametcn99/tg-bot-studio/commit/9ab334307fe01e3c09dcd68e4121b23cd537aeaa)     | [sametcn99/tg-bot-studio](https://github.com/sametcn99/tg-bot-studio)                           | Dec 25, 2026 |
-| Pushed 1 commit to &#x60;main&#x60;: [Add the same English note under Media in both profile page languages](https://github.com/sametcn99/personal-website-blazor/commit/d366debdb1e523deb493576b6d8439a66f1013b2) | [sametcn99/personal-website-blazor](https://github.com/sametcn99/personal-website-blazor)       | Dec 24, 2026 |
-| Pushed 1 commit to &#x60;main&#x60;: [.](https://github.com/sametcn99/personal-website-blazor/commit/3a0fcdc54c261c22331e4726e838ebcf69479f32)                                                                    | [sametcn99/personal-website-blazor](https://github.com/sametcn99/personal-website-blazor)       | Dec 24, 2026 |
-| Pushed 1 commit to &#x60;main&#x60;: [ci: retry connection resets while the docs container starts](https://github.com/sametcn99/vitepress-mermaid-renderer/commit/b191874bede04a49109df7d3f7874eb3c53903ad)       | [sametcn99/vitepress-mermaid-renderer](https://github.com/sametcn99/vitepress-mermaid-renderer) | Dec 23, 2026 |
+| Activity                                                                                                                                                                                                          | Repository                                                                                |     Date     |
+| :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :---------------------------------------------------------------------------------------- | :----------: |
+| Pushed 1 commit to &#x60;main&#x60;: [docs: refresh the README gallery with 36 screenshots from Android v1.4.3](https://github.com/sametcn99/libredirect-mobile/commit/588ce2afd3269c97e3bf99d4edc2ab283ef35782)  | [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile)           | Dec 26, 2026 |
+| Pushed 1 commit to &#x60;main&#x60;: [.](https://github.com/sametcn99/personal-website-blazor/commit/f44fb830f18c126dd8c584e172b3f5cb21a6280e)                                                                    | [sametcn99/personal-website-blazor](https://github.com/sametcn99/personal-website-blazor) | Dec 24, 2026 |
+| Pushed 1 commit to &#x60;master&#x60;: [Release 1.0.17 with Web Push, private Telegram destinations and notif...](https://github.com/sametcn99/tg-bot-studio/commit/9ab334307fe01e3c09dcd68e4121b23cd537aeaa)     | [sametcn99/tg-bot-studio](https://github.com/sametcn99/tg-bot-studio)                     | Dec 25, 2026 |
+| Pushed 1 commit to &#x60;main&#x60;: [Add the same English note under Media in both profile page languages](https://github.com/sametcn99/personal-website-blazor/commit/d366debdb1e523deb493576b6d8439a66f1013b2) | [sametcn99/personal-website-blazor](https://github.com/sametcn99/personal-website-blazor) | Dec 24, 2026 |
+| Pushed 1 commit to &#x60;main&#x60;: [.](https://github.com/sametcn99/personal-website-blazor/commit/3a0fcdc54c261c22331e4726e838ebcf69479f32)                                                                    | [sametcn99/personal-website-blazor](https://github.com/sametcn99/personal-website-blazor) | Dec 24, 2026 |
 
 <details>
   <summary>Show 204 more pushes...</summary>
 
+- **Pushed to &#x60;main&#x60; in [sametcn99/vitepress-mermaid-renderer](https://github.com/sametcn99/vitepress-mermaid-renderer): [cf51b12...b191874](https://github.com/sametcn99/vitepress-mermaid-renderer/compare/cf51b12dbb8d74946569fca5e4e91fe6b62f7b2f...b191874bede04a49109df7d3f7874eb3c53903ad)** _(Dec 23, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/vitepress-mermaid-renderer](https://github.com/sametcn99/vitepress-mermaid-renderer): [128048c...cf51b12](https://github.com/sametcn99/vitepress-mermaid-renderer/compare/128048c06e3cabf0a1b3129243a3547b2f1bbdab...cf51b12dbb8d74946569fca5e4e91fe6b62f7b2f)** _(Dec 23, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/personal-website-blazor](https://github.com/sametcn99/personal-website-blazor): [ddb1c3e...da770b4](https://github.com/sametcn99/personal-website-blazor/compare/ddb1c3eb2214f5e9fdb80fa5d984a57c50a7d0c3...da770b412df3772ba30e57d8c033fb5af3f9ab67)** _(Dec 23, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/personal-website-blazor](https://github.com/sametcn99/personal-website-blazor): [66c9a51...ddb1c3e](https://github.com/sametcn99/personal-website-blazor/compare/66c9a5163d23c889f613f75a3679552ba9952ecb...ddb1c3eb2214f5e9fdb80fa5d984a57c50a7d0c3)** _(Dec 23, 2026)_
@@ -383,7 +385,6 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Pushed to &#x60;main&#x60; in [sametcn99/dotfiles](https://github.com/sametcn99/dotfiles): [33e9122...d3fa226](https://github.com/sametcn99/dotfiles/compare/33e912247b3c2f68b23f914ab7468ff37d6e369e...d3fa22637620d6a48d9570fb739b0a461e548a14)** _(Dec 7, 2026)_
 - **Pushed to &#x60;ci/board-connectivity&#x60; in [sametcn99/tahta-kilit](https://github.com/sametcn99/tahta-kilit): [2e9a247...c360ce9](https://github.com/sametcn99/tahta-kilit/compare/2e9a247631573a6bedf757d5a350e1f4085b3545...c360ce9e7e33956625ffa50263304c6cc59d2b0c)** _(Dec 6, 2026)_
 - **Pushed to &#x60;refactor/repository-layout&#x60; in [sametcn99/tahta-kilit](https://github.com/sametcn99/tahta-kilit): [f752d2a...2e9a247](https://github.com/sametcn99/tahta-kilit/compare/f752d2aa1d3afa4cb324620c147c7a96dea898a7...2e9a247631573a6bedf757d5a350e1f4085b3545)** _(Dec 6, 2026)_
-- **Pushed to &#x60;main&#x60; in [sametcn99/omarchy-bar-scroll](https://github.com/sametcn99/omarchy-bar-scroll): [5e6ff15...140b567](https://github.com/sametcn99/omarchy-bar-scroll/compare/5e6ff15233d244634d4afb15cf1e5e2c3ac191f1...140b56759b660a47b5e8d643fdb2251c35632247)** _(Dec 6, 2026)_
 
 </details>
 
