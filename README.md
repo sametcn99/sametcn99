@@ -122,7 +122,7 @@ I publish notes, guides, and project write-ups about software engineering, tooli
 | Metric                    | Value                                    |
 | :------------------------ | :--------------------------------------- |
 | **Total Stars Earned**    | 245                                      |
-| **Commits (7d)**          | 50+                                      |
+| **Commits (7d)**          | 30+                                      |
 | **Total Repositories**    | 99                                       |
 | **Active Repositories**   | 86                                       |
 | **Forked Repositories**   | 13                                       |
@@ -170,17 +170,18 @@ Recent public activity across pull requests, discussions, releases, and other op
 
 ### Pushes
 
-| Activity                                                                                                                                                                                                         | Repository                                                                                      |     Date     |
-| :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :---------------------------------------------------------------------------------------------- | :----------: |
-| Pushed 1 commit to &#x60;main&#x60;: [test: scroll to link details before checking visibility on compact di...](https://github.com/sametcn99/libredirect-mobile/commit/a8dee6d77b331d0726a239ecdf547a30ebdea94c) | [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile)                 | Dec 26, 2026 |
-| Pushed 1 commit to &#x60;main&#x60;: [feat: improve address suggestions, site actions and routing screens i...](https://github.com/sametcn99/libredirect-mobile/commit/a1dc95d49e9504c05ca9232c5d76d6eb1a44c4f9) | [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile)                 | Dec 26, 2026 |
-| Pushed 1 commit to &#x60;main&#x60;: [Add CodingReady to Technical Interview](https://github.com/sametcn99/computer-science-resources/commit/24e861396ae0281b3effde5e593c415094c55a8d)                           | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 26, 2026 |
-| Pushed 1 commit to &#x60;main&#x60;: [docs: refresh the README gallery with 36 screenshots from Android v1.4.3](https://github.com/sametcn99/libredirect-mobile/commit/588ce2afd3269c97e3bf99d4edc2ab283ef35782) | [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile)                 | Dec 26, 2026 |
-| Pushed 1 commit to &#x60;main&#x60;: [.](https://github.com/sametcn99/personal-website-blazor/commit/f44fb830f18c126dd8c584e172b3f5cb21a6280e)                                                                   | [sametcn99/personal-website-blazor](https://github.com/sametcn99/personal-website-blazor)       | Dec 24, 2026 |
+| Activity                                                                                                                                                                                                                 | Repository                                                                                      |     Date     |
+| :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :---------------------------------------------------------------------------------------------- | :----------: |
+| Pushed 1 commit to &#x60;main&#x60;: [Ask contributors privately before starring CSBuddy after an agent sub...](https://github.com/sametcn99/computer-science-resources/commit/94ac0d096e168f37b39e9ab102c193107d2e0da9) | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 26, 2026 |
+| Pushed 1 commit to &#x60;main&#x60;: [test: scroll to link details before checking visibility on compact di...](https://github.com/sametcn99/libredirect-mobile/commit/a8dee6d77b331d0726a239ecdf547a30ebdea94c)         | [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile)                 | Dec 26, 2026 |
+| Pushed 1 commit to &#x60;main&#x60;: [feat: improve address suggestions, site actions and routing screens i...](https://github.com/sametcn99/libredirect-mobile/commit/a1dc95d49e9504c05ca9232c5d76d6eb1a44c4f9)         | [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile)                 | Dec 26, 2026 |
+| Pushed 1 commit to &#x60;main&#x60;: [Add CodingReady to Technical Interview](https://github.com/sametcn99/computer-science-resources/commit/24e861396ae0281b3effde5e593c415094c55a8d)                                   | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 26, 2026 |
+| Pushed 1 commit to &#x60;main&#x60;: [docs: refresh the README gallery with 36 screenshots from Android v1.4.3](https://github.com/sametcn99/libredirect-mobile/commit/588ce2afd3269c97e3bf99d4edc2ab283ef35782)         | [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile)                 | Dec 26, 2026 |
 
 <details>
   <summary>Show 204 more pushes...</summary>
 
+- **Pushed to &#x60;main&#x60; in [sametcn99/personal-website-blazor](https://github.com/sametcn99/personal-website-blazor): [9862b42...f44fb83](https://github.com/sametcn99/personal-website-blazor/compare/9862b42cdfe0de686608913c5519a9892c3ab9ef...f44fb830f18c126dd8c584e172b3f5cb21a6280e)** _(Dec 24, 2026)_
 - **Pushed to &#x60;master&#x60; in [sametcn99/tg-bot-studio](https://github.com/sametcn99/tg-bot-studio): [af6e5fe...9ab3343](https://github.com/sametcn99/tg-bot-studio/compare/af6e5fe7142dae9990dd47a4f1b2902e45234d32...9ab334307fe01e3c09dcd68e4121b23cd537aeaa)** _(Dec 25, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/personal-website-blazor](https://github.com/sametcn99/personal-website-blazor): [f44fb83...d366deb](https://github.com/sametcn99/personal-website-blazor/compare/f44fb830f18c126dd8c584e172b3f5cb21a6280e...d366debdb1e523deb493576b6d8439a66f1013b2)** _(Dec 24, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/personal-website-blazor](https://github.com/sametcn99/personal-website-blazor): [d366deb...3a0fcdc](https://github.com/sametcn99/personal-website-blazor/compare/d366debdb1e523deb493576b6d8439a66f1013b2...3a0fcdc54c261c22331e4726e838ebcf69479f32)** _(Dec 24, 2026)_
@@ -384,7 +385,6 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Pushed to &#x60;main&#x60; in [sametcn99/omarchy-bar-scroll](https://github.com/sametcn99/omarchy-bar-scroll): [9709178...028ebf2](https://github.com/sametcn99/omarchy-bar-scroll/compare/970917895dc42a305d0c2689dea041b27e62bcca...028ebf273a2fc5cf26d789f35fedb1ef901d2bc9)** _(Dec 6, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/repotruck-omarchy](https://github.com/sametcn99/repotruck-omarchy): [c599ce9...9296afa](https://github.com/sametcn99/repotruck-omarchy/compare/c599ce93899a8a6514662cf59606040652151355...9296afa9737dd77d073d0b00e5dd2db2ac180d96)** _(Dec 6, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/dotfiles](https://github.com/sametcn99/dotfiles): [b38417d...7f4f9c0](https://github.com/sametcn99/dotfiles/compare/b38417dfc99cbce1f66b31ed682a831f09278f95...7f4f9c01418a866872e2fcba8a7e94f095090811)** _(Dec 7, 2026)_
-- **Pushed to &#x60;master&#x60; in [sametcn99/tg-bot-studio](https://github.com/sametcn99/tg-bot-studio): [ae8f858...1f74ea5](https://github.com/sametcn99/tg-bot-studio/compare/ae8f8589e8d13185d7222e5bea27cf8b5c108dae...1f74ea51263a0987b45138a4a1fd3f231a645056)** _(Dec 5, 2026)_
 
 </details>
 
