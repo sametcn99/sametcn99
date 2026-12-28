@@ -179,7 +179,7 @@ Recent public activity across pull requests, discussions, releases, and other op
 | Pushed 1 commit to &#x60;main&#x60;: [Add CodingReady to Technical Interview](https://github.com/sametcn99/computer-science-resources/commit/24e861396ae0281b3effde5e593c415094c55a8d)                                   | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 26, 2026 |
 
 <details>
-  <summary>Show 203 more pushes...</summary>
+  <summary>Show 202 more pushes...</summary>
 
 - **Pushed to &#x60;main&#x60; in [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile): [a8dee6d...588ce2a](https://github.com/sametcn99/libredirect-mobile/compare/a8dee6d77b331d0726a239ecdf547a30ebdea94c...588ce2afd3269c97e3bf99d4edc2ab283ef35782)** _(Dec 26, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/personal-website-blazor](https://github.com/sametcn99/personal-website-blazor): [9862b42...f44fb83](https://github.com/sametcn99/personal-website-blazor/compare/9862b42cdfe0de686608913c5519a9892c3ab9ef...f44fb830f18c126dd8c584e172b3f5cb21a6280e)** _(Dec 24, 2026)_
@@ -383,7 +383,6 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Pushed to &#x60;main&#x60; in [sametcn99/bulk-data-pipeline](https://github.com/sametcn99/bulk-data-pipeline): [790677a...29f10c5](https://github.com/sametcn99/bulk-data-pipeline/compare/790677a98630f1cf76822e2b89f026b7341e93b3...29f10c5388e6770cff8cb05c394236c3ea0462e2)** _(Dec 6, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/omarchy-bar-scroll](https://github.com/sametcn99/omarchy-bar-scroll): [990453b...546ca74](https://github.com/sametcn99/omarchy-bar-scroll/compare/990453ba011a63e9498cdc9136156d1ead6800d3...546ca7423c1b0497e2d48ee1b03c8fe8482d4bfe)** _(Dec 6, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/omarchy-bar-scroll](https://github.com/sametcn99/omarchy-bar-scroll): [028ebf2...990453b](https://github.com/sametcn99/omarchy-bar-scroll/compare/028ebf273a2fc5cf26d789f35fedb1ef901d2bc9...990453ba011a63e9498cdc9136156d1ead6800d3)** _(Dec 6, 2026)_
-- **Pushed to &#x60;main&#x60; in [sametcn99/omarchy-bar-scroll](https://github.com/sametcn99/omarchy-bar-scroll): [9709178...028ebf2](https://github.com/sametcn99/omarchy-bar-scroll/compare/970917895dc42a305d0c2689dea041b27e62bcca...028ebf273a2fc5cf26d789f35fedb1ef901d2bc9)** _(Dec 6, 2026)_
 
 </details>
 
@@ -479,17 +478,18 @@ Recent public activity across pull requests, discussions, releases, and other op
 
 ### Other Activity
 
-| Activity                                                                               | Repository                                                                                      |     Date     |
-| :------------------------------------------------------------------------------------- | :---------------------------------------------------------------------------------------------- | :----------: |
-| Closed issue [#8](https://github.com/sametcn99/computer-science-resources/issues/8)    | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 26, 2026 |
-| Closed issue [#7](https://github.com/sametcn99/computer-science-resources/issues/7)    | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 26, 2026 |
-| Closed issue [#6](https://github.com/sametcn99/computer-science-resources/issues/6)    | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 26, 2026 |
-| Closed issue [#5](https://github.com/sametcn99/computer-science-resources/issues/5)    | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 26, 2026 |
-| Unlabeled issue [#5](https://github.com/sametcn99/computer-science-resources/issues/5) | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 26, 2026 |
+| Activity                                                                            | Repository                                                                                      |     Date     |
+| :---------------------------------------------------------------------------------- | :---------------------------------------------------------------------------------------------- | :----------: |
+| Created branch &#x60;main&#x60;                                                     | [sametcn99/bulk-data-pipeline-dotnet](https://github.com/sametcn99/bulk-data-pipeline-dotnet)   | Dec 28, 2026 |
+| Closed issue [#8](https://github.com/sametcn99/computer-science-resources/issues/8) | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 26, 2026 |
+| Closed issue [#7](https://github.com/sametcn99/computer-science-resources/issues/7) | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 26, 2026 |
+| Closed issue [#6](https://github.com/sametcn99/computer-science-resources/issues/6) | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 26, 2026 |
+| Closed issue [#5](https://github.com/sametcn99/computer-science-resources/issues/5) | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 26, 2026 |
 
 <details>
-  <summary>Show 22 more other activity...</summary>
+  <summary>Show 23 more other activity...</summary>
 
+- **Unlabeled issue [#5](https://github.com/sametcn99/computer-science-resources/issues/5) in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources)** _(Dec 26, 2026)_
 - **Unlabeled issue [#7](https://github.com/sametcn99/computer-science-resources/issues/7) in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources)** _(Dec 22, 2026)_
 - **Created branch &#x60;main&#x60; in [sametcn99/error_pages](https://github.com/sametcn99/error_pages)** _(Dec 20, 2026)_
 - **Labeled issue [#7](https://github.com/sametcn99/computer-science-resources/issues/7) in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources)** _(Dec 21, 2026)_
