@@ -123,8 +123,8 @@ I publish notes, guides, and project write-ups about software engineering, tooli
 | :------------------------ | :--------------------------------------- |
 | **Total Stars Earned**    | 245                                      |
 | **Commits (7d)**          | 30+                                      |
-| **Total Repositories**    | 99                                       |
-| **Active Repositories**   | 86                                       |
+| **Total Repositories**    | 100                                      |
+| **Active Repositories**   | 87                                       |
 | **Forked Repositories**   | 13                                       |
 | **Archived Repositories** | 0                                        |
 | **Total Gists**           | [56](https://gist.github.com/sametcn99)  |
@@ -179,7 +179,7 @@ Recent public activity across pull requests, discussions, releases, and other op
 | Pushed 1 commit to &#x60;main&#x60;: [docs: refresh the README gallery with 36 screenshots from Android v1.4.3](https://github.com/sametcn99/libredirect-mobile/commit/588ce2afd3269c97e3bf99d4edc2ab283ef35782)         | [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile)                 | Dec 26, 2026 |
 
 <details>
-  <summary>Show 204 more pushes...</summary>
+  <summary>Show 203 more pushes...</summary>
 
 - **Pushed to &#x60;main&#x60; in [sametcn99/personal-website-blazor](https://github.com/sametcn99/personal-website-blazor): [9862b42...f44fb83](https://github.com/sametcn99/personal-website-blazor/compare/9862b42cdfe0de686608913c5519a9892c3ab9ef...f44fb830f18c126dd8c584e172b3f5cb21a6280e)** _(Dec 24, 2026)_
 - **Pushed to &#x60;master&#x60; in [sametcn99/tg-bot-studio](https://github.com/sametcn99/tg-bot-studio): [af6e5fe...9ab3343](https://github.com/sametcn99/tg-bot-studio/compare/af6e5fe7142dae9990dd47a4f1b2902e45234d32...9ab334307fe01e3c09dcd68e4121b23cd537aeaa)** _(Dec 25, 2026)_
@@ -384,7 +384,6 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Pushed to &#x60;main&#x60; in [sametcn99/omarchy-bar-scroll](https://github.com/sametcn99/omarchy-bar-scroll): [028ebf2...990453b](https://github.com/sametcn99/omarchy-bar-scroll/compare/028ebf273a2fc5cf26d789f35fedb1ef901d2bc9...990453ba011a63e9498cdc9136156d1ead6800d3)** _(Dec 6, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/omarchy-bar-scroll](https://github.com/sametcn99/omarchy-bar-scroll): [9709178...028ebf2](https://github.com/sametcn99/omarchy-bar-scroll/compare/970917895dc42a305d0c2689dea041b27e62bcca...028ebf273a2fc5cf26d789f35fedb1ef901d2bc9)** _(Dec 6, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/repotruck-omarchy](https://github.com/sametcn99/repotruck-omarchy): [c599ce9...9296afa](https://github.com/sametcn99/repotruck-omarchy/compare/c599ce93899a8a6514662cf59606040652151355...9296afa9737dd77d073d0b00e5dd2db2ac180d96)** _(Dec 6, 2026)_
-- **Pushed to &#x60;main&#x60; in [sametcn99/dotfiles](https://github.com/sametcn99/dotfiles): [b38417d...7f4f9c0](https://github.com/sametcn99/dotfiles/compare/b38417dfc99cbce1f66b31ed682a831f09278f95...7f4f9c01418a866872e2fcba8a7e94f095090811)** _(Dec 7, 2026)_
 
 </details>
 
@@ -424,17 +423,18 @@ Recent public activity across pull requests, discussions, releases, and other op
 
 ### Starred Repositories
 
-| Repository                                                                                      |   Starred    |
-| :---------------------------------------------------------------------------------------------- | :----------: |
-| [**sindresorhus/is**](https://github.com/sindresorhus/is)                                       | Dec 26, 2026 |
-| [**sindresorhus/ts-extras**](https://github.com/sindresorhus/ts-extras)                         | Dec 26, 2026 |
-| [**end-4/dots-hyprland**](https://github.com/end-4/dots-hyprland)                               | Dec 26, 2026 |
-| [**kalil0321/reverse-api-engineer**](https://github.com/kalil0321/reverse-api-engineer)         | Dec 22, 2026 |
-| [**FortoGraphy/prism-download-manager**](https://github.com/FortoGraphy/prism-download-manager) | Dec 21, 2026 |
+| Repository                                                                              |   Starred    |
+| :-------------------------------------------------------------------------------------- | :----------: |
+| [**orhun/ratspace**](https://github.com/orhun/ratspace)                                 | Dec 28, 2026 |
+| [**sindresorhus/is**](https://github.com/sindresorhus/is)                               | Dec 26, 2026 |
+| [**sindresorhus/ts-extras**](https://github.com/sindresorhus/ts-extras)                 | Dec 26, 2026 |
+| [**end-4/dots-hyprland**](https://github.com/end-4/dots-hyprland)                       | Dec 26, 2026 |
+| [**kalil0321/reverse-api-engineer**](https://github.com/kalil0321/reverse-api-engineer) | Dec 22, 2026 |
 
 <details>
-  <summary>Show 39 more starred repositories...</summary>
+  <summary>Show 40 more starred repositories...</summary>
 
+- **Starred [FortoGraphy/prism-download-manager](https://github.com/FortoGraphy/prism-download-manager)** _(Dec 21, 2026)_
 - **Starred [outline/tiley](https://github.com/outline/tiley)** _(Dec 20, 2026)_
 - **Starred [outline/outline](https://github.com/outline/outline)** _(Dec 20, 2026)_
 - **Starred [microsoft/Agensh](https://github.com/microsoft/Agensh)** _(Dec 20, 2026)_
