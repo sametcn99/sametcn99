@@ -33,7 +33,7 @@
 | [**golter**](https://github.com/sametcn99/golter)                                         | Batch-convert images, video, audio, documents and structured data from a keyboard-driven terminal i… |     Go     |     — | Dec 20, 2026 | [Repo](https://github.com/sametcn99/golter) · [Demo](https://golter.vercel.app)                                                          |
 | [**catchapage**](https://github.com/sametcn99/catchapage)                                 | Capture full-page PNGs, rendered HTML and optional offline MHTML archives for a list of URLs across… | TypeScript |     — | Dec 13, 2026 | [Repo](https://github.com/sametcn99/catchapage)                                                                                          |
 | [**libredirect-mobile**](https://github.com/sametcn99/libredirect-mobile)                 | Route Android links for YouTube, Reddit and X to privacy-friendly frontends such as Invidious and R… |   Kotlin   |   ★ 5 | Dec 26, 2026 | [Repo](https://github.com/sametcn99/libredirect-mobile)                                                                                  |
-| [**computer-science-resources**](https://github.com/sametcn99/computer-science-resources) | CSBuddy is a searchable computer science archive and RSS reader. Discover personal engineering blog… | TypeScript |   ★ 2 | Dec 28, 2026 | [Repo](https://github.com/sametcn99/computer-science-resources) · [Demo](https://csbuddy.dev)                                            |
+| [**computer-science-resources**](https://github.com/sametcn99/computer-science-resources) | CSBuddy is a searchable computer science archive and RSS reader. Discover personal engineering blog… | TypeScript |   ★ 2 | Dec 29, 2026 | [Repo](https://github.com/sametcn99/computer-science-resources) · [Demo](https://csbuddy.dev)                                            |
 | [**gotify-web-extension**](https://github.com/sametcn99/gotify-web-extension)             | Read messages from a self-hosted Gotify server in Chrome, Edge or Firefox. Filter the inbox by appl… | TypeScript |   ★ 2 | Oct 26, 2026 | [Repo](https://github.com/sametcn99/gotify-web-extension)                                                                                |
 | [**tg-bot-studio**](https://github.com/sametcn99/tg-bot-studio)                           | Manage multiple Telegram bots and Mini Apps from a self-hosted dashboard. Configure bot replies, ru… | TypeScript |   ★ 6 | Dec 25, 2026 | [Repo](https://github.com/sametcn99/tg-bot-studio) · [Demo](https://sametcn99.github.io/tg-bot-studio/)                                  |
 | [**tcptui**](https://github.com/sametcn99/tcptui)                                         | Inspect live TCP and UDP endpoints, IPv4 and IPv6 addresses, connection states and owning processes… |    Rust    |   ★ 1 | Dec 20, 2026 | [Repo](https://github.com/sametcn99/tcptui) · [Demo](https://sametcn99.github.io/tcptui/)                                                |
@@ -122,7 +122,7 @@ I publish notes, guides, and project write-ups about software engineering, tooli
 | Metric                    | Value                                    |
 | :------------------------ | :--------------------------------------- |
 | **Total Stars Earned**    | 245                                      |
-| **Commits (7d)**          | 30+                                      |
+| **Commits (7d)**          | 40+                                      |
 | **Total Repositories**    | 100                                      |
 | **Active Repositories**   | 87                                       |
 | **Forked Repositories**   | 13                                       |
@@ -179,7 +179,7 @@ Recent public activity across pull requests, discussions, releases, and other op
 | Pushed 1 commit to &#x60;main&#x60;: [test: scroll to link details before checking visibility on compact di...](https://github.com/sametcn99/libredirect-mobile/commit/a8dee6d77b331d0726a239ecdf547a30ebdea94c)         | [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile)                 | Dec 26, 2026 |
 
 <details>
-  <summary>Show 198 more pushes...</summary>
+  <summary>Show 197 more pushes...</summary>
 
 - **Pushed to &#x60;main&#x60; in [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile): [34ad3af...a1dc95d](https://github.com/sametcn99/libredirect-mobile/compare/34ad3af455f5829bce6f160ae5e87ba50e2e952b...a1dc95d49e9504c05ca9232c5d76d6eb1a44c4f9)** _(Dec 26, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources): [11a7d2a...24e8613](https://github.com/sametcn99/computer-science-resources/compare/11a7d2a60c8efc7c6169d9bd6f56a6d9d8a0f7b1...24e861396ae0281b3effde5e593c415094c55a8d)** _(Dec 26, 2026)_
@@ -378,7 +378,6 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Pushed to &#x60;main&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [84701ac...2b13b80](https://github.com/sametcn99/repotruck/compare/84701acc1219f1bc954ae43f39539601f9340706...2b13b80ac954074091d7a4713070f612956c473c)** _(Dec 5, 2026)_
 - **Pushed to &#x60;ci/board-connectivity&#x60; in [sametcn99/tahta-kilit](https://github.com/sametcn99/tahta-kilit): [b44d876...6cf3e74](https://github.com/sametcn99/tahta-kilit/compare/b44d876c0428a50df8fc3ac2142298f13a06c12a...6cf3e74b22845381b0989f8672f70708c386afc6)** _(Dec 6, 2026)_
 - **Pushed to &#x60;ci/board-connectivity&#x60; in [sametcn99/tahta-kilit](https://github.com/sametcn99/tahta-kilit): [99ccadb...924f7c6](https://github.com/sametcn99/tahta-kilit/compare/99ccadb8d966e4ba4c1daf7d844438505b52c981...924f7c6ec4dcaed5e895068389ec26f18539da9c)** _(Dec 6, 2026)_
-- **Pushed to &#x60;main&#x60; in [sametcn99/go-embedded-db-benchmarks](https://github.com/sametcn99/go-embedded-db-benchmarks): [ce7968b...cdad50c](https://github.com/sametcn99/go-embedded-db-benchmarks/compare/ce7968b7651c985e1ceb85858cc8b665f4cd1abf...cdad50ce280731bbc817930b53185abfdd95a1be)** _(Dec 5, 2026)_
 
 </details>
 
@@ -420,15 +419,16 @@ Recent public activity across pull requests, discussions, releases, and other op
 
 | Repository                                                                            |   Starred    |
 | :------------------------------------------------------------------------------------ | :----------: |
+| [**anomalyco/blood**](https://github.com/anomalyco/blood)                             | Dec 29, 2026 |
 | [**EngageMedia-video/cinematacms**](https://github.com/EngageMedia-video/cinematacms) | Dec 29, 2026 |
 | [**HeyPuter/everything**](https://github.com/HeyPuter/everything)                     | Dec 28, 2026 |
 | [**localsend/localsend**](https://github.com/localsend/localsend)                     | Dec 28, 2026 |
 | [**grafana/k6**](https://github.com/grafana/k6)                                       | Dec 28, 2026 |
-| [**orhun/ratspace**](https://github.com/orhun/ratspace)                               | Dec 28, 2026 |
 
 <details>
-  <summary>Show 44 more starred repositories...</summary>
+  <summary>Show 45 more starred repositories...</summary>
 
+- **Starred [orhun/ratspace](https://github.com/orhun/ratspace)** _(Dec 28, 2026)_
 - **Starred [sindresorhus/is](https://github.com/sindresorhus/is)** _(Dec 26, 2026)_
 - **Starred [sindresorhus/ts-extras](https://github.com/sindresorhus/ts-extras)** _(Dec 26, 2026)_
 - **Starred [end-4/dots-hyprland](https://github.com/end-4/dots-hyprland)** _(Dec 26, 2026)_
