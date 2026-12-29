@@ -172,15 +172,16 @@ Recent public activity across pull requests, discussions, releases, and other op
 
 | Activity                                                                                                                                                                                                                 | Repository                                                                                      |     Date     |
 | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :---------------------------------------------------------------------------------------------- | :----------: |
+| Pushed 1 commit to &#x60;main&#x60;: [Simplify RSS reader controls and add DEV.to filtering across feeds an...](https://github.com/sametcn99/computer-science-resources/commit/115d495cba6fa0007b860bd58363de0a81a5374a) | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 28, 2026 |
 | Pushed 1 commit to &#x60;main&#x60;: [Add Serializd to media profiles](https://github.com/sametcn99/personal-website-blazor/commit/d384ad6065b3db3acb57bec28ef5edb689369c06)                                             | [sametcn99/personal-website-blazor](https://github.com/sametcn99/personal-website-blazor)       | Dec 26, 2026 |
 | Pushed 1 commit to &#x60;main&#x60;: [Ask contributors privately before starring CSBuddy after an agent sub...](https://github.com/sametcn99/computer-science-resources/commit/94ac0d096e168f37b39e9ab102c193107d2e0da9) | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 26, 2026 |
 | Pushed 1 commit to &#x60;main&#x60;: [test: scroll to link details before checking visibility on compact di...](https://github.com/sametcn99/libredirect-mobile/commit/a8dee6d77b331d0726a239ecdf547a30ebdea94c)         | [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile)                 | Dec 26, 2026 |
 | Pushed 1 commit to &#x60;main&#x60;: [feat: improve address suggestions, site actions and routing screens i...](https://github.com/sametcn99/libredirect-mobile/commit/a1dc95d49e9504c05ca9232c5d76d6eb1a44c4f9)         | [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile)                 | Dec 26, 2026 |
-| Pushed 1 commit to &#x60;main&#x60;: [Add CodingReady to Technical Interview](https://github.com/sametcn99/computer-science-resources/commit/24e861396ae0281b3effde5e593c415094c55a8d)                                   | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 26, 2026 |
 
 <details>
-  <summary>Show 199 more pushes...</summary>
+  <summary>Show 198 more pushes...</summary>
 
+- **Pushed to &#x60;main&#x60; in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources): [11a7d2a...24e8613](https://github.com/sametcn99/computer-science-resources/compare/11a7d2a60c8efc7c6169d9bd6f56a6d9d8a0f7b1...24e861396ae0281b3effde5e593c415094c55a8d)** _(Dec 26, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile): [a8dee6d...588ce2a](https://github.com/sametcn99/libredirect-mobile/compare/a8dee6d77b331d0726a239ecdf547a30ebdea94c...588ce2afd3269c97e3bf99d4edc2ab283ef35782)** _(Dec 26, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/personal-website-blazor](https://github.com/sametcn99/personal-website-blazor): [9862b42...f44fb83](https://github.com/sametcn99/personal-website-blazor/compare/9862b42cdfe0de686608913c5519a9892c3ab9ef...f44fb830f18c126dd8c584e172b3f5cb21a6280e)** _(Dec 24, 2026)_
 - **Pushed to &#x60;master&#x60; in [sametcn99/tg-bot-studio](https://github.com/sametcn99/tg-bot-studio): [af6e5fe...9ab3343](https://github.com/sametcn99/tg-bot-studio/compare/af6e5fe7142dae9990dd47a4f1b2902e45234d32...9ab334307fe01e3c09dcd68e4121b23cd537aeaa)** _(Dec 25, 2026)_
@@ -378,8 +379,6 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Pushed to &#x60;ci/board-connectivity&#x60; in [sametcn99/tahta-kilit](https://github.com/sametcn99/tahta-kilit): [99ccadb...924f7c6](https://github.com/sametcn99/tahta-kilit/compare/99ccadb8d966e4ba4c1daf7d844438505b52c981...924f7c6ec4dcaed5e895068389ec26f18539da9c)** _(Dec 6, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/go-embedded-db-benchmarks](https://github.com/sametcn99/go-embedded-db-benchmarks): [ce7968b...cdad50c](https://github.com/sametcn99/go-embedded-db-benchmarks/compare/ce7968b7651c985e1ceb85858cc8b665f4cd1abf...cdad50ce280731bbc817930b53185abfdd95a1be)** _(Dec 5, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/go-embedded-db-benchmarks](https://github.com/sametcn99/go-embedded-db-benchmarks): [657178f...1915be3](https://github.com/sametcn99/go-embedded-db-benchmarks/compare/657178f3868a7fff3be70d110ba1afcd689afdd5...1915be39ed636e768f837c29564039c360ddb996)** _(Dec 5, 2026)_
-- **Pushed to &#x60;main&#x60; in [sametcn99/go-embedded-db-benchmarks](https://github.com/sametcn99/go-embedded-db-benchmarks): [0b558a8...657178f](https://github.com/sametcn99/go-embedded-db-benchmarks/compare/0b558a84ac816e8b1241d7bff4646e9a43b65723...657178f3868a7fff3be70d110ba1afcd689afdd5)** _(Dec 5, 2026)_
-- **Pushed to &#x60;main&#x60; in [sametcn99/tahta-kilit](https://github.com/sametcn99/tahta-kilit): [03d1b9a...0b5e363](https://github.com/sametcn99/tahta-kilit/compare/03d1b9a6662eb1fb25da48c66d77cc3357772435...0b5e363bca1ba73007a0ecebb2f2594997d42546)** _(Dec 6, 2026)_
 
 </details>
 
@@ -419,17 +418,18 @@ Recent public activity across pull requests, discussions, releases, and other op
 
 ### Starred Repositories
 
-| Repository                                                        |   Starred    |
-| :---------------------------------------------------------------- | :----------: |
-| [**HeyPuter/everything**](https://github.com/HeyPuter/everything) | Dec 28, 2026 |
-| [**localsend/localsend**](https://github.com/localsend/localsend) | Dec 28, 2026 |
-| [**grafana/k6**](https://github.com/grafana/k6)                   | Dec 28, 2026 |
-| [**orhun/ratspace**](https://github.com/orhun/ratspace)           | Dec 28, 2026 |
-| [**sindresorhus/is**](https://github.com/sindresorhus/is)         | Dec 26, 2026 |
+| Repository                                                                            |   Starred    |
+| :------------------------------------------------------------------------------------ | :----------: |
+| [**EngageMedia-video/cinematacms**](https://github.com/EngageMedia-video/cinematacms) | Dec 29, 2026 |
+| [**HeyPuter/everything**](https://github.com/HeyPuter/everything)                     | Dec 28, 2026 |
+| [**localsend/localsend**](https://github.com/localsend/localsend)                     | Dec 28, 2026 |
+| [**grafana/k6**](https://github.com/grafana/k6)                                       | Dec 28, 2026 |
+| [**orhun/ratspace**](https://github.com/orhun/ratspace)                               | Dec 28, 2026 |
 
 <details>
-  <summary>Show 43 more starred repositories...</summary>
+  <summary>Show 44 more starred repositories...</summary>
 
+- **Starred [sindresorhus/is](https://github.com/sindresorhus/is)** _(Dec 26, 2026)_
 - **Starred [sindresorhus/ts-extras](https://github.com/sindresorhus/ts-extras)** _(Dec 26, 2026)_
 - **Starred [end-4/dots-hyprland](https://github.com/end-4/dots-hyprland)** _(Dec 26, 2026)_
 - **Starred [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer)** _(Dec 22, 2026)_
