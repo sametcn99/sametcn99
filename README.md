@@ -22,7 +22,7 @@
 
 | Repository                                                                                | Description                                                                                          |  Language  | Stars |   Updated    | Links                                                                                                                                    |
 | :---------------------------------------------------------------------------------------- | :--------------------------------------------------------------------------------------------------- | :--------: | ----: | :----------: | :--------------------------------------------------------------------------------------------------------------------------------------- |
-| [**vitepress-mermaid-renderer**](https://github.com/sametcn99/vitepress-mermaid-renderer) | Render Mermaid diagrams in VitePress with zoom, pan, fullscreen viewing and light or dark themes. C… | TypeScript |  ★ 70 | Dec 23, 2026 | [Repo](https://github.com/sametcn99/vitepress-mermaid-renderer) · [Demo](https://vitepress-mermaid-renderer.vercel.app)                  |
+| [**vitepress-mermaid-renderer**](https://github.com/sametcn99/vitepress-mermaid-renderer) | Render Mermaid diagrams in VitePress with zoom, pan, fullscreen viewing and light or dark themes. C… | TypeScript |  ★ 71 | Dec 23, 2026 | [Repo](https://github.com/sametcn99/vitepress-mermaid-renderer) · [Demo](https://vitepress-mermaid-renderer.vercel.app)                  |
 | [**env-protector**](https://github.com/sametcn99/env-protector)                           | Keep .env values out of screen shares and recordings in VS Code. Env Protector prompts before openi… | TypeScript |  ★ 17 | Nov 14, 2026 | [Repo](https://github.com/sametcn99/env-protector) · [Demo](https://marketplace.visualstudio.com/items?itemName=sametcn99.env-protector) |
 | [**my-stars-atlas**](https://github.com/sametcn99/my-stars-atlas)                         | Browse my starred GitHub repositories in a searchable React table with category and owner filters.…  | TypeScript |   ★ 6 | Dec 16, 2026 | [Repo](https://github.com/sametcn99/my-stars-atlas) · [Demo](https://sametcn99.github.io/my-stars-atlas/)                                |
 | [**booking-calendar**](https://github.com/sametcn99/booking-calendar)                     | Run your own appointment calendar with one admin and shareable booking links. The PWA checks for ov… | TypeScript |  ★ 12 | Nov 26, 2026 | [Repo](https://github.com/sametcn99/booking-calendar) · [Demo](https://booking-calendar-docs.vercel.app)                                 |
@@ -121,7 +121,7 @@ I publish notes, guides, and project write-ups about software engineering, tooli
 
 | Metric                    | Value                                    |
 | :------------------------ | :--------------------------------------- |
-| **Total Stars Earned**    | 245                                      |
+| **Total Stars Earned**    | 246                                      |
 | **Commits (7d)**          | 30+                                      |
 | **Total Repositories**    | 100                                      |
 | **Active Repositories**   | 87                                       |
@@ -718,15 +718,16 @@ My latest activity on issues, pull requests, and discussions in other public rep
 
 ## Recent Stars and Forks
 
+- **[@mennylevinski](https://github.com/mennylevinski)** starred **[vitepress-mermaid-renderer](https://github.com/sametcn99/vitepress-mermaid-renderer)** _(Dec 30, 2026)_
 - **[@pisze-programy](https://github.com/pisze-programy)** starred **[tg-bot-studio](https://github.com/sametcn99/tg-bot-studio)** _(Dec 20, 2026)_
 - **[@m3ka3l](https://github.com/m3ka3l)** starred **[repotruck-omarchy](https://github.com/sametcn99/repotruck-omarchy)** _(Dec 20, 2026)_
 - **[@mattewid](https://github.com/mattewid)** starred **[tg-bot-studio](https://github.com/sametcn99/tg-bot-studio)** _(Dec 19, 2026)_
 - **[@amandapow](https://github.com/amandapow)** forked **[tg-bot-studio](https://github.com/sametcn99/tg-bot-studio)** _(Dec 16, 2026)_
-- **[@halkynsesimedia](https://github.com/halkynsesimedia)** forked **[tg-bot-studio](https://github.com/sametcn99/tg-bot-studio)** _(Dec 14, 2026)_
 
 <details>
   <summary>Show 15 more stars and forks...</summary>
 
+- **[@halkynsesimedia](https://github.com/halkynsesimedia)** forked **[tg-bot-studio](https://github.com/sametcn99/tg-bot-studio)** _(Dec 14, 2026)_
 - **[@dxbx100](https://github.com/dxbx100)** starred **[libredirect-mobile](https://github.com/sametcn99/libredirect-mobile)** _(Dec 9, 2026)_
 - **[@PereyraPaula](https://github.com/PereyraPaula)** starred **[computer-science-resources](https://github.com/sametcn99/computer-science-resources)** _(Dec 7, 2026)_
 - **[@tgp520888-ship-it](https://github.com/tgp520888-ship-it)** starred **[tg-bot-studio](https://github.com/sametcn99/tg-bot-studio)** _(Dec 5, 2026)_
@@ -741,7 +742,6 @@ My latest activity on issues, pull requests, and discussions in other public rep
 - **[@aviangray](https://github.com/aviangray)** starred **[linkedin-hide-viewed-jobs](https://github.com/sametcn99/linkedin-hide-viewed-jobs)** _(Nov 14, 2026)_
 - **[@The-LukeZ](https://github.com/The-LukeZ)** starred **[env-protector](https://github.com/sametcn99/env-protector)** _(Nov 14, 2026)_
 - **[@eleanorbowley3-art](https://github.com/eleanorbowley3-art)** starred **[reddit-rss-api](https://github.com/sametcn99/reddit-rss-api)** _(Nov 13, 2026)_
-- **[@kiding](https://github.com/kiding)** starred **[reddit-rss-api](https://github.com/sametcn99/reddit-rss-api)** _(Nov 12, 2026)_
 
 </details>
 
