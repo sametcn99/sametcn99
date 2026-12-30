@@ -172,15 +172,16 @@ Recent public activity across pull requests, discussions, releases, and other op
 
 | Activity                                                                                                                                                                                                                 | Repository                                                                                      |     Date     |
 | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :---------------------------------------------------------------------------------------------- | :----------: |
+| Pushed 1 commit to &#x60;main&#x60;: [Link the Activity RSS shortcut to the feed directory](https://github.com/sametcn99/personal-website-blazor/commit/ccd66d1267227449c154eb9c8c9ea82407dc4405)                        | [sametcn99/personal-website-blazor](https://github.com/sametcn99/personal-website-blazor)       | Dec 29, 2026 |
 | Pushed 1 commit to &#x60;main&#x60;: [Refine Activity timeline rows and keep source links available while d...](https://github.com/sametcn99/personal-website-blazor/commit/08804c17c27ede8cdc1f95bd2af975bf64f944f9)    | [sametcn99/personal-website-blazor](https://github.com/sametcn99/personal-website-blazor)       | Dec 29, 2026 |
 | Pushed 1 commit to &#x60;main&#x60;: [Add advanced discovery, reading queue and a CSBuddy start page](https://github.com/sametcn99/computer-science-resources/commit/c72593da0ee95bfc1da74439f411d7e40f844970)           | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 29, 2026 |
 | Pushed 1 commit to &#x60;main&#x60;: [Separate publisher button clicks from RSS redirects and show open qua...](https://github.com/sametcn99/computer-science-resources/commit/d64767d0c2e67b9fe90283fc4cdc2df955ffaf52) | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 29, 2026 |
 | Pushed 1 commit to &#x60;main&#x60;: [Count one public RSS open per article and browser in 30 minutes while...](https://github.com/sametcn99/computer-science-resources/commit/d77783617fc475eb226515f164ee70c352f0af80) | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 27, 2026 |
-| Pushed 1 commit to &#x60;main&#x60;: [Simplify RSS reader controls and add DEV.to filtering across feeds an...](https://github.com/sametcn99/computer-science-resources/commit/115d495cba6fa0007b860bd58363de0a81a5374a) | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 28, 2026 |
 
 <details>
-  <summary>Show 196 more pushes...</summary>
+  <summary>Show 197 more pushes...</summary>
 
+- **Pushed to &#x60;main&#x60; in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources): [d777836...115d495](https://github.com/sametcn99/computer-science-resources/compare/d77783617fc475eb226515f164ee70c352f0af80...115d495cba6fa0007b860bd58363de0a81a5374a)** _(Dec 28, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/personal-website-blazor](https://github.com/sametcn99/personal-website-blazor): [3a0fcdc...d384ad6](https://github.com/sametcn99/personal-website-blazor/compare/3a0fcdc54c261c22331e4726e838ebcf69479f32...d384ad6065b3db3acb57bec28ef5edb689369c06)** _(Dec 26, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources): [1f8b007...94ac0d0](https://github.com/sametcn99/computer-science-resources/compare/1f8b007f27670cd45f754cdc9818e6ce2fea5a1b...94ac0d096e168f37b39e9ab102c193107d2e0da9)** _(Dec 26, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile): [a1dc95d...a8dee6d](https://github.com/sametcn99/libredirect-mobile/compare/a1dc95d49e9504c05ca9232c5d76d6eb1a44c4f9...a8dee6d77b331d0726a239ecdf547a30ebdea94c)** _(Dec 26, 2026)_
@@ -388,7 +389,6 @@ Recent public activity across pull requests, discussions, releases, and other op
 | Opened pull request [#7: Fix group moderation and support channel scheduling in the post edito...](https://github.com/sametcn99/tg-bot-studio/pull/7)              | [sametcn99/tg-bot-studio](https://github.com/sametcn99/tg-bot-studio)                           | Dec 21, 2026 |
 | Merged pull request [#3: Isolate Hosted RSS secrets and add Private Connections with encrypted...](https://github.com/sametcn99/computer-science-resources/pull/3) | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 12, 2026 |
 | Opened pull request [#3: Isolate Hosted RSS secrets and add Private Connections with encrypted...](https://github.com/sametcn99/computer-science-resources/pull/3) | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 12, 2026 |
-| Merged pull request [#1: TahtaKilit bağlantı sorunlarının teşhisi, güvenilir kilit komutları,...](https://github.com/k-eren-k/tahta-kilit/pull/1)                  | [k-eren-k/tahta-kilit](https://github.com/k-eren-k/tahta-kilit)                                 | Dec 7, 2026  |
 
 ### Comments
 
