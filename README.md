@@ -122,7 +122,7 @@ I publish notes, guides, and project write-ups about software engineering, tooli
 | Metric                    | Value                                    |
 | :------------------------ | :--------------------------------------- |
 | **Total Stars Earned**    | 245                                      |
-| **Commits (7d)**          | 40+                                      |
+| **Commits (7d)**          | 30+                                      |
 | **Total Repositories**    | 100                                      |
 | **Active Repositories**   | 87                                       |
 | **Forked Repositories**   | 13                                       |
@@ -179,7 +179,7 @@ Recent public activity across pull requests, discussions, releases, and other op
 | Pushed 1 commit to &#x60;main&#x60;: [Ask contributors privately before starring CSBuddy after an agent sub...](https://github.com/sametcn99/computer-science-resources/commit/94ac0d096e168f37b39e9ab102c193107d2e0da9) | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 26, 2026 |
 
 <details>
-  <summary>Show 197 more pushes...</summary>
+  <summary>Show 195 more pushes...</summary>
 
 - **Pushed to &#x60;main&#x60; in [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile): [a1dc95d...a8dee6d](https://github.com/sametcn99/libredirect-mobile/compare/a1dc95d49e9504c05ca9232c5d76d6eb1a44c4f9...a8dee6d77b331d0726a239ecdf547a30ebdea94c)** _(Dec 26, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile): [34ad3af...a1dc95d](https://github.com/sametcn99/libredirect-mobile/compare/34ad3af455f5829bce6f160ae5e87ba50e2e952b...a1dc95d49e9504c05ca9232c5d76d6eb1a44c4f9)** _(Dec 26, 2026)_
@@ -376,8 +376,6 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Pushed to &#x60;main&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [b4ebd46...62d29c7](https://github.com/sametcn99/repotruck/compare/b4ebd460ad9ae0b61dc8f59ee7ba24449e0a7a2c...62d29c731fd0c5a483df62e7acef6755cb022764)** _(Dec 5, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [78f1c7d...e7b5de0](https://github.com/sametcn99/repotruck/compare/78f1c7d0b1b8ffb8b59785916049961c2d1e9f9e...e7b5de08b1993bcb8b4b6902fe2db83a0b3ff4de)** _(Dec 5, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/dotfiles](https://github.com/sametcn99/dotfiles): [d3fa226...ee994a4](https://github.com/sametcn99/dotfiles/compare/d3fa22637620d6a48d9570fb739b0a461e548a14...ee994a48b856a2bdb11594783449026b1c973639)** _(Dec 7, 2026)_
-- **Pushed to &#x60;main&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [84701ac...2b13b80](https://github.com/sametcn99/repotruck/compare/84701acc1219f1bc954ae43f39539601f9340706...2b13b80ac954074091d7a4713070f612956c473c)** _(Dec 5, 2026)_
-- **Pushed to &#x60;ci/board-connectivity&#x60; in [sametcn99/tahta-kilit](https://github.com/sametcn99/tahta-kilit): [b44d876...6cf3e74](https://github.com/sametcn99/tahta-kilit/compare/b44d876c0428a50df8fc3ac2142298f13a06c12a...6cf3e74b22845381b0989f8672f70708c386afc6)** _(Dec 6, 2026)_
 
 </details>
 
@@ -419,15 +417,17 @@ Recent public activity across pull requests, discussions, releases, and other op
 
 | Repository                                                                            |   Starred    |
 | :------------------------------------------------------------------------------------ | :----------: |
+| [**tiann/iDroid**](https://github.com/tiann/iDroid)                                   | Dec 29, 2026 |
+| [**WindySha/WinDroid**](https://github.com/WindySha/WinDroid)                         | Dec 29, 2026 |
 | [**anomalyco/blood**](https://github.com/anomalyco/blood)                             | Dec 29, 2026 |
 | [**EngageMedia-video/cinematacms**](https://github.com/EngageMedia-video/cinematacms) | Dec 29, 2026 |
 | [**HeyPuter/everything**](https://github.com/HeyPuter/everything)                     | Dec 28, 2026 |
-| [**localsend/localsend**](https://github.com/localsend/localsend)                     | Dec 28, 2026 |
-| [**grafana/k6**](https://github.com/grafana/k6)                                       | Dec 28, 2026 |
 
 <details>
-  <summary>Show 45 more starred repositories...</summary>
+  <summary>Show 47 more starred repositories...</summary>
 
+- **Starred [localsend/localsend](https://github.com/localsend/localsend)** _(Dec 28, 2026)_
+- **Starred [grafana/k6](https://github.com/grafana/k6)** _(Dec 28, 2026)_
 - **Starred [orhun/ratspace](https://github.com/orhun/ratspace)** _(Dec 28, 2026)_
 - **Starred [sindresorhus/is](https://github.com/sindresorhus/is)** _(Dec 26, 2026)_
 - **Starred [sindresorhus/ts-extras](https://github.com/sindresorhus/ts-extras)** _(Dec 26, 2026)_
