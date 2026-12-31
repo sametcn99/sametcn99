@@ -179,7 +179,7 @@ Recent public activity across pull requests, discussions, releases, and other op
 | Pushed 1 commit to &#x60;main&#x60;: [Separate publisher button clicks from RSS redirects and show open qua...](https://github.com/sametcn99/computer-science-resources/commit/d64767d0c2e67b9fe90283fc4cdc2df955ffaf52) | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 29, 2026 |
 
 <details>
-  <summary>Show 198 more pushes...</summary>
+  <summary>Show 197 more pushes...</summary>
 
 - **Pushed to &#x60;main&#x60; in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources): [4f5f290...d777836](https://github.com/sametcn99/computer-science-resources/compare/4f5f2902da68c166d98bccdc135b664b637e7294...d77783617fc475eb226515f164ee70c352f0af80)** _(Dec 27, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources): [d777836...115d495](https://github.com/sametcn99/computer-science-resources/compare/d77783617fc475eb226515f164ee70c352f0af80...115d495cba6fa0007b860bd58363de0a81a5374a)** _(Dec 28, 2026)_
@@ -378,7 +378,6 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Pushed to &#x60;feat/arch-linux-package&#x60; in [sametcn99/traycer](https://github.com/sametcn99/traycer): [e8b495c...3517a1c](https://github.com/sametcn99/traycer/compare/e8b495c513a604171d5c8e8fda2af1e41b879bba...3517a1c9fd06c62c59d7689f71acbb4780f98015)** _(Dec 5, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/repotruck-omarchy](https://github.com/sametcn99/repotruck-omarchy): [2954db5...c599ce9](https://github.com/sametcn99/repotruck-omarchy/compare/2954db59c7c8834ed92b6bb1eb421144831fcebf...c599ce93899a8a6514662cf59606040652151355)** _(Dec 5, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [b4ebd46...62d29c7](https://github.com/sametcn99/repotruck/compare/b4ebd460ad9ae0b61dc8f59ee7ba24449e0a7a2c...62d29c731fd0c5a483df62e7acef6755cb022764)** _(Dec 5, 2026)_
-- **Pushed to &#x60;main&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [78f1c7d...e7b5de0](https://github.com/sametcn99/repotruck/compare/78f1c7d0b1b8ffb8b59785916049961c2d1e9f9e...e7b5de08b1993bcb8b4b6902fe2db83a0b3ff4de)** _(Dec 5, 2026)_
 
 </details>
 
@@ -419,15 +418,16 @@ Recent public activity across pull requests, discussions, releases, and other op
 
 | Repository                                                                            |   Starred    |
 | :------------------------------------------------------------------------------------ | :----------: |
+| [**libredb/libredb-studio**](https://github.com/libredb/libredb-studio)               | Dec 31, 2026 |
 | [**tiann/iDroid**](https://github.com/tiann/iDroid)                                   | Dec 29, 2026 |
 | [**WindySha/WinDroid**](https://github.com/WindySha/WinDroid)                         | Dec 29, 2026 |
 | [**anomalyco/blood**](https://github.com/anomalyco/blood)                             | Dec 29, 2026 |
 | [**EngageMedia-video/cinematacms**](https://github.com/EngageMedia-video/cinematacms) | Dec 29, 2026 |
-| [**HeyPuter/everything**](https://github.com/HeyPuter/everything)                     | Dec 28, 2026 |
 
 <details>
-  <summary>Show 47 more starred repositories...</summary>
+  <summary>Show 48 more starred repositories...</summary>
 
+- **Starred [HeyPuter/everything](https://github.com/HeyPuter/everything)** _(Dec 28, 2026)_
 - **Starred [localsend/localsend](https://github.com/localsend/localsend)** _(Dec 28, 2026)_
 - **Starred [grafana/k6](https://github.com/grafana/k6)** _(Dec 28, 2026)_
 - **Starred [orhun/ratspace](https://github.com/orhun/ratspace)** _(Dec 28, 2026)_
