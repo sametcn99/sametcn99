@@ -179,7 +179,7 @@ Recent public activity across pull requests, discussions, releases, and other op
 | Pushed 1 commit to &#x60;main&#x60;: [Separate publisher button clicks from RSS redirects and show open qua...](https://github.com/sametcn99/computer-science-resources/commit/d64767d0c2e67b9fe90283fc4cdc2df955ffaf52) | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 29, 2026 |
 
 <details>
-  <summary>Show 197 more pushes...</summary>
+  <summary>Show 195 more pushes...</summary>
 
 - **Pushed to &#x60;main&#x60; in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources): [4f5f290...d777836](https://github.com/sametcn99/computer-science-resources/compare/4f5f2902da68c166d98bccdc135b664b637e7294...d77783617fc475eb226515f164ee70c352f0af80)** _(Dec 27, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources): [d777836...115d495](https://github.com/sametcn99/computer-science-resources/compare/d77783617fc475eb226515f164ee70c352f0af80...115d495cba6fa0007b860bd58363de0a81a5374a)** _(Dec 28, 2026)_
@@ -376,8 +376,6 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Pushed to &#x60;main&#x60; in [sametcn99/dotfiles](https://github.com/sametcn99/dotfiles): [bd863f5...68dc49b](https://github.com/sametcn99/dotfiles/compare/bd863f593f5ab9c26a05a61e58be92b314325a07...68dc49bed519186c102c8cd22744310f5ffec31d)** _(Dec 7, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/dotfiles](https://github.com/sametcn99/dotfiles): [ee994a4...bd863f5](https://github.com/sametcn99/dotfiles/compare/ee994a48b856a2bdb11594783449026b1c973639...bd863f593f5ab9c26a05a61e58be92b314325a07)** _(Dec 7, 2026)_
 - **Pushed to &#x60;feat/arch-linux-package&#x60; in [sametcn99/traycer](https://github.com/sametcn99/traycer): [e8b495c...3517a1c](https://github.com/sametcn99/traycer/compare/e8b495c513a604171d5c8e8fda2af1e41b879bba...3517a1c9fd06c62c59d7689f71acbb4780f98015)** _(Dec 5, 2026)_
-- **Pushed to &#x60;main&#x60; in [sametcn99/repotruck-omarchy](https://github.com/sametcn99/repotruck-omarchy): [2954db5...c599ce9](https://github.com/sametcn99/repotruck-omarchy/compare/2954db59c7c8834ed92b6bb1eb421144831fcebf...c599ce93899a8a6514662cf59606040652151355)** _(Dec 5, 2026)_
-- **Pushed to &#x60;main&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck): [b4ebd46...62d29c7](https://github.com/sametcn99/repotruck/compare/b4ebd460ad9ae0b61dc8f59ee7ba24449e0a7a2c...62d29c731fd0c5a483df62e7acef6755cb022764)** _(Dec 5, 2026)_
 
 </details>
 
@@ -416,17 +414,20 @@ Recent public activity across pull requests, discussions, releases, and other op
 
 ### Starred Repositories
 
-| Repository                                                                            |   Starred    |
-| :------------------------------------------------------------------------------------ | :----------: |
-| [**libredb/libredb-studio**](https://github.com/libredb/libredb-studio)               | Dec 31, 2026 |
-| [**tiann/iDroid**](https://github.com/tiann/iDroid)                                   | Dec 29, 2026 |
-| [**WindySha/WinDroid**](https://github.com/WindySha/WinDroid)                         | Dec 29, 2026 |
-| [**anomalyco/blood**](https://github.com/anomalyco/blood)                             | Dec 29, 2026 |
-| [**EngageMedia-video/cinematacms**](https://github.com/EngageMedia-video/cinematacms) | Dec 29, 2026 |
+| Repository                                                                  |   Starred    |
+| :-------------------------------------------------------------------------- | :----------: |
+| [**MDP43140/LTECleanerFOSS**](https://github.com/MDP43140/LTECleanerFOSS)   | Dec 31, 2026 |
+| [**mini-page/Cleanify**](https://github.com/mini-page/Cleanify)             | Dec 31, 2026 |
+| [**dinesh-devkota/OpenSweep**](https://github.com/dinesh-devkota/OpenSweep) | Dec 31, 2026 |
+| [**libredb/libredb-studio**](https://github.com/libredb/libredb-studio)     | Dec 31, 2026 |
+| [**tiann/iDroid**](https://github.com/tiann/iDroid)                         | Dec 29, 2026 |
 
 <details>
-  <summary>Show 48 more starred repositories...</summary>
+  <summary>Show 50 more starred repositories...</summary>
 
+- **Starred [WindySha/WinDroid](https://github.com/WindySha/WinDroid)** _(Dec 29, 2026)_
+- **Starred [anomalyco/blood](https://github.com/anomalyco/blood)** _(Dec 29, 2026)_
+- **Starred [EngageMedia-video/cinematacms](https://github.com/EngageMedia-video/cinematacms)** _(Dec 29, 2026)_
 - **Starred [HeyPuter/everything](https://github.com/HeyPuter/everything)** _(Dec 28, 2026)_
 - **Starred [localsend/localsend](https://github.com/localsend/localsend)** _(Dec 28, 2026)_
 - **Starred [grafana/k6](https://github.com/grafana/k6)** _(Dec 28, 2026)_
@@ -474,7 +475,6 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Starred [DistriNet/tranco-list](https://github.com/DistriNet/tranco-list)** _(Dec 9, 2026)_
 - **Starred [jrmmhm/omarchy-pocket](https://github.com/jrmmhm/omarchy-pocket)** _(Dec 9, 2026)_
 - **Starred [programmersd21/the_quickshell_book](https://github.com/programmersd21/the_quickshell_book)** _(Dec 8, 2026)_
-- **Starred [alibaba/open-code-review](https://github.com/alibaba/open-code-review)** _(Dec 7, 2026)_
 
 </details>
 
