@@ -172,15 +172,16 @@ Recent public activity across pull requests, discussions, releases, and other op
 
 | Activity                                                                                                                                                                                                                 | Repository                                                                                      |     Date     |
 | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :---------------------------------------------------------------------------------------------- | :----------: |
+| Pushed 1 commit to &#x60;main&#x60;: [Keep command palette results reachable above the mobile keyboard](https://github.com/sametcn99/computer-science-resources/commit/0d4a157a51b2854bb6034a6a8641b0831971cda5)         | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 29, 2026 |
 | Pushed 1 commit to &#x60;main&#x60;: [Link the Activity RSS shortcut to the feed directory](https://github.com/sametcn99/personal-website-blazor/commit/ccd66d1267227449c154eb9c8c9ea82407dc4405)                        | [sametcn99/personal-website-blazor](https://github.com/sametcn99/personal-website-blazor)       | Dec 29, 2026 |
 | Pushed 1 commit to &#x60;main&#x60;: [Refine Activity timeline rows and keep source links available while d...](https://github.com/sametcn99/personal-website-blazor/commit/08804c17c27ede8cdc1f95bd2af975bf64f944f9)    | [sametcn99/personal-website-blazor](https://github.com/sametcn99/personal-website-blazor)       | Dec 29, 2026 |
 | Pushed 1 commit to &#x60;main&#x60;: [Add advanced discovery, reading queue and a CSBuddy start page](https://github.com/sametcn99/computer-science-resources/commit/c72593da0ee95bfc1da74439f411d7e40f844970)           | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 29, 2026 |
 | Pushed 1 commit to &#x60;main&#x60;: [Separate publisher button clicks from RSS redirects and show open qua...](https://github.com/sametcn99/computer-science-resources/commit/d64767d0c2e67b9fe90283fc4cdc2df955ffaf52) | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 29, 2026 |
-| Pushed 1 commit to &#x60;main&#x60;: [Count one public RSS open per article and browser in 30 minutes while...](https://github.com/sametcn99/computer-science-resources/commit/d77783617fc475eb226515f164ee70c352f0af80) | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 27, 2026 |
 
 <details>
-  <summary>Show 197 more pushes...</summary>
+  <summary>Show 198 more pushes...</summary>
 
+- **Pushed to &#x60;main&#x60; in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources): [4f5f290...d777836](https://github.com/sametcn99/computer-science-resources/compare/4f5f2902da68c166d98bccdc135b664b637e7294...d77783617fc475eb226515f164ee70c352f0af80)** _(Dec 27, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources): [d777836...115d495](https://github.com/sametcn99/computer-science-resources/compare/d77783617fc475eb226515f164ee70c352f0af80...115d495cba6fa0007b860bd58363de0a81a5374a)** _(Dec 28, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/personal-website-blazor](https://github.com/sametcn99/personal-website-blazor): [3a0fcdc...d384ad6](https://github.com/sametcn99/personal-website-blazor/compare/3a0fcdc54c261c22331e4726e838ebcf69479f32...d384ad6065b3db3acb57bec28ef5edb689369c06)** _(Dec 26, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources): [1f8b007...94ac0d0](https://github.com/sametcn99/computer-science-resources/compare/1f8b007f27670cd45f754cdc9818e6ce2fea5a1b...94ac0d096e168f37b39e9ab102c193107d2e0da9)** _(Dec 26, 2026)_
@@ -488,7 +489,7 @@ Recent public activity across pull requests, discussions, releases, and other op
 | Closed issue [#5](https://github.com/sametcn99/computer-science-resources/issues/5) | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 26, 2026 |
 
 <details>
-  <summary>Show 22 more other activity...</summary>
+  <summary>Show 21 more other activity...</summary>
 
 - **Unlabeled issue [#5](https://github.com/sametcn99/computer-science-resources/issues/5) in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources)** _(Dec 26, 2026)_
 - **Unlabeled issue [#7](https://github.com/sametcn99/computer-science-resources/issues/7) in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources)** _(Dec 22, 2026)_
@@ -511,7 +512,6 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Deleted branch &#x60;feature/connections-secure-runtimes&#x60; in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources)** _(Dec 12, 2026)_
 - **Created branch &#x60;feature/connections-secure-runtimes&#x60; in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources)** _(Dec 12, 2026)_
 - **Created branch &#x60;main&#x60; in [sametcn99/desktop-inventory-skill](https://github.com/sametcn99/desktop-inventory-skill)** _(Dec 9, 2026)_
-- **Deleted branch &#x60;fix/complete-artifact-acceptance-20261124&#x60; in [sametcn99/repotruck](https://github.com/sametcn99/repotruck)** _(Dec 5, 2026)_
 
 </details>
 
