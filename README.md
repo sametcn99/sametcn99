@@ -35,7 +35,7 @@
 | [**libredirect-mobile**](https://github.com/sametcn99/libredirect-mobile)                 | Route Android links for YouTube, Reddit and X to privacy-friendly frontends such as Invidious and R… |   Kotlin   |   ★ 5 | Dec 26, 2026 | [Repo](https://github.com/sametcn99/libredirect-mobile)                                                                                  |
 | [**computer-science-resources**](https://github.com/sametcn99/computer-science-resources) | CSBuddy is a searchable computer science archive and RSS reader. Discover personal engineering blog… | TypeScript |   ★ 2 | Dec 29, 2026 | [Repo](https://github.com/sametcn99/computer-science-resources) · [Demo](https://csbuddy.dev)                                            |
 | [**gotify-web-extension**](https://github.com/sametcn99/gotify-web-extension)             | Read messages from a self-hosted Gotify server in Chrome, Edge or Firefox. Filter the inbox by appl… | TypeScript |   ★ 2 | Oct 26, 2026 | [Repo](https://github.com/sametcn99/gotify-web-extension)                                                                                |
-| [**tg-bot-studio**](https://github.com/sametcn99/tg-bot-studio)                           | Manage multiple Telegram bots and Mini Apps from a self-hosted dashboard. Configure bot replies, ru… | TypeScript |   ★ 6 | Dec 25, 2026 | [Repo](https://github.com/sametcn99/tg-bot-studio) · [Demo](https://sametcn99.github.io/tg-bot-studio/)                                  |
+| [**tg-bot-studio**](https://github.com/sametcn99/tg-bot-studio)                           | Manage multiple Telegram bots and Mini Apps from a self-hosted dashboard. Configure bot replies, ru… | TypeScript |   ★ 6 | Dec 30, 2026 | [Repo](https://github.com/sametcn99/tg-bot-studio) · [Demo](https://sametcn99.github.io/tg-bot-studio/)                                  |
 | [**tcptui**](https://github.com/sametcn99/tcptui)                                         | Inspect live TCP and UDP endpoints, IPv4 and IPv6 addresses, connection states and owning processes… |    Rust    |   ★ 1 | Dec 20, 2026 | [Repo](https://github.com/sametcn99/tcptui) · [Demo](https://sametcn99.github.io/tcptui/)                                                |
 | [**rcptx**](https://github.com/sametcn99/rcptx)                                           | Inspect mail delivery behavior from a Rust CLI without sending message content. rcptx reports MX re… |    Rust    |   ★ 1 | Nov 12, 2026 | [Repo](https://github.com/sametcn99/rcptx) · [Demo](https://sametcn99.github.io/rcptx/)                                                  |
 
@@ -122,7 +122,7 @@ I publish notes, guides, and project write-ups about software engineering, tooli
 | Metric                    | Value                                    |
 | :------------------------ | :--------------------------------------- |
 | **Total Stars Earned**    | 246                                      |
-| **Commits (7d)**          | 30+                                      |
+| **Commits (7d)**          | 20+                                      |
 | **Total Repositories**    | 100                                      |
 | **Active Repositories**   | 87                                       |
 | **Forked Repositories**   | 13                                       |
@@ -137,15 +137,16 @@ Recent releases across my repositories:
 
 | Release                                                                                                       | Repository                                                                            |  Published   | Status |
 | :------------------------------------------------------------------------------------------------------------ | :------------------------------------------------------------------------------------ | :----------: | :----: |
+| [**v1.0.18**](https://github.com/sametcn99/tg-bot-studio/releases/tag/v1.0.18) — v1.0.18                      | [tg-bot-studio](https://github.com/sametcn99/tg-bot-studio)                           | Dec 30, 2026 | Stable |
 | [**v1.4.3**](https://github.com/sametcn99/libredirect-mobile/releases/tag/v1.4.3) — LibRedirect Mobile v1.4.3 | [libredirect-mobile](https://github.com/sametcn99/libredirect-mobile)                 | Dec 26, 2026 | Stable |
 | [**v1.0.17**](https://github.com/sametcn99/tg-bot-studio/releases/tag/v1.0.17) — v1.0.17                      | [tg-bot-studio](https://github.com/sametcn99/tg-bot-studio)                           | Dec 25, 2026 | Stable |
 | [**v1.0.16**](https://github.com/sametcn99/tg-bot-studio/releases/tag/v1.0.16) — v1.0.16                      | [tg-bot-studio](https://github.com/sametcn99/tg-bot-studio)                           | Dec 24, 2026 | Stable |
 | [**v1.3.0**](https://github.com/sametcn99/vitepress-mermaid-renderer/releases/tag/v1.3.0) — v1.3.0            | [vitepress-mermaid-renderer](https://github.com/sametcn99/vitepress-mermaid-renderer) | Dec 23, 2026 | Stable |
-| [**v1.0.15**](https://github.com/sametcn99/tg-bot-studio/releases/tag/v1.0.15) — v1.0.15                      | [tg-bot-studio](https://github.com/sametcn99/tg-bot-studio)                           | Dec 22, 2026 | Stable |
 
 <details>
   <summary>Show 15 more releases...</summary>
 
+- [**v1.0.15**](https://github.com/sametcn99/tg-bot-studio/releases/tag/v1.0.15) — v1.0.15 in [tg-bot-studio](https://github.com/sametcn99/tg-bot-studio) _(Dec 22, 2026)_
 - [**v1.0.14**](https://github.com/sametcn99/tg-bot-studio/releases/tag/v1.0.14) — v1.0.14 in [tg-bot-studio](https://github.com/sametcn99/tg-bot-studio) _(Dec 22, 2026)_
 - [**v1.0.13**](https://github.com/sametcn99/tg-bot-studio/releases/tag/v1.0.13) — v1.0.13 in [tg-bot-studio](https://github.com/sametcn99/tg-bot-studio) _(Dec 21, 2026)_
 - [**v1.0.12**](https://github.com/sametcn99/tg-bot-studio/releases/tag/v1.0.12) — v1.0.12 in [tg-bot-studio](https://github.com/sametcn99/tg-bot-studio) _(Dec 21, 2026)_
@@ -160,7 +161,6 @@ Recent releases across my repositories:
 - [**v1.1.0**](https://github.com/sametcn99/repotruck/releases/tag/v1.1.0) — v1.1.0 in [repotruck](https://github.com/sametcn99/repotruck) _(Dec 20, 2026)_
 - [**v1.4.1**](https://github.com/sametcn99/libredirect-mobile/releases/tag/v1.4.1) — LibRedirect Mobile v1.4.1 in [libredirect-mobile](https://github.com/sametcn99/libredirect-mobile) _(Dec 20, 2026)_
 - [**v1.0.7**](https://github.com/sametcn99/tg-bot-studio/releases/tag/v1.0.7) — v1.0.7 in [tg-bot-studio](https://github.com/sametcn99/tg-bot-studio) _(Dec 20, 2026)_
-- [**v2026.12.19.152641**](https://github.com/sametcn99/golter/releases/tag/v2026.12.19.152641) — Release v2026.12.19.152641 in [golter](https://github.com/sametcn99/golter) _(Dec 19, 2026)_
 
 </details>
 
