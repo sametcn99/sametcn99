@@ -22,7 +22,7 @@
 
 | Repository                                                                                | Description                                                                                          |  Language  | Stars |   Updated    | Links                                                                                                                                    |
 | :---------------------------------------------------------------------------------------- | :--------------------------------------------------------------------------------------------------- | :--------: | ----: | :----------: | :--------------------------------------------------------------------------------------------------------------------------------------- |
-| [**vitepress-mermaid-renderer**](https://github.com/sametcn99/vitepress-mermaid-renderer) | Render Mermaid diagrams in VitePress with zoom, pan, fullscreen viewing and light or dark themes. C… | TypeScript |  ★ 71 | Dec 23, 2026 | [Repo](https://github.com/sametcn99/vitepress-mermaid-renderer) · [Demo](https://vitepress-mermaid-renderer.vercel.app)                  |
+| [**vitepress-mermaid-renderer**](https://github.com/sametcn99/vitepress-mermaid-renderer) | Render Mermaid diagrams in VitePress with zoom, pan, fullscreen viewing and light or dark themes. C… | TypeScript |  ★ 71 | Dec 31, 2026 | [Repo](https://github.com/sametcn99/vitepress-mermaid-renderer) · [Demo](https://vitepress-mermaid-renderer.vercel.app)                  |
 | [**env-protector**](https://github.com/sametcn99/env-protector)                           | Keep .env values out of screen shares and recordings in VS Code. Env Protector prompts before openi… | TypeScript |  ★ 17 | Nov 14, 2026 | [Repo](https://github.com/sametcn99/env-protector) · [Demo](https://marketplace.visualstudio.com/items?itemName=sametcn99.env-protector) |
 | [**my-stars-atlas**](https://github.com/sametcn99/my-stars-atlas)                         | Browse my starred GitHub repositories in a searchable React table with category and owner filters.…  | TypeScript |   ★ 6 | Dec 16, 2026 | [Repo](https://github.com/sametcn99/my-stars-atlas) · [Demo](https://sametcn99.github.io/my-stars-atlas/)                                |
 | [**booking-calendar**](https://github.com/sametcn99/booking-calendar)                     | Run your own appointment calendar with one admin and shareable booking links. The PWA checks for ov… | TypeScript |  ★ 12 | Nov 26, 2026 | [Repo](https://github.com/sametcn99/booking-calendar) · [Demo](https://booking-calendar-docs.vercel.app)                                 |
@@ -33,7 +33,7 @@
 | [**golter**](https://github.com/sametcn99/golter)                                         | Batch-convert images, video, audio, documents and structured data from a keyboard-driven terminal i… |     Go     |     — | Dec 20, 2026 | [Repo](https://github.com/sametcn99/golter) · [Demo](https://golter.vercel.app)                                                          |
 | [**catchapage**](https://github.com/sametcn99/catchapage)                                 | Capture full-page PNGs, rendered HTML and optional offline MHTML archives for a list of URLs across… | TypeScript |     — | Dec 13, 2026 | [Repo](https://github.com/sametcn99/catchapage)                                                                                          |
 | [**libredirect-mobile**](https://github.com/sametcn99/libredirect-mobile)                 | Route Android links for YouTube, Reddit and X to privacy-friendly frontends such as Invidious and R… |   Kotlin   |   ★ 5 | Dec 26, 2026 | [Repo](https://github.com/sametcn99/libredirect-mobile)                                                                                  |
-| [**computer-science-resources**](https://github.com/sametcn99/computer-science-resources) | CSBuddy is a searchable computer science archive and RSS reader. Discover personal engineering blog… | TypeScript |   ★ 2 | Dec 29, 2026 | [Repo](https://github.com/sametcn99/computer-science-resources) · [Demo](https://csbuddy.dev)                                            |
+| [**computer-science-resources**](https://github.com/sametcn99/computer-science-resources) | CSBuddy is a searchable computer science archive and RSS reader. Discover personal engineering blog… | TypeScript |   ★ 2 | Dec 31, 2026 | [Repo](https://github.com/sametcn99/computer-science-resources) · [Demo](https://csbuddy.dev)                                            |
 | [**gotify-web-extension**](https://github.com/sametcn99/gotify-web-extension)             | Read messages from a self-hosted Gotify server in Chrome, Edge or Firefox. Filter the inbox by appl… | TypeScript |   ★ 2 | Oct 26, 2026 | [Repo](https://github.com/sametcn99/gotify-web-extension)                                                                                |
 | [**tg-bot-studio**](https://github.com/sametcn99/tg-bot-studio)                           | Manage multiple Telegram bots and Mini Apps from a self-hosted dashboard. Configure bot replies, ru… | TypeScript |   ★ 6 | Dec 30, 2026 | [Repo](https://github.com/sametcn99/tg-bot-studio) · [Demo](https://sametcn99.github.io/tg-bot-studio/)                                  |
 | [**tcptui**](https://github.com/sametcn99/tcptui)                                         | Inspect live TCP and UDP endpoints, IPv4 and IPv6 addresses, connection states and owning processes… |    Rust    |   ★ 1 | Dec 20, 2026 | [Repo](https://github.com/sametcn99/tcptui) · [Demo](https://sametcn99.github.io/tcptui/)                                                |
@@ -137,15 +137,16 @@ Recent releases across my repositories:
 
 | Release                                                                                                       | Repository                                                                            |  Published   | Status |
 | :------------------------------------------------------------------------------------------------------------ | :------------------------------------------------------------------------------------ | :----------: | :----: |
+| [**v1.3.1**](https://github.com/sametcn99/vitepress-mermaid-renderer/releases/tag/v1.3.1) — v1.3.1            | [vitepress-mermaid-renderer](https://github.com/sametcn99/vitepress-mermaid-renderer) | Dec 31, 2026 | Stable |
 | [**v1.0.18**](https://github.com/sametcn99/tg-bot-studio/releases/tag/v1.0.18) — v1.0.18                      | [tg-bot-studio](https://github.com/sametcn99/tg-bot-studio)                           | Dec 30, 2026 | Stable |
 | [**v1.4.3**](https://github.com/sametcn99/libredirect-mobile/releases/tag/v1.4.3) — LibRedirect Mobile v1.4.3 | [libredirect-mobile](https://github.com/sametcn99/libredirect-mobile)                 | Dec 26, 2026 | Stable |
 | [**v1.0.17**](https://github.com/sametcn99/tg-bot-studio/releases/tag/v1.0.17) — v1.0.17                      | [tg-bot-studio](https://github.com/sametcn99/tg-bot-studio)                           | Dec 25, 2026 | Stable |
 | [**v1.0.16**](https://github.com/sametcn99/tg-bot-studio/releases/tag/v1.0.16) — v1.0.16                      | [tg-bot-studio](https://github.com/sametcn99/tg-bot-studio)                           | Dec 24, 2026 | Stable |
-| [**v1.3.0**](https://github.com/sametcn99/vitepress-mermaid-renderer/releases/tag/v1.3.0) — v1.3.0            | [vitepress-mermaid-renderer](https://github.com/sametcn99/vitepress-mermaid-renderer) | Dec 23, 2026 | Stable |
 
 <details>
   <summary>Show 15 more releases...</summary>
 
+- [**v1.3.0**](https://github.com/sametcn99/vitepress-mermaid-renderer/releases/tag/v1.3.0) — v1.3.0 in [vitepress-mermaid-renderer](https://github.com/sametcn99/vitepress-mermaid-renderer) _(Dec 23, 2026)_
 - [**v1.0.15**](https://github.com/sametcn99/tg-bot-studio/releases/tag/v1.0.15) — v1.0.15 in [tg-bot-studio](https://github.com/sametcn99/tg-bot-studio) _(Dec 22, 2026)_
 - [**v1.0.14**](https://github.com/sametcn99/tg-bot-studio/releases/tag/v1.0.14) — v1.0.14 in [tg-bot-studio](https://github.com/sametcn99/tg-bot-studio) _(Dec 22, 2026)_
 - [**v1.0.13**](https://github.com/sametcn99/tg-bot-studio/releases/tag/v1.0.13) — v1.0.13 in [tg-bot-studio](https://github.com/sametcn99/tg-bot-studio) _(Dec 21, 2026)_
@@ -160,7 +161,6 @@ Recent releases across my repositories:
 - [**v1.4.2**](https://github.com/sametcn99/libredirect-mobile/releases/tag/v1.4.2) — LibRedirect Mobile v1.4.2 in [libredirect-mobile](https://github.com/sametcn99/libredirect-mobile) _(Dec 20, 2026)_
 - [**v1.1.0**](https://github.com/sametcn99/repotruck/releases/tag/v1.1.0) — v1.1.0 in [repotruck](https://github.com/sametcn99/repotruck) _(Dec 20, 2026)_
 - [**v1.4.1**](https://github.com/sametcn99/libredirect-mobile/releases/tag/v1.4.1) — LibRedirect Mobile v1.4.1 in [libredirect-mobile](https://github.com/sametcn99/libredirect-mobile) _(Dec 20, 2026)_
-- [**v1.0.7**](https://github.com/sametcn99/tg-bot-studio/releases/tag/v1.0.7) — v1.0.7 in [tg-bot-studio](https://github.com/sametcn99/tg-bot-studio) _(Dec 20, 2026)_
 
 </details>
 
@@ -179,7 +179,7 @@ Recent public activity across pull requests, discussions, releases, and other op
 | Pushed 1 commit to &#x60;main&#x60;: [Separate publisher button clicks from RSS redirects and show open qua...](https://github.com/sametcn99/computer-science-resources/commit/d64767d0c2e67b9fe90283fc4cdc2df955ffaf52) | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 29, 2026 |
 
 <details>
-  <summary>Show 195 more pushes...</summary>
+  <summary>Show 194 more pushes...</summary>
 
 - **Pushed to &#x60;main&#x60; in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources): [4f5f290...d777836](https://github.com/sametcn99/computer-science-resources/compare/4f5f2902da68c166d98bccdc135b664b637e7294...d77783617fc475eb226515f164ee70c352f0af80)** _(Dec 27, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources): [d777836...115d495](https://github.com/sametcn99/computer-science-resources/compare/d77783617fc475eb226515f164ee70c352f0af80...115d495cba6fa0007b860bd58363de0a81a5374a)** _(Dec 28, 2026)_
@@ -375,7 +375,6 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Pushed to &#x60;main&#x60; in [sametcn99/repotruck-omarchy](https://github.com/sametcn99/repotruck-omarchy): [9296afa...14bfdc6](https://github.com/sametcn99/repotruck-omarchy/compare/9296afa9737dd77d073d0b00e5dd2db2ac180d96...14bfdc6f170d6b062bd21275c7512bc8238f6954)** _(Dec 8, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/dotfiles](https://github.com/sametcn99/dotfiles): [bd863f5...68dc49b](https://github.com/sametcn99/dotfiles/compare/bd863f593f5ab9c26a05a61e58be92b314325a07...68dc49bed519186c102c8cd22744310f5ffec31d)** _(Dec 7, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/dotfiles](https://github.com/sametcn99/dotfiles): [ee994a4...bd863f5](https://github.com/sametcn99/dotfiles/compare/ee994a48b856a2bdb11594783449026b1c973639...bd863f593f5ab9c26a05a61e58be92b314325a07)** _(Dec 7, 2026)_
-- **Pushed to &#x60;feat/arch-linux-package&#x60; in [sametcn99/traycer](https://github.com/sametcn99/traycer): [e8b495c...3517a1c](https://github.com/sametcn99/traycer/compare/e8b495c513a604171d5c8e8fda2af1e41b879bba...3517a1c9fd06c62c59d7689f71acbb4780f98015)** _(Dec 5, 2026)_
 
 </details>
 
@@ -392,15 +391,16 @@ Recent public activity across pull requests, discussions, releases, and other op
 
 | Activity                                                                                                                                                                 | Repository                                                                                      |     Date     |
 | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :---------------------------------------------------------------------------------------------- | :----------: |
+| Commented on issue [[Resource] Agent Parts Guides](https://github.com/sametcn99/computer-science-resources/issues/9)                                                     | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 31, 2026 |
 | Commented on issue [[Resource] CodingReady — developer interview practice collection](https://github.com/sametcn99/computer-science-resources/issues/8)                  | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 26, 2026 |
 | Commented on issue [[Resource] Skills-based interviews: turn experience into evidence](https://github.com/sametcn99/computer-science-resources/issues/5)                 | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 26, 2026 |
 | Commented on issue [[Bug] Unable to update from v3.0.0 to v3.1.1 or perform a fresh install on Android 16](https://github.com/snap24/notification-vault/issues/37)       | [snap24/notification-vault](https://github.com/snap24/notification-vault)                       | Dec 22, 2026 |
 | Commented on issue [[Resource] Where should I put my Wi-Fi router? A free interactive placement guide](https://github.com/sametcn99/computer-science-resources/issues/7) | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 22, 2026 |
-| Commented on issue [[Bug] Unable to update from v3.0.0 to v3.1.1 or perform a fresh install on Android 16](https://github.com/snap24/notification-vault/issues/37)       | [snap24/notification-vault](https://github.com/snap24/notification-vault)                       | Dec 22, 2026 |
 
 <details>
-  <summary>Show 8 more comments...</summary>
+  <summary>Show 9 more comments...</summary>
 
+- **Commented on issue [[Bug] Unable to update from v3.0.0 to v3.1.1 or perform a fresh install on Android 16](https://github.com/snap24/notification-vault/issues/37) in [snap24/notification-vault](https://github.com/snap24/notification-vault)** _(Dec 22, 2026)_
 - **Commented on issue [[Resource] Where should I put my Wi-Fi router? A free interactive placement guide](https://github.com/sametcn99/computer-science-resources/issues/7) in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources)** _(Dec 21, 2026)_
 - **Commented on issue [Add support for handling Instagram Link for &#x27;Open in app&#x27; feature](https://github.com/sametcn99/libredirect-mobile/issues/14) in [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile)** _(Dec 20, 2026)_
 - **Commented on issue [[Bug] Unable to update from v3.0.0 to v3.1.1 or perform a fresh install on Android 16](https://github.com/snap24/notification-vault/issues/37) in [snap24/notification-vault](https://github.com/snap24/notification-vault)** _(Dec 19, 2026)_
@@ -523,7 +523,7 @@ Issues, pull requests, and community discussions across my repositories.
 
 | Issue                                                                                                                                        | Repository                                                                                      |       Updated        |
 | :------------------------------------------------------------------------------------------------------------------------------------------- | :---------------------------------------------------------------------------------------------- | :------------------: |
-| [**[Resource] Agent Parts Guides**](https://github.com/sametcn99/computer-science-resources/issues/9)                                        | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Updated Dec 30, 2026 |
+| [**[Resource] Agent Parts Guides**](https://github.com/sametcn99/computer-science-resources/issues/9)                                        | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Updated Dec 31, 2026 |
 | [**Add support for handling Instagram Link for &#x27;Open in app&#x27; feature**](https://github.com/sametcn99/libredirect-mobile/issues/14) | [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile)                 | Updated Dec 20, 2026 |
 | [**bug: Widget position resets to (0,0) on Linux after drag/drop**](https://github.com/sametcn99/electron-widgets/issues/33)                 | [sametcn99/electron-widgets](https://github.com/sametcn99/electron-widgets)                     | Updated Oct 23, 2025 |
 
