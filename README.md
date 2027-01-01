@@ -122,7 +122,7 @@ I publish notes, guides, and project write-ups about software engineering, tooli
 | Metric                    | Value                                    |
 | :------------------------ | :--------------------------------------- |
 | **Total Stars Earned**    | 246                                      |
-| **Commits (7d)**          | 40+                                      |
+| **Commits (7d)**          | 50+                                      |
 | **Total Repositories**    | 100                                      |
 | **Active Repositories**   | 87                                       |
 | **Forked Repositories**   | 13                                       |
@@ -170,17 +170,19 @@ Recent public activity across pull requests, discussions, releases, and other op
 
 ### Pushes
 
-| Activity                                                                                                                                                                                                                 | Repository                                                                                      |     Date     |
-| :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :---------------------------------------------------------------------------------------------- | :----------: |
-| Pushed 1 commit to &#x60;main&#x60;: [fix: refresh on release after a deliberate downward pull in v1.4.4](https://github.com/sametcn99/libredirect-mobile/commit/d7d60ee1e4c57a210e771c7177a8cd96f8921431)               | [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile)                 | Jan 1, 2027  |
-| Pushed 1 commit to &#x60;main&#x60;: [Match Start to the site width and add illustrated scenes and focus mode](https://github.com/sametcn99/computer-science-resources/commit/62d80f80078b6c96e66dcd48c17b87dc8e8e623c)  | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Jan 1, 2027  |
-| Pushed 1 commit to &#x60;main&#x60;: [Check origin rollouts from the VPS and verify the public edge on rele...](https://github.com/sametcn99/computer-science-resources/commit/47fa90556e75f468a40da717e42207ace9c22bf3) | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Jan 1, 2027  |
-| Pushed 1 commit to &#x60;main&#x60;: [Drain web traffic at the proxy and wait for restarting private servic...](https://github.com/sametcn99/computer-science-resources/commit/3fc80c28377c5814f4be73dd83feec5c8c1384c1) | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Jan 1, 2027  |
-| Pushed 1 commit to &#x60;main&#x60;: [Keep command palette results reachable above the mobile keyboard](https://github.com/sametcn99/computer-science-resources/commit/0d4a157a51b2854bb6034a6a8641b0831971cda5)         | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 29, 2026 |
+| Activity                                                                                                                                                                                                                 | Repository                                                                                      |    Date     |
+| :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :---------------------------------------------------------------------------------------------- | :---------: |
+| Pushed 1 commit to &#x60;main&#x60;: [Add watchlist filters, sorting, grid and list layouts, and on-site me...](https://github.com/sametcn99/personal-website-blazor/commit/2f42c2fae3f016af24b14da80b7ac7f35ae25e17)    | [sametcn99/personal-website-blazor](https://github.com/sametcn99/personal-website-blazor)       | Jan 1, 2027 |
+| Pushed 1 commit to &#x60;main&#x60;: [Add local Mermaid rendering, iframe exports and presentation mode to...](https://github.com/sametcn99/computer-science-resources/commit/a302991e48dddff28887007230bbda5f54c3520e)  | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Jan 1, 2027 |
+| Pushed 1 commit to &#x60;main&#x60;: [fix: refresh on release after a deliberate downward pull in v1.4.4](https://github.com/sametcn99/libredirect-mobile/commit/d7d60ee1e4c57a210e771c7177a8cd96f8921431)               | [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile)                 | Jan 1, 2027 |
+| Pushed 1 commit to &#x60;main&#x60;: [Match Start to the site width and add illustrated scenes and focus mode](https://github.com/sametcn99/computer-science-resources/commit/62d80f80078b6c96e66dcd48c17b87dc8e8e623c)  | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Jan 1, 2027 |
+| Pushed 1 commit to &#x60;main&#x60;: [Check origin rollouts from the VPS and verify the public edge on rele...](https://github.com/sametcn99/computer-science-resources/commit/47fa90556e75f468a40da717e42207ace9c22bf3) | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Jan 1, 2027 |
 
 <details>
-  <summary>Show 195 more pushes...</summary>
+  <summary>Show 197 more pushes...</summary>
 
+- **Pushed to &#x60;main&#x60; in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources): [12f8fe7...3fc80c2](https://github.com/sametcn99/computer-science-resources/compare/12f8fe700c9c974ca3bf26b8fd5aad6ea0ae991c...3fc80c28377c5814f4be73dd83feec5c8c1384c1)** _(Jan 1, 2027)_
+- **Pushed to &#x60;main&#x60; in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources): [e3ea042...0d4a157](https://github.com/sametcn99/computer-science-resources/compare/e3ea04225a5cc01a7d241cc4aaa550316e22a283...0d4a157a51b2854bb6034a6a8641b0831971cda5)** _(Dec 29, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/personal-website-blazor](https://github.com/sametcn99/personal-website-blazor): [fa421a0...ccd66d1](https://github.com/sametcn99/personal-website-blazor/compare/fa421a0cdd3457123a80aad7cae9b813bdc86e2d...ccd66d1267227449c154eb9c8c9ea82407dc4405)** _(Dec 29, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/personal-website-blazor](https://github.com/sametcn99/personal-website-blazor): [79227e7...08804c1](https://github.com/sametcn99/personal-website-blazor/compare/79227e79b2be9e47274350d3f9516817830784e6...08804c17c27ede8cdc1f95bd2af975bf64f944f9)** _(Dec 29, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources): [d64767d...c72593d](https://github.com/sametcn99/computer-science-resources/compare/d64767d0c2e67b9fe90283fc4cdc2df955ffaf52...c72593da0ee95bfc1da74439f411d7e40f844970)** _(Dec 29, 2026)_
@@ -424,7 +426,7 @@ Recent public activity across pull requests, discussions, releases, and other op
 | [**tiann/iDroid**](https://github.com/tiann/iDroid)                         | Dec 29, 2026 |
 
 <details>
-  <summary>Show 49 more starred repositories...</summary>
+  <summary>Show 47 more starred repositories...</summary>
 
 - **Starred [WindySha/WinDroid](https://github.com/WindySha/WinDroid)** _(Dec 29, 2026)_
 - **Starred [anomalyco/blood](https://github.com/anomalyco/blood)** _(Dec 29, 2026)_
@@ -473,8 +475,6 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Starred [Channel-Wise/outreach-wise](https://github.com/Channel-Wise/outreach-wise)** _(Dec 10, 2026)_
 - **Starred [noctalia-dev/luciole](https://github.com/noctalia-dev/luciole)** _(Dec 10, 2026)_
 - **Starred [owainharris/omarchy-notifications](https://github.com/owainharris/omarchy-notifications)** _(Dec 10, 2026)_
-- **Starred [DistriNet/tranco-list](https://github.com/DistriNet/tranco-list)** _(Dec 9, 2026)_
-- **Starred [jrmmhm/omarchy-pocket](https://github.com/jrmmhm/omarchy-pocket)** _(Dec 9, 2026)_
 
 </details>
 
@@ -522,10 +522,11 @@ Issues, pull requests, and community discussions across my repositories.
 
 ### Issues
 
-| Issue                                                                                                                                        | Repository                                                                      |       Updated        |
-| :------------------------------------------------------------------------------------------------------------------------------------------- | :------------------------------------------------------------------------------ | :------------------: |
-| [**Add support for handling Instagram Link for &#x27;Open in app&#x27; feature**](https://github.com/sametcn99/libredirect-mobile/issues/14) | [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile) | Updated Dec 20, 2026 |
-| [**bug: Widget position resets to (0,0) on Linux after drag/drop**](https://github.com/sametcn99/electron-widgets/issues/33)                 | [sametcn99/electron-widgets](https://github.com/sametcn99/electron-widgets)     | Updated Oct 23, 2025 |
+| Issue                                                                                                                                             | Repository                                                                                      |       Updated        |
+| :------------------------------------------------------------------------------------------------------------------------------------------------ | :---------------------------------------------------------------------------------------------- | :------------------: |
+| [**[Resource] Mocktalk AI – English technical interview practice collection**](https://github.com/sametcn99/computer-science-resources/issues/10) | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Updated Jan 1, 2027  |
+| [**Add support for handling Instagram Link for &#x27;Open in app&#x27; feature**](https://github.com/sametcn99/libredirect-mobile/issues/14)      | [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile)                 | Updated Dec 20, 2026 |
+| [**bug: Widget position resets to (0,0) on Linux after drag/drop**](https://github.com/sametcn99/electron-widgets/issues/33)                      | [sametcn99/electron-widgets](https://github.com/sametcn99/electron-widgets)                     | Updated Oct 23, 2025 |
 
 ### Pull Requests
 
