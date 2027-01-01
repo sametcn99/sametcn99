@@ -32,7 +32,7 @@
 | [**instaloader-api**](https://github.com/sametcn99/instaloader-api)                       | A FastAPI wrapper for Instaloader and Instagrapi. Fetch Instagram profile details and post metadata… |   Python   |     — | Jun 18, 2026 | [Repo](https://github.com/sametcn99/instaloader-api)                                                                                     |
 | [**golter**](https://github.com/sametcn99/golter)                                         | Batch-convert images, video, audio, documents and structured data from a keyboard-driven terminal i… |     Go     |     — | Dec 20, 2026 | [Repo](https://github.com/sametcn99/golter) · [Demo](https://golter.vercel.app)                                                          |
 | [**catchapage**](https://github.com/sametcn99/catchapage)                                 | Capture full-page PNGs, rendered HTML and optional offline MHTML archives for a list of URLs across… | TypeScript |     — | Dec 13, 2026 | [Repo](https://github.com/sametcn99/catchapage)                                                                                          |
-| [**libredirect-mobile**](https://github.com/sametcn99/libredirect-mobile)                 | Route Android links for YouTube, Reddit and X to privacy-friendly frontends such as Invidious and R… |   Kotlin   |   ★ 5 | Dec 26, 2026 | [Repo](https://github.com/sametcn99/libredirect-mobile)                                                                                  |
+| [**libredirect-mobile**](https://github.com/sametcn99/libredirect-mobile)                 | Route Android links for YouTube, Reddit and X to privacy-friendly frontends such as Invidious and R… |   Kotlin   |   ★ 5 | Jan 1, 2027  | [Repo](https://github.com/sametcn99/libredirect-mobile)                                                                                  |
 | [**computer-science-resources**](https://github.com/sametcn99/computer-science-resources) | CSBuddy is a searchable computer science archive and RSS reader. Discover personal engineering blog… | TypeScript |   ★ 2 | Jan 1, 2027  | [Repo](https://github.com/sametcn99/computer-science-resources) · [Demo](https://csbuddy.dev)                                            |
 | [**gotify-web-extension**](https://github.com/sametcn99/gotify-web-extension)             | Read messages from a self-hosted Gotify server in Chrome, Edge or Firefox. Filter the inbox by appl… | TypeScript |   ★ 2 | Oct 26, 2026 | [Repo](https://github.com/sametcn99/gotify-web-extension)                                                                                |
 | [**tg-bot-studio**](https://github.com/sametcn99/tg-bot-studio)                           | Manage multiple Telegram bots and Mini Apps from a self-hosted dashboard. Configure bot replies, ru… | TypeScript |   ★ 6 | Dec 30, 2026 | [Repo](https://github.com/sametcn99/tg-bot-studio) · [Demo](https://sametcn99.github.io/tg-bot-studio/)                                  |
@@ -137,15 +137,16 @@ Recent releases across my repositories:
 
 | Release                                                                                                       | Repository                                                                            |  Published   | Status |
 | :------------------------------------------------------------------------------------------------------------ | :------------------------------------------------------------------------------------ | :----------: | :----: |
+| [**v1.4.4**](https://github.com/sametcn99/libredirect-mobile/releases/tag/v1.4.4) — LibRedirect Mobile v1.4.4 | [libredirect-mobile](https://github.com/sametcn99/libredirect-mobile)                 | Jan 1, 2027  | Stable |
 | [**v1.3.1**](https://github.com/sametcn99/vitepress-mermaid-renderer/releases/tag/v1.3.1) — v1.3.1            | [vitepress-mermaid-renderer](https://github.com/sametcn99/vitepress-mermaid-renderer) | Dec 31, 2026 | Stable |
 | [**v1.0.18**](https://github.com/sametcn99/tg-bot-studio/releases/tag/v1.0.18) — v1.0.18                      | [tg-bot-studio](https://github.com/sametcn99/tg-bot-studio)                           | Dec 30, 2026 | Stable |
 | [**v1.4.3**](https://github.com/sametcn99/libredirect-mobile/releases/tag/v1.4.3) — LibRedirect Mobile v1.4.3 | [libredirect-mobile](https://github.com/sametcn99/libredirect-mobile)                 | Dec 26, 2026 | Stable |
 | [**v1.0.17**](https://github.com/sametcn99/tg-bot-studio/releases/tag/v1.0.17) — v1.0.17                      | [tg-bot-studio](https://github.com/sametcn99/tg-bot-studio)                           | Dec 25, 2026 | Stable |
-| [**v1.0.16**](https://github.com/sametcn99/tg-bot-studio/releases/tag/v1.0.16) — v1.0.16                      | [tg-bot-studio](https://github.com/sametcn99/tg-bot-studio)                           | Dec 24, 2026 | Stable |
 
 <details>
   <summary>Show 15 more releases...</summary>
 
+- [**v1.0.16**](https://github.com/sametcn99/tg-bot-studio/releases/tag/v1.0.16) — v1.0.16 in [tg-bot-studio](https://github.com/sametcn99/tg-bot-studio) _(Dec 24, 2026)_
 - [**v1.3.0**](https://github.com/sametcn99/vitepress-mermaid-renderer/releases/tag/v1.3.0) — v1.3.0 in [vitepress-mermaid-renderer](https://github.com/sametcn99/vitepress-mermaid-renderer) _(Dec 23, 2026)_
 - [**v1.0.15**](https://github.com/sametcn99/tg-bot-studio/releases/tag/v1.0.15) — v1.0.15 in [tg-bot-studio](https://github.com/sametcn99/tg-bot-studio) _(Dec 22, 2026)_
 - [**v1.0.14**](https://github.com/sametcn99/tg-bot-studio/releases/tag/v1.0.14) — v1.0.14 in [tg-bot-studio](https://github.com/sametcn99/tg-bot-studio) _(Dec 22, 2026)_
@@ -160,7 +161,6 @@ Recent releases across my repositories:
 - [**v1.5.0**](https://github.com/sametcn99/tcptui/releases/tag/v1.5.0) — v1.5.0 in [tcptui](https://github.com/sametcn99/tcptui) _(Dec 20, 2026)_
 - [**v1.4.2**](https://github.com/sametcn99/libredirect-mobile/releases/tag/v1.4.2) — LibRedirect Mobile v1.4.2 in [libredirect-mobile](https://github.com/sametcn99/libredirect-mobile) _(Dec 20, 2026)_
 - [**v1.1.0**](https://github.com/sametcn99/repotruck/releases/tag/v1.1.0) — v1.1.0 in [repotruck](https://github.com/sametcn99/repotruck) _(Dec 20, 2026)_
-- [**v1.4.1**](https://github.com/sametcn99/libredirect-mobile/releases/tag/v1.4.1) — LibRedirect Mobile v1.4.1 in [libredirect-mobile](https://github.com/sametcn99/libredirect-mobile) _(Dec 20, 2026)_
 
 </details>
 
