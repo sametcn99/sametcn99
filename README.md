@@ -170,17 +170,19 @@ Recent public activity across pull requests, discussions, releases, and other op
 
 ### Pushes
 
-| Activity                                                                                                                                                                                                                | Repository                                                                                      |     Date     |
-| :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :---------------------------------------------------------------------------------------------- | :----------: |
-| Pushed 1 commit to &#x60;main&#x60;: [Document and verify web liveness and readiness in OpenAPI and Scalar](https://github.com/sametcn99/computer-science-resources/commit/12f8fe700c9c974ca3bf26b8fd5aad6ea0ae991c)    | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Jan 1, 2027  |
-| Pushed 1 commit to &#x60;main&#x60;: [fix: keep type-fest for strict consumers of Mermaid 11 and 12](https://github.com/sametcn99/vitepress-mermaid-renderer/commit/eb1c8e59561d02a23d7395906a9a54ca586b1c02)           | [sametcn99/vitepress-mermaid-renderer](https://github.com/sametcn99/vitepress-mermaid-renderer) | Dec 31, 2026 |
-| Pushed 1 commit to &#x60;main&#x60;: [Add watchlist filters, sorting, grid and list layouts, and on-site me...](https://github.com/sametcn99/personal-website-blazor/commit/2f42c2fae3f016af24b14da80b7ac7f35ae25e17)   | [sametcn99/personal-website-blazor](https://github.com/sametcn99/personal-website-blazor)       | Jan 1, 2027  |
-| Pushed 1 commit to &#x60;main&#x60;: [Add local Mermaid rendering, iframe exports and presentation mode to...](https://github.com/sametcn99/computer-science-resources/commit/a302991e48dddff28887007230bbda5f54c3520e) | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Jan 1, 2027  |
-| Pushed 1 commit to &#x60;main&#x60;: [fix: refresh on release after a deliberate downward pull in v1.4.4](https://github.com/sametcn99/libredirect-mobile/commit/d7d60ee1e4c57a210e771c7177a8cd96f8921431)              | [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile)                 | Jan 1, 2027  |
+| Activity                                                                                                                                                                                                                 | Repository                                                                                      |     Date     |
+| :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :---------------------------------------------------------------------------------------------- | :----------: |
+| Pushed 1 commit to &#x60;main&#x60;: [Align Start and Toolbox with CSBuddy and keep the animated sky steady...](https://github.com/sametcn99/computer-science-resources/commit/5f6111cc3cd94e25134e9bb47c0d32f2e4ef7cc3) | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Jan 1, 2027  |
+| Pushed 1 commit to &#x60;main&#x60;: [Embed the offline Start shell so edge HTML injection cannot break ins...](https://github.com/sametcn99/computer-science-resources/commit/bbe988c824eb3a600988d674998f717c9cddfd8d) | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Jan 1, 2027  |
+| Pushed 1 commit to &#x60;main&#x60;: [Document and verify web liveness and readiness in OpenAPI and Scalar](https://github.com/sametcn99/computer-science-resources/commit/12f8fe700c9c974ca3bf26b8fd5aad6ea0ae991c)     | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Jan 1, 2027  |
+| Pushed 1 commit to &#x60;main&#x60;: [fix: keep type-fest for strict consumers of Mermaid 11 and 12](https://github.com/sametcn99/vitepress-mermaid-renderer/commit/eb1c8e59561d02a23d7395906a9a54ca586b1c02)            | [sametcn99/vitepress-mermaid-renderer](https://github.com/sametcn99/vitepress-mermaid-renderer) | Dec 31, 2026 |
+| Pushed 1 commit to &#x60;main&#x60;: [Add watchlist filters, sorting, grid and list layouts, and on-site me...](https://github.com/sametcn99/personal-website-blazor/commit/2f42c2fae3f016af24b14da80b7ac7f35ae25e17)    | [sametcn99/personal-website-blazor](https://github.com/sametcn99/personal-website-blazor)       | Jan 1, 2027  |
 
 <details>
-  <summary>Show 197 more pushes...</summary>
+  <summary>Show 198 more pushes...</summary>
 
+- **Pushed to &#x60;main&#x60; in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources): [bad1e56...a302991](https://github.com/sametcn99/computer-science-resources/compare/bad1e56422ff64ce6b55022a01258f732a1ea344...a302991e48dddff28887007230bbda5f54c3520e)** _(Jan 1, 2027)_
+- **Pushed to &#x60;main&#x60; in [sametcn99/libredirect-mobile](https://github.com/sametcn99/libredirect-mobile): [588ce2a...d7d60ee](https://github.com/sametcn99/libredirect-mobile/compare/588ce2afd3269c97e3bf99d4edc2ab283ef35782...d7d60ee1e4c57a210e771c7177a8cd96f8921431)** _(Jan 1, 2027)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources): [3b102b1...62d80f8](https://github.com/sametcn99/computer-science-resources/compare/3b102b16c9239c74992117a60b301f5b1f58e6a6...62d80f80078b6c96e66dcd48c17b87dc8e8e623c)** _(Jan 1, 2027)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources): [3fc80c2...47fa905](https://github.com/sametcn99/computer-science-resources/compare/3fc80c28377c5814f4be73dd83feec5c8c1384c1...47fa90556e75f468a40da717e42207ace9c22bf3)** _(Jan 1, 2027)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources): [12f8fe7...3fc80c2](https://github.com/sametcn99/computer-science-resources/compare/12f8fe700c9c974ca3bf26b8fd5aad6ea0ae991c...3fc80c28377c5814f4be73dd83feec5c8c1384c1)** _(Jan 1, 2027)_
@@ -377,7 +379,6 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Pushed to &#x60;main&#x60; in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources): [8860f5d...41cc814](https://github.com/sametcn99/computer-science-resources/compare/8860f5dad1a2d3354259090a9d91e4d581f8d408...41cc814fb0f32b6a9884e542e6b08fe65d6402ef)** _(Dec 10, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources): [5b47abc...3f6b7a1](https://github.com/sametcn99/computer-science-resources/compare/5b47abc749a7a74bf29a9ab8efaaf12ff8b12c9b...3f6b7a1661c3df690a6e65ab00cb1451b4a0c0ad)** _(Dec 10, 2026)_
 - **Pushed to &#x60;main&#x60; in [sametcn99/dotfiles](https://github.com/sametcn99/dotfiles): [50139e4...b052d02](https://github.com/sametcn99/dotfiles/compare/50139e4f50d57a6a7dd051ff7950a638ff2fefa9...b052d020c320c34615adef81eb1f3199830b9cf6)** _(Dec 9, 2026)_
-- **Pushed to &#x60;main&#x60; in [sametcn99/dotfiles](https://github.com/sametcn99/dotfiles): [a977dc7...f0458df](https://github.com/sametcn99/dotfiles/compare/a977dc7d8e33d5b1073b2e9f3ae6bb82b233320d...f0458df1847e6d7c2cb77c7a86192227438206d9)** _(Dec 9, 2026)_
 
 </details>
 
@@ -489,7 +490,7 @@ Recent public activity across pull requests, discussions, releases, and other op
 | Closed issue [#6](https://github.com/sametcn99/computer-science-resources/issues/6) | [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources) | Dec 26, 2026 |
 
 <details>
-  <summary>Show 22 more other activity...</summary>
+  <summary>Show 21 more other activity...</summary>
 
 - **Closed issue [#5](https://github.com/sametcn99/computer-science-resources/issues/5) in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources)** _(Dec 26, 2026)_
 - **Unlabeled issue [#5](https://github.com/sametcn99/computer-science-resources/issues/5) in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources)** _(Dec 26, 2026)_
@@ -512,7 +513,6 @@ Recent public activity across pull requests, discussions, releases, and other op
 - **Discussion in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources)** _(Dec 13, 2026)_
 - **Deleted branch &#x60;feature/connections-secure-runtimes&#x60; in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources)** _(Dec 12, 2026)_
 - **Created branch &#x60;feature/connections-secure-runtimes&#x60; in [sametcn99/computer-science-resources](https://github.com/sametcn99/computer-science-resources)** _(Dec 12, 2026)_
-- **Created branch &#x60;main&#x60; in [sametcn99/desktop-inventory-skill](https://github.com/sametcn99/desktop-inventory-skill)** _(Dec 9, 2026)_
 
 </details>
 
